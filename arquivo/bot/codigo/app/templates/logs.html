@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Histórico | Black Bear Suporte{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div>
+    <p class="eyebrow">AUDITORIA</p>
+    <h1>Histórico de alterações</h1>
+    <p class="lead">Mudanças recentes feitas na base e nas configurações do painel.</p>
+  </div>
+</header>
+
+<section class="panel" aria-labelledby="audit-heading">
+  <div class="panel-heading">
+    <div>
+      <h2 id="audit-heading">Atividades administrativas</h2>
+      <p>Exibindo até 100 alterações mais recentes.</p>
+    </div>
+  </div>
+  {% if entries %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Data e hora</th><th>Quem</th><th>Ação</th><th>Item</th><th>Detalhes</th></tr>
+      </thead>
+      <tbody>
+        {% for entry in entries %}
+        <tr>
+          <td>{{ entry.created_at | replace('T', ' ') | replace('+00:00', ' UTC') }}</td>
+          <td>{{ entry.actor }}</td>
+          <td>{{ entry.action }}</td>
+          <td>{{ entry.entity_type }}{% if entry.entity_id %} #{{ entry.entity_id }}{% endif %}</td>
+          <td>
+            {% if entry.details %}
+              {% for key, value in entry.details.items() %}
+                <small>{{ key | replace('_', ' ') }}: {{ value | tojson }}</small>
+              {% endfor %}
+            {% else %}
+              <small>Sem detalhes adicionais</small>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty"><strong>Nenhuma alteração registrada.</strong><p>As mudanças administrativas aparecerão aqui.</p></div>
+  {% endif %}
+</section>
+
+<p class="muted audit-note">Este histórico registra alterações administrativas. Ele não contém conversas dos tickets nem respostas enviadas pela IA.</p>
+{% endblock %}

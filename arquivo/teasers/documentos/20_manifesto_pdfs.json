@@ -1,0 +1,92 @@
+{
+  "date": "09/10/2026",
+  "status": "text_checked_and_visually_reviewed",
+  "files": [
+    {
+      "id": 1,
+      "tema": "Galpão",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\01_Galpao.pdf",
+      "pages": 1,
+      "bytes": 63344,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v20\\01_Galpao.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 2,
+      "tema": "Porto",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\02_Porto.pdf",
+      "pages": 1,
+      "bytes": 63391,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v20\\02_Porto.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 3,
+      "tema": "Madeireira",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\03_Madeireira.pdf",
+      "pages": 1,
+      "bytes": 63390,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v20\\03_Madeireira.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 6,
+      "tema": "Lenhador",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\06_Lenhador.pdf",
+      "pages": 1,
+      "bytes": 63385,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v20\\06_Lenhador.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 9,
+      "tema": "Patrulha",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\09_Patrulha.pdf",
+      "pages": 1,
+      "bytes": 63399,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v20\\09_Patrulha.png",
+      "missing_text_blocks": 0,
+      "conditional": true
+    }
+  ],
+  "mean_duration_seconds": 10.5,
+  "visual_review": {
+    "pages_reviewed": 5,
+    "method": "Duas folhas de contato, cobrindo cinco paginas; Porto ampliado.",
+    "issues_observed": []
+  },
+  "approved_pdfs_preserved": [
+    {
+      "id": 4,
+      "title": "Postos militares",
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\04_Postos_militares.pdf",
+      "sha256": "dd25478c004761e134a1bbcd96fdb0728fd7ef918ad8243c6badfb532d2e67b3"
+    },
+    {
+      "id": 5,
+      "title": "Olgas destruídos",
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\05_Olgas.pdf",
+      "sha256": "12bf0822f90cb619bfc0e305d61f3e3ece466deaaffec31f7facaaf13e0d9491"
+    },
+    {
+      "id": 10,
+      "title": "Pseudo no laboratório",
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\10_Pseudo_no_laboratorio.pdf",
+      "sha256": "fda123793f9bbeac16ec9813960906cd547ee1ba11ace6a5410d83eeff84a845"
+    }
+  ],
+  "naming_evidence": {
+    "pedreiros": "Captura do vídeo 1 em 41m00s, linha 114: evento de matar pedreiro; linha 116: áreas de construção. Transcrição 01:34:47 a 01:35:32 registra pedreiro de obra e pedreiros da construção.",
+    "pedreira": "Transcrição 01:00:50 a 01:01:47 apresenta local de mineração e comprador do caminhão; 01:14:13 a 01:14:36 o identifica como destino da missão.",
+    "status": "Conteúdos distintos no material consultado. O nome oficial final do evento de bots permanece provisório."
+  }
+}

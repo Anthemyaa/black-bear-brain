@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{% if article and article.id %}Editar{% else %}Nova{% endif %} resposta | Black Bear Suporte{% endblock %}
+{% block content %}
+<header class="page-header compact">
+  <div><a class="back" href="/">← Voltar</a><p class="eyebrow">BASE DE CONHECIMENTO</p><h1>{% if article and article.id %}Editar{% else %}Nova{% endif %} resposta</h1></div>
+</header>
+
+<form method="post" class="editor panel">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <div class="form-grid">
+    <label class="span-2">Título interno
+      <input name="title" value="{{ article.title if article else '' }}" placeholder="Ex.: Como recuperar um veículo perdido" required>
+      <small>Nome curto para a equipe localizar esta resposta.</small>
+    </label>
+    <label>Categoria
+      <input name="category" value="{{ article.category if article else '' }}" placeholder="Ex.: Veículos" required>
+    </label>
+    <label>Status
+      <select name="status">
+        <option value="draft" {% if not article or article.status == 'draft' %}selected{% endif %}>Rascunho</option>
+        <option value="active" {% if article and article.status == 'active' %}selected{% endif %}>Ativo</option>
+        <option value="inactive" {% if article and article.status == 'inactive' %}selected{% endif %}>Inativo</option>
+      </select>
+    </label>
+    <label class="span-2">Perguntas de exemplo
+      <textarea name="question_examples" rows="5" placeholder="Uma pergunta por linha">{{ article.question_examples if article else '' }}</textarea>
+      <small>Escreva diferentes formas como um jogador faria a mesma pergunta.</small>
+    </label>
+    <label class="span-2">Palavras-chave
+      <input name="keywords" value="{{ article.keywords if article else '' }}" placeholder="veículo, garagem, perda">
+      <small>Separe por vírgula.</small>
+    </label>
+    <label class="span-2">Resposta oficial
+      <textarea name="answer" rows="9" placeholder="Resposta aprovada que servirá de base para a IA" required>{{ article.answer if article else '' }}</textarea>
+    </label>
+    <label class="span-2">Fonte oficial
+      <input name="source" value="{{ article.source if article else '' }}" placeholder="Ex.: Manual interno, seção Veículos" required>
+      <small>Identifique de onde veio a informação para facilitar a revisão.</small>
+    </label>
+    <label>Pergunta de esclarecimento
+      <textarea name="clarifying_question" rows="4" placeholder="Ex.: Isso aconteceu após um reinício do servidor?">{{ article.clarifying_question if article else '' }}</textarea>
+    </label>
+    <label>Orientação para escalonamento
+      <textarea name="escalation_notes" rows="4" placeholder="O que o atendente precisa verificar se a IA não resolver">{{ article.escalation_notes if article else '' }}</textarea>
+    </label>
+  </div>
+  <div class="form-actions">
+    <a class="secondary button" href="/">Cancelar</a>
+    <button class="primary" type="submit">Salvar resposta</button>
+  </div>
+</form>
+{% endblock %}

@@ -1,0 +1,112 @@
+{
+  "date": "09/10/2026",
+  "status": "generated_text_checked_and_visually_reviewed",
+  "files": [
+    {
+      "id": 1,
+      "tema": "Galpão",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\01_Galpao.pdf",
+      "pages": 1,
+      "bytes": 63384,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\01_Galpao.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 2,
+      "tema": "Porto",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\02_Porto.pdf",
+      "pages": 1,
+      "bytes": 63441,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\02_Porto.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 3,
+      "tema": "Madeireira",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\03_Madeireira.pdf",
+      "pages": 1,
+      "bytes": 63281,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\03_Madeireira.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 4,
+      "tema": "Postos militares",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\04_Postos_militares.pdf",
+      "pages": 1,
+      "bytes": 63297,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\04_Postos_militares.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 5,
+      "tema": "Olgas destruídos",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\05_Olgas.pdf",
+      "pages": 1,
+      "bytes": 63344,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\05_Olgas.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 6,
+      "tema": "Lenhador",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\06_Lenhador.pdf",
+      "pages": 1,
+      "bytes": 63369,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\06_Lenhador.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    },
+    {
+      "id": 7,
+      "tema": "Pedreiros",
+      "duration_seconds": 12,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\07_Pedreiros.pdf",
+      "pages": 1,
+      "bytes": 63856,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\07_Pedreiros.png",
+      "missing_text_blocks": 0,
+      "conditional": true
+    },
+    {
+      "id": 9,
+      "tema": "Patrol",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\09_Patrol.pdf",
+      "pages": 1,
+      "bytes": 63395,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\09_Patrol.png",
+      "missing_text_blocks": 0,
+      "conditional": true
+    },
+    {
+      "id": 10,
+      "tema": "Pseudo no laboratório",
+      "duration_seconds": 10.5,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\10_Pseudo_no_laboratorio.pdf",
+      "pages": 1,
+      "bytes": 63409,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v19\\10_Pseudo_no_laboratorio.png",
+      "missing_text_blocks": 0,
+      "conditional": true
+    }
+  ],
+  "mean_duration_seconds": 10.666666666666666,
+  "visual_review": {
+    "pages_reviewed": 9,
+    "method": "Folhas de contato das nove paginas e ampliacoes de Pedreiros e Patrol.",
+    "issues_observed": []
+  },
+  "excluded": "Ponte da Black: mudança de acesso, fora da pauta de eventos."
+}

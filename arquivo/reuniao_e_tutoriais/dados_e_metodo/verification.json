@@ -1,0 +1,71 @@
+{
+  "status": "verified",
+  "coverage": [
+    {
+      "speaker": "inocuo__",
+      "source": "1-inocuo__.flac",
+      "declared_duration_seconds": 9803.617396,
+      "decoded_duration_seconds": 9803.617396,
+      "processed_seconds": 9803.617375,
+      "declared_minus_decoded_seconds": 0.0,
+      "blocks": 17
+    },
+    {
+      "speaker": "anthemya",
+      "source": "2-anthemya.flac",
+      "declared_duration_seconds": 11381.621063,
+      "decoded_duration_seconds": 11381.504,
+      "processed_seconds": 11381.504,
+      "declared_minus_decoded_seconds": 0.117062,
+      "blocks": 19
+    },
+    {
+      "speaker": "qmxhy2tczwfy",
+      "source": "3-qmxhy2tczwfy.flac",
+      "declared_duration_seconds": 11366.1965,
+      "decoded_duration_seconds": 11366.1965,
+      "processed_seconds": 11366.1965,
+      "declared_minus_decoded_seconds": 0.0,
+      "blocks": 19
+    },
+    {
+      "speaker": "blacksvks",
+      "source": "4-blacksvks.flac",
+      "declared_duration_seconds": 8428.71825,
+      "decoded_duration_seconds": 8428.71825,
+      "processed_seconds": 8428.71825,
+      "declared_minus_decoded_seconds": 0.0,
+      "blocks": 15
+    },
+    {
+      "speaker": ".lyingfromyou",
+      "source": "5-_lyingfromyou.flac",
+      "declared_duration_seconds": 11388.068896,
+      "decoded_duration_seconds": 11388.068896,
+      "processed_seconds": 11388.068875,
+      "declared_minus_decoded_seconds": 0.0,
+      "blocks": 19
+    },
+    {
+      "speaker": "censoreed_",
+      "source": "6-censoreed_.flac",
+      "declared_duration_seconds": 11386.635313,
+      "decoded_duration_seconds": 11386.538667,
+      "processed_seconds": 11386.538688,
+      "declared_minus_decoded_seconds": 0.096646,
+      "blocks": 19
+    }
+  ],
+  "raw_segments": 333,
+  "transcript_fragments": 1597,
+  "fragments_by_speaker": {
+    "qmxhy2tczwfy": 963,
+    "inocuo__": 180,
+    "anthemya": 152,
+    "blacksvks": 120,
+    ".lyingfromyou": 142,
+    "censoreed_": 40
+  },
+  "review_marked": 149,
+  "no_reliable_text": 50
+}

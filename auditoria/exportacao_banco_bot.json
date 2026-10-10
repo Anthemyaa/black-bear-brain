@@ -1,0 +1,9 @@
+{
+  "source_database_sha256": "2aa0561c3c3ae93c30a6cbe6f3a3d0f81941c199abb9abbbd70365b6fae8a8fd",
+  "exported_table": "knowledge_articles",
+  "article_count": 0,
+  "database_file_archived": false,
+  "reason": "Configurações e backups podem conter credenciais; somente conhecimento é exportado.",
+  "immutable_read": true,
+  "wal_not_included": true
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "path": "arquivo/briefings_recuperados/black_bear_a_procura_de_tesouros_final.pdf",
+    "source": "Download autenticado pelo botão do arquivo no chat de origem",
+    "retrieved_at": "2026-10-09",
+    "bytes": 69095,
+    "sha256": "9628ddcd5da572575bd2c385180ed553ee04681c4e83f1c16a9fd59ff6bcc82f",
+    "original_pdf": true,
+    "recreated": false
+  },
+  {
+    "path": "arquivo/briefings_recuperados/black_bear_helicrash_misterioso_final.pdf",
+    "source": "Download autenticado pelo botão do arquivo no chat de origem",
+    "retrieved_at": "2026-10-09",
+    "bytes": 69098,
+    "sha256": "e8ec192d0647e5f7cd6933ea2c42e1a99f0fd7a00b602c6e3c45c858fba16f7e",
+    "original_pdf": true,
+    "recreated": false
+  },
+  {
+    "path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear.pdf",
+    "source": "Download autenticado pelo botão do arquivo no chat de origem",
+    "retrieved_at": "2026-10-09",
+    "bytes": 69172,
+    "sha256": "37297532a03fdabb307c47d3a8dd69f77f34864704734c9d2cd61a5a182463bb",
+    "original_pdf": true,
+    "recreated": false
+  },
+  {
+    "path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v2.pdf",
+    "source": "Download autenticado pelo botão do arquivo no chat de origem",
+    "retrieved_at": "2026-10-09",
+    "bytes": 44955,
+    "sha256": "a0ae61bee5642c14b677db7236889526a9037f90ecfac99ec21f1d6f0e770e3a",
+    "original_pdf": true,
+    "recreated": false
+  },
+  {
+    "path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v3.pdf",
+    "source": "Download autenticado pelo botão do arquivo no chat de origem",
+    "retrieved_at": "2026-10-09",
+    "bytes": 2555,
+    "sha256": "2d592ef43cc410e1cc16502bf3f5b8a01fabd0c81ca8d495f35da82fbea0f115",
+    "original_pdf": true,
+    "recreated": false
+  },
+  {
+    "path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v4.pdf",
+    "source": "Download autenticado pelo botão do arquivo no chat de origem",
+    "retrieved_at": "2026-10-09",
+    "bytes": 37130,
+    "sha256": "910303f602e0a23cb502163c32a03d4022f4b72a657f3c62f3e46bd267da5cd8",
+    "original_pdf": true,
+    "recreated": false
+  }
+]

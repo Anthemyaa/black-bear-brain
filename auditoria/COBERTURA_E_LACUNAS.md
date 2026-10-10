@@ -1,0 +1,62 @@
+# Cobertura, lacunas e critérios da preservação
+
+Consolidação de 09/10/2026 no repositório privado Anthemyaa/black-bear-brain.
+
+## Escopo recuperado
+
+- 13 chats ChatGPT listados no projeto Black Bear | Chat e Work: registro de todas as mensagens expostas pelo leitor, com os títulos e identificadores originais.
+- Dois chats Codex do projeto: Tutoriais Discord Black Bear e Mapear teasers PVP e PVE, percorridos até o fim da paginação exposta.
+- Chat relacionado Bot Discord IA Black Bear, localizado por referência do histórico do desenvolvimento e também percorrido até o fim da paginação.
+- Export textual de aproximadamente 414 KB do desenvolvimento do bot, anexado anteriormente pela usuária.
+- Documentos da reunião, transcrições, verificações técnicas, capturas dos vídeos, explicações, auditorias e PDF de pendências.
+- Roteiros de todas as rodadas locais, conferências, análise das referências, PDFs atuais e versões históricas.
+- Código, documentação DOCX, identidade visual, testes e arquivos de configuração de exemplo do MVP do bot.
+- Export somente da tabela de conhecimento do banco local encontrado, sem export de configurações/credenciais/sessões.
+
+O manifesto [conversas_recuperadas.json](conversas_recuperadas.json) registra quantidade de páginas, turnos e mensagens por chat. Cada conversa tem registro.md e JSON por página. O manifesto [origem_dos_arquivos.json](origem_dos_arquivos.json) registra origem, tamanho e SHA-256 das cópias.
+
+## Limitação de histórico dos chats
+
+O leitor de ChatGPT retornou entre uma e cinco interações por conversa e nenhum cursor adicional. Isso não demonstra que o restante nunca existiu. A consulta pelo navegador também expôs o conteúdo recente, sem disponibilizar os anexos antigos como arquivos recuperáveis.
+
+O fim da paginação dos chats Codex comprova que todas as páginas expostas foram percorridas, mas não é garantia independente de que não exista histórico removido/arquivado ou material externo. Chats arquivados não vinculados na lista de projeto não foram reconstruídos por suposição.
+
+A aba Fontes do projeto estava vazia, e a pasta sincronizada sources/ também estava vazia. Nenhum fonte sincronizado foi alterado.
+
+## Arquivos temporários ausentes
+
+Os cinco arquivos originais inicialmente não localizados foram recuperados pelo navegador:
+1. Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v2.pdf
+2. Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v3.pdf
+3. Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v4.pdf
+4. black_bear_a_procura_de_tesouros_final.pdf
+5. black_bear_helicrash_misterioso_final.pdf
+
+Os cinco PDFs originais listados acima foram recuperados pelo navegador e preservados em arquivo/briefings_recuperados, junto com a versão inicial do briefing VIP Rust. Seus textos e revisões também permanecem nos registros dos chats. Sete transcrições de vídeos no chat de roteiros AIDA, cinco vídeos de referência de Detect, um vídeo curto no chat de transcrição e anexos de memória importada não tiveram seus conteúdos originais expostos pelo leitor. A arquitetura inicial do bot, citada no Desktop, também não foi localizada naquele caminho; seu contexto e evolução estão no export textual e no DOCX posterior encontrado.
+
+## Mídias brutas
+
+Os seis FLACs, WAV misto e duas partes de vídeo da reunião não foram transferidos como bytes. Foram preservados os documentos derivados, transcrições, captura de cenas, alinhamento e verificações/hash já existentes. [Localizador de mídias](midias_originais_nao_transferidas.json).
+
+Vídeos de referência de YouTube permanecem como links e análise documental; esta consolidação não baixa nem publica cópias de material de terceiros.
+
+GitHub impede arquivos acima de 100 MiB em Git comum e orienta uso de Git LFS para arquivos grandes: [documentação oficial](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github). Os vídeos de reunião são muito maiores que esse limite. Esta base não foi apresentada como backup completo da mídia bruta.
+
+## Omissões técnicas deliberadas
+
+Não foram enviados ambientes virtuais, bibliotecas instaladas, caches, arquivos de banco com settings/segredos ou backups com credenciais. Nenhum texto de raciocínio interno foi incorporado ao registro de chats. Um trecho conhecido da reunião contendo credencial do teste foi omitido de texto/ASR, com preservação da posição temporal e anotação de omissão.
+
+A leitura imutável do banco local evita modificar o original, mas pode não incluir alterações em um WAL externo. Encontrou zero artigos. Não publicar banco inteiro para “preservar tudo”, pois ele também contém credenciais.
+
+## O que falta para fechar a preservação histórica integral
+
+Ainda é necessário recuperar exportações completas das conversas históricas e os demais anexos cujo conteúdo não foi exposto. Os cinco PDFs antigos listados acima já foram recuperados. Os complementos de navegador foram preservados em seis conversas, totalizando janelas com mensagens sobrepostas. Eles não são somados automaticamente como novas mensagens ao contador do leitor. As mensagens/arquivos novos devem ser incorporados com origem, data e hashes, sem remover o material já registrado.
+
+Não há integração automática entre novos chats e este repositório. A atualização realizada nesta entrega é uma consolidação manual rastreável. Futuras atualizações devem preservar fontes e registrar o commit correspondente.
+
+
+## Complementos recuperados após o levantamento inicial
+
+O navegador expôs mensagens anteriores da conversa de teasers e de AIDA/VIP Rust. Foram preservadas em complementos separados, sem apagar as páginas recuperadas pelo leitor. A interface continuou indicando carregamento de mensagens antigas em algumas conversas, por isso a recuperação completa permanece não comprovada.
+
+Foram recuperados dois arquivos textuais da conta Google Drive Black Bear: Funções - Black Bear.txt e Black Bear.txt, ambos de junho de 2026. São referências históricas de responsabilidades e pendências; não comprovação de staff ou políticas vigentes. Outros resultados da busca, sem relação comprovada com os chats desta tarefa, não foram transferidos.

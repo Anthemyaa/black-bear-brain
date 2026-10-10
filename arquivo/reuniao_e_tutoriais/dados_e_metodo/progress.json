@@ -1,0 +1,62 @@
+{
+  "model": "large-v3-turbo",
+  "tracks": {
+    "inocuo__": {
+      "completed_blocks": 17,
+      "segments": 31,
+      "speech_seconds": 689.7400000000001,
+      "status": "complete",
+      "source": "1-inocuo__.flac",
+      "audio_processed_until": 9803.617375,
+      "processing_seconds": 466.5
+    },
+    "anthemya": {
+      "completed_blocks": 19,
+      "segments": 32,
+      "speech_seconds": 689.494,
+      "status": "complete",
+      "source": "2-anthemya.flac",
+      "audio_processed_until": 11381.504,
+      "processing_seconds": 515.3
+    },
+    "qmxhy2tczwfy": {
+      "completed_blocks": 19,
+      "segments": 208,
+      "speech_seconds": 5458.695999999999,
+      "status": "complete",
+      "source": "3-qmxhy2tczwfy.flac",
+      "audio_processed_until": 11366.1965,
+      "processing_seconds": 2492.6
+    },
+    "blacksvks": {
+      "completed_blocks": 15,
+      "segments": 21,
+      "speech_seconds": 363.65799999999996,
+      "status": "complete",
+      "source": "4-blacksvks.flac",
+      "audio_processed_until": 8428.71825,
+      "processing_seconds": 259.2
+    },
+    ".lyingfromyou": {
+      "completed_blocks": 19,
+      "segments": 34,
+      "speech_seconds": 701.2959999999999,
+      "status": "complete",
+      "source": "5-_lyingfromyou.flac",
+      "audio_processed_until": 11388.068875,
+      "processing_seconds": 405.4
+    },
+    "censoreed_": {
+      "completed_blocks": 19,
+      "segments": 7,
+      "speech_seconds": 143.55599999999998,
+      "status": "complete",
+      "source": "6-censoreed_.flac",
+      "audio_processed_until": 11386.5386875,
+      "processing_seconds": 110.7
+    }
+  },
+  "started_at": 1791233329.5877085,
+  "status": "complete",
+  "updated_at": 1791237584.4508858
+}

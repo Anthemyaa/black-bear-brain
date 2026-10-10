@@ -1,0 +1,15 @@
+BLACK BEAR — COMPLEMENTO RECUPERADO DA PROGRESSÃO
+Fonte: recorte de 01:59:50 a 02:00:33 do WAV misto.
+Reconhecimento automático complementar com outro modelo local. Convergência com a nova conferência do trecho de progressão.
+O processamento original separava blocos em 02:00:00 e perdeu parte dessa explicação.
+Os resultados originais permanecem preservados. Este complemento não é revisão humana nem comprovação de configuração.
+
+[01:59:50] Apresentação de Alan: Hoje existe o quartel general, que ele já começa a nível 2,
+[01:59:58] Apresentação de Alan: e aqui ele consegue a chave para o evento nível 4.
+[02:00:02] Apresentação de Alan: Mas para fazer o evento nível 4, precisa do evento nível 3
+[02:00:07] Apresentação de Alan: para abrir uma outra coisa no nível 4.
+[02:00:10] Apresentação de Alan: Então, tipo assim, você precisa fazer dois eventos para fazer o último.
+[02:00:14] Apresentação de Alan: Nessa temporada, a gente vai continuar com essa mesma lógica.
+[02:00:21] Apresentação de Alan: Eu vou mudar um pouquinho a ordem dos eventos,
+[02:00:24] Apresentação de Alan: e eu vou adicionar mais eventos nesse sentido.
+[02:00:31] Apresentação de Alan: Então...

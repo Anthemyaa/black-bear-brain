@@ -1,0 +1,151 @@
+[01:09:52] qmxhy2tczwfy: Enfim. Dá pra fazer o teaserzinho. E... E eu vou precisar de algumas placas pra algum deles. Então como...
+[01:10:08] blacksvks [REVISAR]: É. Aham.
+[01:10:10] qmxhy2tczwfy: Agora eu vou mostrar as missões novas. Isso é novo, nunca existiu no servidor.
+[01:10:18] .lyingfromyou [REVISAR]: Vamos
+[01:10:20] qmxhy2tczwfy: Isso aqui precisa de teaser pra todos, tá? Então, já pode anotar pra produzir. E eu acho que precisa de placa também.
+[01:10:30] qmxhy2tczwfy: Ah, sim, vai precisar de placa pra algumas delas. Faltou. Então, essa primeira missão é uma missão estática. Missão estática é a missão que sempre tá no mapa, o cara só tem que achar o item pra fazer.
+[01:10:43] qmxhy2tczwfy: Essa é a do... Como é que tá o nome? Do galpão.
+[01:10:49] qmxhy2tczwfy: O cara tem que achar um pé de cabra no mapa.
+[01:10:56] qmxhy2tczwfy: O cara vai achar o pé de cabra no mapa.
+[01:10:59] qmxhy2tczwfy: Ele vai chegar aqui. Ele vai abrir a porta. Vai ter um tempo. Não é instantâneo igual eu estou fazendo agora.
+[01:11:09] qmxhy2tczwfy: Aí vai liberar um carro para ele. E ele tem que pegar o carro e levar até no desmanche.
+[01:11:17] .lyingfromyou [REVISAR]: no PVP lá.
+[01:11:18] qmxhy2tczwfy: É igual do PVP. Só que...
+[01:11:21] qmxhy2tczwfy: O PVP tem um tempo maior. Aqui no PV vai ser um tempo menor, sei lá, tipo 10 minutos. O cálculo que a gente fez do cara dirigir de um ponto ao outro.
+[01:11:32] qmxhy2tczwfy: Então ele tem 10 minutos pra pegar esse carro e vender lá. Se passar dos 10 minutos, o carro some. Se ele estiver dirigindo 10 minutos, o carro some com ele dentro, tá ligado?
+[01:11:46] qmxhy2tczwfy: Então esse evento precisa de um teaser.
+[01:11:50] qmxhy2tczwfy: Aí vocês montam o roteiro aí depois.
+[01:11:54] qmxhy2tczwfy: O Hellkid, a Anteme, não sei, monta o roteiro, uma historinha, só para apresentar essa mecânica aqui, do cara roubando o carro e vendendo lá no desmanche.
+[01:12:07] qmxhy2tczwfy: Vai ter vários carros, cada carro é um valor, é aleatório, então é isso.
+[01:12:15] qmxhy2tczwfy: Tem a nova missão, que é a do Porto.
+[01:12:19] qmxhy2tczwfy: Então, em várias cidades costeiras vão ter um Porto, está marcado, acho que são quatro.
+[01:12:28] qmxhy2tczwfy: Todo Porto tem um trader.
+[01:12:31] qmxhy2tczwfy: E cada trader compra uma cor de barco. Então são quatro cores, quatro portos.
+[01:12:41] qmxhy2tczwfy: Você precisa da habilitação.
+[01:12:46] qmxhy2tczwfy: Acho que ele não está aqui.
+[01:12:52] qmxhy2tczwfy: O item não está aqui porque eu não atualizei esse servidor de teste aqui. Mas o cara usa um keycard para abrir aqui
+[01:13:02] qmxhy2tczwfy: e spawna o barco aqui. Ele tem um tempo também, mesma coisa do carro. Ele tem um tempo para levar até outro porto.
+[01:13:12] qmxhy2tczwfy: E vender. Aí aqui precisa da plaquinha. Não, o Black já fez. Já fez a placa, né Black? Estamos do porto.
+[01:13:19] blacksvks: Do qual? Ah,
+[01:13:21] qmxhy2tczwfy: Estamos contratando motorista de barco. Já fez, né? Essa aí já fez.
+[01:13:24] blacksvks: já fiz, já.
+[01:13:27] qmxhy2tczwfy: Então essa é outra missão. Também precisa de um teaser separado pra ela. Apresentando essa missão.
+[01:13:37] qmxhy2tczwfy: Não tem muito segredo. E pra conseguir esses keycards do porto, eu vou mostrar...
+[01:13:45] qmxhy2tczwfy: Em seguida. Depois que eu mostrar essa outra missão que é a da madeireira.
+[01:13:52] qmxhy2tczwfy: Cadê? Aqui ó. A madeireira aqui de mesquino. Aqui
+[01:13:58] qmxhy2tczwfy: na madeireira.
+[01:14:00] qmxhy2tczwfy: É tipo a missão do cara do carro ali. Que tu pega o carro. Só que você também usa o habilitação. E aí você vai pegar o caminhão caçamba.
+[01:14:13] qmxhy2tczwfy: E tem que levar ele até uma das duas pedreiras. Então tem duas opções de local pra ele ir vender.
+[01:14:24] qmxhy2tczwfy: Então ele ativa a missão e ele tem o tempo também definido ali pra vender na pedreira. Ele para aqui, ó, o caminhão, e ele vai lá no trader vender.
+[01:14:36] qmxhy2tczwfy: Então é outra missão que precisaria de um teaser pra
+[01:14:42] qmxhy2tczwfy: apresentar.
+[01:14:44] qmxhy2tczwfy: Agora, essas habilitações o cara consegue num outro evento.
+[01:14:52] qmxhy2tczwfy: Só que esse evento não tá marcado no mapa e ele também não vai ser marcado no mapa. Que são...
+[01:15:06] qmxhy2tczwfy: Pelo mapa vão ter vários olgas destruídos. Vanilla, tá? E ele tem que abrir o porta-mala com lockpick.
+[01:15:18] qmxhy2tczwfy: Ele tem que achar o lockpick e abrir o porta-mala. Também não vai ser insta, vai ter um tempo. E aí ele tem a chance de encontrar a habilitação pro barco ou pro caminhão.
+[01:15:33] qmxhy2tczwfy: Consegue uns pacotinhos de droga, uma arminha besta, né? Umas porcariazinhas na mala do Olga.
+[01:15:41] qmxhy2tczwfy: Esse é um outro evento tático que vai ter no mapa. Tem Olga pra tudo quanto é lado.
+[01:15:49] qmxhy2tczwfy: E o cara vai ter que achar, tá ligado? Não vai ter marcação, o cara vai ter que explorar o mapa, descobrir onde tá. E toda vez que ele abrir um, o tempo pra voltar o porta-mala não vai aparecer, tá ligado?
+[01:16:09] qmxhy2tczwfy: Pro cara nunca gravar o tempo pra ficar voltando, tá ligado?
+[01:16:14] qmxhy2tczwfy: E como tem muito alga no mapa, vai ter mais de 60 algas. O cooldown vai ser muito alto, vai ser umas 12 horas mais ou menos.
+[01:16:29] qmxhy2tczwfy: Para o cara rodar o mapa mesmo.
+[01:16:34] qmxhy2tczwfy: Então,
+[01:16:36] qmxhy2tczwfy: três missões novas. Missão estática, a madeireira, o galpão e o porto.
+[01:16:46] qmxhy2tczwfy: Para conseguir a chave do galpão.
+[01:16:49] qmxhy2tczwfy: É o pé de cabra que tem pelo mapa. E para conseguir as habilitações da madeireira e do porto é no Olga, que é um outro eventinho que é com lockpick e tem no mapa.
+[01:17:05] qmxhy2tczwfy: Certo?
+[01:17:08] .lyingfromyou [REVISAR]: Entendido.
+[01:17:12] qmxhy2tczwfy: Só para reforçar de novo. Eu estou explicando. Espero que vocês estejam anotando.
+[01:17:20] qmxhy2tczwfy: Porque com todas essas informações dá para fazer vídeo, tutorial, imagem e quem for administrar saber como é que funcionam as coisas.
+[01:17:34] qmxhy2tczwfy: Bom,
+[01:17:37] qmxhy2tczwfy: agora eu vou falar de evento
+[01:17:42] qmxhy2tczwfy: dinâmico que tem no servidor.
+[01:17:55] qmxhy2tczwfy: Evento estático. Evento estático é aquele evento que não tem progressão.
+[01:18:02] qmxhy2tczwfy: É um evento que vai estar no mapa lá, o cara vai lá, faz quando ele quiser, dependendo da força dele. E é isso, ele não precisa, por exemplo, fazer o castelo 1 para depois fazer o 2, tá ligado?
+[01:18:15] qmxhy2tczwfy: Se ele for forte o suficiente, ele faz o 2, faz o 3, sem fazer os outros de trás.
+[01:18:21] qmxhy2tczwfy: Um evento novo, tá? Isso aqui é novo, então precisa de um teaser também. São esses postos militares, tem 4 pelo mapa.
+[01:18:31] .lyingfromyou [REVISAR]: É tudo anew.
+[01:18:32] qmxhy2tczwfy: Tudo nível 1, não é difícil.
+[01:18:36] qmxhy2tczwfy: O loot vai ser tudo igual também. Aqui, o cara vai chegar aqui nessa área, vai ter uns bots para defender, vai ter uns zumbis e daí ele precisa do cartão do posto militar.
+[01:18:52] qmxhy2tczwfy: Que aí ele vai abrir essa porta e vai pegar o loot lá dentro. Esse cartão
+[01:18:58] qmxhy2tczwfy: é, por enquanto, tá? Por enquanto, eu coloquei ele para dropar nos bots que aparecem pelo mapa.
+[01:19:07] qmxhy2tczwfy: Então o cara vai ser obrigado a andar pelo mapa para procurar os bots e
+[01:19:16] qmxhy2tczwfy: esses bots andando pelo mapa vai ter uma chance dele dropar esse cartão para abrir esses lugares.
+[01:19:26] qmxhy2tczwfy [REVISAR]: Mas enfim,
+[01:19:34] qmxhy2tczwfy: tem uma porcentagem também, não vai ser toda hora também não. Então esse é um evento novo que tem no servidor.
+[01:19:44] qmxhy2tczwfy: Em relação aos castelos, que tem o nome de chefão,
+[01:19:51] qmxhy2tczwfy: é um evento que todo mundo já conhece, mas não tem explicação no Discord. Então precisa fazer explicação.
+[01:20:01] qmxhy2tczwfy: Algumas coisas vão mudar em relação ao layout do terreno.
+[01:20:08] qmxhy2tczwfy [REVISAR]: Então vai mudar um pouquinho o layout, mas o evento é a mesma coisa. Vão ser os castelos espalhados pelo mapa.
+[01:20:21] qmxhy2tczwfy: Vão ser cinco níveis. Hoje tem quatro configurados, mas vai ter mais um nível acima. Vai ter o nível cinco.
+[01:20:27] .lyingfromyou [REVISAR]: . . . .
+[01:20:31] qmxhy2tczwfy: A partir do momento que o cara entra aqui, vai começar a spawnar bot.
+[01:20:36] qmxhy2tczwfy: Tá vendo como é spawnar bot? O objetivo dele é matar o boss, que
+[01:20:43] qmxhy2tczwfy: tá de braçadeira vermelha. Não sei, cadê ele?
+[01:20:50] qmxhy2tczwfy: Ah, tá aqui, ó. O boss sempre tá de braçadeira vermelha,
+[01:20:54] qmxhy2tczwfy: certo? Matando o boss, vai ter o cartão nele.
+[01:21:02] qmxhy2tczwfy: Vai ter o cartão nele. E esse cartão o cara usa... Caiu, né?
+[01:21:09] qmxhy2tczwfy: Deixa eu iniciar de novo lá. Vou
+[01:21:20] qmxhy2tczwfy: mandar o link aqui.
+[01:21:42] qmxhy2tczwfy: Faltou o Hellkid e o Black.
+[01:21:48] inocuo__: E eu sou aqui. Por quê?
+[01:21:50] blacksvks: O que foi?
+[01:21:51] qmxhy2tczwfy: Caiu a reunião?
+[01:21:52] blacksvks: Caio.
+[01:21:55] blacksvks: Mandou de novo antes no chat?
+[01:21:57] qmxhy2tczwfy: Aham.
+[01:21:58] inocuo__: Por isso que tá paralisada essa porra. Eu falei, cara, ele pode postar.
+[01:22:03] inocuo__: Entra no mesmo link e você vai mandar outro link.
+[01:22:04] qmxhy2tczwfy: Não, já mandei.
+[01:22:12] qmxhy2tczwfy: O teu é G-Studio, moleque?
+[01:22:14] blacksvks [REVISAR]: Aham. Eu tô com a conta.
+[01:22:16] qmxhy2tczwfy: Ah, tá. Eu falei, ué, entraram num bagulho aqui nem...
+[01:22:20] qmxhy2tczwfy: Quando a gente tiver vendo a tela, vocês avisam, hein?
+[01:22:23] blacksvks: Tô vendo.
+[01:22:28] qmxhy2tczwfy: Tá vendo aí, Hellkid?
+[01:22:29] inocuo__: Tô vendo? Tô vendo sim.
+[01:22:30] qmxhy2tczwfy: Tá.
+[01:22:32] qmxhy2tczwfy: Então o cara vai matar o boss, vai liberar a chave, cartão, né, sei lá, acho que eu vou trocar pra chave.
+[01:22:38] inocuo__: De qualquer forma eu não preciso estar notando que é tudo transcript na minha pasta, né? Os vídeos.
+[01:22:44] inocuo__: Tudo roteirizado.
+[01:22:44] qmxhy2tczwfy: Sim. É, só que assim...
+[01:22:47] qmxhy2tczwfy: Eu tô, é o que eu falei, eu tô explicando porque eu não vou, porque eu não vou escrever,
+[01:22:50] inocuo__: Aham. Mas pra...
+[01:22:53] inocuo__: Tá, tá. Não, tô esperando. Tô preenchendo atenção.
+[01:22:56] qmxhy2tczwfy: porque é o que eu falei pra Antemia, pô, eu escrevo lá, o evento é assim, assim, assim, assim, aí ela manda, ela entre aspas, não tô falando que o problema é, mas eu tô dizendo assim, manda pra uma IA, pra, tipo assim, ó IA, o evento é assim, aí a IA monta um roteiro que não é exatamente o negócio, tá ligado?
+[01:23:16] inocuo__: Aham.
+[01:23:17] qmxhy2tczwfy: Então eu tô explicando pra vocês, pra vocês entenderem e vocês saberem o que pedir pra IA quando for montar roteiro, quando for fazer o vídeo, quando for fazer a história, tá?
+[01:23:26] inocuo__: Eu não usei. Ah, mas é isso aí mesmo.
+[01:23:29] inocuo__: Faz sentido do que você tá falando.
+[01:23:33] qmxhy2tczwfy: Antigamente o cara abria a portinha do negócio assim, era esse bagulho aqui. Agora vai ser isso aqui, o cara vai abrir aqui, com a chave lá.
+[01:23:47] qmxhy2tczwfy: Mas o evento é o mesmo. Então todo castelo vai ter um boss que o cara tem que matar, pegar a chave, abrir aqui e pegar o loot. Todos os castelos.
+[01:23:57] qmxhy2tczwfy: Cada castelo de um jeito, cada castelo é uma dificuldade. Enfim, não vou mostrar todos aqui.
+[01:24:13] qmxhy2tczwfy: E tem também o roubo ao banco, que não é novo.
+[01:24:21] qmxhy2tczwfy: Não é novo, mas é um evento também tático.
+[01:24:27] qmxhy2tczwfy: Aqui não precisa de nada pra fazer, é só chegar e fazer. Aliás, precisa da... Antes o cara usava marreta.
+[01:24:39] qmxhy2tczwfy: Antes o cara usava marreta. Agora eu troquei o item pra esse aqui, ó.
+[01:24:43] qmxhy2tczwfy: Então quando for fazer o tutorial, ele vai precisar. O cara usa isso aqui pra... Hã?
+[01:24:52] qmxhy2tczwfy: Pipe Ranch. A chave de cano.
+[01:24:59] qmxhy2tczwfy: Chave de cano. É grifo, né? Chave de...
+[01:25:04] qmxhy2tczwfy: É grifo ou grifo? Chave de grifo.
+[01:25:11] qmxhy2tczwfy: Essa aqui, chave de grifo. Antes era marreta. Eu troquei porque estou tentando dar utilidade para todos os itens, entendeu? É o que eu falei, cara.
+[01:25:21] qmxhy2tczwfy: Quanto mais encher linguiça de coisa e opção, mais atividade o cara tem para fazer. Então agora o banco se rouba com essa chave.
+[01:25:31] qmxhy2tczwfy: Mas o evento, para quem não sabe, é simples. O cara tem que entrar aqui, vai ter os bots defendendo.
+[01:25:39] qmxhy2tczwfy: Ele vai iniciar o roubo aqui.
+[01:25:43] qmxhy2tczwfy: Então o roubo começou, a chave destruiu.
+[01:25:48] qmxhy2tczwfy: O tempo de roubo é 5 minutos. E ele tem uma distância, tá vendo? Que ele pode se afastar. Ele só pode se afastar 10 metros.
+[01:25:57] qmxhy2tczwfy: Se ele passar de 10 metros, o evento cancela, tá? O evento cancela. E aí ele tem que ficar nessa região. E enquanto ele tá aqui, vai spawnando bot.
+[01:26:07] qmxhy2tczwfy: Vai spawnando ondas de bot. E ele tem que ficar defendendo.
+[01:26:12] qmxhy2tczwfy: Agora uma informação importante, se ele estiver com mais pessoas aqui,
+[01:26:19] qmxhy2tczwfy [REVISAR]: pelo menos uma pessoa tem que estar no raio, as outras podem sair do raio.
+[01:26:29] qmxhy2tczwfy: E o raio só aparece para quem entrou primeiro no raio. Se por exemplo, eu iniciei, tem mais gente comigo, então eu estou vendo as pessoas não.
+[01:26:40] qmxhy2tczwfy: Mas aí ficou uma pessoa aqui e eu saí.
+[01:26:45] qmxhy2tczwfy: Então eu paro de ver e a pessoa que ficou que segura o roubo, entendeu? Então sempre quem tá segurando o roubo na área é quem vê o negócio e sempre tem que ter alguém na área.
+[01:27:01] qmxhy2tczwfy: Se sair todo mundo da área, perdeu.
+[01:27:04] qmxhy2tczwfy: Então esse é um negócio que acontece no jogo, que os caras reclamam. Ah, eu tava roubando.
+[01:27:11] qmxhy2tczwfy: Tava roubando, parou. Ah, tava aí o meu amigo.
+[01:27:15] qmxhy2tczwfy: Eu saí e não estou vendo mais, mas o amigo dele está. Então isso aí é o que acontece.
+[01:27:22] qmxhy2tczwfy: Aí vai ter os timers de roubo, depois isso aí eu vou ter que escrever, eu passo para vocês. Mas tem o timer individual, o player só pode roubar aqui a cada tantas horas.
+[01:27:34] qmxhy2tczwfy: E tem o timer global, o banco só pode ser roubado a tantas horas.
+[01:27:40] qmxhy2tczwfy: Então outra pessoa pode roubar mais cedo que você.
+[01:27:44] qmxhy2tczwfy: Bom, então só isso. São três eventos estáticos que não requer continuidade um do outro. Banco, posto militar e os chefões.

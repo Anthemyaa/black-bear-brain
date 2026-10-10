@@ -1,0 +1,105 @@
+{
+  "status": "proposta_nao_avaliada",
+  "rodadas_anteriores": "04, 08, 10 e 12 reprovadas pela usuaria",
+  "verificacao": "Conferencia de cronologia, escopo e correspondencia com mapa; nao valida recepcao criativa, servidor ou execucao filmada.",
+  "sem_dialogo": true,
+  "sem_locucao": true,
+  "revisao_editorial": {
+    "madeireira": "Ordem cronologica, retirada a venda; sem recapitulacao e sem explicar habilitacao nesta peca.",
+    "porto": "Uma regra, cor e comprador; retirada a origem da habilitacao.",
+    "galpao_alternativa": "Falha por prazo descrita na fonte; exige captura real.",
+    "limites": "Posse invisivel depende de demonstracao real; Pedreiros, Patrol e Pseudo condicionados a disponibilidade; distribuicao PVP nao preenchida."
+  },
+  "roteiros": [
+    {
+      "roteiro": "1. Pedreiros | Tiro desperdiçado",
+      "duracao_segundos": 14,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "2. Airdrop | O loot veio acompanhado",
+      "duracao_segundos": 14,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "3. Airdrop | A chave não decide",
+      "duracao_segundos": 16,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "4. Mercenários | O último ainda conta",
+      "duracao_segundos": 15,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "5. Postos militares | Acesso sob fogo",
+      "duracao_segundos": 12,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "6. Banco | Sair custa o roubo",
+      "duracao_segundos": 12,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "7. Castelos | O acesso está com ele",
+      "duracao_segundos": 14,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "8. Galpão | Qual carro desta vez?",
+      "duracao_segundos": 12,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "9. Porto | O comprador errado",
+      "duracao_segundos": 14,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "10. Madeireira | Trabalho pesado",
+      "duracao_segundos": 12,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "11. Olgas | De sucata a oportunidade",
+      "duracao_segundos": 10,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "12. Progressão | Uma chave não basta",
+      "duracao_segundos": 16,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "13. Patrol | O céu entrou na rota",
+      "duracao_segundos": 10,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "14. Pseudo | Agora no laboratório",
+      "duracao_segundos": 14,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    },
+    {
+      "roteiro": "15. Galpão | Chegou tarde",
+      "duracao_segundos": 10,
+      "cronologia_continua": true,
+      "contexto_e_direcao": true
+    }
+  ]
+}

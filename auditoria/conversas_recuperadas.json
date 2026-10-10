@@ -1,0 +1,178 @@
+[
+  {
+    "id": "01a0b6e0-3cd7-73f3-8c62-13dbf6f90618",
+    "title": "Bot Discord IA Black Bear",
+    "kind": "codex",
+    "pages_recovered": 2,
+    "turns_recovered": 19,
+    "messages_recovered": 78,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/registro.md"
+  },
+  {
+    "id": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+    "title": "Tutoriais Discord Black Bear",
+    "kind": "codex",
+    "pages_recovered": 2,
+    "turns_recovered": 18,
+    "messages_recovered": 111,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/registro.md"
+  },
+  {
+    "id": "01a12112-a4f9-74a2-9c5f-c544754d5182",
+    "title": "Mapear teasers PVP e PVE",
+    "kind": "codex",
+    "pages_recovered": 2,
+    "turns_recovered": 14,
+    "messages_recovered": 73,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/01a12112-a4f9-74a2-9c5f-c544754d5182/registro.md"
+  },
+  {
+    "id": "6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d",
+    "title": "Roteiro AIDA Detect",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 2,
+    "messages_recovered": 4,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d/registro.md"
+  },
+  {
+    "id": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "title": "Ler arquivo sobre AIDA",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 5,
+    "messages_recovered": 10,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6aad8da3-ff60-83e9-826c-609be10f1606/registro.md"
+  },
+  {
+    "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+    "title": "Legenda AIDA e títulos",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 5,
+    "messages_recovered": 10,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6aae8864-7024-83e9-8e18-4b910d45491a/registro.md"
+  },
+  {
+    "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+    "title": "Criar títulos para vídeo",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 5,
+    "messages_recovered": 10,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab08e8f-34f4-83e9-92f3-9224161ffb40/registro.md"
+  },
+  {
+    "id": "6ab1a50c-99c4-83e9-b3de-196ef6c285b3",
+    "title": "Roteiros AIDA Black Bear",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 2,
+    "messages_recovered": 4,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab1a50c-99c4-83e9-b3de-196ef6c285b3/registro.md"
+  },
+  {
+    "id": "6ab2ff98-d304-83e9-b9b4-6ac86c9bcd67",
+    "title": "E-mails de parceria AIDA",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 4,
+    "messages_recovered": 8,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab2ff98-d304-83e9-b9b4-6ac86c9bcd67/registro.md"
+  },
+  {
+    "id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+    "title": "Briefing para eventos",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 5,
+    "messages_recovered": 9,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab452d4-a1a0-83e9-83dc-e9b949ded6da/registro.md"
+  },
+  {
+    "id": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+    "title": "Transcrever vídeos",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 1,
+    "messages_recovered": 2,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab663f9-8c1c-83e9-baef-5a6c474a0b77/registro.md"
+  },
+  {
+    "id": "6ab66484-ae00-83e9-a766-2d33e52801b2",
+    "title": "Transcrição do vídeo",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 1,
+    "messages_recovered": 2,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab66484-ae00-83e9-a766-2d33e52801b2/registro.md"
+  },
+  {
+    "id": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
+    "title": "Analisar dashboard do bot",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 2,
+    "messages_recovered": 4,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ab6ab2d-1b38-83e9-b14d-99d494537f35/registro.md"
+  },
+  {
+    "id": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+    "title": "Continuar projeto bot",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 1,
+    "messages_recovered": 2,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6abd8789-85ec-83e8-a3ae-86293b8bc4e0/registro.md"
+  },
+  {
+    "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+    "title": "Criar título descrição multiformato",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 5,
+    "messages_recovered": 10,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ac1766a-7fbc-83e9-95c4-c63c53999d2d/registro.md"
+  },
+  {
+    "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
+    "title": "Roteiros De Teasers PVP PVE",
+    "kind": "chatgpt",
+    "pages_recovered": 1,
+    "turns_recovered": 5,
+    "messages_recovered": 10,
+    "reader_reached_end": true,
+    "historical_completeness": "não comprovada; conteúdo exposto preservado",
+    "record": "conversas/6ac80bba-8f30-83e9-9350-35170782feb5/registro.md"
+  }
+]

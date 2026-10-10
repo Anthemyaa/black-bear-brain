@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-09",
+  "repository": "Anthemyaa/black-bear-brain",
+  "visibility_verified": "private",
+  "conversation_records": 16,
+  "recovered_turns": 94,
+  "recovered_messages": 347,
+  "source_files_copied": 212,
+  "files_before_receipt": 338,
+  "bytes_before_receipt": 54560038,
+  "pdf_count": 38,
+  "docx_count": 1,
+  "png_count": 32,
+  "central_internal_links_valid": true,
+  "original_sources_modified": false,
+  "secrets_and_databases_excluded": true,
+  "full_historical_chat_recovery_proven": false,
+  "raw_meeting_media_uploaded": false,
+  "publication_state": "prepared; verificar recibo de publicação remoto para confirmação",
+  "integrity_method": "SHA-256 de fontes/cópias e SHA-1 de objetos Git para comparar árvore remota"
+}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Perguntas não resolvidas | Black Bear Suporte{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div><p class="eyebrow">MELHORIA CONTÍNUA</p><h1>Perguntas não resolvidas</h1><p class="muted">Use esta fila para descobrir quais respostas precisam entrar na base.</p></div>
+</header>
+<section class="panel">
+  {% if items %}
+  <div class="unresolved-list">
+    {% for item in items %}
+    <article>
+      <div class="question-meta"><span>{{ item.created_at[:16].replace('T', ' ') }}</span><span>{{ item.reason }}</span></div>
+      <p>{{ item.sanitized_question }}</p>
+      <div class="row-actions">
+        <a class="secondary button" href="/articles/new?question={{ item.sanitized_question | urlencode }}">Criar resposta</a>
+        <form action="/unresolved/{{ item.id }}/review" method="post">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <input type="hidden" name="status" value="reviewed">
+          <button class="text-button" type="submit">Marcar como revisada</button>
+        </form>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty"><strong>Nenhuma pergunta pendente.</strong><p>As perguntas que o bot não conseguir responder aparecerão aqui.</p></div>
+  {% endif %}
+</section>
+{% endblock %}

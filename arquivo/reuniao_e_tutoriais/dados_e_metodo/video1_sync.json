@@ -1,0 +1,33 @@
+{
+  "video": "1.mp4",
+  "video_duration_seconds": 2741.140189,
+  "anchors": [
+    {
+      "video_start_seconds": 120,
+      "recording_start_seconds": 3169.02,
+      "offset_seconds": 3049.02,
+      "envelope_correlation": 0.8750076820722635
+    },
+    {
+      "video_start_seconds": 600,
+      "recording_start_seconds": 3649.0,
+      "offset_seconds": 3049.0,
+      "envelope_correlation": 0.9143722877786754
+    },
+    {
+      "video_start_seconds": 1600,
+      "recording_start_seconds": 4649.04,
+      "offset_seconds": 3049.04,
+      "envelope_correlation": 0.9168155050047696
+    },
+    {
+      "video_start_seconds": 2500,
+      "recording_start_seconds": 5549.02,
+      "offset_seconds": 3049.0200000000004,
+      "envelope_correlation": 0.9049323989025256
+    }
+  ],
+  "median_offset_seconds": 3049.0200000000004,
+  "offset_spread_seconds": 0.03999999999996362,
+  "method": "Matching log-RMS audio envelopes at 50 Hz against the mixed WAV, in four 30-second anchors distributed through video."
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "thread": {
+    "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+    "kind": "chatgpt",
+    "title": "Legenda AIDA e títulos",
+    "preview": "Aí muda bastante o raciocínio. O conteúdo não é “você não sabe fazer fogueira”. É **“você já sabe, mas existe uma forma simples de resolver isso rápido e não morrer à toa”**.\n\nInclusive, olhando por esse ângulo, o hook anterior começa a ficar desalinhado porque parece conteúdo para iniciante. Eu puxaria para praticidade.\n\n:::writing{variant=\"social_post\" id=\"62814\" title=\"Legenda Instagram\"}\nQuer uma forma **SIMPLES** de fazer fogueira no DayZ?\n\nQuando o frio apertar, você não precisa complicar. Com poucos recursos, dá pra montar uma fogueira rápido e continuar sua run.\n\nÉ simples, resolve o problema e pode te salvar de uma morte completamente evitável.\n\nSalva esse vídeo. Uma hora ele vai ser útil.\n:::\n\nAqui o AIDA faz mais sentido para quem **já joga**:\n\n**Atenção:** promete uma forma simples.  \n**Interesse:** coloca a situação real do frio.  \n**Desejo:** reforça rapidez, poucos recursos e continuidade da run.  \n**Ação:** salvar para consultar depois.\n\nE acho essa direção muito mais correta para o conteúdo que você descreveu.",
+    "status": {
+      "type": "idle"
+    },
+    "cwd": null,
+    "createdAt": 1789823076.889602,
+    "updatedAt": 1790209600.943344
+  },
+  "page": {
+    "order": "newest_first",
+    "limit": 10,
+    "nextCursor": null,
+    "hasMore": false
+  },
+  "recoveredAt": "2026-10-09",
+  "scope": "User and assistant visible messages only; internal reasoning and tool command arguments excluded",
+  "turns": [
+    {
+      "id": "20fcfe76-8f85-4be4-b4cf-e45c08e7f8a5",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1789843447.802,
+      "completedAt": 1789843479.611095,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "20fcfe76-8f85-4be4-b4cf-e45c08e7f8a5",
+          "content": [
+            {
+              "type": "text",
+              "text": "Tá ruim. Sabe que os jogadores geralmente sabem fazer a fogueira, né? Essa é só uma forma simples pra fazerem e não morrerem."
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "07edb99a-2827-46fe-9359-0fa0fecd3700",
+          "text": "Aí muda bastante o raciocínio. O conteúdo não é “você não sabe fazer fogueira”. É **“você já sabe, mas existe uma forma simples de resolver isso rápido e não morrer à toa”**.\n\nInclusive, olhando por esse ângulo, o hook anterior começa a ficar desalinhado porque parece conteúdo para iniciante. Eu puxaria para praticidade.\n\n:::writing{variant=\"social_post\" id=\"62814\" title=\"Legenda Instagram\"}\nQuer uma forma **SIMPLES** de fazer fogueira no DayZ?\n\nQuando o frio apertar, você não precisa complicar. Com poucos recursos, dá pra montar uma fogueira rápido e continuar sua run.\n\nÉ simples, resolve o problema e pode te salvar de uma morte completamente evitável.\n\nSalva esse vídeo. Uma hora ele vai ser útil.\n:::\n\nAqui o AIDA faz mais sentido para quem **já joga**:\n\n**Atenção:** promete uma forma simples.  \n**Interesse:** coloca a situação real do frio.  \n**Desejo:** reforça rapidez, poucos recursos e continuidade da run.  \n**Ação:** salvar para consultar depois.\n\nE acho essa direção muito mais correta para o conteúdo que você descreveu."
+        }
+      ]
+    },
+    {
+      "id": "78d3b755-3a39-4ffd-b72e-32e1a9a7ff6c",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1789843401.682,
+      "completedAt": 1789843433.351889,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "78d3b755-3a39-4ffd-b72e-32e1a9a7ff6c",
+          "content": [
+            {
+              "type": "text",
+              "text": "Refine."
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "b05211ce-f9ed-40d1-a696-7989849081d2",
+          "text": "Eu cortaria a terceira frase como chamada e faria ela entregar o benefício com mais naturalidade.\n\n:::writing{variant=\"social_post\" id=\"62814\" title=\"Legenda Instagram\"}\nVocê sabe o **BÁSICO** para sobreviver no DayZ?\n\nQuando o frio apertar, saber fazer uma fogueira pode salvar sua run.\n\nNesse vídeo, você aprende como montar e acender uma do jeito certo.\n\nSalva esse vídeo. Uma hora você vai precisar.\n:::\n\nAgora cada frase tem uma função clara, sem contradição e sem repetir a mesma ideia."
+        }
+      ]
+    },
+    {
+      "id": "7a717f30-8cc6-4a3e-991c-40d4c41ee599",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1789843385.025,
+      "completedAt": 1789843415.446787,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "7a717f30-8cc6-4a3e-991c-40d4c41ee599",
+          "content": [
+            {
+              "type": "text",
+              "text": "Analise."
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "4c77088a-98ab-4153-abe6-44763627c11c",
+          "text": "Está bem melhor em lógica, mas eu ainda ajustaria antes de usar.\n\nO hook continua forte: **“Você sabe o BÁSICO para sobreviver no DayZ?”**. Ele abre curiosidade e testa o conhecimento do jogador sem entregar tudo.\n\nA segunda frase agora faz sentido: **“Quando o frio apertar, saber fazer uma fogueira pode ser o que salva sua run.”** Ela conecta diretamente a necessidade com a solução. O único ponto é que **“pode ser o que salva sua run”** ainda soa um pouco genérico, mas funciona.\n\nA terceira frase é a mais fraca: **“Aprenda agora como montar e acender uma antes de precisar improvisar.”** “Antes de precisar improvisar” não é tão natural nesse contexto. O jogador não necessariamente improvisa, ele simplesmente pode não saber o que fazer. Além disso, “aprenda agora” já tem um tom mais promocional do que o resto da legenda.\n\nO CTA continua ótimo: **“Salva esse vídeo. Uma hora você vai precisar.”** Eu manteria exatamente assim.\n\nEntão, minha avaliação é: o AIDA está correto, a lógica está correta, o tamanho está bom, mas a terceira frase ainda pode ser mais natural e específica. É o único trecho que eu refinaria antes de publicar."
+        }
+      ]
+    },
+    {
+      "id": "7546b756-75af-4ab8-bed4-55b8fd317943",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1789843357.567,
+      "completedAt": 1789843398.070543,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "7546b756-75af-4ab8-bed4-55b8fd317943",
+          "content": [
+            {
+              "type": "text",
+              "text": "Eu não entendi a segunda e terceira frase. A temperatura cair não é motivo pra fazer fogueira e se esquentar?"
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "d4c3908a-c12c-4bc7-aba8-7398c0c99d51",
+          "text": "Exatamente. Você pegou o problema da frase.\n\n**A temperatura começar a cair é justamente o momento em que faz sentido fazer uma fogueira.** Então escrever “quando a temperatura começa a cair, não é hora de descobrir como fazer uma fogueira” cria uma contradição desnecessária.\n\nO que eu queria dizer era: **não espere estar em situação crítica para aprender**. Só que a frase não comunica isso bem.\n\nEu corrigiria para algo assim:\n\n:::writing{variant=\"social_post\" id=\"62814\" title=\"Legenda Instagram\"}\nVocê sabe o **BÁSICO** para sobreviver no DayZ?\n\nQuando o frio apertar, saber fazer uma fogueira pode ser o que salva sua run.\n\nAprenda agora como montar e acender uma antes de precisar improvisar.\n\nSalva esse vídeo. Uma hora você vai precisar.\n:::\n\nEssa versão fica logicamente correta e muito mais clara."
+        }
+      ]
+    },
+    {
+      "id": "4cf57546-5343-4e8c-a84a-3b2237d21c8c",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1789843308.321,
+      "completedAt": 1789843342.58732,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "4cf57546-5343-4e8c-a84a-3b2237d21c8c",
+          "content": [
+            {
+              "type": "text",
+              "text": "Analise. Está bom agora, pode usar?"
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "4d59d68d-f19b-43ee-be3b-e97e6ce9b9c8",
+          "text": "Sim. **Agora está bom e já pode usar.** Eu não continuaria mexendo na estrutura.\n\nO AIDA está claro sem parecer fórmula. O hook segura a atenção, a segunda frase cria urgência, a terceira entrega o benefício e o CTA fecha de forma natural. Também não tem excesso de texto nem explicação óbvia.\n\nEu faria só um ajuste mínimo de fluidez: **“salvar sua run”** soa mais natural do que **“salvar a sua run”** nesse contexto.\n\n:::writing{variant=\"social_post\" id=\"62814\" title=\"Legenda Instagram\"}\nVocê sabe o **BÁSICO** para sobreviver no DayZ?\n\nQuando a temperatura começa a cair, não é hora de descobrir como fazer uma fogueira.\n\nSaber montar e acender uma pode salvar sua run.\n\nSalva esse vídeo. Uma hora você vai precisar.\n:::\n\nEssa eu publicaria."
+        }
+      ]
+    }
+  ]
+}

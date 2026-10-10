@@ -1,2 +1,43 @@
-# black-bear-brain
-Base privada de conhecimento e arquivo documental do Black Bear: contexto, decisões, eventos, comunicação e histórico.
+# Black Bear | Base privada de conhecimento
+
+Este repositório pertence a **Anthemyaa** e preserva a documentação e o contexto recuperáveis do projeto **Black Bear | Chat e Work**. Base consolidada em **09/10/2026**. O conteúdo inclui reunião, eventos, tutoriais, produção audiovisual, comunicação, parcerias e desenvolvimento do bot de suporte.
+
+## Comece pela pergunta que deseja responder
+
+| Preciso consultar | Caminho |
+|---|---|
+| O que é o Black Bear, quais frentes existem e qual contexto mudou | [Contexto do projeto](conhecimento/01_contexto_do_projeto.md) |
+| Quem participa e qual papel foi observado | [Pessoas e responsabilidades](conhecimento/02_pessoas_e_responsabilidades.md) |
+| Como funcionam os novos eventos e o que falta confirmar | [Mapa factual completo](consulta_documental/arquivo/teasers/documentos/02_mapa_factual_PVP_PVE.md) |
+| O que foi dito na reunião, com horário e participante | [Transcrição cronológica](arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_cronologica.txt) |
+| O que podemos usar como tutorial | [Estado dos tutoriais](conhecimento/04_tutoriais_e_discord.md) |
+| Qual roteiro está aprovado e qual PDF entregar | [Produção e aprovações](conhecimento/05_producao_e_aprovacoes.md) |
+| Como funciona o bot e o que o dashboard ainda precisa | [Estado do bot](conhecimento/06_bot_estado_e_evolucao.md) |
+| O padrão editorial, AIDA, legendas e parcerias | [Comunicação e histórico](conhecimento/07_comunicacao_e_historico.md) |
+| Onde estão todos os arquivos e chats | [Índice geral](INDICE.md) |
+| O que não foi recuperado integralmente | [Cobertura e lacunas](auditoria/COBERTURA_E_LACUNAS.md) |
+
+## Como esta base preserva conhecimento
+
+**conhecimento/** organiza o contexto e as decisões por assunto. **conversas/** contém os registros de mensagens expostos pelo serviço em Markdown e JSON. **arquivo/** preserva documentos, PDFs, código e evidências, inclusive versões substituídas. **consulta_documental/** contém edições dos documentos Markdown com links locais adaptados para consulta dentro do repositório. **auditoria/** registra a origem, integridade e cobertura.
+
+As versões antigas são evidência histórica. A pasta de arquivo contém roteiros reprovados e material de temporadas anteriores; encontrar um documento nela não significa que esteja aprovado ou vigente.
+
+## Limites desta consolidação
+
+Foram recuperados os conteúdos expostos de 13 chats ChatGPT do projeto, dois chats Codex do projeto e um chat relacionado à origem do bot. O leitor informou o fim da paginação, mas os chats ChatGPT devolvem janelas limitadas. Isso **não comprova recuperação integral de todas as mensagens antigas**. Também foi preservado um export textual extenso do desenvolvimento do bot que a usuária havia anexado. Há complementos do navegador em seis conversas e dois documentos históricos de organização recuperados na conta Google Drive Black Bear.
+
+Os cinco PDFs antigos inicialmente ausentes foram recuperados como arquivos originais pelo navegador, junto com uma versão adicional do briefing VIP. Os registros dos chats também foram ampliados onde o navegador expôs mensagens anteriores. As mídias brutas da reunião não foram transferidas; transcrições, análises, capturas e metadados foram preservados. Veja os detalhes e nomes dos arquivos na auditoria.
+
+Esta base pode orientar futuras consultas quando o repositório estiver acessível na sessão. Não representa carregamento automático de todas as informações em todo chat, nem sincronização automática de conversas futuras.
+
+## Atualização
+
+1. Preserve a fonte e a data de uma informação nova.
+2. Registre uma decisão antes de tratá-la como regra vigente.
+3. Atualize o documento por assunto e o índice.
+4. Preserve a versão anterior no histórico.
+5. Registre o que foi confirmado, proposto, aprovado, testado e publicado separadamente.
+6. Use alterações registradas no Git para manter a evolução rastreável.
+
+Segredos de autenticação e bancos que os contêm não fazem parte desta base. Uma fala da reunião que contém a credencial do teste foi omitida das cópias publicadas. As fontes locais não foram alteradas.

@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-09",
+  "versions": [
+    {
+      "version": 1,
+      "name": "Galpão | A fresta",
+      "planned_seconds": 16,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 2,
+      "name": "Galpão | Até o desmanche",
+      "planned_seconds": 24,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 3,
+      "name": "Porto | Outra margem",
+      "planned_seconds": 18,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 4,
+      "name": "Porto | A partida",
+      "planned_seconds": 20,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 5,
+      "name": "Banco | Ficar",
+      "planned_seconds": 26,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 6,
+      "name": "Banco | Quem fica",
+      "planned_seconds": 24,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 7,
+      "name": "Olga | Passaria reto",
+      "planned_seconds": 20,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 8,
+      "name": "Olga | O clique",
+      "planned_seconds": 14,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 9,
+      "name": "Castelo | A braçadeira",
+      "planned_seconds": 18,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 10,
+      "name": "Castelo | Depois da esquina",
+      "planned_seconds": 24,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 11,
+      "name": "Caminhão | Peso",
+      "planned_seconds": 20,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    },
+    {
+      "version": 12,
+      "name": "Caminhão | O tamanho do caminho",
+      "planned_seconds": 24,
+      "context": true,
+      "central_idea": true,
+      "creative_direction": true,
+      "art_direction": true,
+      "production_condition": true,
+      "timing_valid": true
+    }
+  ],
+  "editorial_review": {
+    "speech": "Sem dialogo ou locucao nos roteiros",
+    "factual_basis": "Mapa da reuniao consultado antes de criar variantes",
+    "pvp": "Versao 2 restrita a comparacao do galpao e condicionada a continuidade no novo PVP",
+    "film_production": "Nao executada",
+    "durations": "Planejadas, incluindo marca final"
+  }
+}

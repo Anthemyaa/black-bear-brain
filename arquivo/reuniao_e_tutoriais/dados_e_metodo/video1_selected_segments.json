@@ -1,0 +1,3712 @@
+[
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3049.0200000000004,
+    "recording_end_seconds": 3050.43,
+    "video_start_seconds": 0.0,
+    "video_end_seconds": 1.4099999999993997,
+    "text": "eu vou mostrar...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3050.22,
+    "recording_end_seconds": 3061.32,
+    "video_start_seconds": 1.1999999999993634,
+    "video_end_seconds": 12.299999999999727,
+    "text": "Tudo o que existe de principal no servidor, de tipo assim, o principal que eu digo é o jogador vai ver aquilo e vai ter que interagir diretamente com aquilo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3061.44,
+    "recording_end_seconds": 3069.42,
+    "video_start_seconds": 12.419999999999618,
+    "video_end_seconds": 20.399999999999636,
+    "text": "Não é tipo assim, ah, um item aleatório. Não, são locais, funções, mecânicas, tudo que é essencial para o cara jogar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 3069.99,
+    "recording_end_seconds": 3070.47,
+    "video_start_seconds": 20.969999999999345,
+    "video_end_seconds": 21.449999999999363,
+    "text": "Tá.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3071.14,
+    "recording_end_seconds": 3072.7,
+    "video_start_seconds": 22.119999999999436,
+    "video_end_seconds": 23.67999999999938,
+    "text": "Vocês, por favor.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3073.53,
+    "recording_end_seconds": 3085.77,
+    "video_start_seconds": 24.509999999999764,
+    "video_end_seconds": 36.749999999999545,
+    "text": "Vocês anotem o que são cada coisa que eu explicar, porque é o que eu falei antes. Não adianta eu fazer um textão aqui e falar assim, ah, o caçador é assim, esse evento aqui é assado.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3085.99,
+    "recording_end_seconds": 3096.05,
+    "video_start_seconds": 36.969999999999345,
+    "video_end_seconds": 47.029999999999745,
+    "text": "E aí, tipo assim, vocês não entenderem como é o negócio. Então, por isso que eu prefiro explicar e vocês anotam com as palavras de vocês para quando for precisar fazer alguma coisa, entendeu?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3099.2,
+    "recording_end_seconds": 3102.72,
+    "video_start_seconds": 50.17999999999938,
+    "video_end_seconds": 53.69999999999936,
+    "text": "Eu vou começar com o básico, que são os traders.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3104.45,
+    "recording_end_seconds": 3113.69,
+    "video_start_seconds": 55.42999999999938,
+    "video_end_seconds": 64.66999999999962,
+    "text": "Pode ser que mude alguma coisa depois, mas eu ajusto, eu atualizo vocês se for o caso, tá? Mas vamos lá então.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3113.85,
+    "recording_end_seconds": 3122.43,
+    "video_start_seconds": 64.82999999999947,
+    "video_end_seconds": 73.4099999999994,
+    "text": "O primeiro trader vai ser a área segura. A área segura que fica em Comirna, certo?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3125.2,
+    "recording_end_seconds": 3138.26,
+    "video_start_seconds": 76.17999999999938,
+    "video_end_seconds": 89.23999999999978,
+    "text": "Aqui vai ser o ponto de partida do jogador. Ele vai nascer na praia e ele principalmente vai vir pra cá primeiro, porque a primeira quest traz o cara aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3140.69,
+    "recording_end_seconds": 3153.81,
+    "video_start_seconds": 91.66999999999962,
+    "video_end_seconds": 104.78999999999951,
+    "text": "Em relação a trader da área segura, é trader básico. Trader de arma vanilla, trader de ferramenta vanilla, roupa vanilla,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3156.91,
+    "recording_end_seconds": 3158.43,
+    "video_start_seconds": 107.88999999999942,
+    "video_end_seconds": 109.4099999999994,
+    "text": "medicamento vanilla,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3162.92,
+    "recording_end_seconds": 3174.89,
+    "video_start_seconds": 113.89999999999964,
+    "video_end_seconds": 125.86999999999944,
+    "text": "comida vanilla e tem a comida do mod, só que tanto faz, isso aqui não é importante. Esse mod aqui é só para adicionar mais comida, ele não adiciona mecânica diferente.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3175.87,
+    "recording_end_seconds": 3176.87,
+    "video_start_seconds": 126.84999999999945,
+    "video_end_seconds": 127.84999999999945,
+    "text": "Então, comida.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3180.15,
+    "recording_end_seconds": 3186.21,
+    "video_start_seconds": 131.12999999999965,
+    "video_end_seconds": 137.1899999999996,
+    "text": "Vai ter o trader da quest principal, que entrega as quests principais para ele aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3191.35,
+    "recording_end_seconds": 3197.25,
+    "video_start_seconds": 142.32999999999947,
+    "video_end_seconds": 148.22999999999956,
+    "text": "Tem o P2P, que é a troca entre jogadores, que é a lojinha entre os jogadores.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3201.02,
+    "recording_end_seconds": 3208.08,
+    "video_start_seconds": 151.99999999999955,
+    "video_end_seconds": 159.0599999999995,
+    "text": "Aqui tem um dos únicos bancos que você consegue depositar e sacar dinheiro.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 3210.86,
+    "recording_end_seconds": 3211.8,
+    "video_start_seconds": 161.8399999999997,
+    "video_end_seconds": 162.77999999999975,
+    "text": "Remastered, ô louco.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 3214.08,
+    "recording_end_seconds": 3216.26,
+    "video_start_seconds": 165.0599999999995,
+    "video_end_seconds": 167.23999999999978,
+    "text": "[INAUDÍVEL — reconhecimento não confiável]",
+    "review_required": true,
+    "unintelligible": true
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3215.62,
+    "recording_end_seconds": 3221.0,
+    "video_start_seconds": 166.59999999999945,
+    "video_end_seconds": 171.97999999999956,
+    "text": "Tem um trader que você consegue comprar coisas não com o cash.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3221.66,
+    "recording_end_seconds": 3227.92,
+    "video_start_seconds": 172.63999999999942,
+    "video_end_seconds": 178.89999999999964,
+    "text": "Mas com o Tolkien. Isso aqui eu vou dar mais detalhes depois, mas ele fica aqui na área segura também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3229.54,
+    "recording_end_seconds": 3230.88,
+    "video_start_seconds": 180.51999999999953,
+    "video_end_seconds": 181.85999999999967,
+    "text": "Só pra vocês saberem.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3234.81,
+    "recording_end_seconds": 3237.73,
+    "video_start_seconds": 185.7899999999995,
+    "video_end_seconds": 188.70999999999958,
+    "text": "Ah, um detalhe aqui. Ô Andy,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3240.47,
+    "recording_end_seconds": 3246.49,
+    "video_start_seconds": 191.44999999999936,
+    "video_end_seconds": 197.46999999999935,
+    "text": "pode ser que o Narco não participe da próxima temporada.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 3246.51,
+    "recording_end_seconds": 3248.61,
+    "video_start_seconds": 197.48999999999978,
+    "video_end_seconds": 199.5899999999997,
+    "text": "[INAUDÍVEL — reconhecimento não confiável]",
+    "review_required": true,
+    "unintelligible": true
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3249.02,
+    "recording_end_seconds": 3253.99,
+    "video_start_seconds": 199.99999999999955,
+    "video_end_seconds": 204.96999999999935,
+    "text": "Então, você falou pra mim que ia continuar, né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 3254.58,
+    "recording_end_seconds": 3255.26,
+    "video_start_seconds": 205.5599999999995,
+    "video_end_seconds": 206.23999999999978,
+    "text": "vó,",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3256.36,
+    "recording_end_seconds": 3258.26,
+    "video_start_seconds": 207.3399999999997,
+    "video_end_seconds": 209.23999999999978,
+    "text": "Então, isso aqui...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3259.62,
+    "recording_end_seconds": 3271.88,
+    "video_start_seconds": 210.59999999999945,
+    "video_end_seconds": 222.85999999999967,
+    "text": "Tudo que eu estou mostrando, como a maioria das coisas vai ser nova, é mais para você saber também como vai funcionar as coisas. Tem que explicar alguma coisa para alguém, tem que ajudar alguma coisa, aí você já sabe o que é.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3275.63,
+    "recording_end_seconds": 3280.55,
+    "video_start_seconds": 226.60999999999967,
+    "video_end_seconds": 231.52999999999975,
+    "text": "Depois, se você quiser me passar o que você anotou, eu posso fazer um...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3302.45,
+    "recording_end_seconds": 3304.37,
+    "video_start_seconds": 253.42999999999938,
+    "video_end_seconds": 255.34999999999945,
+    "text": "ele te chamou de incompetente, basicamente, o ant.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3305.68,
+    "recording_end_seconds": 3312.27,
+    "video_start_seconds": 256.6599999999994,
+    "video_end_seconds": 263.24999999999955,
+    "text": "Na safe tem aqui...",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 3306.21,
+    "recording_end_seconds": 3309.45,
+    "video_start_seconds": 257.1899999999996,
+    "video_end_seconds": 260.4299999999994,
+    "text": "vó.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3313.31,
+    "recording_end_seconds": 3322.67,
+    "video_start_seconds": 264.2899999999995,
+    "video_end_seconds": 273.64999999999964,
+    "text": "Os traders para fazer o upgrade das armaduras que o cara consegue nos eventos. A armadura é só roupa VIP, tá?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3323.15,
+    "recording_end_seconds": 3330.11,
+    "video_start_seconds": 274.12999999999965,
+    "video_end_seconds": 281.0899999999997,
+    "text": "É as armaduras VIP. Aí como tem o sistema de progressão de armadura, o cara faz o upgrade aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3332.48,
+    "recording_end_seconds": 3337.02,
+    "video_start_seconds": 283.4599999999996,
+    "video_end_seconds": 287.99999999999955,
+    "text": "Esse aqui eu não vou explicar agora não. Meu jogo travou. Puta que pariu.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3340.91,
+    "recording_end_seconds": 3342.21,
+    "video_start_seconds": 291.8899999999994,
+    "video_end_seconds": 293.1899999999996,
+    "text": "Peraí que meu jogo travou.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3354.5299999999997,
+    "recording_end_seconds": 3359.5299999999997,
+    "video_start_seconds": 305.5099999999993,
+    "video_end_seconds": 310.5099999999993,
+    "text": "Da safe, por enquanto... Ah, e aqui tem...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3364.17,
+    "recording_end_seconds": 3371.93,
+    "video_start_seconds": 315.14999999999964,
+    "video_end_seconds": 322.9099999999994,
+    "text": "Então eu acho que a gente poderia fazer uma placa futuramente para isso. Depois a gente pode fazer uma placa para isso aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3373.9,
+    "recording_end_seconds": 3378.2,
+    "video_start_seconds": 324.87999999999965,
+    "video_end_seconds": 329.1799999999994,
+    "text": "Eu vou tirar esse urso porque o urso você só consegue interagir com a bunda dele.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3379.05,
+    "recording_end_seconds": 3381.69,
+    "video_start_seconds": 330.02999999999975,
+    "video_end_seconds": 332.6699999999996,
+    "text": "Cara, isso aí seria engraçado, interagir com a bunda do urso.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3381.9,
+    "recording_end_seconds": 3391.62,
+    "video_start_seconds": 332.87999999999965,
+    "video_end_seconds": 342.59999999999945,
+    "text": "Então poderia ter uma placa aqui para falar toque na bunda do urso. Isso, alguma coisa assim. Então já fica uma sugestãozinha de placa e futura.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3384.43,
+    "recording_end_seconds": 3386.73,
+    "video_start_seconds": 335.4099999999994,
+    "video_end_seconds": 337.7099999999996,
+    "text": "Tipo, interage com o cu do urso.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3392.61,
+    "recording_end_seconds": 3398.0299999999997,
+    "video_start_seconds": 343.5899999999997,
+    "video_end_seconds": 349.0099999999993,
+    "text": "Ali é para o cara conhecer as bases VIP que fica aqui para baixo aqui no mar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3398.52,
+    "recording_end_seconds": 3401.0,
+    "video_start_seconds": 349.49999999999955,
+    "video_end_seconds": 351.97999999999956,
+    "text": "Se o cara consegue buildar essas duas VIPs, não, né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3401.8,
+    "recording_end_seconds": 3404.62,
+    "video_start_seconds": 352.77999999999975,
+    "video_end_seconds": 355.59999999999945,
+    "text": "Não, não. Lá é proibido. Lá é só para ele ver a base mesmo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3406.24,
+    "recording_end_seconds": 3406.7799999999997,
+    "video_start_seconds": 357.21999999999935,
+    "video_end_seconds": 357.7599999999993,
+    "text": "Pode crer.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3406.69,
+    "recording_end_seconds": 3413.9,
+    "video_start_seconds": 357.6699999999996,
+    "video_end_seconds": 364.87999999999965,
+    "text": "E na safe tem algumas garagens para o cara conseguir usar, mas isso aqui tem em qualquer lugar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3416.32,
+    "recording_end_seconds": 3419.12,
+    "video_start_seconds": 367.2999999999997,
+    "video_end_seconds": 370.09999999999945,
+    "text": "E tem também o cara conseguir comprar carro aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3421.0,
+    "recording_end_seconds": 3422.42,
+    "video_start_seconds": 371.97999999999956,
+    "video_end_seconds": 373.39999999999964,
+    "text": "Então ele compra carro.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3423.83,
+    "recording_end_seconds": 3430.45,
+    "video_start_seconds": 374.8099999999995,
+    "video_end_seconds": 381.4299999999994,
+    "text": "Aqui tem a loja de carro também, peça de carro e acabou. Não tem mais nada na safe por enquanto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3434.48,
+    "recording_end_seconds": 3437.14,
+    "video_start_seconds": 385.4599999999996,
+    "video_end_seconds": 388.11999999999944,
+    "text": "Se vocês têm alguma dúvida, eu posso partir para outro trader.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3438.87,
+    "recording_end_seconds": 3439.39,
+    "video_start_seconds": 389.84999999999945,
+    "video_end_seconds": 390.36999999999944,
+    "text": "Vai embora.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3440.93,
+    "recording_end_seconds": 3450.4700000000003,
+    "video_start_seconds": 391.9099999999994,
+    "video_end_seconds": 401.4499999999998,
+    "text": "Vamos lá, o próximo trader... Bom, esse aqui é básico, eu não vou nem lá. O trader de helicóptero tem helicóptero e peça de helicóptero.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3452.2,
+    "recording_end_seconds": 3453.5,
+    "video_start_seconds": 403.1799999999994,
+    "video_end_seconds": 404.47999999999956,
+    "text": "Não tem mais nada lá.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3455.9700000000003,
+    "recording_end_seconds": 3457.89,
+    "video_start_seconds": 406.9499999999998,
+    "video_end_seconds": 408.86999999999944,
+    "text": "Helicóptero e peça de helicóptero.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3459.83,
+    "recording_end_seconds": 3461.5299999999997,
+    "video_start_seconds": 410.8099999999995,
+    "video_end_seconds": 412.5099999999993,
+    "text": "O trader do",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3464.87,
+    "recording_end_seconds": 3465.79,
+    "video_start_seconds": 415.84999999999945,
+    "video_end_seconds": 416.7699999999995,
+    "text": "caçador.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3466.5299999999997,
+    "recording_end_seconds": 3468.87,
+    "video_start_seconds": 417.5099999999993,
+    "video_end_seconds": 419.84999999999945,
+    "text": "Ele está diferente nessa temporada.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3470.32,
+    "recording_end_seconds": 3471.8,
+    "video_start_seconds": 421.2999999999997,
+    "video_end_seconds": 422.77999999999975,
+    "text": "Cadê o diabo do trailer?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3475.86,
+    "recording_end_seconds": 3481.3,
+    "video_start_seconds": 426.8399999999997,
+    "video_end_seconds": 432.27999999999975,
+    "text": "Ele está diferente porque foram adicionadas coisas novas nele.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3483.15,
+    "recording_end_seconds": 3494.2799999999997,
+    "video_start_seconds": 434.12999999999965,
+    "video_end_seconds": 445.2599999999993,
+    "text": "Então, aqui, além das peles dos bichos e os peixes, agora dá para vender o peixe inteiro se o cara quiser, ou o filé que paga mais.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3495.75,
+    "recording_end_seconds": 3500.19,
+    "video_start_seconds": 446.72999999999956,
+    "video_end_seconds": 451.1699999999996,
+    "text": "Tem carne para o cara poder vender também, eu habilitei, antes não tinha.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3501.92,
+    "recording_end_seconds": 3505.68,
+    "video_start_seconds": 452.89999999999964,
+    "video_end_seconds": 456.6599999999994,
+    "text": "Tem peça de bicho, né? Gordura, essas porqueiras, o que antes não tinha também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3507.52,
+    "recording_end_seconds": 3515.23,
+    "video_start_seconds": 458.49999999999955,
+    "video_end_seconds": 466.2099999999996,
+    "text": "Tem a pele dos ursos especial, depois eu vou explicar dos ursos. Mas esse aqui precisa de tutorial, talvez um videozinho também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3518.34,
+    "recording_end_seconds": 3527.37,
+    "video_start_seconds": 469.3199999999997,
+    "video_end_seconds": 478.34999999999945,
+    "text": "E a pele do Black Bear, depois eu vou explicar dele também. Então o caçador tá um pouquinho mais completo em relação ao que o cara pode vender, farmar,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3529.5299999999997,
+    "recording_end_seconds": 3529.69,
+    "video_start_seconds": 480.5099999999993,
+    "video_end_seconds": 480.6699999999996,
+    "text": "né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3531.41,
+    "recording_end_seconds": 3534.46,
+    "video_start_seconds": 482.3899999999994,
+    "video_end_seconds": 485.4399999999996,
+    "text": "Agora tem um trader novo, que é o Lenhador.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3538.62,
+    "recording_end_seconds": 3541.64,
+    "video_start_seconds": 489.59999999999945,
+    "video_end_seconds": 492.61999999999944,
+    "text": "Acho que não precisa fazer placa pra... Nossa, tem que tirar esse comboio daqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3543.4700000000003,
+    "recording_end_seconds": 3553.23,
+    "video_start_seconds": 494.4499999999998,
+    "video_end_seconds": 504.2099999999996,
+    "text": "O lenhador, o cara consegue farmar madeira. É um farm de madeira. Então ele consegue vender tora, vender graveto, casca de árvore.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3553.63,
+    "recording_end_seconds": 3564.56,
+    "video_start_seconds": 504.6099999999997,
+    "video_end_seconds": 515.5399999999995,
+    "text": "É um farm pro cara que quer farmar isso. É um farm inicial. Então, tipo assim, tudo que eu consegui encher linguiça no servidor de coisa pro cara fazer, eu fiz.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3565.93,
+    "recording_end_seconds": 3574.39,
+    "video_start_seconds": 516.9099999999994,
+    "video_end_seconds": 525.3699999999994,
+    "text": "Então, é pro cara tipo assim, porra, ele não gosta de matar bot. Ah, vai catar madeira, vai pescar, vai caçar bicho.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3574.95,
+    "recording_end_seconds": 3581.63,
+    "video_start_seconds": 525.9299999999994,
+    "video_end_seconds": 532.6099999999997,
+    "text": "Então, tudo que eu vou conseguir pensar, eu coloquei. Então, o lenhador é um trader novo da nova temporada aí.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3585.4700000000003,
+    "recording_end_seconds": 3588.19,
+    "video_start_seconds": 536.4499999999998,
+    "video_end_seconds": 539.1699999999996,
+    "text": "Vamos pro bar. Cadê?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3590.12,
+    "recording_end_seconds": 3591.66,
+    "video_start_seconds": 541.0999999999995,
+    "video_end_seconds": 542.6399999999994,
+    "text": "Aqui, ó. O bar,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3594.25,
+    "recording_end_seconds": 3598.4,
+    "video_start_seconds": 545.2299999999996,
+    "video_end_seconds": 549.3799999999997,
+    "text": "o que é que chama? Black Bear, né? Black Bear.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3600.0,
+    "recording_end_seconds": 3612.12,
+    "video_start_seconds": 550.9799999999996,
+    "video_end_seconds": 563.0999999999995,
+    "text": "Mudou de posição e ele vai ter as bebidas mod. É que eu não coloquei o mod aqui ainda. Mas aqui você consegue vender bebida para o farm de bebida.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 3608.67,
+    "recording_end_seconds": 3609.23,
+    "video_start_seconds": 559.6499999999996,
+    "video_end_seconds": 560.2099999999996,
+    "text": "Obrigado.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3612.42,
+    "recording_end_seconds": 3614.16,
+    "video_start_seconds": 563.3999999999996,
+    "video_end_seconds": 565.1399999999994,
+    "text": "Que vai ter também de destilaria.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3615.83,
+    "recording_end_seconds": 3619.97,
+    "video_start_seconds": 566.8099999999995,
+    "video_end_seconds": 570.9499999999994,
+    "text": "Então esse é o Black Bear. Se estiver muito rápido, vocês me avisam.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 3620.61,
+    "recording_end_seconds": 3622.63,
+    "video_start_seconds": 571.5899999999997,
+    "video_end_seconds": 573.6099999999997,
+    "text": "Eu tô filmando a tela aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3629.49,
+    "recording_end_seconds": 3637.85,
+    "video_start_seconds": 580.4699999999993,
+    "video_end_seconds": 588.8299999999995,
+    "text": "Dos traders não vai precisar de vídeo. Talvez imagem para tutorial. Então o Black...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3638.18,
+    "recording_end_seconds": 3647.08,
+    "video_start_seconds": 589.1599999999994,
+    "video_end_seconds": 598.0599999999995,
+    "text": "Não sei se você está anotando, mas vai precisar de imagem para o tutorial ou talvez uma imagem para o NPC, mas aí a gente vai pedir para você. Mas só precisa saber o que é.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3648.16,
+    "recording_end_seconds": 3649.16,
+    "video_start_seconds": 599.1399999999994,
+    "video_end_seconds": 600.1399999999994,
+    "text": "[INAUDÍVEL — reconhecimento não confiável]",
+    "review_required": true,
+    "unintelligible": true
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3648.87,
+    "recording_end_seconds": 3649.35,
+    "video_start_seconds": 599.8499999999995,
+    "video_end_seconds": 600.3299999999995,
+    "text": "Aqui,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3650.77,
+    "recording_end_seconds": 3659.46,
+    "video_start_seconds": 601.7499999999995,
+    "video_end_seconds": 610.4399999999996,
+    "text": "antigamente, tinha o minerador. Eu troquei para pedreira, porque fica mais realístico. E tem duas.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3659.68,
+    "recording_end_seconds": 3664.1,
+    "video_start_seconds": 610.6599999999994,
+    "video_end_seconds": 615.0799999999995,
+    "text": "Tem aqui em Severo e tem em Sonecne.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3664.51,
+    "recording_end_seconds": 3678.25,
+    "video_start_seconds": 615.4899999999998,
+    "video_end_seconds": 629.2299999999996,
+    "text": "Tem duas. É a mesma coisa de uma pra outra. Então as duas vão ter o mineiro, que é o cara que compra os minérios de coisa valiosa, que vai ter o farm também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3680.32,
+    "recording_end_seconds": 3689.82,
+    "video_start_seconds": 631.2999999999997,
+    "video_end_seconds": 640.7999999999997,
+    "text": "Então depois vai ter que ter tutorial pra esse farm. E o cara, se ele quiser vender pedra, pedrinha pequena, pedra grande, que é a coisa que tem no jogo, o cara consegue vender também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3690.46,
+    "recording_end_seconds": 3695.85,
+    "video_start_seconds": 641.4399999999996,
+    "video_end_seconds": 646.8299999999995,
+    "text": "Dá pra farmar, dá uma graninha e tal. E tem o cara que compra caminhões aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3696.99,
+    "recording_end_seconds": 3707.14,
+    "video_start_seconds": 647.9699999999993,
+    "video_end_seconds": 658.1199999999994,
+    "text": "Ele compra o damper, ele não está aqui ainda, mas faz parte de uma missão que eu vou explicar daqui a pouco. Então é isso que tem na pedreira.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3712.32,
+    "recording_end_seconds": 3725.44,
+    "video_start_seconds": 663.2999999999997,
+    "video_end_seconds": 676.4199999999996,
+    "text": "Antigamente os caras vendiam as plantações deles na área segura. Eu troquei, eu coloquei separado agora aqui, ficando o agricultor.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3726.64,
+    "recording_end_seconds": 3730.66,
+    "video_start_seconds": 677.6199999999994,
+    "video_end_seconds": 681.6399999999994,
+    "text": "Então o cara consegue vender os cogumelos do mapa que ele acha.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3731.84,
+    "recording_end_seconds": 3740.94,
+    "video_start_seconds": 682.8199999999997,
+    "video_end_seconds": 691.9199999999996,
+    "text": "Consegue vender fruta que ele acha no mapa também, pera, maçã e as plantações. Pimenta, tomate, está tudo aqui nesse trader agora.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3742.72,
+    "recording_end_seconds": 3752.1,
+    "video_start_seconds": 693.6999999999994,
+    "video_end_seconds": 703.0799999999995,
+    "text": "Eu coloquei separado porque antes os caras ficavam tipo, plantavam, guardavam no carro, iam lá para a safe, puxavam o carro e vendiam.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3752.8,
+    "recording_end_seconds": 3755.08,
+    "video_start_seconds": 703.7799999999997,
+    "video_end_seconds": 706.0599999999995,
+    "text": "Então aqui não, o cara vai ter que vir com o carro agora.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3757.85,
+    "recording_end_seconds": 3759.75,
+    "video_start_seconds": 708.8299999999995,
+    "video_end_seconds": 710.7299999999996,
+    "text": "Então por isso que aqui é um trader novo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3764.4,
+    "recording_end_seconds": 3768.24,
+    "video_start_seconds": 715.3799999999997,
+    "video_end_seconds": 719.2199999999993,
+    "text": "Apicultor não mudou nada, só mudou a posição.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3769.66,
+    "recording_end_seconds": 3774.66,
+    "video_start_seconds": 720.6399999999994,
+    "video_end_seconds": 725.6399999999994,
+    "text": "Antes ele estava aqui para baixo. Eu joguei ele aqui para o topo do mapa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3776.39,
+    "recording_end_seconds": 3783.19,
+    "video_start_seconds": 727.3699999999994,
+    "video_end_seconds": 734.1699999999996,
+    "text": "Ele é para o farm de mel. Então ele compra o mel que o cara produz e as roupas para farmar o mel.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3786.97,
+    "recording_end_seconds": 3792.2,
+    "video_start_seconds": 737.9499999999994,
+    "video_end_seconds": 743.1799999999994,
+    "text": "Ah, por enquanto todos os equipamentos para o cara",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3793.61,
+    "recording_end_seconds": 3799.06,
+    "video_start_seconds": 744.5899999999997,
+    "video_end_seconds": 750.0399999999995,
+    "text": "fazer as farms estão na safe aqui. Esqueci de mostrar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3803.08,
+    "recording_end_seconds": 3804.72,
+    "video_start_seconds": 754.0599999999995,
+    "video_end_seconds": 755.6999999999994,
+    "text": "Por enquanto está aqui na safe.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3808.94,
+    "recording_end_seconds": 3819.26,
+    "video_start_seconds": 759.9199999999996,
+    "video_end_seconds": 770.2399999999998,
+    "text": "Material para máquina, farm de apicultura, para impressão, farm de mineração, farm de produção de álcool.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3819.32,
+    "recording_end_seconds": 3820.0,
+    "video_start_seconds": 770.2999999999997,
+    "video_end_seconds": 770.9799999999996,
+    "text": "Vai estar tudo aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3822.56,
+    "recording_end_seconds": 3827.16,
+    "video_start_seconds": 773.5399999999995,
+    "video_end_seconds": 778.1399999999994,
+    "text": "Deixa eu ver outro trader. O trader novo que tem aqui é o Desmanche.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3831.46,
+    "recording_end_seconds": 3841.13,
+    "video_start_seconds": 782.4399999999996,
+    "video_end_seconds": 792.1099999999997,
+    "text": "Aqui no Desmanche, o cara vende os carros das missões, que eu vou mostrar depois.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3842.36,
+    "recording_end_seconds": 3846.76,
+    "video_start_seconds": 793.3399999999997,
+    "video_end_seconds": 797.7399999999998,
+    "text": "E as peças das missões, as peças de carros e de missões também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3848.48,
+    "recording_end_seconds": 3854.37,
+    "video_start_seconds": 799.4599999999996,
+    "video_end_seconds": 805.3499999999995,
+    "text": "É só para isso que ele serve, por enquanto. Vou mostrar a missão depois. Ele fica aqui no Airfield.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3860.29,
+    "recording_end_seconds": 3862.23,
+    "video_start_seconds": 811.2699999999995,
+    "video_end_seconds": 813.2099999999996,
+    "text": "Agora aqui em atividades ilegais,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3864.56,
+    "recording_end_seconds": 3877.31,
+    "video_start_seconds": 815.5399999999995,
+    "video_end_seconds": 828.2899999999995,
+    "text": "eu mudei alguns traders de posição, mas os que ainda estão aqui é o traficante que compra as drogas que o cara produz e",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3879.94,
+    "recording_end_seconds": 3884.56,
+    "video_start_seconds": 830.9199999999996,
+    "video_end_seconds": 835.5399999999995,
+    "text": "o cientista que já estava aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3886.91,
+    "recording_end_seconds": 3897.5299999999997,
+    "video_start_seconds": 837.8899999999994,
+    "video_end_seconds": 848.5099999999993,
+    "text": "Que tem as roupas NBQ e compra carne humana, que dropa do Pseudo, que eu vou explicar depois.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3898.46,
+    "recording_end_seconds": 3904.44,
+    "video_start_seconds": 849.4399999999996,
+    "video_end_seconds": 855.4199999999996,
+    "text": "Os mutantes que tinha antes, se eu conseguir vender as peças, eu vou remover. Então isso aqui não vai ter na próxima temporada.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3909.9,
+    "recording_end_seconds": 3920.15,
+    "video_start_seconds": 860.8799999999997,
+    "video_end_seconds": 871.1299999999997,
+    "text": "Antigamente, aqui ficava o contrabandista que comprava arma de bote. Não vai ter mais também. Então eu coloquei pra cá o colecionador.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3923.05,
+    "recording_end_seconds": 3924.95,
+    "video_start_seconds": 874.0299999999997,
+    "video_end_seconds": 875.9299999999994,
+    "text": "Então o colecionador tá aqui agora.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3925.69,
+    "recording_end_seconds": 3930.9,
+    "video_start_seconds": 876.6699999999996,
+    "video_end_seconds": 881.8799999999997,
+    "text": "E ele estava em Novo Dimitrovski. Então agora ele está aqui com essa galera aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3934.11,
+    "recording_end_seconds": 3937.89,
+    "video_start_seconds": 885.0899999999997,
+    "video_end_seconds": 888.8699999999994,
+    "text": "E o último trader... Ah, tem mais dois.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3939.75,
+    "recording_end_seconds": 3954.44,
+    "video_start_seconds": 890.7299999999996,
+    "video_end_seconds": 905.4199999999996,
+    "text": "Na temporada passada tinha o mercenário que ele comprava... Aliás, ele comprava a arma que o cara conseguia vender na Black aqui, só que ele pagava menos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3954.7200000000003,
+    "recording_end_seconds": 3956.54,
+    "video_start_seconds": 905.6999999999998,
+    "video_end_seconds": 907.5199999999995,
+    "text": "Então ele ficava numa área mais fácil.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3957.94,
+    "recording_end_seconds": 3960.68,
+    "video_start_seconds": 908.9199999999996,
+    "video_end_seconds": 911.6599999999994,
+    "text": "Ele ficava aqui em eletro, aqui no meio da água.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3961.44,
+    "recording_end_seconds": 3966.26,
+    "video_start_seconds": 912.4199999999996,
+    "video_end_seconds": 917.2399999999998,
+    "text": "E agora eu coloquei ele perto da Black. O que aconteceu?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 3967.58,
+    "recording_end_seconds": 3969.56,
+    "video_start_seconds": 918.5599999999995,
+    "video_end_seconds": 920.5399999999995,
+    "text": "Sua chamada termina 15 minutos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 3967.95,
+    "recording_end_seconds": 3969.39,
+    "video_start_seconds": 918.9299999999994,
+    "video_end_seconds": 920.3699999999994,
+    "text": "chamada termina em 15 minutos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3970.96,
+    "recording_end_seconds": 3972.98,
+    "video_start_seconds": 921.9399999999996,
+    "video_end_seconds": 923.9599999999996,
+    "text": "Ah, tá. Se cair a tela, vocês me avisem.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3974.76,
+    "recording_end_seconds": 3987.33,
+    "video_start_seconds": 925.7399999999998,
+    "video_end_seconds": 938.3099999999995,
+    "text": "Então, agora o mercenário chama receptador, que faz mais jus à função dele. E ele fica justamente fora da Black, do mercado negro aqui, pra...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3987.59,
+    "recording_end_seconds": 3995.85,
+    "video_start_seconds": 938.5699999999997,
+    "video_end_seconds": 946.8299999999995,
+    "text": "Tipo assim, lá é o local certo, aqui é o local errado da coisa. Só que ele paga menos ainda. Mesma ideia.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 3997.11,
+    "recording_end_seconds": 4005.27,
+    "video_start_seconds": 948.0899999999997,
+    "video_end_seconds": 956.2499999999995,
+    "text": "Ele paga menos nas armas que vendem lá na Black. E a Black aqui mudou bastante coisa. Não tem mais aquela torre gigante que tinha.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4007.39,
+    "recording_end_seconds": 4016.95,
+    "video_start_seconds": 958.3699999999994,
+    "video_end_seconds": 967.9299999999994,
+    "text": "Mudou o contorno aqui da ilha. A gente fez um negócio diferente. As paredes estão quase que invisíveis.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4017.01,
+    "recording_end_seconds": 4026.26,
+    "video_start_seconds": 967.9899999999998,
+    "video_end_seconds": 977.2399999999998,
+    "text": "Estão enterradas aqui praticamente. Dá para ver muito pouco delas. Então o cara não consegue ir nadando. Ele é obrigado a passar na ponte.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4028.73,
+    "recording_end_seconds": 4042.43,
+    "video_start_seconds": 979.7099999999996,
+    "video_end_seconds": 993.4099999999994,
+    "text": "Inclusive, essa ponte aqui é nova, daria para fazer um videozinho dela também, um teaser dela mostrando a nova Black e tal.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4044.64,
+    "recording_end_seconds": 4046.66,
+    "video_start_seconds": 995.6199999999994,
+    "video_end_seconds": 997.6399999999994,
+    "text": "A área de trade é aqui,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4050.79,
+    "recording_end_seconds": 4057.5,
+    "video_start_seconds": 1001.7699999999995,
+    "video_end_seconds": 1008.4799999999996,
+    "text": "é aqui embaixo. Os mesmos traders por enquanto, não mexi nisso ainda, mas são os mesmos traders.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4058.27,
+    "recording_end_seconds": 4067.45,
+    "video_start_seconds": 1009.2499999999995,
+    "video_end_seconds": 1018.4299999999994,
+    "text": "Mas vai ter dois traders, dois ou três traders novos espalhados pela ilha, tá? Então não é tipo, cara, só sair da ponte e vir aqui e voltar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4067.55,
+    "recording_end_seconds": 4081.46,
+    "video_start_seconds": 1018.5299999999997,
+    "video_end_seconds": 1032.4399999999996,
+    "text": "Ele vai ter que ir em outros lugares da ilha. Aqui tem o contrabandista, que antes ficava lá no Atividades Delegais comprando arma de bote, mas agora ele tá aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4082.2799999999997,
+    "recording_end_seconds": 4089.13,
+    "video_start_seconds": 1033.2599999999993,
+    "video_end_seconds": 1040.1099999999997,
+    "text": "Ele não compra arma de bote ainda, mas agora ficou assim, ó.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4090.14,
+    "recording_end_seconds": 4098.78,
+    "video_start_seconds": 1041.1199999999994,
+    "video_end_seconds": 1049.7599999999993,
+    "text": "Aqui o player vende a arma para juntar o dinheiro. Aqui ele compra a arma.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4099.36,
+    "recording_end_seconds": 4105.01,
+    "video_start_seconds": 1050.3399999999992,
+    "video_end_seconds": 1055.9899999999998,
+    "text": "Eu deixei separado, entendeu? Para forçar o cara a andar na ilha.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4102.53,
+    "recording_end_seconds": 4103.27,
+    "video_start_seconds": 1053.5099999999993,
+    "video_end_seconds": 1054.25,
+    "text": "Entendi.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4106.44,
+    "recording_end_seconds": 4113.72,
+    "video_start_seconds": 1057.4199999999992,
+    "video_end_seconds": 1064.6999999999998,
+    "text": "E vai ter mais trader por aqui, por aqui e por aqui, só que eu não coloquei ainda. Não decidi qual vai ser.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4118.53,
+    "recording_end_seconds": 4125.46,
+    "video_start_seconds": 1069.5099999999993,
+    "video_end_seconds": 1076.4399999999996,
+    "text": "Trader, trader. Em relação a trader, é isso. Não tem mais nada de novo por enquanto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4127.47,
+    "recording_end_seconds": 4143.07,
+    "video_start_seconds": 1078.4499999999998,
+    "video_end_seconds": 1094.0499999999993,
+    "text": "Pode ser que eu faça um novo trader ainda de tipo um cozinheiro, um restaurante, alguma coisa assim que é para um farm de comida que eu estou planejando colocar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4146.86,
+    "recording_end_seconds": 4159.54,
+    "video_start_seconds": 1097.8399999999992,
+    "video_end_seconds": 1110.5199999999995,
+    "text": "Esse aqui, que o cara consegue cozinhar, fazer receita, sei lá o que. É bem legalzinho, o cara cozinha, faz a receita. Pode ser que eu faça um trader específico para isso daqui, mas não está pronto ainda.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4162.88,
+    "recording_end_seconds": 4166.48,
+    "video_start_seconds": 1113.8599999999997,
+    "video_end_seconds": 1117.4599999999991,
+    "text": "Trader. Beleza? Vocês tem dúvida? Quer perguntar alguma coisa?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4171.4400000000005,
+    "recording_end_seconds": 4171.9,
+    "video_start_seconds": 1122.42,
+    "video_end_seconds": 1122.8799999999992,
+    "text": "Tranquilo?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4172.87,
+    "recording_end_seconds": 4173.27,
+    "video_start_seconds": 1123.8499999999995,
+    "video_end_seconds": 1124.25,
+    "text": "Tá boa.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4174.03,
+    "recording_end_seconds": 4177.68,
+    "video_start_seconds": 1125.0099999999993,
+    "video_end_seconds": 1128.6599999999999,
+    "text": "Tá. Então... Então fechou. Ó.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4177.4400000000005,
+    "recording_end_seconds": 4179.72,
+    "video_start_seconds": 1128.42,
+    "video_end_seconds": 1130.6999999999998,
+    "text": "Nossa, eu tive uma quebra no pescoço.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4180.37,
+    "recording_end_seconds": 4180.63,
+    "video_start_seconds": 1131.3499999999995,
+    "video_end_seconds": 1131.6099999999997,
+    "text": "Oi?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4181.29,
+    "recording_end_seconds": 4181.73,
+    "video_start_seconds": 1132.2699999999995,
+    "video_end_seconds": 1132.7099999999991,
+    "text": "Nada.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4183.54,
+    "recording_end_seconds": 4192.22,
+    "video_start_seconds": 1134.5199999999995,
+    "video_end_seconds": 1143.1999999999998,
+    "text": "Porque assim, ó. Tem muito traderzinho novo. Às vezes dá pra gente fazer um teaserzinho lá do farm. Ou da missão. Ou...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4192.22,
+    "recording_end_seconds": 4199.98,
+    "video_start_seconds": 1143.1999999999998,
+    "video_end_seconds": 1150.9599999999991,
+    "text": "Enfim. Dá pra fazer o teaserzinho. E... E eu vou precisar de algumas placas pra algum deles. Então como...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4208.8,
+    "recording_end_seconds": 4210.06,
+    "video_start_seconds": 1159.7799999999997,
+    "video_end_seconds": 1161.04,
+    "text": "É. Aham.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4210.94,
+    "recording_end_seconds": 4217.88,
+    "video_start_seconds": 1161.9199999999992,
+    "video_end_seconds": 1168.8599999999997,
+    "text": "Agora eu vou mostrar as missões novas. Isso é novo, nunca existiu no servidor.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4218.75,
+    "recording_end_seconds": 4219.19,
+    "video_start_seconds": 1169.7299999999996,
+    "video_end_seconds": 1170.1699999999992,
+    "text": "[INAUDÍVEL — reconhecimento não confiável]",
+    "review_required": true,
+    "unintelligible": true
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4220.75,
+    "recording_end_seconds": 4229.85,
+    "video_start_seconds": 1171.7299999999996,
+    "video_end_seconds": 1180.83,
+    "text": "Isso aqui precisa de teaser pra todos, tá? Então, já pode anotar pra produzir. E eu acho que precisa de placa também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4230.37,
+    "recording_end_seconds": 4242.13,
+    "video_start_seconds": 1181.3499999999995,
+    "video_end_seconds": 1193.1099999999997,
+    "text": "Ah, sim, vai precisar de placa pra algumas delas. Faltou. Então, essa primeira missão é uma missão estática. Missão estática é a missão que sempre tá no mapa, o cara só tem que achar o item pra fazer.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4243.53,
+    "recording_end_seconds": 4248.45,
+    "video_start_seconds": 1194.5099999999993,
+    "video_end_seconds": 1199.4299999999994,
+    "text": "Essa é a do... Como é que tá o nome? Do galpão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4249.35,
+    "recording_end_seconds": 4252.01,
+    "video_start_seconds": 1200.33,
+    "video_end_seconds": 1202.9899999999998,
+    "text": "O cara tem que achar um pé de cabra no mapa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4256.03,
+    "recording_end_seconds": 4258.03,
+    "video_start_seconds": 1207.0099999999993,
+    "video_end_seconds": 1209.0099999999993,
+    "text": "O cara vai achar o pé de cabra no mapa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4259.68,
+    "recording_end_seconds": 4265.48,
+    "video_start_seconds": 1210.6599999999999,
+    "video_end_seconds": 1216.4599999999991,
+    "text": "Ele vai chegar aqui. Ele vai abrir a porta. Vai ter um tempo. Não é instantâneo igual eu estou fazendo agora.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4269.06,
+    "recording_end_seconds": 4276.23,
+    "video_start_seconds": 1220.04,
+    "video_end_seconds": 1227.2099999999991,
+    "text": "Aí vai liberar um carro para ele. E ele tem que pegar o carro e levar até no desmanche.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4277.02,
+    "recording_end_seconds": 4277.84,
+    "video_start_seconds": 1228.0,
+    "video_end_seconds": 1228.8199999999997,
+    "text": "no PVP lá.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4278.43,
+    "recording_end_seconds": 4281.67,
+    "video_start_seconds": 1229.4099999999999,
+    "video_end_seconds": 1232.6499999999996,
+    "text": "É igual do PVP. Só que...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4281.92,
+    "recording_end_seconds": 4291.22,
+    "video_start_seconds": 1232.8999999999996,
+    "video_end_seconds": 1242.1999999999998,
+    "text": "O PVP tem um tempo maior. Aqui no PV vai ser um tempo menor, sei lá, tipo 10 minutos. O cálculo que a gente fez do cara dirigir de um ponto ao outro.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4292.07,
+    "recording_end_seconds": 4304.63,
+    "video_start_seconds": 1243.0499999999993,
+    "video_end_seconds": 1255.6099999999997,
+    "text": "Então ele tem 10 minutos pra pegar esse carro e vender lá. Se passar dos 10 minutos, o carro some. Se ele estiver dirigindo 10 minutos, o carro some com ele dentro, tá ligado?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4306.74,
+    "recording_end_seconds": 4309.34,
+    "video_start_seconds": 1257.7199999999993,
+    "video_end_seconds": 1260.3199999999997,
+    "text": "Então esse evento precisa de um teaser.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4310.88,
+    "recording_end_seconds": 4312.92,
+    "video_start_seconds": 1261.8599999999997,
+    "video_end_seconds": 1263.8999999999996,
+    "text": "Aí vocês montam o roteiro aí depois.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4314.81,
+    "recording_end_seconds": 4325.23,
+    "video_start_seconds": 1265.79,
+    "video_end_seconds": 1276.2099999999991,
+    "text": "O Hellkid, a Anteme, não sei, monta o roteiro, uma historinha, só para apresentar essa mecânica aqui, do cara roubando o carro e vendendo lá no desmanche.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4327.75,
+    "recording_end_seconds": 4332.63,
+    "video_start_seconds": 1278.7299999999996,
+    "video_end_seconds": 1283.6099999999997,
+    "text": "Vai ter vários carros, cada carro é um valor, é aleatório, então é isso.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4335.63,
+    "recording_end_seconds": 4337.87,
+    "video_start_seconds": 1286.6099999999997,
+    "video_end_seconds": 1288.8499999999995,
+    "text": "Tem a nova missão, que é a do Porto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4339.57,
+    "recording_end_seconds": 4345.15,
+    "video_start_seconds": 1290.5499999999993,
+    "video_end_seconds": 1296.1299999999992,
+    "text": "Então, em várias cidades costeiras vão ter um Porto, está marcado, acho que são quatro.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4348.81,
+    "recording_end_seconds": 4351.23,
+    "video_start_seconds": 1299.79,
+    "video_end_seconds": 1302.2099999999991,
+    "text": "Todo Porto tem um trader.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4351.87,
+    "recording_end_seconds": 4358.07,
+    "video_start_seconds": 1302.8499999999995,
+    "video_end_seconds": 1309.0499999999993,
+    "text": "E cada trader compra uma cor de barco. Então são quatro cores, quatro portos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4361.76,
+    "recording_end_seconds": 4363.98,
+    "video_start_seconds": 1312.7399999999998,
+    "video_end_seconds": 1314.9599999999991,
+    "text": "Você precisa da habilitação.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4366.23,
+    "recording_end_seconds": 4367.61,
+    "video_start_seconds": 1317.2099999999991,
+    "video_end_seconds": 1318.5899999999992,
+    "text": "Acho que ele não está aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4372.16,
+    "recording_end_seconds": 4380.81,
+    "video_start_seconds": 1323.1399999999994,
+    "video_end_seconds": 1331.79,
+    "text": "O item não está aqui porque eu não atualizei esse servidor de teste aqui. Mas o cara usa um keycard para abrir aqui",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4382.28,
+    "recording_end_seconds": 4390.93,
+    "video_start_seconds": 1333.2599999999993,
+    "video_end_seconds": 1341.9099999999999,
+    "text": "e spawna o barco aqui. Ele tem um tempo também, mesma coisa do carro. Ele tem um tempo para levar até outro porto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4392.13,
+    "recording_end_seconds": 4401.26,
+    "video_start_seconds": 1343.1099999999997,
+    "video_end_seconds": 1352.2399999999998,
+    "text": "E vender. Aí aqui precisa da plaquinha. Não, o Black já fez. Já fez a placa, né Black? Estamos do porto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4399.45,
+    "recording_end_seconds": 4400.69,
+    "video_start_seconds": 1350.4299999999994,
+    "video_end_seconds": 1351.6699999999992,
+    "text": "Do qual? Ah,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4401.26,
+    "recording_end_seconds": 4405.88,
+    "video_start_seconds": 1352.2399999999998,
+    "video_end_seconds": 1356.8599999999997,
+    "text": "Estamos contratando motorista de barco. Já fez, né? Essa aí já fez.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4404.61,
+    "recording_end_seconds": 4405.11,
+    "video_start_seconds": 1355.5899999999992,
+    "video_end_seconds": 1356.0899999999992,
+    "text": "já fiz, já.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4407.9,
+    "recording_end_seconds": 4413.36,
+    "video_start_seconds": 1358.8799999999992,
+    "video_end_seconds": 1364.3399999999992,
+    "text": "Então essa é outra missão. Também precisa de um teaser separado pra ela. Apresentando essa missão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4417.66,
+    "recording_end_seconds": 4425.06,
+    "video_start_seconds": 1368.6399999999994,
+    "video_end_seconds": 1376.04,
+    "text": "Não tem muito segredo. E pra conseguir esses keycards do porto, eu vou mostrar...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4425.67,
+    "recording_end_seconds": 4430.11,
+    "video_start_seconds": 1376.6499999999996,
+    "video_end_seconds": 1381.0899999999992,
+    "text": "Em seguida. Depois que eu mostrar essa outra missão que é a da madeireira.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4432.61,
+    "recording_end_seconds": 4435.41,
+    "video_start_seconds": 1383.5899999999992,
+    "video_end_seconds": 1386.3899999999994,
+    "text": "Cadê? Aqui ó. A madeireira aqui de mesquino. Aqui",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4438.13,
+    "recording_end_seconds": 4438.79,
+    "video_start_seconds": 1389.1099999999997,
+    "video_end_seconds": 1389.7699999999995,
+    "text": "na madeireira.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4440.68,
+    "recording_end_seconds": 4452.77,
+    "video_start_seconds": 1391.6599999999999,
+    "video_end_seconds": 1403.75,
+    "text": "É tipo a missão do cara do carro ali. Que tu pega o carro. Só que você também usa o habilitação. E aí você vai pegar o caminhão caçamba.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4453.24,
+    "recording_end_seconds": 4461.17,
+    "video_start_seconds": 1404.2199999999993,
+    "video_end_seconds": 1412.1499999999996,
+    "text": "E tem que levar ele até uma das duas pedreiras. Então tem duas opções de local pra ele ir vender.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4464.67,
+    "recording_end_seconds": 4476.01,
+    "video_start_seconds": 1415.6499999999996,
+    "video_end_seconds": 1426.9899999999998,
+    "text": "Então ele ativa a missão e ele tem o tempo também definido ali pra vender na pedreira. Ele para aqui, ó, o caminhão, e ele vai lá no trader vender.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4476.9,
+    "recording_end_seconds": 4480.54,
+    "video_start_seconds": 1427.8799999999992,
+    "video_end_seconds": 1431.5199999999995,
+    "text": "Então é outra missão que precisaria de um teaser pra",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4482.27,
+    "recording_end_seconds": 4482.95,
+    "video_start_seconds": 1433.25,
+    "video_end_seconds": 1433.9299999999994,
+    "text": "apresentar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4484.73,
+    "recording_end_seconds": 4490.95,
+    "video_start_seconds": 1435.7099999999991,
+    "video_end_seconds": 1441.9299999999994,
+    "text": "Agora, essas habilitações o cara consegue num outro evento.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4492.73,
+    "recording_end_seconds": 4499.64,
+    "video_start_seconds": 1443.7099999999991,
+    "video_end_seconds": 1450.62,
+    "text": "Só que esse evento não tá marcado no mapa e ele também não vai ser marcado no mapa. Que são...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4506.19,
+    "recording_end_seconds": 4514.44,
+    "video_start_seconds": 1457.1699999999992,
+    "video_end_seconds": 1465.4199999999992,
+    "text": "Pelo mapa vão ter vários olgas destruídos. Vanilla, tá? E ele tem que abrir o porta-mala com lockpick.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4518.0,
+    "recording_end_seconds": 4531.63,
+    "video_start_seconds": 1468.9799999999996,
+    "video_end_seconds": 1482.6099999999997,
+    "text": "Ele tem que achar o lockpick e abrir o porta-mala. Também não vai ser insta, vai ter um tempo. E aí ele tem a chance de encontrar a habilitação pro barco ou pro caminhão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4533.53,
+    "recording_end_seconds": 4540.39,
+    "video_start_seconds": 1484.5099999999993,
+    "video_end_seconds": 1491.37,
+    "text": "Consegue uns pacotinhos de droga, uma arminha besta, né? Umas porcariazinhas na mala do Olga.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4541.31,
+    "recording_end_seconds": 4547.67,
+    "video_start_seconds": 1492.29,
+    "video_end_seconds": 1498.6499999999996,
+    "text": "Esse é um outro evento tático que vai ter no mapa. Tem Olga pra tudo quanto é lado.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4549.36,
+    "recording_end_seconds": 4567.32,
+    "video_start_seconds": 1500.3399999999992,
+    "video_end_seconds": 1518.2999999999993,
+    "text": "E o cara vai ter que achar, tá ligado? Não vai ter marcação, o cara vai ter que explorar o mapa, descobrir onde tá. E toda vez que ele abrir um, o tempo pra voltar o porta-mala não vai aparecer, tá ligado?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4569.29,
+    "recording_end_seconds": 4573.27,
+    "video_start_seconds": 1520.2699999999995,
+    "video_end_seconds": 1524.25,
+    "text": "Pro cara nunca gravar o tempo pra ficar voltando, tá ligado?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4574.11,
+    "recording_end_seconds": 4586.9,
+    "video_start_seconds": 1525.0899999999992,
+    "video_end_seconds": 1537.8799999999992,
+    "text": "E como tem muito alga no mapa, vai ter mais de 60 algas. O cooldown vai ser muito alto, vai ser umas 12 horas mais ou menos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4589.05,
+    "recording_end_seconds": 4591.67,
+    "video_start_seconds": 1540.0299999999997,
+    "video_end_seconds": 1542.6499999999996,
+    "text": "Para o cara rodar o mapa mesmo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4594.04,
+    "recording_end_seconds": 4594.44,
+    "video_start_seconds": 1545.0199999999995,
+    "video_end_seconds": 1545.4199999999992,
+    "text": "Então,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4596.71,
+    "recording_end_seconds": 4604.14,
+    "video_start_seconds": 1547.6899999999996,
+    "video_end_seconds": 1555.12,
+    "text": "três missões novas. Missão estática, a madeireira, o galpão e o porto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4606.97,
+    "recording_end_seconds": 4608.87,
+    "video_start_seconds": 1557.9499999999998,
+    "video_end_seconds": 1559.8499999999995,
+    "text": "Para conseguir a chave do galpão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4609.82,
+    "recording_end_seconds": 4622.56,
+    "video_start_seconds": 1560.7999999999993,
+    "video_end_seconds": 1573.54,
+    "text": "É o pé de cabra que tem pelo mapa. E para conseguir as habilitações da madeireira e do porto é no Olga, que é um outro eventinho que é com lockpick e tem no mapa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4625.81,
+    "recording_end_seconds": 4626.37,
+    "video_start_seconds": 1576.79,
+    "video_end_seconds": 1577.3499999999995,
+    "text": "Certo?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4628.49,
+    "recording_end_seconds": 4628.93,
+    "video_start_seconds": 1579.4699999999993,
+    "video_end_seconds": 1579.9099999999999,
+    "text": "Entendido.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4632.56,
+    "recording_end_seconds": 4640.07,
+    "video_start_seconds": 1583.54,
+    "video_end_seconds": 1591.0499999999993,
+    "text": "Só para reforçar de novo. Eu estou explicando. Espero que vocês estejam anotando.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4640.77,
+    "recording_end_seconds": 4650.67,
+    "video_start_seconds": 1591.75,
+    "video_end_seconds": 1601.6499999999996,
+    "text": "Porque com todas essas informações dá para fazer vídeo, tutorial, imagem e quem for administrar saber como é que funcionam as coisas.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4654.88,
+    "recording_end_seconds": 4655.56,
+    "video_start_seconds": 1605.8599999999997,
+    "video_end_seconds": 1606.54,
+    "text": "Bom,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4657.81,
+    "recording_end_seconds": 4660.54,
+    "video_start_seconds": 1608.79,
+    "video_end_seconds": 1611.5199999999995,
+    "text": "agora eu vou falar de evento",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4662.47,
+    "recording_end_seconds": 4667.24,
+    "video_start_seconds": 1613.4499999999998,
+    "video_end_seconds": 1618.2199999999993,
+    "text": "dinâmico que tem no servidor.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4675.35,
+    "recording_end_seconds": 4681.67,
+    "video_start_seconds": 1626.33,
+    "video_end_seconds": 1632.6499999999996,
+    "text": "Evento estático. Evento estático é aquele evento que não tem progressão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4682.37,
+    "recording_end_seconds": 4695.02,
+    "video_start_seconds": 1633.3499999999995,
+    "video_end_seconds": 1646.0,
+    "text": "É um evento que vai estar no mapa lá, o cara vai lá, faz quando ele quiser, dependendo da força dele. E é isso, ele não precisa, por exemplo, fazer o castelo 1 para depois fazer o 2, tá ligado?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4695.2,
+    "recording_end_seconds": 4699.32,
+    "video_start_seconds": 1646.1799999999994,
+    "video_end_seconds": 1650.2999999999993,
+    "text": "Se ele for forte o suficiente, ele faz o 2, faz o 3, sem fazer os outros de trás.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4701.23,
+    "recording_end_seconds": 4709.53,
+    "video_start_seconds": 1652.2099999999991,
+    "video_end_seconds": 1660.5099999999993,
+    "text": "Um evento novo, tá? Isso aqui é novo, então precisa de um teaser também. São esses postos militares, tem 4 pelo mapa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4711.3,
+    "recording_end_seconds": 4711.92,
+    "video_start_seconds": 1662.2799999999997,
+    "video_end_seconds": 1662.8999999999996,
+    "text": "É tudo anew.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4712.66,
+    "recording_end_seconds": 4714.48,
+    "video_start_seconds": 1663.6399999999994,
+    "video_end_seconds": 1665.4599999999991,
+    "text": "Tudo nível 1, não é difícil.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4716.35,
+    "recording_end_seconds": 4731.66,
+    "video_start_seconds": 1667.33,
+    "video_end_seconds": 1682.6399999999994,
+    "text": "O loot vai ser tudo igual também. Aqui, o cara vai chegar aqui nessa área, vai ter uns bots para defender, vai ter uns zumbis e daí ele precisa do cartão do posto militar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4732.28,
+    "recording_end_seconds": 4737.22,
+    "video_start_seconds": 1683.2599999999993,
+    "video_end_seconds": 1688.1999999999998,
+    "text": "Que aí ele vai abrir essa porta e vai pegar o loot lá dentro. Esse cartão",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4738.82,
+    "recording_end_seconds": 4746.88,
+    "video_start_seconds": 1689.7999999999993,
+    "video_end_seconds": 1697.8599999999997,
+    "text": "é, por enquanto, tá? Por enquanto, eu coloquei ele para dropar nos bots que aparecem pelo mapa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4747.78,
+    "recording_end_seconds": 4753.76,
+    "video_start_seconds": 1698.7599999999993,
+    "video_end_seconds": 1704.7399999999998,
+    "text": "Então o cara vai ser obrigado a andar pelo mapa para procurar os bots e",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4756.26,
+    "recording_end_seconds": 4763.75,
+    "video_start_seconds": 1707.2399999999998,
+    "video_end_seconds": 1714.7299999999996,
+    "text": "esses bots andando pelo mapa vai ter uma chance dele dropar esse cartão para abrir esses lugares.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4766.4,
+    "recording_end_seconds": 4768.28,
+    "video_start_seconds": 1717.3799999999992,
+    "video_end_seconds": 1719.2599999999993,
+    "text": "Mas enfim,",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4774.07,
+    "recording_end_seconds": 4783.05,
+    "video_start_seconds": 1725.0499999999993,
+    "video_end_seconds": 1734.0299999999997,
+    "text": "tem uma porcentagem também, não vai ser toda hora também não. Então esse é um evento novo que tem no servidor.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4784.85,
+    "recording_end_seconds": 4789.35,
+    "video_start_seconds": 1735.83,
+    "video_end_seconds": 1740.33,
+    "text": "Em relação aos castelos, que tem o nome de chefão,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4791.87,
+    "recording_end_seconds": 4799.53,
+    "video_start_seconds": 1742.8499999999995,
+    "video_end_seconds": 1750.5099999999993,
+    "text": "é um evento que todo mundo já conhece, mas não tem explicação no Discord. Então precisa fazer explicação.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4801.17,
+    "recording_end_seconds": 4806.67,
+    "video_start_seconds": 1752.1499999999996,
+    "video_end_seconds": 1757.6499999999996,
+    "text": "Algumas coisas vão mudar em relação ao layout do terreno.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4808.81,
+    "recording_end_seconds": 4819.42,
+    "video_start_seconds": 1759.79,
+    "video_end_seconds": 1770.3999999999996,
+    "text": "Então vai mudar um pouquinho o layout, mas o evento é a mesma coisa. Vão ser os castelos espalhados pelo mapa.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4821.14,
+    "recording_end_seconds": 4830.11,
+    "video_start_seconds": 1772.12,
+    "video_end_seconds": 1781.0899999999992,
+    "text": "Vão ser cinco níveis. Hoje tem quatro configurados, mas vai ter mais um nível acima. Vai ter o nível cinco.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 4827.55,
+    "recording_end_seconds": 4828.19,
+    "video_start_seconds": 1778.5299999999997,
+    "video_end_seconds": 1779.1699999999992,
+    "text": "[INAUDÍVEL — reconhecimento não confiável]",
+    "review_required": true,
+    "unintelligible": true
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4831.17,
+    "recording_end_seconds": 4834.47,
+    "video_start_seconds": 1782.1499999999996,
+    "video_end_seconds": 1785.4499999999998,
+    "text": "A partir do momento que o cara entra aqui, vai começar a spawnar bot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4836.1,
+    "recording_end_seconds": 4841.32,
+    "video_start_seconds": 1787.08,
+    "video_end_seconds": 1792.2999999999993,
+    "text": "Tá vendo como é spawnar bot? O objetivo dele é matar o boss, que",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4843.59,
+    "recording_end_seconds": 4848.82,
+    "video_start_seconds": 1794.5699999999997,
+    "video_end_seconds": 1799.7999999999993,
+    "text": "tá de braçadeira vermelha. Não sei, cadê ele?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4850.27,
+    "recording_end_seconds": 4853.31,
+    "video_start_seconds": 1801.25,
+    "video_end_seconds": 1804.29,
+    "text": "Ah, tá aqui, ó. O boss sempre tá de braçadeira vermelha,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4854.73,
+    "recording_end_seconds": 4858.85,
+    "video_start_seconds": 1805.7099999999991,
+    "video_end_seconds": 1809.83,
+    "text": "certo? Matando o boss, vai ter o cartão nele.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4862.98,
+    "recording_end_seconds": 4867.75,
+    "video_start_seconds": 1813.9599999999991,
+    "video_end_seconds": 1818.7299999999996,
+    "text": "Vai ter o cartão nele. E esse cartão o cara usa... Caiu, né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4869.7,
+    "recording_end_seconds": 4871.32,
+    "video_start_seconds": 1820.6799999999994,
+    "video_end_seconds": 1822.2999999999993,
+    "text": "Deixa eu iniciar de novo lá. Vou",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4880.96,
+    "recording_end_seconds": 4881.68,
+    "video_start_seconds": 1831.9399999999996,
+    "video_end_seconds": 1832.6599999999999,
+    "text": "mandar o link aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4902.71,
+    "recording_end_seconds": 4904.01,
+    "video_start_seconds": 1853.6899999999996,
+    "video_end_seconds": 1854.9899999999998,
+    "text": "Faltou o Hellkid e o Black.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4908.1,
+    "recording_end_seconds": 4909.4,
+    "video_start_seconds": 1859.08,
+    "video_end_seconds": 1860.3799999999992,
+    "text": "E eu sou aqui. Por quê?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4910.37,
+    "recording_end_seconds": 4910.97,
+    "video_start_seconds": 1861.3499999999995,
+    "video_end_seconds": 1861.9499999999998,
+    "text": "O que foi?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4911.41,
+    "recording_end_seconds": 4912.27,
+    "video_start_seconds": 1862.3899999999994,
+    "video_end_seconds": 1863.25,
+    "text": "Caiu a reunião?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4912.73,
+    "recording_end_seconds": 4913.17,
+    "video_start_seconds": 1863.7099999999991,
+    "video_end_seconds": 1864.1499999999996,
+    "text": "Caio.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4915.79,
+    "recording_end_seconds": 4917.17,
+    "video_start_seconds": 1866.7699999999995,
+    "video_end_seconds": 1868.1499999999996,
+    "text": "Mandou de novo antes no chat?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4917.57,
+    "recording_end_seconds": 4917.91,
+    "video_start_seconds": 1868.5499999999993,
+    "video_end_seconds": 1868.8899999999994,
+    "text": "Aham.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4918.63,
+    "recording_end_seconds": 4921.43,
+    "video_start_seconds": 1869.6099999999997,
+    "video_end_seconds": 1872.4099999999999,
+    "text": "Por isso que tá paralisada essa porra. Eu falei, cara, ele pode postar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4923.03,
+    "recording_end_seconds": 4924.79,
+    "video_start_seconds": 1874.0099999999993,
+    "video_end_seconds": 1875.7699999999995,
+    "text": "Entra no mesmo link e você vai mandar outro link.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4924.79,
+    "recording_end_seconds": 4925.51,
+    "video_start_seconds": 1875.7699999999995,
+    "video_end_seconds": 1876.4899999999998,
+    "text": "Não, já mandei.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4932.24,
+    "recording_end_seconds": 4933.74,
+    "video_start_seconds": 1883.2199999999993,
+    "video_end_seconds": 1884.7199999999993,
+    "text": "O teu é G-Studio, moleque?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4934.23,
+    "recording_end_seconds": 4936.0,
+    "video_start_seconds": 1885.2099999999991,
+    "video_end_seconds": 1886.9799999999996,
+    "text": "Aham. Eu tô com a conta.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4936.59,
+    "recording_end_seconds": 4939.09,
+    "video_start_seconds": 1887.5699999999997,
+    "video_end_seconds": 1890.0699999999997,
+    "text": "Ah, tá. Eu falei, ué, entraram num bagulho aqui nem...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4940.63,
+    "recording_end_seconds": 4942.67,
+    "video_start_seconds": 1891.6099999999997,
+    "video_end_seconds": 1893.6499999999996,
+    "text": "Quando a gente tiver vendo a tela, vocês avisam, hein?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 4943.32,
+    "recording_end_seconds": 4943.88,
+    "video_start_seconds": 1894.2999999999993,
+    "video_end_seconds": 1894.8599999999997,
+    "text": "Tô vendo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4948.21,
+    "recording_end_seconds": 4948.85,
+    "video_start_seconds": 1899.1899999999996,
+    "video_end_seconds": 1899.83,
+    "text": "Tá vendo aí, Hellkid?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4949.41,
+    "recording_end_seconds": 4950.07,
+    "video_start_seconds": 1900.3899999999994,
+    "video_end_seconds": 1901.0499999999993,
+    "text": "Tô vendo? Tô vendo sim.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4950.45,
+    "recording_end_seconds": 4950.59,
+    "video_start_seconds": 1901.4299999999994,
+    "video_end_seconds": 1901.5699999999997,
+    "text": "Tá.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4952.03,
+    "recording_end_seconds": 4957.99,
+    "video_start_seconds": 1903.0099999999993,
+    "video_end_seconds": 1908.9699999999993,
+    "text": "Então o cara vai matar o boss, vai liberar a chave, cartão, né, sei lá, acho que eu vou trocar pra chave.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4958.06,
+    "recording_end_seconds": 4963.36,
+    "video_start_seconds": 1909.04,
+    "video_end_seconds": 1914.3399999999992,
+    "text": "De qualquer forma eu não preciso estar notando que é tudo transcript na minha pasta, né? Os vídeos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4964.77,
+    "recording_end_seconds": 4965.73,
+    "video_start_seconds": 1915.75,
+    "video_end_seconds": 1916.7099999999991,
+    "text": "Tudo roteirizado.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4964.95,
+    "recording_end_seconds": 4967.73,
+    "video_start_seconds": 1915.9299999999994,
+    "video_end_seconds": 1918.7099999999991,
+    "text": "Sim. É, só que assim...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4967.78,
+    "recording_end_seconds": 4973.56,
+    "video_start_seconds": 1918.7599999999993,
+    "video_end_seconds": 1924.54,
+    "text": "Eu tô, é o que eu falei, eu tô explicando porque eu não vou, porque eu não vou escrever,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4970.76,
+    "recording_end_seconds": 4972.02,
+    "video_start_seconds": 1921.7399999999998,
+    "video_end_seconds": 1923.0,
+    "text": "Aham. Mas pra...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4973.72,
+    "recording_end_seconds": 4975.76,
+    "video_start_seconds": 1924.6999999999998,
+    "video_end_seconds": 1926.7399999999998,
+    "text": "Tá, tá. Não, tô esperando. Tô preenchendo atenção.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4976.54,
+    "recording_end_seconds": 4996.13,
+    "video_start_seconds": 1927.5199999999995,
+    "video_end_seconds": 1947.1099999999997,
+    "text": "porque é o que eu falei pra Antemia, pô, eu escrevo lá, o evento é assim, assim, assim, assim, aí ela manda, ela entre aspas, não tô falando que o problema é, mas eu tô dizendo assim, manda pra uma IA, pra, tipo assim, ó IA, o evento é assim, aí a IA monta um roteiro que não é exatamente o negócio, tá ligado?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 4996.7,
+    "recording_end_seconds": 4997.02,
+    "video_start_seconds": 1947.6799999999994,
+    "video_end_seconds": 1948.0,
+    "text": "Aham.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 4997.15,
+    "recording_end_seconds": 5006.37,
+    "video_start_seconds": 1948.1299999999992,
+    "video_end_seconds": 1957.3499999999995,
+    "text": "Então eu tô explicando pra vocês, pra vocês entenderem e vocês saberem o que pedir pra IA quando for montar roteiro, quando for fazer o vídeo, quando for fazer a história, tá?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 5006.35,
+    "recording_end_seconds": 5008.11,
+    "video_start_seconds": 1957.33,
+    "video_end_seconds": 1959.0899999999992,
+    "text": "Eu não usei. Ah, mas é isso aí mesmo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "inocuo__",
+    "recording_start_seconds": 5009.84,
+    "recording_end_seconds": 5011.32,
+    "video_start_seconds": 1960.8199999999997,
+    "video_end_seconds": 1962.2999999999993,
+    "text": "Faz sentido do que você tá falando.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5013.08,
+    "recording_end_seconds": 5024.48,
+    "video_start_seconds": 1964.0599999999995,
+    "video_end_seconds": 1975.4599999999991,
+    "text": "Antigamente o cara abria a portinha do negócio assim, era esse bagulho aqui. Agora vai ser isso aqui, o cara vai abrir aqui, com a chave lá.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5027.04,
+    "recording_end_seconds": 5037.12,
+    "video_start_seconds": 1978.0199999999995,
+    "video_end_seconds": 1988.0999999999995,
+    "text": "Mas o evento é o mesmo. Então todo castelo vai ter um boss que o cara tem que matar, pegar a chave, abrir aqui e pegar o loot. Todos os castelos.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5037.38,
+    "recording_end_seconds": 5042.22,
+    "video_start_seconds": 1988.3599999999997,
+    "video_end_seconds": 1993.1999999999998,
+    "text": "Cada castelo de um jeito, cada castelo é uma dificuldade. Enfim, não vou mostrar todos aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5053.37,
+    "recording_end_seconds": 5059.33,
+    "video_start_seconds": 2004.3499999999995,
+    "video_end_seconds": 2010.3099999999995,
+    "text": "E tem também o roubo ao banco, que não é novo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5061.86,
+    "recording_end_seconds": 5066.71,
+    "video_start_seconds": 2012.8399999999992,
+    "video_end_seconds": 2017.6899999999996,
+    "text": "Não é novo, mas é um evento também tático.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5067.36,
+    "recording_end_seconds": 5075.91,
+    "video_start_seconds": 2018.3399999999992,
+    "video_end_seconds": 2026.8899999999994,
+    "text": "Aqui não precisa de nada pra fazer, é só chegar e fazer. Aliás, precisa da... Antes o cara usava marreta.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5079.02,
+    "recording_end_seconds": 5082.5,
+    "video_start_seconds": 2030.0,
+    "video_end_seconds": 2033.4799999999996,
+    "text": "Antes o cara usava marreta. Agora eu troquei o item pra esse aqui, ó.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5083.91,
+    "recording_end_seconds": 5089.77,
+    "video_start_seconds": 2034.8899999999994,
+    "video_end_seconds": 2040.75,
+    "text": "Então quando for fazer o tutorial, ele vai precisar. O cara usa isso aqui pra... Hã?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5092.78,
+    "recording_end_seconds": 5095.48,
+    "video_start_seconds": 2043.7599999999993,
+    "video_end_seconds": 2046.4599999999991,
+    "text": "Pipe Ranch. A chave de cano.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5099.19,
+    "recording_end_seconds": 5104.07,
+    "video_start_seconds": 2050.169999999999,
+    "video_end_seconds": 2055.0499999999993,
+    "text": "Chave de cano. É grifo, né? Chave de...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5104.96,
+    "recording_end_seconds": 5109.56,
+    "video_start_seconds": 2055.9399999999996,
+    "video_end_seconds": 2060.54,
+    "text": "É grifo ou grifo? Chave de grifo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5111.89,
+    "recording_end_seconds": 5121.79,
+    "video_start_seconds": 2062.87,
+    "video_end_seconds": 2072.7699999999995,
+    "text": "Essa aqui, chave de grifo. Antes era marreta. Eu troquei porque estou tentando dar utilidade para todos os itens, entendeu? É o que eu falei, cara.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5121.87,
+    "recording_end_seconds": 5130.04,
+    "video_start_seconds": 2072.8499999999995,
+    "video_end_seconds": 2081.0199999999995,
+    "text": "Quanto mais encher linguiça de coisa e opção, mais atividade o cara tem para fazer. Então agora o banco se rouba com essa chave.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5131.01,
+    "recording_end_seconds": 5138.0,
+    "video_start_seconds": 2081.99,
+    "video_end_seconds": 2088.9799999999996,
+    "text": "Mas o evento, para quem não sabe, é simples. O cara tem que entrar aqui, vai ter os bots defendendo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5139.91,
+    "recording_end_seconds": 5141.57,
+    "video_start_seconds": 2090.8899999999994,
+    "video_end_seconds": 2092.5499999999993,
+    "text": "Ele vai iniciar o roubo aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5143.49,
+    "recording_end_seconds": 5145.65,
+    "video_start_seconds": 2094.4699999999993,
+    "video_end_seconds": 2096.629999999999,
+    "text": "Então o roubo começou, a chave destruiu.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5148.07,
+    "recording_end_seconds": 5157.15,
+    "video_start_seconds": 2099.0499999999993,
+    "video_end_seconds": 2108.129999999999,
+    "text": "O tempo de roubo é 5 minutos. E ele tem uma distância, tá vendo? Que ele pode se afastar. Ele só pode se afastar 10 metros.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5157.45,
+    "recording_end_seconds": 5167.28,
+    "video_start_seconds": 2108.4299999999994,
+    "video_end_seconds": 2118.2599999999993,
+    "text": "Se ele passar de 10 metros, o evento cancela, tá? O evento cancela. E aí ele tem que ficar nessa região. E enquanto ele tá aqui, vai spawnando bot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5167.54,
+    "recording_end_seconds": 5170.86,
+    "video_start_seconds": 2118.5199999999995,
+    "video_end_seconds": 2121.8399999999992,
+    "text": "Vai spawnando ondas de bot. E ele tem que ficar defendendo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5172.51,
+    "recording_end_seconds": 5177.31,
+    "video_start_seconds": 2123.49,
+    "video_end_seconds": 2128.29,
+    "text": "Agora uma informação importante, se ele estiver com mais pessoas aqui,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5179.49,
+    "recording_end_seconds": 5188.43,
+    "video_start_seconds": 2130.4699999999993,
+    "video_end_seconds": 2139.41,
+    "text": "pelo menos uma pessoa tem que estar no raio, as outras podem sair do raio.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5189.0,
+    "recording_end_seconds": 5200.27,
+    "video_start_seconds": 2139.9799999999996,
+    "video_end_seconds": 2151.25,
+    "text": "E o raio só aparece para quem entrou primeiro no raio. Se por exemplo, eu iniciei, tem mais gente comigo, então eu estou vendo as pessoas não.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5200.73,
+    "recording_end_seconds": 5204.19,
+    "video_start_seconds": 2151.709999999999,
+    "video_end_seconds": 2155.169999999999,
+    "text": "Mas aí ficou uma pessoa aqui e eu saí.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5205.81,
+    "recording_end_seconds": 5221.63,
+    "video_start_seconds": 2156.79,
+    "video_end_seconds": 2172.6099999999997,
+    "text": "Então eu paro de ver e a pessoa que ficou que segura o roubo, entendeu? Então sempre quem tá segurando o roubo na área é quem vê o negócio e sempre tem que ter alguém na área.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5221.73,
+    "recording_end_seconds": 5223.29,
+    "video_start_seconds": 2172.709999999999,
+    "video_end_seconds": 2174.2699999999995,
+    "text": "Se sair todo mundo da área, perdeu.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5224.7,
+    "recording_end_seconds": 5229.36,
+    "video_start_seconds": 2175.6799999999994,
+    "video_end_seconds": 2180.3399999999992,
+    "text": "Então esse é um negócio que acontece no jogo, que os caras reclamam. Ah, eu tava roubando.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5231.38,
+    "recording_end_seconds": 5234.12,
+    "video_start_seconds": 2182.3599999999997,
+    "video_end_seconds": 2185.0999999999995,
+    "text": "Tava roubando, parou. Ah, tava aí o meu amigo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5235.05,
+    "recording_end_seconds": 5240.25,
+    "video_start_seconds": 2186.0299999999997,
+    "video_end_seconds": 2191.2299999999996,
+    "text": "Eu saí e não estou vendo mais, mas o amigo dele está. Então isso aí é o que acontece.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5242.48,
+    "recording_end_seconds": 5253.58,
+    "video_start_seconds": 2193.459999999999,
+    "video_end_seconds": 2204.5599999999995,
+    "text": "Aí vai ter os timers de roubo, depois isso aí eu vou ter que escrever, eu passo para vocês. Mas tem o timer individual, o player só pode roubar aqui a cada tantas horas.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5254.15,
+    "recording_end_seconds": 5258.53,
+    "video_start_seconds": 2205.129999999999,
+    "video_end_seconds": 2209.5099999999993,
+    "text": "E tem o timer global, o banco só pode ser roubado a tantas horas.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5260.58,
+    "recording_end_seconds": 5262.8,
+    "video_start_seconds": 2211.5599999999995,
+    "video_end_seconds": 2213.7799999999997,
+    "text": "Então outra pessoa pode roubar mais cedo que você.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5264.92,
+    "recording_end_seconds": 5275.66,
+    "video_start_seconds": 2215.8999999999996,
+    "video_end_seconds": 2226.6399999999994,
+    "text": "Bom, então só isso. São três eventos estáticos que não requer continuidade um do outro. Banco, posto militar e os chefões.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5279.86,
+    "recording_end_seconds": 5292.48,
+    "video_start_seconds": 2230.8399999999992,
+    "video_end_seconds": 2243.459999999999,
+    "text": "Agora missão dinâmica. Missão dinâmica são missões que aparecem no mapa em tempos aleatórios.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5294.37,
+    "recording_end_seconds": 5300.1,
+    "video_start_seconds": 2245.3499999999995,
+    "video_end_seconds": 2251.08,
+    "text": "E qualquer um pode fazer. Elas vão ter o marcadorzinho amarelo.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5301.47,
+    "recording_end_seconds": 5307.36,
+    "video_start_seconds": 2252.45,
+    "video_end_seconds": 2258.3399999999992,
+    "text": "Eu não tô com mod aqui por enquanto, mas eu vou explicar. Vai ter o airdrop.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5308.9,
+    "recording_end_seconds": 5320.01,
+    "video_start_seconds": 2259.879999999999,
+    "video_end_seconds": 2270.99,
+    "text": "Vai ter o airdrop. Igual vocês conhecem o airdrop padrão aí. A única diferença é vai ter bot no airdrop, além do zumbi.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5321.61,
+    "recording_end_seconds": 5330.67,
+    "video_start_seconds": 2272.5899999999992,
+    "video_end_seconds": 2281.6499999999996,
+    "text": "A chave pra abrir o container do airdrop vai tá no zumbi. Então o cara vai ter que matar o zumbi, procurar a chave.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5331.18,
+    "recording_end_seconds": 5333.5,
+    "video_start_seconds": 2282.16,
+    "video_end_seconds": 2284.4799999999996,
+    "text": "Os bot vão tá lá só pra encher o saco.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5336.79,
+    "recording_end_seconds": 5345.85,
+    "video_start_seconds": 2287.7699999999995,
+    "video_end_seconds": 2296.83,
+    "text": "O airdrop tem um sistema de claim que funciona da seguinte maneira.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5346.52,
+    "recording_end_seconds": 5351.58,
+    "video_start_seconds": 2297.5,
+    "video_end_seconds": 2302.5599999999995,
+    "text": "Somente a pessoa que abrir a porta do container que vê o loot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5353.0,
+    "recording_end_seconds": 5354.8,
+    "video_start_seconds": 2303.9799999999996,
+    "video_end_seconds": 2305.7799999999997,
+    "text": "Os outros não vão ver o loot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5356.36,
+    "recording_end_seconds": 5365.36,
+    "video_start_seconds": 2307.3399999999992,
+    "video_end_seconds": 2316.3399999999992,
+    "text": "Então o claim é basicamente assim. Se chegar um monte de player aleatório, que ninguém está jogando junto, todo mundo mata ali o bagulho.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5365.73,
+    "recording_end_seconds": 5375.39,
+    "video_start_seconds": 2316.709999999999,
+    "video_end_seconds": 2326.37,
+    "text": "Mas alguém pega a chave e abre a porta, pronto, o evento é dele. Foda-se se ele chegou depois, foda-se se não foi ele que matou.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5375.97,
+    "recording_end_seconds": 5385.52,
+    "video_start_seconds": 2326.95,
+    "video_end_seconds": 2336.5,
+    "text": "Quem pegar a chave e abrir o bagulho é dele. Isso aí eu vou escrever na regra depois e você tenha isso em mente pra galera não ficar enchendo o saco.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5390.75,
+    "recording_end_seconds": 5391.59,
+    "video_start_seconds": 2341.7299999999996,
+    "video_end_seconds": 2342.5699999999997,
+    "text": "Deixa eu ver.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5393.21,
+    "recording_end_seconds": 5399.82,
+    "video_start_seconds": 2344.1899999999996,
+    "video_end_seconds": 2350.7999999999993,
+    "text": "Vai ter umas missõezinhas de bot que aparecem aleatoriamente.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5400.0,
+    "recording_end_seconds": 5400.68,
+    "video_start_seconds": 2350.9799999999996,
+    "video_end_seconds": 2351.66,
+    "text": "Então, por exemplo,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5402.58,
+    "recording_end_seconds": 5405.66,
+    "video_start_seconds": 2353.5599999999995,
+    "video_end_seconds": 2356.6399999999994,
+    "text": "antigamente, atualmente no servidor,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5407.32,
+    "recording_end_seconds": 5410.74,
+    "video_start_seconds": 2358.2999999999993,
+    "video_end_seconds": 2361.7199999999993,
+    "text": "está escrito missão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5412.38,
+    "recording_end_seconds": 5420.56,
+    "video_start_seconds": 2363.3599999999997,
+    "video_end_seconds": 2371.54,
+    "text": "Agora que eu dei um nome para essas missões. Então, vão ser dois tipos. O primeiro tipo é a missão dos mercenários,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5422.07,
+    "recording_end_seconds": 5430.51,
+    "video_start_seconds": 2373.0499999999993,
+    "video_end_seconds": 2381.49,
+    "text": "que é praticamente a mesma coisa que tinha antes. Vai aparecer um grupo de bot em área militar com uma caixa.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5432.09,
+    "recording_end_seconds": 5436.49,
+    "video_start_seconds": 2383.0699999999997,
+    "video_end_seconds": 2387.4699999999993,
+    "text": "E o loot só é liberado depois que todos os bots morrem.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5438.27,
+    "recording_end_seconds": 5451.18,
+    "video_start_seconds": 2389.25,
+    "video_end_seconds": 2402.16,
+    "text": "E, ô Andy, eu fiz um sistema de claim nela também, tá? Antes, a caixa liberava o loot depois que todos os bots morriam.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5451.42,
+    "recording_end_seconds": 5461.56,
+    "video_start_seconds": 2402.3999999999996,
+    "video_end_seconds": 2412.54,
+    "text": "E aí qualquer um podia acessar o loot. Agora eu fiz diferente. O loot só mostra pra pessoa que matou o último bot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5462.65,
+    "recording_end_seconds": 5463.29,
+    "video_start_seconds": 2413.629999999999,
+    "video_end_seconds": 2414.2699999999995,
+    "text": "Entendeu?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5464.76,
+    "recording_end_seconds": 5473.96,
+    "video_start_seconds": 2415.74,
+    "video_end_seconds": 2424.9399999999996,
+    "text": "Então se, tipo assim, tem três bots, eu cheguei aqui e matei dois. Eu comecei o evento e matei dois. Mas aí chegou um cara lá e matou o último bot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5474.08,
+    "recording_end_seconds": 5475.04,
+    "video_start_seconds": 2425.0599999999995,
+    "video_end_seconds": 2426.0199999999995,
+    "text": "Pronto, o evento é dele.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5477.42,
+    "recording_end_seconds": 5477.86,
+    "video_start_seconds": 2428.3999999999996,
+    "video_end_seconds": 2428.8399999999992,
+    "text": "Entendeu?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5481.19,
+    "recording_end_seconds": 5486.44,
+    "video_start_seconds": 2432.169999999999,
+    "video_end_seconds": 2437.419999999999,
+    "text": "Eu poderia mudar para o primeiro bot? O que você acha, Angel?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5488.82,
+    "recording_end_seconds": 5490.9,
+    "video_start_seconds": 2439.7999999999993,
+    "video_end_seconds": 2441.879999999999,
+    "text": "Tipo assim, o cara que matou o primeiro bot,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5498.93,
+    "recording_end_seconds": 5500.77,
+    "video_start_seconds": 2449.91,
+    "video_end_seconds": 2451.75,
+    "text": "então você acha que vale pôr no primeiro, né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5502.22,
+    "recording_end_seconds": 5503.92,
+    "video_start_seconds": 2453.2,
+    "video_end_seconds": 2454.8999999999996,
+    "text": "Tá, eu vou mudar aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5505.85,
+    "recording_end_seconds": 5507.81,
+    "video_start_seconds": 2456.83,
+    "video_end_seconds": 2458.79,
+    "text": "E o do airdrop, você achou legal?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5512.07,
+    "recording_end_seconds": 5518.73,
+    "video_start_seconds": 2463.0499999999993,
+    "video_end_seconds": 2469.709999999999,
+    "text": "É, quem abrir primeiro, não importa quem matou. Você acha que vale também? Ou você acha que, tipo, o primeiro que matar alguma coisa?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5518.87,
+    "recording_end_seconds": 5523.45,
+    "video_start_seconds": 2469.8499999999995,
+    "video_end_seconds": 2474.4299999999994,
+    "text": "O cara não vai passar na frente dos bosses só para abrir o...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5525.01,
+    "recording_end_seconds": 5529.57,
+    "video_start_seconds": 2475.99,
+    "video_end_seconds": 2480.5499999999993,
+    "text": "E aí, eu acho que o cara vai matar os bots e depois abrir o container. Só que os caras falam muito pra dar puta.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5530.66,
+    "recording_end_seconds": 5534.52,
+    "video_start_seconds": 2481.6399999999994,
+    "video_end_seconds": 2485.5,
+    "text": "Ah, os caras são meio filha da puta. Você acha que vale a pena botar, tipo assim...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5532.98,
+    "recording_end_seconds": 5540.8,
+    "video_start_seconds": 2483.959999999999,
+    "video_end_seconds": 2491.7799999999997,
+    "text": "Aí ele vai tomar tiro, né, Nikon? Acho que ele vai ter que matar os bots depois pra abrir o container, né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5544.29,
+    "recording_end_seconds": 5549.06,
+    "video_start_seconds": 2495.2699999999995,
+    "video_end_seconds": 2500.04,
+    "text": "Bom, peraí, mudar a claim do evento de missões. É... Primeira...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5562.06,
+    "recording_end_seconds": 5564.62,
+    "video_start_seconds": 2513.04,
+    "video_end_seconds": 2515.5999999999995,
+    "text": "Primeira bot... Bot ia morrer.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5566.77,
+    "recording_end_seconds": 5568.35,
+    "video_start_seconds": 2517.75,
+    "video_end_seconds": 2519.33,
+    "text": "Não, primeira...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5577.15,
+    "recording_end_seconds": 5584.68,
+    "video_start_seconds": 2528.129999999999,
+    "video_end_seconds": 2535.66,
+    "text": "Então, do airdrop, eu coloquei... Tipo assim, vai tá toda desgraceira acontecendo ali.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5586.0,
+    "recording_end_seconds": 5590.11,
+    "video_start_seconds": 2536.9799999999996,
+    "video_end_seconds": 2541.0899999999992,
+    "text": "A chave sempre dropa no zumbi, né? Então, tipo assim,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5591.66,
+    "recording_end_seconds": 5606.82,
+    "video_start_seconds": 2542.6399999999994,
+    "video_end_seconds": 2557.7999999999993,
+    "text": "o cara que pegar a chave no zumbi e abrir a porta garante o loot. Mas se você acha legal eu fazer igual na missão, tipo o cara que matar o primeiro bot, você acha que vale mais a pena?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5610.81,
+    "recording_end_seconds": 5611.97,
+    "video_start_seconds": 2561.79,
+    "video_end_seconds": 2562.95,
+    "text": "Consegue pegar o air drop?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5612.67,
+    "recording_end_seconds": 5612.85,
+    "video_start_seconds": 2563.6499999999996,
+    "video_end_seconds": 2563.83,
+    "text": "É.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5616.26,
+    "recording_end_seconds": 5618.56,
+    "video_start_seconds": 2567.24,
+    "video_end_seconds": 2569.54,
+    "text": "É que, tipo assim, pensa, o AirDot tá caindo aqui.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5619.41,
+    "recording_end_seconds": 5630.31,
+    "video_start_seconds": 2570.3899999999994,
+    "video_end_seconds": 2581.29,
+    "text": "Aí eu tô matando os botes, tô lutando com os botes, tô matando os zumbis, não sei o quê. Aí, tipo assim, depois eu tenho que procurar a chave no zumbi, tá ligado? Aí se tiver outro player procurando junto e ele achar primeiro, é ele que ganha, tá ligado?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5626.61,
+    "recording_end_seconds": 5627.05,
+    "video_start_seconds": 2577.5899999999992,
+    "video_end_seconds": 2578.0299999999997,
+    "text": "Uhum.",
+    "review_required": true,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5631.93,
+    "recording_end_seconds": 5634.71,
+    "video_start_seconds": 2582.91,
+    "video_end_seconds": 2585.6899999999996,
+    "text": "Tem um bot pra ser o primeiro bot. É.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5632.89,
+    "recording_end_seconds": 5634.07,
+    "video_start_seconds": 2583.87,
+    "video_end_seconds": 2585.0499999999993,
+    "text": "No primeiro bot, né?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5636.91,
+    "recording_end_seconds": 5638.19,
+    "video_start_seconds": 2587.8899999999994,
+    "video_end_seconds": 2589.169999999999,
+    "text": "Missões e...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5645.59,
+    "recording_end_seconds": 5648.99,
+    "video_start_seconds": 2596.5699999999997,
+    "video_end_seconds": 2599.9699999999993,
+    "text": "Então vou mudar depois, né? Faz até mais sentido.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5650.63,
+    "recording_end_seconds": 5654.87,
+    "video_start_seconds": 2601.6099999999997,
+    "video_end_seconds": 2605.8499999999995,
+    "text": "Tá vendo que é bom conversar? Porque na hora que eu pensei, pra mim a minha cabeça fazia sentido.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5658.98,
+    "recording_end_seconds": 5664.36,
+    "video_start_seconds": 2609.959999999999,
+    "video_end_seconds": 2615.3399999999992,
+    "text": "Então vai ter essa missão dos mercenários, são os bots nas áreas militar.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5666.55,
+    "recording_end_seconds": 5675.32,
+    "video_start_seconds": 2617.5299999999997,
+    "video_end_seconds": 2626.2999999999993,
+    "text": "O loot depois eu posso escrever, o loot não é importante. E vai ter uma segunda variação da mesma missão.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5675.44,
+    "recording_end_seconds": 5685.18,
+    "video_start_seconds": 2626.419999999999,
+    "video_end_seconds": 2636.16,
+    "text": "Tipo assim, a ideia é a mesma, tem que matar os bots para liberar a caixa. Mas a segunda variação dessa missão vai ser tipo assim,",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5687.41,
+    "recording_end_seconds": 5690.65,
+    "video_start_seconds": 2638.3899999999994,
+    "video_end_seconds": 2641.629999999999,
+    "text": "tem que matar pedreiro. Sabe pedreiro de obra?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5696.06,
+    "recording_end_seconds": 5705.75,
+    "video_start_seconds": 2647.04,
+    "video_end_seconds": 2656.7299999999996,
+    "text": "Só que eles não vão tomar dano de arma. O cara não consegue matar eles dando tiro. É só dando porrada.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5708.14,
+    "recording_end_seconds": 5724.61,
+    "video_start_seconds": 2659.12,
+    "video_end_seconds": 2675.5899999999992,
+    "text": "É só na porrada. Então essa vai ser uma segunda variação dessa missão. Que fica legalzinho para o que eu quero fazer. Então essa segunda variação só vai aparecer nessas construções.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5726.59,
+    "recording_end_seconds": 5732.67,
+    "video_start_seconds": 2677.5699999999997,
+    "video_end_seconds": 2683.6499999999996,
+    "text": "E é o mesmo esquema, o cara tem que matar todos os pedreiros da construção pra pegar o loot.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5734.85,
+    "recording_end_seconds": 5749.59,
+    "video_start_seconds": 2685.83,
+    "video_end_seconds": 2700.5699999999997,
+    "text": "Aí, claro, o loot aqui vai ser loot relacionado à construção e o loot militar vai ser loot relacionado à arma, essas coisas. Então, tipo assim, quando eu estiver pronto, a gente vai ter que fazer um teaser desse evento aqui novo, tá?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5750.59,
+    "recording_end_seconds": 5754.17,
+    "video_start_seconds": 2701.5699999999997,
+    "video_end_seconds": 2705.1499999999996,
+    "text": "De alguém, da galera chegando e matando os pedreiros aqui, coitado.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5762.35,
+    "recording_end_seconds": 5762.79,
+    "video_start_seconds": 2713.33,
+    "video_end_seconds": 2713.7699999999995,
+    "text": "Então...",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5764.48,
+    "recording_end_seconds": 5777.27,
+    "video_start_seconds": 2715.459999999999,
+    "video_end_seconds": 2728.25,
+    "text": "Eu acho, não sei ainda, acho que eu vou colocar o King of the Hill. Acho. É, com bot, contra bot. Então, se eu for colocar, então tenha em mente que terá um King of the Hill também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5778.87,
+    "recording_end_seconds": 5783.65,
+    "video_start_seconds": 2729.8499999999995,
+    "video_end_seconds": 2734.629999999999,
+    "text": "Ô, rapaziada, eu preciso muito ir no banheiro. Juro pra vocês. Vocês aguentam aí dez minutinhos?",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5783.91,
+    "recording_end_seconds": 5784.57,
+    "video_start_seconds": 2734.8899999999994,
+    "video_end_seconds": 2735.5499999999993,
+    "text": "Não, não.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "blacksvks",
+    "recording_start_seconds": 5784.0,
+    "recording_end_seconds": 5785.68,
+    "video_start_seconds": 2734.9799999999996,
+    "video_end_seconds": 2736.66,
+    "text": "Cara, eu vou aproveitar e ver o KH também.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": "qmxhy2tczwfy",
+    "recording_start_seconds": 5786.16,
+    "recording_end_seconds": 5788.16,
+    "video_start_seconds": 2737.1399999999994,
+    "video_end_seconds": 2739.1399999999994,
+    "text": "Ô, então tá. É isso que eu vou fazer. Pera aí que eu já volto.",
+    "review_required": false,
+    "unintelligible": false
+  },
+  {
+    "speaker": ".lyingfromyou",
+    "recording_start_seconds": 5788.03,
+    "recording_end_seconds": 5789.2,
+    "video_start_seconds": 2739.0099999999993,
+    "video_end_seconds": 2740.1799999999994,
+    "text": "Ai, não vou falar.",
+    "review_required": true,
+    "unintelligible": false
+  }
+]

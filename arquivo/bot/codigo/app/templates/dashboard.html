@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}Visão geral | Black Bear Suporte{% endblock %}
+{% block content %}
+<header class="page-header dashboard-header">
+  <div>
+    <h1>Central de conhecimento</h1>
+    <p class="lead">Gerencie as respostas que o bot usa nos tickets do Discord.</p>
+  </div>
+  <a class="primary button button-large" href="/articles/new"><i class="bi bi-plus-lg" aria-hidden="true"></i>Novo artigo</a>
+</header>
+
+<section class="metrics" id="overview" aria-label="Resumo do bot">
+  <article>
+    <i class="bi bi-file-earmark-text metric-icon" aria-hidden="true"></i>
+    <div><span>Artigos ativos</span><strong>{{ counts.active_articles }}</strong></div>
+  </article>
+  <article>
+    <i class="bi bi-question-circle metric-icon accent" aria-hidden="true"></i>
+    <div><span>Sem resposta</span><strong>{{ counts.pending_questions }}</strong></div>
+  </article>
+  <article>
+    <i class="bi bi-graph-up-arrow metric-icon" aria-hidden="true"></i>
+    <div><span>Sessões respondidas pela IA</span><strong>{{ counts.answered_sessions }}</strong></div>
+  </article>
+</section>
+
+<section class="dashboard-tools" aria-label="Busca e filtros">
+  <label class="search-control">
+    <i class="bi bi-search" aria-hidden="true"></i>
+    <span class="sr-only">Buscar artigos</span>
+    <input id="article-search" type="search" placeholder="Buscar por pergunta, categoria ou palavra-chave..." autocomplete="off">
+  </label>
+  <label class="filter-control">
+    <i class="bi bi-funnel" aria-hidden="true"></i>
+    <span class="sr-only">Filtrar artigos por status</span>
+    <select id="article-filter">
+      <option value="all">Filtros</option>
+      <option value="active">Ativos</option>
+      <option value="draft">Rascunhos</option>
+      <option value="inactive">Inativos</option>
+    </select>
+  </label>
+</section>
+
+<section class="panel knowledge-panel" id="articles">
+  <div class="panel-heading">
+    <div><h2>Artigos da base</h2><p class="sr-only">Somente itens ativos podem ser usados pelo bot.</p></div>
+    <span class="article-count"><strong id="visible-article-count">{{ articles | length }}</strong> artigos</span>
+  </div>
+  {% if articles %}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Título</th><th>Categoria</th><th>Status</th><th>Atualizado</th><th>Ações</th></tr></thead>
+      <tbody>
+      {% for article in articles %}
+        <tr data-article-row data-status="{{ article.status }}" data-search="{{ article.title }} {{ article.category }} {{ article.keywords or '' }}">
+          <td><strong>{{ article.title }}</strong><small>{{ article.keywords or 'Sem palavras-chave' }}</small></td>
+          <td><span class="category-chip">{{ article.category }}</span></td>
+          <td><span class="status status-{{ article.status }}"><span class="status-dot" aria-hidden="true"></span>{{ {'active':'Ativo','draft':'Rascunho','inactive':'Inativo'}[article.status] }}</span></td>
+          <td>{{ article.updated_at | date_pt }}</td>
+          <td class="actions">
+            <a class="edit-action" href="/articles/{{ article.id }}/edit"><i class="bi bi-pencil" aria-hidden="true"></i>Editar</a>
+            <form action="/articles/{{ article.id }}/status" method="post">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+              <input type="hidden" name="status" value="{% if article.status == 'active' %}inactive{% else %}active{% endif %}">
+              <button class="icon-button" type="submit" title="{% if article.status == 'active' %}Desativar{% else %}Ativar{% endif %} artigo" aria-label="{% if article.status == 'active' %}Desativar{% else %}Ativar{% endif %} {{ article.title }}"><i class="bi bi-three-dots-vertical" aria-hidden="true"></i></button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <div class="empty filter-empty" id="filter-empty" hidden><strong>Nenhum artigo encontrado.</strong><p>Tente outra busca ou remova o filtro.</p></div>
+  </div>
+  {% else %}
+  <div class="empty"><strong>Nenhuma resposta cadastrada.</strong><p>Cadastre a primeira resposta oficial para começar.</p></div>
+  {% endif %}
+</section>
+
+{% if recent_unresolved %}
+<aside class="recent-unresolved" aria-label="Pergunta não resolvida recente">
+  <i class="bi bi-exclamation-triangle unresolved-icon" aria-hidden="true"></i>
+  <div><strong>Pergunta não resolvida recente</strong><p>“{{ recent_unresolved.sanitized_question }}”</p></div>
+  <time>{{ recent_unresolved.created_at | date_pt }}</time>
+  <a href="/unresolved">Ver todas <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+</aside>
+{% elif counts.pending_questions == 0 %}
+<aside class="recent-unresolved queue-clear" aria-label="Fila de perguntas em dia">
+  <i class="bi bi-check-circle unresolved-icon" aria-hidden="true"></i>
+  <div><strong>Fila de perguntas em dia</strong><p>O bot não possui perguntas pendentes para revisão.</p></div>
+  <a href="/unresolved">Abrir fila <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+</aside>
+{% endif %}
+{% endblock %}

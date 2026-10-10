@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Roteiros De Teasers PVP PVE",
+    "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
+    "method": "Leitura do DOM visível, sem abrir raciocínio",
+    "captured_windows": 1,
+    "unique_nonempty_messages": 14,
+    "history_loading_indicator_at_last_capture": false,
+    "full_history_recovery_proven": false
+  },
+  {
+    "title": "Ler arquivo sobre AIDA",
+    "id": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "method": "Leitura do DOM visível, sem abrir raciocínio",
+    "captured_windows": 59,
+    "unique_nonempty_messages": 35,
+    "history_loading_indicator_at_last_capture": true,
+    "full_history_recovery_proven": false
+  },
+  {
+    "title": "Criar título descrição multiformato",
+    "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+    "method": "Leitura do DOM visível, sem abrir raciocínio",
+    "captured_windows": 3,
+    "unique_nonempty_messages": 10,
+    "history_loading_indicator_at_last_capture": true,
+    "full_history_recovery_proven": false
+  },
+  {
+    "title": "Legenda AIDA e títulos",
+    "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+    "method": "Leitura do DOM visível, sem abrir raciocínio",
+    "captured_windows": 3,
+    "unique_nonempty_messages": 10,
+    "history_loading_indicator_at_last_capture": true,
+    "full_history_recovery_proven": false
+  },
+  {
+    "title": "Criar títulos para vídeo",
+    "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+    "method": "Leitura do DOM visível, sem abrir raciocínio",
+    "captured_windows": 3,
+    "unique_nonempty_messages": 9,
+    "history_loading_indicator_at_last_capture": true,
+    "full_history_recovery_proven": false
+  },
+  {
+    "title": "E-mails de parceria AIDA",
+    "id": "6ab2ff98-d304-83e9-b9b4-6ac86c9bcd67",
+    "method": "Leitura do DOM visível, sem abrir raciocínio",
+    "captured_windows": 3,
+    "unique_nonempty_messages": 8,
+    "history_loading_indicator_at_last_capture": false,
+    "full_history_recovery_proven": false
+  }
+]

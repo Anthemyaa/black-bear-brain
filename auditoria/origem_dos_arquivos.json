@@ -1,0 +1,1910 @@
+[
+  {
+    "repository_path": "arquivo/teasers/documentos/00_LEIA_PRIMEIRO.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\00_LEIA_PRIMEIRO.md",
+    "source_bytes": 7027,
+    "archived_bytes": 7027,
+    "source_sha256": "0fa487d36c528b545515c79767564fcdb90042316e67e29674dd717168a52421",
+    "archived_sha256": "0fa487d36c528b545515c79767564fcdb90042316e67e29674dd717168a52421",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/01_complemento_progressao.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\01_complemento_progressao.txt",
+    "source_bytes": 1236,
+    "archived_bytes": 1236,
+    "source_sha256": "ccb09ecb74a6df63820a1b348278777e7a0f1188cb531bfeda1ae69e7e08c02a",
+    "archived_sha256": "ccb09ecb74a6df63820a1b348278777e7a0f1188cb531bfeda1ae69e7e08c02a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/01_transcricao_cronologica.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\01_transcricao_cronologica.txt",
+    "source_bytes": 155160,
+    "archived_bytes": 155160,
+    "source_sha256": "c34f8b72ff71f8bf085f18f82f0da1dba42cecd7c921b26813bbb15f29d05574",
+    "archived_sha256": "c34f8b72ff71f8bf085f18f82f0da1dba42cecd7c921b26813bbb15f29d05574",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/01_transcricao_por_participante.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\01_transcricao_por_participante.txt",
+    "source_bytes": 135240,
+    "archived_bytes": 135240,
+    "source_sha256": "c0fe3879ac27978dc082b46d051cb6c819cce1c93eb5bf77969497e0ae0ad503",
+    "archived_sha256": "c0fe3879ac27978dc082b46d051cb6c819cce1c93eb5bf77969497e0ae0ad503",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/01_verificacao_fontes.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\01_verificacao_fontes.json",
+    "source_bytes": 4949,
+    "archived_bytes": 4843,
+    "source_sha256": "1d62dd3f6f659f696ed508c0ce83f9d4e47c5397c462a455ae9b898fa6c7c0c3",
+    "archived_sha256": "572d48d12ab1db031b8d4b17f9151360f0b64b8857edc04b64a4218edc71d20b",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/02_mapa_factual_PVP_PVE.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\02_mapa_factual_PVP_PVE.md",
+    "source_bytes": 29841,
+    "archived_bytes": 29841,
+    "source_sha256": "84274421b37b192ed75cd4e01a574b264941fca99b1fdf22f3f848dde2442866",
+    "archived_sha256": "84274421b37b192ed75cd4e01a574b264941fca99b1fdf22f3f848dde2442866",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/03_pauta_e_sequencia.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\03_pauta_e_sequencia.md",
+    "source_bytes": 8024,
+    "archived_bytes": 8024,
+    "source_sha256": "e8a5110f74e93ae0f4d489348acadea38b32751882f54efc623dd0dd8c0c28be",
+    "archived_sha256": "e8a5110f74e93ae0f4d489348acadea38b32751882f54efc623dd0dd8c0c28be",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/04_roteiros_iniciais.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\04_roteiros_iniciais.md",
+    "source_bytes": 9008,
+    "archived_bytes": 9008,
+    "source_sha256": "abec53fb42e814ff5ef6c0618332ce4d39c70c9a8c7fc3b16136760d705f2c70",
+    "archived_sha256": "abec53fb42e814ff5ef6c0618332ce4d39c70c9a8c7fc3b16136760d705f2c70",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/05_conferencia_editorial.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\05_conferencia_editorial.json",
+    "source_bytes": 907,
+    "archived_bytes": 874,
+    "source_sha256": "c856f9a8681ffb7850895df6f18a20a8a2f146498cf865dc74aea2efaa5c05ea",
+    "archived_sha256": "7e0ae50ac472f9fefc93ff8905489bc7654ae20ff56f51f23dbcde57752ad928",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/06_referencias_cinematograficas_preliminar.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\06_referencias_cinematograficas_preliminar.md",
+    "source_bytes": 10203,
+    "archived_bytes": 10203,
+    "source_sha256": "5600127ffe31ce556d8f61987201286a0719cf0b605cdff239ebd56fce9d8bb0",
+    "archived_sha256": "5600127ffe31ce556d8f61987201286a0719cf0b605cdff239ebd56fce9d8bb0",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/07_analise_das_15_referencias.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\07_analise_das_15_referencias.md",
+    "source_bytes": 19730,
+    "archived_bytes": 19730,
+    "source_sha256": "0daa5f996c8c3b2fbe17b524b0f6ab31f3e95145bab8230bc5a217cf96c4c033",
+    "archived_sha256": "0daa5f996c8c3b2fbe17b524b0f6ab31f3e95145bab8230bc5a217cf96c4c033",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/08_roteiros_sem_dialogo_sem_locucao.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\08_roteiros_sem_dialogo_sem_locucao.md",
+    "source_bytes": 20980,
+    "archived_bytes": 20980,
+    "source_sha256": "69675a45ad79b62db51c7c524a62ba51417897a6dd41fd5f00b57dc79faedaa6",
+    "archived_sha256": "69675a45ad79b62db51c7c524a62ba51417897a6dd41fd5f00b57dc79faedaa6",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/09_verificacao_referencias_e_roteiros.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\09_verificacao_referencias_e_roteiros.json",
+    "source_bytes": 12020,
+    "archived_bytes": 11671,
+    "source_sha256": "130d316070f376cc6963dd1d37ec23a2d4bda1e0678aa08de5d2e7525fc24393",
+    "archived_sha256": "db342cf75c849a8e7b6108641cbe08d9bf40a0b2b29ed79b64963fb8e3fa0f55",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/10_versoes_com_contexto_e_direcao.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\10_versoes_com_contexto_e_direcao.md",
+    "source_bytes": 17690,
+    "archived_bytes": 17690,
+    "source_sha256": "d1855b9f77c35b6f20857959b17b5ac9686305b9098ec4bb804e0334ef25e065",
+    "archived_sha256": "d1855b9f77c35b6f20857959b17b5ac9686305b9098ec4bb804e0334ef25e065",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/11_conferencia_versoes_com_direcao.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\11_conferencia_versoes_com_direcao.json",
+    "source_bytes": 3868,
+    "archived_bytes": 3725,
+    "source_sha256": "c67ba8f418458d59ea44c08a6be0888d4888eb0843d2ac7904aa77447e01582d",
+    "archived_sha256": "8abf3e7302c2bf39b460b281f56282c5abf4d94ef58251a225584f50c45c218b",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/12_reformulacao_apresentacao_das_mecanicas.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\12_reformulacao_apresentacao_das_mecanicas.md",
+    "source_bytes": 9778,
+    "archived_bytes": 9778,
+    "source_sha256": "07a35398039bfbee0caab0b97e62b2a535de15d145a171747a834dae4159a3d1",
+    "archived_sha256": "07a35398039bfbee0caab0b97e62b2a535de15d145a171747a834dae4159a3d1",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/13_releitura_do_projeto_e_correcao_de_foco.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\13_releitura_do_projeto_e_correcao_de_foco.md",
+    "source_bytes": 7678,
+    "archived_bytes": 7678,
+    "source_sha256": "b823b5a79c371dca12f48ad3affc0586a669031b0c015509615129892a4c8672",
+    "archived_sha256": "b823b5a79c371dca12f48ad3affc0586a669031b0c015509615129892a4c8672",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/14_nova_rodada_eventos_10_a_16_segundos.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\14_nova_rodada_eventos_10_a_16_segundos.md",
+    "source_bytes": 19892,
+    "archived_bytes": 19892,
+    "source_sha256": "fcd3750f46d9cf394aa481cf2039fc0ada617920d1bfed86e27df89331e7bc8c",
+    "archived_sha256": "fcd3750f46d9cf394aa481cf2039fc0ada617920d1bfed86e27df89331e7bc8c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/15_conferencia_nova_rodada.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\15_conferencia_nova_rodada.json",
+    "source_bytes": 3366,
+    "archived_bytes": 3262,
+    "source_sha256": "3ac6ba70d4d2ad62968b57d85dcd079bdb08a50b36346b05b59e3c7d5049c549",
+    "archived_sha256": "e8a76c79e09c6189c8d6648eae75caef17305f1f08eb91bf6868913b58425b56",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/16_pauta_teasers_captacao_rapida.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\16_pauta_teasers_captacao_rapida.md",
+    "source_bytes": 6145,
+    "archived_bytes": 6145,
+    "source_sha256": "fc33a1d32a3cf175a5643413e95d89fdadef401fee44daedc59848d3b9526594",
+    "archived_sha256": "fc33a1d32a3cf175a5643413e95d89fdadef401fee44daedc59848d3b9526594",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/17_teasers_AIDA_Ogilvy_textos_cronometrados.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\17_teasers_AIDA_Ogilvy_textos_cronometrados.md",
+    "source_bytes": 11050,
+    "archived_bytes": 11050,
+    "source_sha256": "7d60da30d5ac61658b18a23edfd056a7ad3f856632c80f224fc801cb537882a0",
+    "archived_sha256": "7d60da30d5ac61658b18a23edfd056a7ad3f856632c80f224fc801cb537882a0",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/18_manifesto_pdfs.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\18_manifesto_pdfs.json",
+    "source_bytes": 5562,
+    "archived_bytes": 5440,
+    "source_sha256": "95ace06126e4c85fbdbc5a6d5479e378a0363243febe079e0d48b7451592475a",
+    "archived_sha256": "89244210e96b76a433090ac8af690871d0d11599cbe22cc0a49d375fd72c1a66",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/18_roteiros_desenvolvidos.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\18_roteiros_desenvolvidos.json",
+    "source_bytes": 15164,
+    "archived_bytes": 17463,
+    "source_sha256": "fb85078d442d09b74381c52693534dfed7c8cbb44e89e184f530d4708235c0dd",
+    "archived_sha256": "501d754570c6aad45e38ff65b3074224981d22172c39a543decb00bb0538ed42",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/18_roteiros_desenvolvidos_e_PDFs.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\18_roteiros_desenvolvidos_e_PDFs.md",
+    "source_bytes": 16612,
+    "archived_bytes": 16612,
+    "source_sha256": "4f55960903158753d1bce218a205d42fd1a38cd2b5c91be21d9fb5f38a6d109b",
+    "archived_sha256": "4f55960903158753d1bce218a205d42fd1a38cd2b5c91be21d9fb5f38a6d109b",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/19_manifesto_pdfs.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\19_manifesto_pdfs.json",
+    "source_bytes": 5084,
+    "archived_bytes": 4973,
+    "source_sha256": "d778c659e891114b149f3bbdb176517f802425e99a09c858a9648618d90627ca",
+    "archived_sha256": "4425b4a78e121ee1da17a3efff1858e8ce31b0d1bbac396569bff28e85dd267e",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/19_revisao_CTA_Discord_e_Pedreiros.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\19_revisao_CTA_Discord_e_Pedreiros.md",
+    "source_bytes": 13535,
+    "archived_bytes": 13535,
+    "source_sha256": "52134f7b708b0b875af9d72707bb978879aa8dccdaff1cabd1f7b24c14b412ae",
+    "archived_sha256": "52134f7b708b0b875af9d72707bb978879aa8dccdaff1cabd1f7b24c14b412ae",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/19_roteiros_CTA_Discord.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\19_roteiros_CTA_Discord.json",
+    "source_bytes": 19819,
+    "archived_bytes": 19453,
+    "source_sha256": "d48acec0b3460798a5c327ad929e83ab2d51c4c8f7fe82cce0a3866f3c153aef",
+    "archived_sha256": "55e5355e0a2fc2ac8f517be52ef31a58d7ba63e4537b6020b5caee863927f0f3",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/20_manifesto_pdfs.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\20_manifesto_pdfs.json",
+    "source_bytes": 4385,
+    "archived_bytes": 4294,
+    "source_sha256": "ccf645b515e12a3df7555ed7bea1906d81187fde52632416a56a9d2eae3c0234",
+    "archived_sha256": "ce4fe1a8f991f8d35d57e18b3f3f173d5a5f6c9e9e2681ec94ed4147b0f5fb97",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/20_roteiros_e_estado_de_aprovacao.md",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\20_roteiros_e_estado_de_aprovacao.md",
+    "source_bytes": 14034,
+    "archived_bytes": 14034,
+    "source_sha256": "f22314d54aab7138f61246b03a1d3b0e4b96f23013b48f32d5d81c771a7df079",
+    "archived_sha256": "f22314d54aab7138f61246b03a1d3b0e4b96f23013b48f32d5d81c771a7df079",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/documentos/20_roteiros_revisados_e_aprovacoes.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\outputs\\black_bear_teasers\\20_roteiros_revisados_e_aprovacoes.json",
+    "source_bytes": 22515,
+    "archived_bytes": 22114,
+    "source_sha256": "3e9873696a9e2f6eb7078e3b3f932a51b2685a15c98781c510704ec2bc0283a8",
+    "archived_sha256": "3a0d49d9b6bd095dc835e1a22500fc005e8274403f9e6b3284b0c1f01626134b",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/01_Galpao.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\01_Galpao.pdf",
+    "source_bytes": 63344,
+    "archived_bytes": 63344,
+    "source_sha256": "f282489c39c52d3010488dbc262db2264e91ffd589ed0b7546b0b14e4579d969",
+    "archived_sha256": "f282489c39c52d3010488dbc262db2264e91ffd589ed0b7546b0b14e4579d969",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/02_Porto.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\02_Porto.pdf",
+    "source_bytes": 63391,
+    "archived_bytes": 63391,
+    "source_sha256": "43d9aeaa1d14da95c1dc7c499b7de63127a5c6a4134ad56293602efbbd7f398c",
+    "archived_sha256": "43d9aeaa1d14da95c1dc7c499b7de63127a5c6a4134ad56293602efbbd7f398c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/03_Madeireira.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\03_Madeireira.pdf",
+    "source_bytes": 63390,
+    "archived_bytes": 63390,
+    "source_sha256": "0920b8035c0a4c532a0dc6384dca897c9ed5737d2cf13e1798da549e129e09a1",
+    "archived_sha256": "0920b8035c0a4c532a0dc6384dca897c9ed5737d2cf13e1798da549e129e09a1",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/04_Postos_militares.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\04_Postos_militares.pdf",
+    "source_bytes": 63297,
+    "archived_bytes": 63297,
+    "source_sha256": "dd25478c004761e134a1bbcd96fdb0728fd7ef918ad8243c6badfb532d2e67b3",
+    "archived_sha256": "dd25478c004761e134a1bbcd96fdb0728fd7ef918ad8243c6badfb532d2e67b3",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/05_Olgas.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\05_Olgas.pdf",
+    "source_bytes": 63344,
+    "archived_bytes": 63344,
+    "source_sha256": "12bf0822f90cb619bfc0e305d61f3e3ece466deaaffec31f7facaaf13e0d9491",
+    "archived_sha256": "12bf0822f90cb619bfc0e305d61f3e3ece466deaaffec31f7facaaf13e0d9491",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/06_Lenhador.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\06_Lenhador.pdf",
+    "source_bytes": 63385,
+    "archived_bytes": 63385,
+    "source_sha256": "57d2ae0989f471fa768a928836f2dcff7df3c372e98ccdb3cb90c1ec2aee042d",
+    "archived_sha256": "57d2ae0989f471fa768a928836f2dcff7df3c372e98ccdb3cb90c1ec2aee042d",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/07_Pedreiros.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\07_Pedreiros.pdf",
+    "source_bytes": 63856,
+    "archived_bytes": 63856,
+    "source_sha256": "78f7d5f089716f0297c233c5ef14f7117689fd1e953b5bbbde404058b2db5539",
+    "archived_sha256": "78f7d5f089716f0297c233c5ef14f7117689fd1e953b5bbbde404058b2db5539",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/08_Ponte_da_Black.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\08_Ponte_da_Black.pdf",
+    "source_bytes": 62995,
+    "archived_bytes": 62995,
+    "source_sha256": "629f0a66c6e6ee1c1dcc7ace7e8c1d1949330e002d239d368334ae431f0670f8",
+    "archived_sha256": "629f0a66c6e6ee1c1dcc7ace7e8c1d1949330e002d239d368334ae431f0670f8",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/09_Patrol.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\09_Patrol.pdf",
+    "source_bytes": 63395,
+    "archived_bytes": 63395,
+    "source_sha256": "64a55f03c20d48deb773139267bb609d90900ecf022804048eeffa52b4269b70",
+    "archived_sha256": "64a55f03c20d48deb773139267bb609d90900ecf022804048eeffa52b4269b70",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/09_Patrulha.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\09_Patrulha.pdf",
+    "source_bytes": 63399,
+    "archived_bytes": 63399,
+    "source_sha256": "90619f12abde6c75ba60ce197c2d9893af6c4745c49aab467896c6f1be48d464",
+    "archived_sha256": "90619f12abde6c75ba60ce197c2d9893af6c4745c49aab467896c6f1be48d464",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/10_Pseudo_no_laboratorio.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\10_Pseudo_no_laboratorio.pdf",
+    "source_bytes": 63409,
+    "archived_bytes": 63409,
+    "source_sha256": "fda123793f9bbeac16ec9813960906cd547ee1ba11ace6a5410d83eeff84a845",
+    "archived_sha256": "fda123793f9bbeac16ec9813960906cd547ee1ba11ace6a5410d83eeff84a845",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/01_Galpao.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\01_Galpao.pdf",
+    "source_bytes": 63319,
+    "archived_bytes": 63319,
+    "source_sha256": "e5bb0c2e9f6264205197a497154c89c9fa846aa20e0b4c2c1e76fbe8b4904358",
+    "archived_sha256": "e5bb0c2e9f6264205197a497154c89c9fa846aa20e0b4c2c1e76fbe8b4904358",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/02_Porto.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\02_Porto.pdf",
+    "source_bytes": 63107,
+    "archived_bytes": 63107,
+    "source_sha256": "4ab68d375be23637d1b33bcab581cdcc3ffbd9e6ce194ce8c5abad77770fe04a",
+    "archived_sha256": "4ab68d375be23637d1b33bcab581cdcc3ffbd9e6ce194ce8c5abad77770fe04a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/03_Madeireira.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\03_Madeireira.pdf",
+    "source_bytes": 63036,
+    "archived_bytes": 63036,
+    "source_sha256": "e5eb43863fde54a450614d2865c96f49b6d53b246b2b3700271f3189a6b55e15",
+    "archived_sha256": "e5eb43863fde54a450614d2865c96f49b6d53b246b2b3700271f3189a6b55e15",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/04_Postos_militares.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\04_Postos_militares.pdf",
+    "source_bytes": 62978,
+    "archived_bytes": 62978,
+    "source_sha256": "864730c5560c1df4759e49f7c34353319fc1dc44513f62eed4499eea0a74953e",
+    "archived_sha256": "864730c5560c1df4759e49f7c34353319fc1dc44513f62eed4499eea0a74953e",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/05_Olgas.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\05_Olgas.pdf",
+    "source_bytes": 63165,
+    "archived_bytes": 63165,
+    "source_sha256": "eb42d50e1ecce9353837c7c77f966a3fb7e2ad811042c192a65747ee2122c894",
+    "archived_sha256": "eb42d50e1ecce9353837c7c77f966a3fb7e2ad811042c192a65747ee2122c894",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/06_Lenhador.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\06_Lenhador.pdf",
+    "source_bytes": 63146,
+    "archived_bytes": 63146,
+    "source_sha256": "4ca1a1dc2e55ec255360793db230e53723e2d7320e0fa3ad19d795962c830d1f",
+    "archived_sha256": "4ca1a1dc2e55ec255360793db230e53723e2d7320e0fa3ad19d795962c830d1f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/07_Pedreiros.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\07_Pedreiros.pdf",
+    "source_bytes": 63197,
+    "archived_bytes": 63197,
+    "source_sha256": "96af7a14776cbcab03f6e57667d05333c6a2f2bd8e0280ede7233c55cca83b3f",
+    "archived_sha256": "96af7a14776cbcab03f6e57667d05333c6a2f2bd8e0280ede7233c55cca83b3f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/08_Ponte_da_Black.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\08_Ponte_da_Black.pdf",
+    "source_bytes": 62995,
+    "archived_bytes": 62995,
+    "source_sha256": "629f0a66c6e6ee1c1dcc7ace7e8c1d1949330e002d239d368334ae431f0670f8",
+    "archived_sha256": "629f0a66c6e6ee1c1dcc7ace7e8c1d1949330e002d239d368334ae431f0670f8",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/09_Patrol.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\09_Patrol.pdf",
+    "source_bytes": 63220,
+    "archived_bytes": 63220,
+    "source_sha256": "484142d84a4ff556c754865737f7002b14a0e27897f403e37ee0bd7aede0188d",
+    "archived_sha256": "484142d84a4ff556c754865737f7002b14a0e27897f403e37ee0bd7aede0188d",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v18/10_Pseudo_no_laboratorio.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v18\\10_Pseudo_no_laboratorio.pdf",
+    "source_bytes": 63262,
+    "archived_bytes": 63262,
+    "source_sha256": "a62da3cb376c9dd616fc2156cf2a4c0c7bc6cbdb9eb6a696232fb9f3f62db8ee",
+    "archived_sha256": "a62da3cb376c9dd616fc2156cf2a4c0c7bc6cbdb9eb6a696232fb9f3f62db8ee",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/01_Galpao.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\01_Galpao.pdf",
+    "source_bytes": 63384,
+    "archived_bytes": 63384,
+    "source_sha256": "7082a4db058f9cd92b7e8d27e87d9646c0f87b4e6c94706f168d9866f2d33ca8",
+    "archived_sha256": "7082a4db058f9cd92b7e8d27e87d9646c0f87b4e6c94706f168d9866f2d33ca8",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/02_Porto.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\02_Porto.pdf",
+    "source_bytes": 63441,
+    "archived_bytes": 63441,
+    "source_sha256": "7101a64832a9d5bb3a2de264e235397f8c1efd3fa3d6e037894864d8f2266aa5",
+    "archived_sha256": "7101a64832a9d5bb3a2de264e235397f8c1efd3fa3d6e037894864d8f2266aa5",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/03_Madeireira.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\03_Madeireira.pdf",
+    "source_bytes": 63281,
+    "archived_bytes": 63281,
+    "source_sha256": "bec4f223e185434b3e88e4849834844b7f9df845106852d5ee424c844e73adfe",
+    "archived_sha256": "bec4f223e185434b3e88e4849834844b7f9df845106852d5ee424c844e73adfe",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/04_Postos_militares.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\04_Postos_militares.pdf",
+    "source_bytes": 63297,
+    "archived_bytes": 63297,
+    "source_sha256": "dd25478c004761e134a1bbcd96fdb0728fd7ef918ad8243c6badfb532d2e67b3",
+    "archived_sha256": "dd25478c004761e134a1bbcd96fdb0728fd7ef918ad8243c6badfb532d2e67b3",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/05_Olgas.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\05_Olgas.pdf",
+    "source_bytes": 63344,
+    "archived_bytes": 63344,
+    "source_sha256": "12bf0822f90cb619bfc0e305d61f3e3ece466deaaffec31f7facaaf13e0d9491",
+    "archived_sha256": "12bf0822f90cb619bfc0e305d61f3e3ece466deaaffec31f7facaaf13e0d9491",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/06_Lenhador.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\06_Lenhador.pdf",
+    "source_bytes": 63369,
+    "archived_bytes": 63369,
+    "source_sha256": "e64fc2021f2c5d6285bc5331eb354171dbe0ffdca585852faf79c4eb8d1cf6f6",
+    "archived_sha256": "e64fc2021f2c5d6285bc5331eb354171dbe0ffdca585852faf79c4eb8d1cf6f6",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/07_Pedreiros.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\07_Pedreiros.pdf",
+    "source_bytes": 63856,
+    "archived_bytes": 63856,
+    "source_sha256": "78f7d5f089716f0297c233c5ef14f7117689fd1e953b5bbbde404058b2db5539",
+    "archived_sha256": "78f7d5f089716f0297c233c5ef14f7117689fd1e953b5bbbde404058b2db5539",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/09_Patrol.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\09_Patrol.pdf",
+    "source_bytes": 63395,
+    "archived_bytes": 63395,
+    "source_sha256": "64a55f03c20d48deb773139267bb609d90900ecf022804048eeffa52b4269b70",
+    "archived_sha256": "64a55f03c20d48deb773139267bb609d90900ecf022804048eeffa52b4269b70",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/pdfs/historico_v19/10_Pseudo_no_laboratorio.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers\\historico_v19\\10_Pseudo_no_laboratorio.pdf",
+    "source_bytes": 63409,
+    "archived_bytes": 63409,
+    "source_sha256": "fda123793f9bbeac16ec9813960906cd547ee1ba11ace6a5410d83eeff84a845",
+    "archived_sha256": "fda123793f9bbeac16ec9813960906cd547ee1ba11ace6a5410d83eeff84a845",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_complemento_transcricao_progressao.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_complemento_transcricao_progressao.txt",
+    "source_bytes": 1236,
+    "archived_bytes": 1236,
+    "source_sha256": "ccb09ecb74a6df63820a1b348278777e7a0f1188cb531bfeda1ae69e7e08c02a",
+    "archived_sha256": "ccb09ecb74a6df63820a1b348278777e7a0f1188cb531bfeda1ae69e7e08c02a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_conferencia_audio_unico.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_conferencia_audio_unico.md",
+    "source_bytes": 5512,
+    "archived_bytes": 5509,
+    "source_sha256": "5558ecdb0f82dec82c75e7068efc02e847972e6aeb21b6f13c9d9c4ab1095dc0",
+    "archived_sha256": "ae7f76ca6a056e836f31293a950467823d37d989553efe0571c7aafc974f146e",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_criterio_fechamento_tutoriais.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_criterio_fechamento_tutoriais.md",
+    "source_bytes": 2557,
+    "archived_bytes": 2557,
+    "source_sha256": "f6ade3431d50952ff1670ac375f0c55e78f208697dbea16e77db876cf4942e9f",
+    "archived_sha256": "f6ade3431d50952ff1670ac375f0c55e78f208697dbea16e77db876cf4942e9f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_explicacoes_mecanicas_confirmadas.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_explicacoes_mecanicas_confirmadas.md",
+    "source_bytes": 6237,
+    "archived_bytes": 6237,
+    "source_sha256": "bfc7bb8a3037c66d63f3d9cdd8ee994286d903298fd02c86a928ba3261a3a8f8",
+    "archived_sha256": "bfc7bb8a3037c66d63f3d9cdd8ee994286d903298fd02c86a928ba3261a3a8f8",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_guia_da_reuniao.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_guia_da_reuniao.md",
+    "source_bytes": 21828,
+    "archived_bytes": 21825,
+    "source_sha256": "76bc38a74786df6bb5ef5b021fa20494ddf057ae29105ac9a96991ec666e3da7",
+    "archived_sha256": "e95b0e8b56ab4c01d136588cc5e6a50f15f6fbba1d86678a16f02ecb71a9ac87",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_indice_dos_materiais.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_indice_dos_materiais.md",
+    "source_bytes": 7381,
+    "archived_bytes": 7381,
+    "source_sha256": "b63eee8a1f64ad1bb76581ad32f6598d88b4a0d05512ce221fd71a6f0d35ec29",
+    "archived_sha256": "b63eee8a1f64ad1bb76581ad32f6598d88b4a0d05512ce221fd71a6f0d35ec29",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_mecanicas_do_servidor_revisao.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_mecanicas_do_servidor_revisao.md",
+    "source_bytes": 27350,
+    "archived_bytes": 27350,
+    "source_sha256": "69089301121f08e9bde1efb5b4f25dcfbb98ca8d59e4f1a1631f44035307808a",
+    "archived_sha256": "69089301121f08e9bde1efb5b4f25dcfbb98ca8d59e4f1a1631f44035307808a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_perguntas_para_Alan.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_perguntas_para_Alan.md",
+    "source_bytes": 10309,
+    "archived_bytes": 10309,
+    "source_sha256": "0456a0793d5ea3f6b84d1dc60a8fad8878ea4d0eb327027daa870c0130346a13",
+    "archived_sha256": "0456a0793d5ea3f6b84d1dc60a8fad8878ea4d0eb327027daa870c0130346a13",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_revisao_cenas/Ajustes_video2_28m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_revisao_cenas\\Ajustes_video2_28m30s.png",
+    "source_bytes": 1216519,
+    "archived_bytes": 1216519,
+    "source_sha256": "916192b58161743a42ac7026a7dfe7c8d9c86266ca5433e153c7ed6b2c774f1a",
+    "archived_sha256": "916192b58161743a42ac7026a7dfe7c8d9c86266ca5433e153c7ed6b2c774f1a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_revisao_cenas/Changelog_video2_26m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_revisao_cenas\\Changelog_video2_26m30s.png",
+    "source_bytes": 1255495,
+    "archived_bytes": 1255495,
+    "source_sha256": "e2cd6cff7346ae206f1337a21f59fad727adb33499d8301b87d397be43cace90",
+    "archived_sha256": "e2cd6cff7346ae206f1337a21f59fad727adb33499d8301b87d397be43cace90",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_revisao_cenas/Habilitacao_Nautica_video2_19m18s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_revisao_cenas\\Habilitacao_Nautica_video2_19m18s.png",
+    "source_bytes": 973592,
+    "archived_bytes": 973592,
+    "source_sha256": "b05efe05e6353dd701c91d35c88f3d297e0967c380fcb3c288f40234d00b9626",
+    "archived_sha256": "b05efe05e6353dd701c91d35c88f3d297e0967c380fcb3c288f40234d00b9626",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_revisao_cenas/Ideias_video2_28m40s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_revisao_cenas\\Ideias_video2_28m40s.png",
+    "source_bytes": 1182210,
+    "archived_bytes": 1182210,
+    "source_sha256": "08208eb16dc7249cbc7024f56a4ee10d1aeaa3c00a48cf26c02110604f570f12",
+    "archived_sha256": "08208eb16dc7249cbc7024f56a4ee10d1aeaa3c00a48cf26c02110604f570f12",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_cronologica.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_transcricao_cronologica.txt",
+    "source_bytes": 155143,
+    "archived_bytes": 155135,
+    "source_sha256": "abf8016a94c30c7e0cf90301c1da19a7a6005310ea80fbc344ead46c6eade1d7",
+    "archived_sha256": "0141aea642afc6c57c8021c2aff640eb64fb8a8da4bef63666732a16fc717d40",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_dados.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_transcricao_dados.json",
+    "source_bytes": 10259423,
+    "archived_bytes": 9775879,
+    "source_sha256": "43a374e462b2792ae55eaf16cf3f9e5055401a2284ce633f5fea82bc47d577f9",
+    "archived_sha256": "b1587febffdd7c6001581272982c8be611d3cbc52efb50b10ba454c006819ebf",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_por_participante.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_transcricao_por_participante.txt",
+    "source_bytes": 135244,
+    "archived_bytes": 135236,
+    "source_sha256": "ba025d77b464e0d6bcbabf556e8be2bf83ffb7611790cc84ce9a08796625d3bb",
+    "archived_sha256": "0cfb73e4a2e0a88c6c4d9d471d108d5b51b3333540bcdf266a7baf70a84db726",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_tutoriais_eventos_auditoria_v2.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_tutoriais_eventos_auditoria_v2.md",
+    "source_bytes": 9988,
+    "archived_bytes": 9988,
+    "source_sha256": "725f46750d0ba31bc85ac9d693b227d27fa1b8140d97e6212b4c9710986a3646",
+    "archived_sha256": "725f46750d0ba31bc85ac9d693b227d27fa1b8140d97e6212b4c9710986a3646",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_tutoriais_eventos_pendencias_v1.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_tutoriais_eventos_pendencias_v1.md",
+    "source_bytes": 6892,
+    "archived_bytes": 6892,
+    "source_sha256": "0ea121a656b7233a0a3d1040ffdead5e5d6b5c3150bdf943cf49995d68103392",
+    "archived_sha256": "0ea121a656b7233a0a3d1040ffdead5e5d6b5c3150bdf943cf49995d68103392",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_tutoriais_eventos_textos_v1.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_tutoriais_eventos_textos_v1.md",
+    "source_bytes": 11701,
+    "archived_bytes": 11701,
+    "source_sha256": "e2a9e7a20290b854b3a35966fe2d4cccb4fb90e79bea402018126459588d27e7",
+    "archived_sha256": "e2a9e7a20290b854b3a35966fe2d4cccb4fb90e79bea402018126459588d27e7",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_tutoriais_eventos_textos_v2.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_tutoriais_eventos_textos_v2.md",
+    "source_bytes": 12780,
+    "archived_bytes": 12780,
+    "source_sha256": "b72781fdfadc951d65c91391ab54a6847327d53670a327fa1f4a82f1c55fea14",
+    "archived_sha256": "b72781fdfadc951d65c91391ab54a6847327d53670a327fa1f4a82f1c55fea14",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_01m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_01m00s.png",
+    "source_bytes": 1640035,
+    "archived_bytes": 1640035,
+    "source_sha256": "74f09563682e4446849f8672c4fd40fc5c869bcd87c635217c6cb0726571d764",
+    "archived_sha256": "74f09563682e4446849f8672c4fd40fc5c869bcd87c635217c6cb0726571d764",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_02m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_02m00s.png",
+    "source_bytes": 934823,
+    "archived_bytes": 934823,
+    "source_sha256": "88da48788c64f4e3e704f99bc57c0354af26f1388288e48e32aff3d341f0d221",
+    "archived_sha256": "88da48788c64f4e3e704f99bc57c0354af26f1388288e48e32aff3d341f0d221",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_05m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_05m00s.png",
+    "source_bytes": 932073,
+    "archived_bytes": 932073,
+    "source_sha256": "0200d1775d33e35da44b279d4baa992c0e26f267d5d7643131d3710ae7fb5ab6",
+    "archived_sha256": "0200d1775d33e35da44b279d4baa992c0e26f267d5d7643131d3710ae7fb5ab6",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_07m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_07m30s.png",
+    "source_bytes": 1015491,
+    "archived_bytes": 1015491,
+    "source_sha256": "32cf71fdccb9af6e4ff650eff8c0c60df8eb4f28c6fa2ed2c157aa838a11e7e1",
+    "archived_sha256": "32cf71fdccb9af6e4ff650eff8c0c60df8eb4f28c6fa2ed2c157aa838a11e7e1",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_10m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_10m30s.png",
+    "source_bytes": 925597,
+    "archived_bytes": 925597,
+    "source_sha256": "62bd4a0f4ee05a15480e0d03967ee1af1908f3871c097359ecfe7fc33446f0eb",
+    "archived_sha256": "62bd4a0f4ee05a15480e0d03967ee1af1908f3871c097359ecfe7fc33446f0eb",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_16m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_16m30s.png",
+    "source_bytes": 856761,
+    "archived_bytes": 856761,
+    "source_sha256": "77807a983eac6c9c023513d504bc16ff9edc3663abea8ac255c40cba522d52f1",
+    "archived_sha256": "77807a983eac6c9c023513d504bc16ff9edc3663abea8ac255c40cba522d52f1",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_24m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_24m30s.png",
+    "source_bytes": 1311513,
+    "archived_bytes": 1311513,
+    "source_sha256": "feb0772eae3c38198935b3aa181a4851634fe582a14d8955b3c59b656474582b",
+    "archived_sha256": "feb0772eae3c38198935b3aa181a4851634fe582a14d8955b3c59b656474582b",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_25m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_25m00s.png",
+    "source_bytes": 1521970,
+    "archived_bytes": 1521970,
+    "source_sha256": "9aa5386ee1ca3eb2f6253c6a6ced003ba6de880bad33d0983e24b8579d103d45",
+    "archived_sha256": "9aa5386ee1ca3eb2f6253c6a6ced003ba6de880bad33d0983e24b8579d103d45",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_28m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_28m00s.png",
+    "source_bytes": 690506,
+    "archived_bytes": 690506,
+    "source_sha256": "e734b315f53af0b29e69634f6061a3f250b6b00578bc6d92e075acfd8ba04559",
+    "archived_sha256": "e734b315f53af0b29e69634f6061a3f250b6b00578bc6d92e075acfd8ba04559",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_34m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_34m00s.png",
+    "source_bytes": 821338,
+    "archived_bytes": 821338,
+    "source_sha256": "45586d50828e9d5dfe56c60925dc4b447ba460f1e1d5371441fb9d960ea96405",
+    "archived_sha256": "45586d50828e9d5dfe56c60925dc4b447ba460f1e1d5371441fb9d960ea96405",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_35m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_35m00s.png",
+    "source_bytes": 1118974,
+    "archived_bytes": 1118974,
+    "source_sha256": "383cdd94573ea0e1cd6033150e0a47c8a5e3a2c3ab0fb50202479bef3d61fcdb",
+    "archived_sha256": "383cdd94573ea0e1cd6033150e0a47c8a5e3a2c3ab0fb50202479bef3d61fcdb",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_41m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_41m00s.png",
+    "source_bytes": 1425274,
+    "archived_bytes": 1425274,
+    "source_sha256": "9a71e4558803ef919ef83aa73601452ea8a5aeaef54a5cdeb265fffc79dd8709",
+    "archived_sha256": "9a71e4558803ef919ef83aa73601452ea8a5aeaef54a5cdeb265fffc79dd8709",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video1_cenas/video1_45m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video1_cenas\\video1_45m00s.png",
+    "source_bytes": 1319164,
+    "archived_bytes": 1319164,
+    "source_sha256": "0369f775b32ad4cb144addc8199c2fd29c112ab5b1c50e92e7315b5c0c1e8029",
+    "archived_sha256": "0369f775b32ad4cb144addc8199c2fd29c112ab5b1c50e92e7315b5c0c1e8029",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_03m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_03m00s.png",
+    "source_bytes": 1480764,
+    "archived_bytes": 1480764,
+    "source_sha256": "5681746d09df7d5fb2ca6f9aaea66e4d39ed7b176b704171c76e7e74325a775b",
+    "archived_sha256": "5681746d09df7d5fb2ca6f9aaea66e4d39ed7b176b704171c76e7e74325a775b",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_06m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_06m00s.png",
+    "source_bytes": 1463265,
+    "archived_bytes": 1463265,
+    "source_sha256": "adc734a5722658d39301a0f10a14157932b2080363020f004ef2c31101823829",
+    "archived_sha256": "adc734a5722658d39301a0f10a14157932b2080363020f004ef2c31101823829",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_08m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_08m30s.png",
+    "source_bytes": 1605942,
+    "archived_bytes": 1605942,
+    "source_sha256": "bbe909f9851ad06c6d54aba84211690658b0e1f62b6df50107bfb1e152f0ed35",
+    "archived_sha256": "bbe909f9851ad06c6d54aba84211690658b0e1f62b6df50107bfb1e152f0ed35",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_10m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_10m30s.png",
+    "source_bytes": 1248905,
+    "archived_bytes": 1248905,
+    "source_sha256": "66f0cfa8db1710ea40681a266779e4ec1537584cae6925dff2f28cb276d21401",
+    "archived_sha256": "66f0cfa8db1710ea40681a266779e4ec1537584cae6925dff2f28cb276d21401",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_12m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_12m30s.png",
+    "source_bytes": 1707976,
+    "archived_bytes": 1707976,
+    "source_sha256": "926a800f475eb7bc5eaa8bfb4347ef435b4c07edd37a5197498391f13694101a",
+    "archived_sha256": "926a800f475eb7bc5eaa8bfb4347ef435b4c07edd37a5197498391f13694101a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_19m05s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_19m05s.png",
+    "source_bytes": 991410,
+    "archived_bytes": 991410,
+    "source_sha256": "93f40d27dd6353c1d95aa2073f6451311efcf4bf67f9db95b554f1f1d2d330f1",
+    "archived_sha256": "93f40d27dd6353c1d95aa2073f6451311efcf4bf67f9db95b554f1f1d2d330f1",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_20m05s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_20m05s.png",
+    "source_bytes": 1156018,
+    "archived_bytes": 1156018,
+    "source_sha256": "52b341c2cff83044b6e1a90702d22ab1930d2b05d506e87ab334e21ee974f3de",
+    "archived_sha256": "52b341c2cff83044b6e1a90702d22ab1930d2b05d506e87ab334e21ee974f3de",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_20m10s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_20m10s.png",
+    "source_bytes": 1224113,
+    "archived_bytes": 1224113,
+    "source_sha256": "cc1cf514ebab236664b6570497bb9710e5631a0e37a1063e7b7ea3cf4a2ba35d",
+    "archived_sha256": "cc1cf514ebab236664b6570497bb9710e5631a0e37a1063e7b7ea3cf4a2ba35d",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_21m35s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_21m35s.png",
+    "source_bytes": 1267751,
+    "archived_bytes": 1267751,
+    "source_sha256": "a817ac3049366dfb9388e038e4fc08bc38c2e6e6d7f5a80e334c17a4d54a178c",
+    "archived_sha256": "a817ac3049366dfb9388e038e4fc08bc38c2e6e6d7f5a80e334c17a4d54a178c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_27m00s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_27m00s.png",
+    "source_bytes": 1096235,
+    "archived_bytes": 1096235,
+    "source_sha256": "c453b2c3da5fce90784289b4ca35282ceb8ed1865303c909242287169dc3007f",
+    "archived_sha256": "c453b2c3da5fce90784289b4ca35282ceb8ed1865303c909242287169dc3007f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video2_cenas/video2_30m30s.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video2_cenas\\video2_30m30s.png",
+    "source_bytes": 664526,
+    "archived_bytes": 664526,
+    "source_sha256": "77baf98523294401036425d964b0b26afa0f8ae354b1ab926ee311259244627f",
+    "archived_sha256": "77baf98523294401036425d964b0b26afa0f8ae354b1ab926ee311259244627f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte1_alinhamento.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video_parte1_alinhamento.md",
+    "source_bytes": 11287,
+    "archived_bytes": 11287,
+    "source_sha256": "e1708622e375755f8bb29479b5b9d8787d35877fd3290dc43d562110c39b5f91",
+    "archived_sha256": "e1708622e375755f8bb29479b5b9d8787d35877fd3290dc43d562110c39b5f91",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte1_transcricao_sincronizada.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video_parte1_transcricao_sincronizada.txt",
+    "source_bytes": 55647,
+    "archived_bytes": 55647,
+    "source_sha256": "c77ea7b78a98e13e1565ef4c3fbd1fca84c4556da6537ddd4e13614d6e041f7e",
+    "archived_sha256": "c77ea7b78a98e13e1565ef4c3fbd1fca84c4556da6537ddd4e13614d6e041f7e",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte2_alinhamento.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video_parte2_alinhamento.md",
+    "source_bytes": 11681,
+    "archived_bytes": 11681,
+    "source_sha256": "a1d1dff01e4ed788ef8b62f958b9096019c17dc40cb23ae2796389fa58316c4d",
+    "archived_sha256": "a1d1dff01e4ed788ef8b62f958b9096019c17dc40cb23ae2796389fa58316c4d",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte2_transcricao_sincronizada.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\outputs\\Black_Bear_video_parte2_transcricao_sincronizada.txt",
+    "source_bytes": 43755,
+    "archived_bytes": 43755,
+    "source_sha256": "0d239b466ba603ed2d89111111a203f25aa85cd942143cf456a86ad99b06901a",
+    "archived_sha256": "0d239b466ba603ed2d89111111a203f25aa85cd942143cf456a86ad99b06901a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/entregas/pdf/Black_Bear_pendencias_e_perguntas_para_Alan.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\pdf\\Black_Bear_pendencias_e_perguntas_para_Alan.pdf",
+    "source_bytes": 73197,
+    "archived_bytes": 73197,
+    "source_sha256": "d635de480ab59b0512bc1174627510d12bbbc2930a5ee72c96d7b1c0188a8b09",
+    "archived_sha256": "d635de480ab59b0512bc1174627510d12bbbc2930a5ee72c96d7b1c0188a8b09",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/entregas/pdf/Black_Bear_revisao_completa_para_Alan.pdf",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\pdf\\Black_Bear_revisao_completa_para_Alan.pdf",
+    "source_bytes": 98428,
+    "archived_bytes": 98428,
+    "source_sha256": "ce6bb410e1ed459592cde5f9cab7b1b758e7d9e89c7630b7b4cc348cccacc78c",
+    "archived_sha256": "ce6bb410e1ed459592cde5f9cab7b1b758e7d9e89c7630b7b4cc348cccacc78c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/entregas/pdf/Black_Bear_revisao_completa_para_Alan.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\pdf\\Black_Bear_revisao_completa_para_Alan.txt",
+    "source_bytes": 28244,
+    "archived_bytes": 28244,
+    "source_sha256": "cd15fb9db3c030bdc0940103d0219501d9514554813670fe5d5136fa04983d85",
+    "archived_sha256": "cd15fb9db3c030bdc0940103d0219501d9514554813670fe5d5136fa04983d85",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/.env.example",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\.env.example",
+    "source_bytes": 417,
+    "archived_bytes": 417,
+    "source_sha256": "7de4873617f0f6ea9abe4068e4a85a0b7ee141bb41f02e1ef14a1ee0c436cd85",
+    "archived_sha256": "7de4873617f0f6ea9abe4068e4a85a0b7ee141bb41f02e1ef14a1ee0c436cd85",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/.gitignore",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\.gitignore",
+    "source_bytes": 115,
+    "archived_bytes": 115,
+    "source_sha256": "4fff3a54af82e284d899728d9cd177e7d8b0df0deba0d99078eab147290d6ab5",
+    "archived_sha256": "4fff3a54af82e284d899728d9cd177e7d8b0df0deba0d99078eab147290d6ab5",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/__init__.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\__init__.py",
+    "source_bytes": 47,
+    "archived_bytes": 47,
+    "source_sha256": "11c0fca1a3721deea4c08c0be598d8e6ec8335e1031f5f7862882ae78b1b2cb8",
+    "archived_sha256": "11c0fca1a3721deea4c08c0be598d8e6ec8335e1031f5f7862882ae78b1b2cb8",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/config.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\config.py",
+    "source_bytes": 2902,
+    "archived_bytes": 2902,
+    "source_sha256": "442019fcf849d217ba3320b6f38dc7f43ac6a23d4d58e43e21d2e52dadf8a19f",
+    "archived_sha256": "442019fcf849d217ba3320b6f38dc7f43ac6a23d4d58e43e21d2e52dadf8a19f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/database.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\database.py",
+    "source_bytes": 18453,
+    "archived_bytes": 18453,
+    "source_sha256": "021cf91a8dcab5b7996bd9d4a7463d279c59b1846cb7fcf2ed212c6eb42bf71f",
+    "archived_sha256": "021cf91a8dcab5b7996bd9d4a7463d279c59b1846cb7fcf2ed212c6eb42bf71f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/discord_bot.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\discord_bot.py",
+    "source_bytes": 8168,
+    "archived_bytes": 8168,
+    "source_sha256": "644139b2095146d3501a80c1c841ed45c51744b282fbe42cc631feb679b591c1",
+    "archived_sha256": "644139b2095146d3501a80c1c841ed45c51744b282fbe42cc631feb679b591c1",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/gemini_client.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\gemini_client.py",
+    "source_bytes": 2423,
+    "archived_bytes": 2423,
+    "source_sha256": "75ef8e67a20c8cd9b2d9cbece30e4e489a7b46a97b9b130d9c88810f96ed7a2a",
+    "archived_sha256": "75ef8e67a20c8cd9b2d9cbece30e4e489a7b46a97b9b130d9c88810f96ed7a2a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/main.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\main.py",
+    "source_bytes": 1525,
+    "archived_bytes": 1525,
+    "source_sha256": "9a897279b29a8c7b253fb3d4342840ca0a586b6e03ce6da34b72bd2bb920477b",
+    "archived_sha256": "9a897279b29a8c7b253fb3d4342840ca0a586b6e03ce6da34b72bd2bb920477b",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/privacy.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\privacy.py",
+    "source_bytes": 747,
+    "archived_bytes": 747,
+    "source_sha256": "cb85bceb456df663f9ff4a5ca12f2ddfda94d46ba0638b824c6495a36a58939a",
+    "archived_sha256": "cb85bceb456df663f9ff4a5ca12f2ddfda94d46ba0638b824c6495a36a58939a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/retrieval.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\retrieval.py",
+    "source_bytes": 3501,
+    "archived_bytes": 3501,
+    "source_sha256": "564fef05f52f5d8cd88c14a114731958a734fd6505c56b39e08aeba33d3f631e",
+    "archived_sha256": "564fef05f52f5d8cd88c14a114731958a734fd6505c56b39e08aeba33d3f631e",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/runtime.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\runtime.py",
+    "source_bytes": 2646,
+    "archived_bytes": 2646,
+    "source_sha256": "cbb20f721ea2f21d97d02c4a9c398fb3bdab8ca8d3b4c00343b355ccc92ec88c",
+    "archived_sha256": "cbb20f721ea2f21d97d02c4a9c398fb3bdab8ca8d3b4c00343b355ccc92ec88c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/security.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\security.py",
+    "source_bytes": 285,
+    "archived_bytes": 285,
+    "source_sha256": "18cf75accf229d7f33feace8fa262fb66011cac401d9b4db923e310d2747fc63",
+    "archived_sha256": "18cf75accf229d7f33feace8fa262fb66011cac401d9b4db923e310d2747fc63",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/static/app.css",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\static\\app.css",
+    "source_bytes": 16343,
+    "archived_bytes": 16343,
+    "source_sha256": "ab034db40bd8dbcc16a786c59624b87b591be05d72b6806ec7c3c56c574fe0ad",
+    "archived_sha256": "ab034db40bd8dbcc16a786c59624b87b591be05d72b6806ec7c3c56c574fe0ad",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/static/app.js",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\static\\app.js",
+    "source_bytes": 2385,
+    "archived_bytes": 2385,
+    "source_sha256": "5d22455e8e2a32b58937d1219a366015b1ecb49af31d290eeb3de243a932dde9",
+    "archived_sha256": "5d22455e8e2a32b58937d1219a366015b1ecb49af31d290eeb3de243a932dde9",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/static/brand-horizontal.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\static\\brand-horizontal.png",
+    "source_bytes": 78046,
+    "archived_bytes": 78046,
+    "source_sha256": "aa37e9f8cfb0a7f9aa0da11c871b70ea9e5c4da9a25826cafbdecb9f960af982",
+    "archived_sha256": "aa37e9f8cfb0a7f9aa0da11c871b70ea9e5c4da9a25826cafbdecb9f960af982",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/static/brand-mark.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\static\\brand-mark.png",
+    "source_bytes": 69624,
+    "archived_bytes": 69624,
+    "source_sha256": "d6dad024c02be0e9d71c90c664640b64b51034f9e734f343c5a87017ed58f936",
+    "archived_sha256": "d6dad024c02be0e9d71c90c664640b64b51034f9e734f343c5a87017ed58f936",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/static/brand-wordmark.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\static\\brand-wordmark.png",
+    "source_bytes": 32089,
+    "archived_bytes": 32089,
+    "source_sha256": "3bda3ef3ac6aa58a93f5bd39b7255f076b5cac72779475ac8aef381574b13ad6",
+    "archived_sha256": "3bda3ef3ac6aa58a93f5bd39b7255f076b5cac72779475ac8aef381574b13ad6",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/templates/article_form.html",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\templates\\article_form.html",
+    "source_bytes": 3039,
+    "archived_bytes": 3039,
+    "source_sha256": "38f1c341b0d1dab19edcb9a97a3bf2c4a93162b6fcb91c9c082f781297b3b7fd",
+    "archived_sha256": "38f1c341b0d1dab19edcb9a97a3bf2c4a93162b6fcb91c9c082f781297b3b7fd",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/templates/base.html",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\templates\\base.html",
+    "source_bytes": 3207,
+    "archived_bytes": 3207,
+    "source_sha256": "82719ed42aa41d4186fba408d35cae6ec60555cb61d92d6cd5598dbc0e7be44a",
+    "archived_sha256": "82719ed42aa41d4186fba408d35cae6ec60555cb61d92d6cd5598dbc0e7be44a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/templates/dashboard.html",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\templates\\dashboard.html",
+    "source_bytes": 5074,
+    "archived_bytes": 5074,
+    "source_sha256": "fc41b5d2535649fbe2950432b4593652fc6871938d96b13dcde2827294293d75",
+    "archived_sha256": "fc41b5d2535649fbe2950432b4593652fc6871938d96b13dcde2827294293d75",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/templates/logs.html",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\templates\\logs.html",
+    "source_bytes": 1830,
+    "archived_bytes": 1830,
+    "source_sha256": "0b440fccc68940105a2d50b3e68fcb165dc56ad1f041103ebf85f5101bea73af",
+    "archived_sha256": "0b440fccc68940105a2d50b3e68fcb165dc56ad1f041103ebf85f5101bea73af",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/templates/settings.html",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\templates\\settings.html",
+    "source_bytes": 5486,
+    "archived_bytes": 5486,
+    "source_sha256": "3c02c84261952ab82c6b5ea227254139a59c18d730dca29532c5ba88261bc76c",
+    "archived_sha256": "3c02c84261952ab82c6b5ea227254139a59c18d730dca29532c5ba88261bc76c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/templates/unresolved.html",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\templates\\unresolved.html",
+    "source_bytes": 1343,
+    "archived_bytes": 1343,
+    "source_sha256": "5af1604138467f53d51af1ac6118f7c327cea3eedf40bb21c68d4396ab52894e",
+    "archived_sha256": "5af1604138467f53d51af1ac6118f7c327cea3eedf40bb21c68d4396ab52894e",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/app/web.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\app\\web.py",
+    "source_bytes": 12301,
+    "archived_bytes": 12301,
+    "source_sha256": "5edf128ca7d9f28304de745d0d731162d38ed6d01da8e80c47c07367a353d826",
+    "archived_sha256": "5edf128ca7d9f28304de745d0d731162d38ed6d01da8e80c47c07367a353d826",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/design-qa.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\design-qa.md",
+    "source_bytes": 6183,
+    "archived_bytes": 6183,
+    "source_sha256": "d23aa57bb53a7d7b7dfe1ccca4e5cacf4d3f99f11d11ef9fab39bff8f4f318b9",
+    "archived_sha256": "d23aa57bb53a7d7b7dfe1ccca4e5cacf4d3f99f11d11ef9fab39bff8f4f318b9",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/design-reference-option-1.png",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\design-reference-option-1.png",
+    "source_bytes": 1802281,
+    "archived_bytes": 1802281,
+    "source_sha256": "ab1c49b938c0bf93b49de65a6ccb31d0fe0b7e9664fb9f1587988e4c28460bcf",
+    "archived_sha256": "ab1c49b938c0bf93b49de65a6ccb31d0fe0b7e9664fb9f1587988e4c28460bcf",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/documentacao-black-bear-bot-para-alan.docx",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\documentacao-black-bear-bot-para-alan.docx",
+    "source_bytes": 212003,
+    "archived_bytes": 212003,
+    "source_sha256": "24ac608a23599d245f90fd30b3f21c5e228d971928d84b0d67a4a2172a5d6bde",
+    "archived_sha256": "24ac608a23599d245f90fd30b3f21c5e228d971928d84b0d67a4a2172a5d6bde",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/examples/faqs-template.csv",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\examples\\faqs-template.csv",
+    "source_bytes": 100,
+    "archived_bytes": 100,
+    "source_sha256": "f318818afd555ee0b8c99a1ecde3334616deab056507e4d7640e770e80ec9413",
+    "archived_sha256": "f318818afd555ee0b8c99a1ecde3334616deab056507e4d7640e770e80ec9413",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/install.ps1",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\install.ps1",
+    "source_bytes": 756,
+    "archived_bytes": 756,
+    "source_sha256": "d950cb4d17f245203ba8238c7db45902954b370b46f351300fc3b216e159b2cc",
+    "archived_sha256": "d950cb4d17f245203ba8238c7db45902954b370b46f351300fc3b216e159b2cc",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/pyproject.toml",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\pyproject.toml",
+    "source_bytes": 777,
+    "archived_bytes": 777,
+    "source_sha256": "35f0a310559b3ba1ca255b9aad6c2f266a7e6a84e6cd6d01774695a12118b9c7",
+    "archived_sha256": "35f0a310559b3ba1ca255b9aad6c2f266a7e6a84e6cd6d01774695a12118b9c7",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/README.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\README.md",
+    "source_bytes": 6417,
+    "archived_bytes": 6417,
+    "source_sha256": "47be115686ca8e50045a5a1425d33ac6407f24ac3b71dbfa2899d5020cd58e36",
+    "archived_sha256": "47be115686ca8e50045a5a1425d33ac6407f24ac3b71dbfa2899d5020cd58e36",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/run.ps1",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\run.ps1",
+    "source_bytes": 288,
+    "archived_bytes": 288,
+    "source_sha256": "1cb5db42a01f81c637f79e303fbbbc158b53fcf53eb89bf1631e1015e2b9284c",
+    "archived_sha256": "1cb5db42a01f81c637f79e303fbbbc158b53fcf53eb89bf1631e1015e2b9284c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/scripts/backup_database.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\scripts\\backup_database.py",
+    "source_bytes": 1118,
+    "archived_bytes": 1118,
+    "source_sha256": "8a6a946637595a2da17a9d414747c98ec2172fb07e699397a81ca36142adf0ab",
+    "archived_sha256": "8a6a946637595a2da17a9d414747c98ec2172fb07e699397a81ca36142adf0ab",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/scripts/import_faq_csv.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\scripts\\import_faq_csv.py",
+    "source_bytes": 1472,
+    "archived_bytes": 1472,
+    "source_sha256": "f21a1e441d2c13f924ffc96e61a88b57c5c3256496514613a43388c0b7bedcc3",
+    "archived_sha256": "f21a1e441d2c13f924ffc96e61a88b57c5c3256496514613a43388c0b7bedcc3",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/tests/conftest.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\tests\\conftest.py",
+    "source_bytes": 762,
+    "archived_bytes": 762,
+    "source_sha256": "45ea65a374438434cdd1a58c32519d8f21cd0a5ddbc0d85475a9f0773277c3f8",
+    "archived_sha256": "45ea65a374438434cdd1a58c32519d8f21cd0a5ddbc0d85475a9f0773277c3f8",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/tests/test_database.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\tests\\test_database.py",
+    "source_bytes": 2688,
+    "archived_bytes": 2688,
+    "source_sha256": "db826fb54d6f798ed1cb6d7ffbd518eb29c981ada5d6a2f1fa2745774bc7430c",
+    "archived_sha256": "db826fb54d6f798ed1cb6d7ffbd518eb29c981ada5d6a2f1fa2745774bc7430c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/tests/test_privacy.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\tests\\test_privacy.py",
+    "source_bytes": 388,
+    "archived_bytes": 388,
+    "source_sha256": "746c57a8b8ce1f1b4e8db79ec0ffdf1692c3fcffec58e5305c446a8bcfc39eff",
+    "archived_sha256": "746c57a8b8ce1f1b4e8db79ec0ffdf1692c3fcffec58e5305c446a8bcfc39eff",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/tests/test_retrieval.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\tests\\test_retrieval.py",
+    "source_bytes": 928,
+    "archived_bytes": 928,
+    "source_sha256": "4c7c43b4f11905fabbcff83d6b2507cf9046bf61a117e5bb39d9d67b5e764b86",
+    "archived_sha256": "4c7c43b4f11905fabbcff83d6b2507cf9046bf61a117e5bb39d9d67b5e764b86",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/codigo/tests/test_web.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-09-23\\files-mentioned-by-the-user-arquitetura\\outputs\\black-bear-support-bot\\tests\\test_web.py",
+    "source_bytes": 3754,
+    "archived_bytes": 3754,
+    "source_sha256": "5bdd5cbc1751ffe839592b09811494d57332cb132c171f5d0a1e560dc8369331",
+    "archived_sha256": "5bdd5cbc1751ffe839592b09811494d57332cb132c171f5d0a1e560dc8369331",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/bot/historico_exportado.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\attachments\\db095bc0-be89-4447-9792-4657bb5a2a0b\\Texto colado.txt",
+    "source_bytes": 414368,
+    "archived_bytes": 414368,
+    "source_sha256": "c6d455207ca371d3ddb05b3f73508165442c422204f100ce1f561995785750ad",
+    "archived_sha256": "c6d455207ca371d3ddb05b3f73508165442c422204f100ce1f561995785750ad",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/1-inocuo__.flac.jsonl",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\1-inocuo__.flac.jsonl",
+    "source_bytes": 163309,
+    "archived_bytes": 163278,
+    "source_sha256": "385156f1065ce053ff797b6bd8989d9b1efcf474162b8c08d815a8d6c93050a4",
+    "archived_sha256": "0f44d2347ee3dbf010a5862e46f6686bc5d300f9b421b83a10461a0c69663a2f",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/2-anthemya.flac.jsonl",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\2-anthemya.flac.jsonl",
+    "source_bytes": 145155,
+    "archived_bytes": 138357,
+    "source_sha256": "c46a04a0f2b760fe0723f852deb29a130e2dc18cca1d1f732ac4cb7fa30f3307",
+    "archived_sha256": "34870b205d2c8cb5231dcc5a5b8834f176cce668a76a5ce83ac5bcb5d30d91bc",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/3-qmxhy2tczwfy.flac.jsonl",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\3-qmxhy2tczwfy.flac.jsonl",
+    "source_bytes": 1373653,
+    "archived_bytes": 1366316,
+    "source_sha256": "8378a8be7a45326a1fd1dfb6ee15cc79884b24881ee15c343958c72ade99864e",
+    "archived_sha256": "05c5511ddbcf6fdb517c148f10c7079af3f83821657993bdb45395b6b5e9a18c",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/4-blacksvks.flac.jsonl",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\4-blacksvks.flac.jsonl",
+    "source_bytes": 73861,
+    "archived_bytes": 73840,
+    "source_sha256": "df88151009329cd13bb2ae233645adf985fbebce89d0d3b51ac5bf6d09fc6018",
+    "archived_sha256": "ad566b6003a54cbbfd904a873bcb86c5693b037fa3d70758e512b8da75339a02",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/5-_lyingfromyou.flac.jsonl",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\5-_lyingfromyou.flac.jsonl",
+    "source_bytes": 94333,
+    "archived_bytes": 94299,
+    "source_sha256": "e6908886fb771d3f2683d0d9e4a023ce277cf3ba755e0b2e8c471f8195ab5655",
+    "archived_sha256": "56dda4d020053cbd99268d7b26236f59182aead4d9772484944ec3c111ce634a",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/6-censoreed_.flac.jsonl",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\6-censoreed_.flac.jsonl",
+    "source_bytes": 39945,
+    "archived_bytes": 39938,
+    "source_sha256": "c812ee3bf83d1e8b0f302b7fb0d150ab473e39d5266e7bf3790916e8036525c6",
+    "archived_sha256": "3d559cd02213eeb91f0256ed0d210f5474db689b085a3d93beab65c91e3daa89",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/audio_blocks.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\audio_blocks.py",
+    "source_bytes": 725,
+    "archived_bytes": 725,
+    "source_sha256": "4b47d8c78a6cbd921e62d1bfac6ff7a25e6dee9e33742859bc1d312f2c929318",
+    "archived_sha256": "4b47d8c78a6cbd921e62d1bfac6ff7a25e6dee9e33742859bc1d312f2c929318",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/audit_mix_clips.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\audit_mix_clips.py",
+    "source_bytes": 2601,
+    "archived_bytes": 2601,
+    "source_sha256": "007099af1da4c06a6f68934e0fab460230a15573ff46c65a841b77ee43c216d2",
+    "archived_sha256": "007099af1da4c06a6f68934e0fab460230a15573ff46c65a841b77ee43c216d2",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/check_full_mix.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\check_full_mix.py",
+    "source_bytes": 2759,
+    "archived_bytes": 2759,
+    "source_sha256": "dbe8845f5517d006ffe5dbf8911194a3b13088e59bebcf46072c295f4d52e7df",
+    "archived_sha256": "dbe8845f5517d006ffe5dbf8911194a3b13088e59bebcf46072c295f4d52e7df",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/compare_mix.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\compare_mix.py",
+    "source_bytes": 2616,
+    "archived_bytes": 2616,
+    "source_sha256": "b9ac12659e693f36eccb2558d856053eda34c61f38cec23580daff10f43b6238",
+    "archived_sha256": "b9ac12659e693f36eccb2558d856053eda34c61f38cec23580daff10f43b6238",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/create_pending_questions_pdf.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\create_pending_questions_pdf.py",
+    "source_bytes": 6876,
+    "archived_bytes": 6876,
+    "source_sha256": "dfaa39a5dfae4e397f3ccf49cbfe4115c3d82a8ac0ebe7d8745ba86c4c138b06",
+    "archived_sha256": "dfaa39a5dfae4e397f3ccf49cbfe4115c3d82a8ac0ebe7d8745ba86c4c138b06",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/create_review_pdf.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\create_review_pdf.py",
+    "source_bytes": 8020,
+    "archived_bytes": 8020,
+    "source_sha256": "61499de823b158079d6d259ccffd221d1bfdc4715a7189e2cdd9b2efe860e93c",
+    "archived_sha256": "61499de823b158079d6d259ccffd221d1bfdc4715a7189e2cdd9b2efe860e93c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/download_model.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\download_model.py",
+    "source_bytes": 1025,
+    "archived_bytes": 1025,
+    "source_sha256": "f59456aec868376492afd75b2fbc6bf15b3af8dc46185d17c6e1a063eba7d68a",
+    "archived_sha256": "f59456aec868376492afd75b2fbc6bf15b3af8dc46185d17c6e1a063eba7d68a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/export_transcript.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\export_transcript.py",
+    "source_bytes": 6012,
+    "archived_bytes": 6012,
+    "source_sha256": "ec5d089ff4e8769ab4d187851724aa4de88cf1ceb36e84979f62efe957652333",
+    "archived_sha256": "ec5d089ff4e8769ab4d187851724aa4de88cf1ceb36e84979f62efe957652333",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/export_video1_review.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\export_video1_review.py",
+    "source_bytes": 17318,
+    "archived_bytes": 17318,
+    "source_sha256": "4fe28ef449d45933863e0c1b725a0b2d9a6fafe6fc5da36f0807e713a07869cd",
+    "archived_sha256": "4fe28ef449d45933863e0c1b725a0b2d9a6fafe6fc5da36f0807e713a07869cd",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/export_video2_review.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\export_video2_review.py",
+    "source_bytes": 15821,
+    "archived_bytes": 15821,
+    "source_sha256": "11fbdd2558b4498370dd0987be43a4d787d794789e1da01950d7729dc610dbb3",
+    "archived_sha256": "11fbdd2558b4498370dd0987be43a4d787d794789e1da01950d7729dc610dbb3",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/full_mix_check.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\full_mix_check.json",
+    "source_bytes": 41597,
+    "archived_bytes": 40248,
+    "source_sha256": "4176990d5ee07c3853770b3b1bec2f7ca50e42d0265eaba7a67fbc380d3ccda2",
+    "archived_sha256": "6bc725c74644cbdc404d8060113b357443e51ba05582d31decfb9cab2ed4d0d7",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/guia_reuniao_draft.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\guia_reuniao_draft.md",
+    "source_bytes": 12622,
+    "archived_bytes": 12622,
+    "source_sha256": "7be2217c0145713a020cd981633275dce914a0e8d4dd2128c9be134733e97242",
+    "archived_sha256": "7be2217c0145713a020cd981633275dce914a0e8d4dd2128c9be134733e97242",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/inspect_video1.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\inspect_video1.py",
+    "source_bytes": 1035,
+    "archived_bytes": 1035,
+    "source_sha256": "895f4678fc0e5705f66433590541109b9b394643cd48465babcb7126bf275efb",
+    "archived_sha256": "895f4678fc0e5705f66433590541109b9b394643cd48465babcb7126bf275efb",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/mix_audit.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\mix_audit.json",
+    "source_bytes": 497600,
+    "archived_bytes": 479863,
+    "source_sha256": "cd72b541e4fa11b8c26171d0e6c26a27642a4996375d4fd2e7e70b498237ae6b",
+    "archived_sha256": "c4721929573741433d0766eca2f9fe912754a966e162f97281c3fc3217bfdc22",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/mix_audit_seen.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\mix_audit_seen.json",
+    "source_bytes": 116,
+    "archived_bytes": 130,
+    "source_sha256": "5246d95cec73f0739bd089c8b1eff034cffcecf07ab17a38ca3cbb708627cb1a",
+    "archived_sha256": "27961fc3b52d75b5a5d6bf377c12f47403b210815d9473dd86842865804b13e2",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/mix_comparison.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\mix_comparison.json",
+    "source_bytes": 5052,
+    "archived_bytes": 4841,
+    "source_sha256": "38f07d8bdefc04125f697b63edf96e9cccddb1b64a197e3331a00084f9491ba7",
+    "archived_sha256": "c810751703f3abefa214ca0c5a9f16a22237c9074147888edbe9663f615fd362",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/prepare_asr.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\prepare_asr.py",
+    "source_bytes": 2642,
+    "archived_bytes": 2642,
+    "source_sha256": "dc61eb35eff906218bd86570c60b2870ff83bc5bba407af2680862f2adb64b86",
+    "archived_sha256": "dc61eb35eff906218bd86570c60b2870ff83bc5bba407af2680862f2adb64b86",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/progress.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\progress.json",
+    "source_bytes": 1788,
+    "archived_bytes": 1727,
+    "source_sha256": "e48a19d3aa59a21fa00148246a5788345bd2e10ded387a6a37f3cea42008ca2e",
+    "archived_sha256": "c0432bb336b6988fac77545e164f7c6085887c7010faa99cb1347e70fb3c0e0c",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/progression_boundary_verification.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\progression_boundary_verification.json",
+    "source_bytes": 18228,
+    "archived_bytes": 17463,
+    "source_sha256": "fac3122a6da1f2175a743ed7c3a2c2bfb1a669a9e29734bc7f6e432293958cd2",
+    "archived_sha256": "696c9019460659ee37969eb4af875e794346f7f6f5d4348c3507652d2226bbf5",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/read_cursors.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\read_cursors.json",
+    "source_bytes": 128,
+    "archived_bytes": 138,
+    "source_sha256": "abfaa8c811eb8c6c6899b6fd6070354a87a59e6d4cc24680703fd638c4bc97db",
+    "archived_sha256": "22a9d3796e03f23fa8b8f88b14b55cb373d55b5daaede578f9490481be7ff4f8",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/read_mix_audit.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\read_mix_audit.py",
+    "source_bytes": 568,
+    "archived_bytes": 568,
+    "source_sha256": "21fa571207be4c8d1e20a2b9d4214eb2ec325b18ba1486da8c641d2b568047fe",
+    "archived_sha256": "21fa571207be4c8d1e20a2b9d4214eb2ec325b18ba1486da8c641d2b568047fe",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/read_new.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\read_new.py",
+    "source_bytes": 695,
+    "archived_bytes": 695,
+    "source_sha256": "b0c3f5c2835a3a57d037049d6ee587714f7bd03b02bad9b1b3b5bc7d7e24f65c",
+    "archived_sha256": "b0c3f5c2835a3a57d037049d6ee587714f7bd03b02bad9b1b3b5bc7d7e24f65c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/review_video2.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\review_video2.py",
+    "source_bytes": 4071,
+    "archived_bytes": 4071,
+    "source_sha256": "e92570eeee9999dc742aeee20e85276391797a189b5d1ecca3a5db8ed170ee26",
+    "archived_sha256": "e92570eeee9999dc742aeee20e85276391797a189b5d1ecca3a5db8ed170ee26",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revisao_missoes_estaticos.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\revisao_missoes_estaticos.txt",
+    "source_bytes": 15191,
+    "archived_bytes": 15191,
+    "source_sha256": "d5ced8d1f59983dd33383774d59fc758736506122439762a92263fc3e44cf724",
+    "archived_sha256": "d5ced8d1f59983dd33383774d59fc758736506122439762a92263fc3e44cf724",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revisao_progressao.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\revisao_progressao.txt",
+    "source_bytes": 5938,
+    "archived_bytes": 5938,
+    "source_sha256": "b721c2cacdb0c9bb77d9a2b487d0829a0b51b64e2b7fb29ecacdbca403c43b1d",
+    "archived_sha256": "b721c2cacdb0c9bb77d9a2b487d0829a0b51b64e2b7fb29ecacdbca403c43b1d",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revisao_traders_farms.txt",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\revisao_traders_farms.txt",
+    "source_bytes": 14714,
+    "archived_bytes": 14714,
+    "source_sha256": "49777f921e138f0dc9103a400758255f6a9bb746fae917235e90d1f38ed97d99",
+    "archived_sha256": "49777f921e138f0dc9103a400758255f6a9bb746fae917235e90d1f38ed97d99",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revision_document.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\revision_document.md",
+    "source_bytes": 26358,
+    "archived_bytes": 26358,
+    "source_sha256": "51cd17fd1dc08aed2e91588f73f2722bbd258b29aca11f6a09c417cb885c0e35",
+    "archived_sha256": "51cd17fd1dc08aed2e91588f73f2722bbd258b29aca11f6a09c417cb885c0e35",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/server_details_audio_audit.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\server_details_audio_audit.json",
+    "source_bytes": 591689,
+    "archived_bytes": 570564,
+    "source_sha256": "c962395ccc786d6c4131c39c17772a3096b8144f6a8b550afaa2b32e609887f6",
+    "archived_sha256": "046129001f25acb1757ea50c3dac59014a54f7eef367d10f0eac704b7c8f61e1",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/summary_notes.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\summary_notes.md",
+    "source_bytes": 15183,
+    "archived_bytes": 15183,
+    "source_sha256": "a216f3a19a45d81b00fac1d7a7a592076e91e9ec715381e0eb06ffeaa4967fae",
+    "archived_sha256": "a216f3a19a45d81b00fac1d7a7a592076e91e9ec715381e0eb06ffeaa4967fae",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/sync_video1.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\sync_video1.py",
+    "source_bytes": 2679,
+    "archived_bytes": 2679,
+    "source_sha256": "44f27bbe2ef835d3eca9e77528c85a1acfc4ea94b4abe600c0f033ccfec0b72b",
+    "archived_sha256": "44f27bbe2ef835d3eca9e77528c85a1acfc4ea94b4abe600c0f033ccfec0b72b",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/transcribe_meeting.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\transcribe_meeting.py",
+    "source_bytes": 3345,
+    "archived_bytes": 3345,
+    "source_sha256": "0b838fac31ade6bb8cf2bdf143d58bd4f73e48a6663194c63cb0a4585f3a1906",
+    "archived_sha256": "0b838fac31ade6bb8cf2bdf143d58bd4f73e48a6663194c63cb0a4585f3a1906",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/trial.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\trial.json",
+    "source_bytes": 57620,
+    "archived_bytes": 54845,
+    "source_sha256": "d4b06cdf7a59f8ab36252b2ab36d4597cf254000fbe1d64b72e3c0a695ca50c3",
+    "archived_sha256": "8d3cbc111a80ca6295a92748ddc96f074835e81eae7a15a2d6fb206273bc402e",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/trial.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\trial.py",
+    "source_bytes": 1382,
+    "archived_bytes": 1382,
+    "source_sha256": "f9335622bd43ba5f5c8487e7488ec42817c2029b77c066ed809852b6fefa2b3f",
+    "archived_sha256": "f9335622bd43ba5f5c8487e7488ec42817c2029b77c066ed809852b6fefa2b3f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/verification.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\verification.json",
+    "source_bytes": 2077,
+    "archived_bytes": 2007,
+    "source_sha256": "ea959eded1fe2a97875a7095dafa85421be263f26ebbe2d0458a7314426c6a0b",
+    "archived_sha256": "5622c1cb0cd8876c6fb02c4cc592a233d7b56bd1bfebe0ee463a9b919567b53c",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/verify_transcript.py",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\verify_transcript.py",
+    "source_bytes": 2679,
+    "archived_bytes": 2679,
+    "source_sha256": "212c7c825b3741e329c5cc8806960997fea000d1b7192c87081bdd7dd8e65708",
+    "archived_sha256": "212c7c825b3741e329c5cc8806960997fea000d1b7192c87081bdd7dd8e65708",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/video1_selected_segments.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\video1_selected_segments.json",
+    "source_bytes": 135826,
+    "archived_bytes": 132115,
+    "source_sha256": "be7b578f682cb2afc42a5402a09299c0aee216624b396e5737579540c14d134c",
+    "archived_sha256": "7b7136c2b7534473c17ab9a5b7307ac4f2361826eb38c1624b00dbad80deb1a8",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/video1_sync.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\video1_sync.json",
+    "source_bytes": 1037,
+    "archived_bytes": 1005,
+    "source_sha256": "7ae87442a707fb1d76c607ba9d0ff14022355685064c3d79bf1f483cd2c01646",
+    "archived_sha256": "f33c6f6789388ea91c5ba879008d2221e6ac0d7dfe6c0ffbd39e21710fa54c00",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/video2_metadata.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\video2_metadata.json",
+    "source_bytes": 531,
+    "archived_bytes": 507,
+    "source_sha256": "1d0a9b1aeadc240c9fa51ecf17ba67936175f7a8f18e628ee6fd90ffd483ebde",
+    "archived_sha256": "5fd90701e7b993c8a4cd408887e5262dea62775d8e21524976858ef0a784ff0c",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/video2_report_draft.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\video2_report_draft.md",
+    "source_bytes": 9168,
+    "archived_bytes": 9168,
+    "source_sha256": "857341be973066cf1c9135814caadec665875452b01ec8414b6d5f31e021eb6f",
+    "archived_sha256": "857341be973066cf1c9135814caadec665875452b01ec8414b6d5f31e021eb6f",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/video2_selected_segments.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\video2_selected_segments.json",
+    "source_bytes": 109745,
+    "archived_bytes": 106694,
+    "source_sha256": "cd6b337679540c7f13d7359770d82328513cfa161db527af5ed7f68647456c59",
+    "archived_sha256": "2a2033adb830dbc143815e336a71a303fee5d8b92beaa342cfc8c1c11dd2eaf1",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/video2_sync.json",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\video2_sync.json",
+    "source_bytes": 1370,
+    "archived_bytes": 1326,
+    "source_sha256": "7128e9b5cc4072bc95827a0e6e64220100bcb1e4e432fe622f593b4f8024a94a",
+    "archived_sha256": "546ea5d9355c5f1d26c53edfc9be94c83f6a5efd53200b8c0a885ab19e2376c3",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/wav_review_draft.md",
+    "source_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\work\\wav_review_draft.md",
+    "source_bytes": 5463,
+    "archived_bytes": 5463,
+    "source_sha256": "908d67ab0c591a9db3c3119d17db6a2fa9d61125f05c52b9d48633c0308c4cb0",
+    "archived_sha256": "908d67ab0c591a9db3c3119d17db6a2fa9d61125f05c52b9d48633c0308c4cb0",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/audio_anexos.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\audio_anexos.json",
+    "source_bytes": 867,
+    "archived_bytes": 866,
+    "source_sha256": "9ddd975ac67e4c28ff7f59d279898e83a527da6be50e09dae70274a0e2db40f1",
+    "archived_sha256": "6c2d809cacbdd652e1bfc9e9a5f9e7e9c163f6aeda1e3646986820cee457d2b7",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/audio_para_analise.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\audio_para_analise.py",
+    "source_bytes": 975,
+    "archived_bytes": 975,
+    "source_sha256": "1c83cf1611e881c3e23d6ae43f38baf96c33b3016a8a7c74f64860532f1a378d",
+    "archived_sha256": "1c83cf1611e881c3e23d6ae43f38baf96c33b3016a8a7c74f64860532f1a378d",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/conferir_entrega.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\conferir_entrega.py",
+    "source_bytes": 2100,
+    "archived_bytes": 2100,
+    "source_sha256": "3515b3ddaf7e35d7e79c8b8cf290ca6d48d715b41587ddb6f10ffb8c24ee804a",
+    "archived_sha256": "3515b3ddaf7e35d7e79c8b8cf290ca6d48d715b41587ddb6f10ffb8c24ee804a",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/conferir_versoes_com_direcao.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\conferir_versoes_com_direcao.py",
+    "source_bytes": 2348,
+    "archived_bytes": 2348,
+    "source_sha256": "014dd1369d6e4e6b79eb36f44203a9fae0583671fa370ccef188a0b103031826",
+    "archived_sha256": "014dd1369d6e4e6b79eb36f44203a9fae0583671fa370ccef188a0b103031826",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/consolidar_referencias.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\consolidar_referencias.py",
+    "source_bytes": 7773,
+    "archived_bytes": 7773,
+    "source_sha256": "8582e4ef3696421310b4ec3c580e3cbb535dd22cbd4f112273866b8b89daed38",
+    "archived_sha256": "8582e4ef3696421310b4ec3c580e3cbb535dd22cbd4f112273866b8b89daed38",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/create_individual_teaser_pdfs.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\create_individual_teaser_pdfs.py",
+    "source_bytes": 7225,
+    "archived_bytes": 7225,
+    "source_sha256": "5b5b0fa1089118d3f9350a144ca30a5e757fec3527f24eeee6b975c8445ce2ac",
+    "archived_sha256": "5b5b0fa1089118d3f9350a144ca30a5e757fec3527f24eeee6b975c8445ce2ac",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/create_individual_teaser_pdfs_v19.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\create_individual_teaser_pdfs_v19.py",
+    "source_bytes": 7354,
+    "archived_bytes": 7354,
+    "source_sha256": "dd4f053a49921937fe5132182245f49aea7ac29a992e2883acfdb99b1831b74b",
+    "archived_sha256": "dd4f053a49921937fe5132182245f49aea7ac29a992e2883acfdb99b1831b74b",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/create_individual_teaser_pdfs_v20.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\create_individual_teaser_pdfs_v20.py",
+    "source_bytes": 7416,
+    "archived_bytes": 7416,
+    "source_sha256": "7ba7dd21af27e578cd32dd613e1e84064e8945454bfb6bca4c45503dd631d645",
+    "archived_sha256": "7ba7dd21af27e578cd32dd613e1e84064e8945454bfb6bca4c45503dd631d645",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/inspecionar_videos.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\inspecionar_videos.py",
+    "source_bytes": 2904,
+    "archived_bytes": 2904,
+    "source_sha256": "3c749cb92cb2854445ce714ea7f108fe7deec5e47d013b7fbf38836b2cd0c95c",
+    "archived_sha256": "3c749cb92cb2854445ce714ea7f108fe7deec5e47d013b7fbf38836b2cd0c95c",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/ler_referencias_video.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\ler_referencias_video.py",
+    "source_bytes": 2224,
+    "archived_bytes": 2224,
+    "source_sha256": "9d52822f88fba77f90e5fe22523443e2266f7431aa586855a994a45e53bf60d6",
+    "archived_sha256": "9d52822f88fba77f90e5fe22523443e2266f7431aa586855a994a45e53bf60d6",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/preparar_leitor_video.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\preparar_leitor_video.py",
+    "source_bytes": 842,
+    "archived_bytes": 842,
+    "source_sha256": "03215528c97969f8f13e0b11f81264eb7fb9f7c8819079ae0c35291885fed106",
+    "archived_sha256": "03215528c97969f8f13e0b11f81264eb7fb9f7c8819079ae0c35291885fed106",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/processar_conjunto.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\processar_conjunto.py",
+    "source_bytes": 731,
+    "archived_bytes": 731,
+    "source_sha256": "43c86ba407f251f69bd831fc934848a94f81714c44c4eb90baa9c1ae224fe889",
+    "archived_sha256": "43c86ba407f251f69bd831fc934848a94f81714c44c4eb90baa9c1ae224fe889",
+    "credential_redaction_or_bom_normalization": false
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/referencias_usuario.json",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\referencias_usuario.json",
+    "source_bytes": 1973,
+    "archived_bytes": 1972,
+    "source_sha256": "901c338bf4d44014a0afcbe2f726b7dce353f11e9befa182300cceebf08d2846",
+    "archived_sha256": "2dd5b291c51f3f3b53cf4f906c05f2739a99dfb9acfcfecd46617397f7d369e1",
+    "credential_redaction_or_bom_normalization": true
+  },
+  {
+    "repository_path": "arquivo/teasers/dados_e_metodo/verificar_fontes.py",
+    "source_path": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\verificar_fontes.py",
+    "source_bytes": 4714,
+    "archived_bytes": 4714,
+    "source_sha256": "9065ccb9d659fb1b19be14198feb50fe7a3b493722b7e7c1644a079d1bc30449",
+    "archived_sha256": "9065ccb9d659fb1b19be14198feb50fe7a3b493722b7e7c1644a079d1bc30449",
+    "credential_redaction_or_bom_normalization": false
+  }
+]

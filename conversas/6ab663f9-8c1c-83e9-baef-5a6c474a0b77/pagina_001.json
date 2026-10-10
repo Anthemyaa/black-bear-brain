@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "thread": {
+    "id": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+    "kind": "chatgpt",
+    "title": "Transcrever vídeos",
+    "preview": "Sim. Se você enviar o vídeo aqui, consigo trabalhar com ele de três formas:\n\n1. **Assistir e analisar a parte visual**, incluindo cenas, textos na tela, cortes, estrutura, elementos gráficos e o que está acontecendo.\n2. **Ouvir e transcrever a fala**, preservando o conteúdo dito. Também posso organizar por falante quando for possível distinguir as vozes.\n3. **Analisar vídeo + áudio juntos**, por exemplo para entender roteiro, hook, ritmo, AIDA, argumentos, edição, o que funciona e o que pode ser aproveitado como referência.\n\nTambém posso entregar a transcrição **literal**, **limpa** ou **com timestamps**, dependendo do que você precisar.\n\nPode me mandar o vídeo diretamente.",
+    "status": {
+      "type": "idle"
+    },
+    "cwd": null,
+    "createdAt": 1790338042.120978,
+    "updatedAt": 1790338068.497194
+  },
+  "page": {
+    "order": "newest_first",
+    "limit": 10,
+    "nextCursor": null,
+    "hasMore": false
+  },
+  "recoveredAt": "2026-10-09",
+  "scope": "User and assistant visible messages only; internal reasoning and tool command arguments excluded",
+  "turns": [
+    {
+      "id": "ec59fd74-5212-4291-8ff6-817d73658c04",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1790338035.305,
+      "completedAt": 1790338059.489889,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "ec59fd74-5212-4291-8ff6-817d73658c04",
+          "content": [
+            {
+              "type": "text",
+              "text": "Você consegue assistir, ouvir e transcrever vídeos?"
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "b6fa9cc2-7e0d-4ecf-a7f9-4f7b284c19bf",
+          "text": "Sim. Se você enviar o vídeo aqui, consigo trabalhar com ele de três formas:\n\n1. **Assistir e analisar a parte visual**, incluindo cenas, textos na tela, cortes, estrutura, elementos gráficos e o que está acontecendo.\n2. **Ouvir e transcrever a fala**, preservando o conteúdo dito. Também posso organizar por falante quando for possível distinguir as vozes.\n3. **Analisar vídeo + áudio juntos**, por exemplo para entender roteiro, hook, ritmo, AIDA, argumentos, edição, o que funciona e o que pode ser aproveitado como referência.\n\nTambém posso entregar a transcrição **literal**, **limpa** ou **com timestamps**, dependendo do que você precisar.\n\nPode me mandar o vídeo diretamente."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "date": "09/10/2026",
+  "status": "Revisão proposta após pedido de um pouco mais de desenvolvimento. Sem aprovação, captação ou teste no servidor.",
+  "scripts": [
+    {
+      "id": 1,
+      "slug": "Galpao",
+      "title": "Galpão",
+      "duration": 11,
+      "takes": "2 takes no galpão",
+      "conditional": false,
+      "context": "Nova missão de retirada de veículo aleatório para venda no desmanche do airfield. A oportunidade tem prazo: ao terminar, o carro desaparece. O teaser apresenta surpresa, objetivo e pressão de tempo.",
+      "direction": "Começar junto da porta, com o pé de cabra em ação. Revelar o carro antes de acompanhar sua saída. A última parte do segundo take sustenta o objetivo de venda. Porta, ignição e motor dão ritmo, sem diálogo ou locução.",
+      "beats": [
+        [
+          0,
+          2,
+          "Conclusão da abertura verdadeira com pé de cabra; a porta começa a revelar o interior.",
+          "Qual carro vai sair?"
+        ],
+        [
+          2,
+          5,
+          "Revelar o veículo recebido. A câmera deixa o modelo reconhecível.",
+          "Nova missão: Galpão\nO veículo é aleatório."
+        ],
+        [
+          5,
+          8.5,
+          "No segundo take, o carro começa a sair. A mudança de movimento dá consequência à descoberta.",
+          "Leve ao desmanche.\nVenda antes do prazo."
+        ],
+        [
+          8.5,
+          11,
+          "Encerramento sobre o último quadro ou fundo simples.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: curiosidade pelo carro, revelação da missão, oportunidade de venda com prazo e convite. Ogilvy: aleatoriedade e prazo sustentam o hook e a consequência.",
+      "capture": "Filmar somente o fim da interação e a saída. Não é preciso viajar ao desmanche. Não informar minutos, preço ou seguranças ainda não confirmados. A edição não representa abertura instantânea normal."
+    },
+    {
+      "id": 2,
+      "slug": "Porto",
+      "title": "Porto",
+      "duration": 10,
+      "takes": "2 takes no mesmo porto",
+      "conditional": false,
+      "context": "Nova missão iniciada com Habilitação Náutica. O barco deve ser vendido em outro porto que compre sua cor, dentro do prazo. O teaser acrescenta a regra da cor à oportunidade de entrega.",
+      "direction": "Começar com o barco no cais. Usar o primeiro take também para destacar sua cor. Cortar para o mesmo barco se afastando. Água e motor conduzem a peça; enquadramento limpo e continuidade de jogador e veículo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Barco da missão junto ao cais, pronto para sair.",
+          "Esse barco tem destino."
+        ],
+        [
+          2,
+          5,
+          "No mesmo take, destacar a cor com enquadramento ou recorte, sem trocar de barco.",
+          "Nova missão: Porto\nA cor define o comprador."
+        ],
+        [
+          5,
+          8,
+          "Segundo take: o barco deixa o porto. O movimento inicia visualmente o trabalho anunciado.",
+          "Entregue em outro porto\ne venda."
+        ],
+        [
+          8,
+          10,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: curiosidade pelo destino, comprador definido pela cor, oportunidade de entrega e venda, convite. Ogilvy: mostrar a particularidade da missão em vez de anunciar apenas um barco.",
+      "capture": "Não gravar porto errado, recusa ou entrega completa. Conferir cor e barco reais. A venda é no comprador compatível; qualquer porto não serve. Não inventar valor, prazo numérico ou desaparecimento do barco."
+    },
+    {
+      "id": 3,
+      "slug": "Madeireira",
+      "title": "Madeireira",
+      "duration": 11,
+      "takes": "2 takes na madeireira",
+      "conditional": false,
+      "context": "Nova missão com Habilitação de Caminhão: retirar o dumper, levá-lo a uma das duas pedreiras, estacionar e vender pelo trader no prazo. A peça apresenta o porte do serviço e seu destino.",
+      "direction": "Começar baixo, perto da roda e da frente. Abrir o plano para reconhecer a madeireira e acompanhar a saída do dumper. O segundo take pode fornecer revelação e movimento. Som do motor valoriza o peso do veículo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Roda e frente do dumper passam perto da câmera.",
+          "Olha o tamanho do serviço."
+        ],
+        [
+          2,
+          5,
+          "Plano aberto revela o veículo na madeireira e situa o início da atividade.",
+          "Nova missão: Madeireira\nRetire o dumper."
+        ],
+        [
+          5,
+          8.5,
+          "Continuar o take acompanhando a saída. O destino aparece no texto, sem exigir outra localização.",
+          "Leve à pedreira\ne venda."
+        ],
+        [
+          8.5,
+          11,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: escala do veículo, identificação do novo serviço, objetivo de transporte e venda, convite. Ogilvy: usar a forma física e o processo real como matéria do anúncio.",
+      "capture": "Não filmar trajeto completo, toras ou carregamento inventado. Na missão real, estacionar e vender são ações distintas. Não anunciar preço, minutos ou conclusão automática ao chegar."
+    },
+    {
+      "id": 4,
+      "slug": "Postos_militares",
+      "title": "Postos militares",
+      "duration": 10,
+      "takes": "2 takes no mesmo posto",
+      "conditional": false,
+      "context": "Novos postos defendidos por bots e zumbis, com uma sala de recompensa que exige Cartão do Posto Militar. A peça desenvolve o contraste entre resistência no caminho e acesso ao objetivo.",
+      "direction": "Primeiro take reconhece o posto e um defensor verdadeiro. No segundo, captar o fim da interação com o cartão e a abertura da sala. A câmera passa da área defendida ao objetivo, sem encenar combate completo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Posto reconhecível e defensor real visível.",
+          "Trouxe o cartão?"
+        ],
+        [
+          2,
+          5,
+          "Continuar o primeiro take, deixando a defesa do local perceptível.",
+          "Novos postos militares\nDefensores no caminho."
+        ],
+        [
+          5,
+          8,
+          "Fim da interação verdadeira e abertura da sala. Revelar o interior correspondente.",
+          "O cartão abre\na sala de loot."
+        ],
+        [
+          8,
+          10,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: pergunta sobre o requisito, descoberta de um posto defendido, acesso ao loot como objetivo e convite. Ogilvy: cartão e porta demonstram a promessa específica.",
+      "capture": "O jogador já possui o cartão. Não inventar sua origem, leitor eletrônico, loot específico ou obrigação de eliminar todos para abrir. A tomada usa o fim da interação, sem definir seu tempo normal."
+    },
+    {
+      "id": 5,
+      "slug": "Olgas",
+      "title": "Olgas destruídos",
+      "duration": 11,
+      "takes": "1 captura com 2 enquadramentos",
+      "conditional": false,
+      "context": "Abrir o porta-malas de um Olga participante com lockpick pode fornecer Habilitação Náutica ou de Caminhão. O achado permite iniciar outra atividade. A chance e a elegibilidade não devem virar garantia.",
+      "direction": "Começar na carcaça e no porta-malas. Mostrar o fim da abertura e, depois, o item verdadeiro obtido, com inserção curta de inventário quando necessária. A descoberta desenvolve a mesma cena, sem viagem à missão seguinte.",
+      "beats": [
+        [
+          0,
+          2,
+          "Carcaça e porta-malas do Olga participante.",
+          "Parece só sucata."
+        ],
+        [
+          2,
+          5,
+          "Lockpick e conclusão da abertura verdadeira.",
+          "Olgas destruídos\nAbra o porta-malas com lockpick."
+        ],
+        [
+          5,
+          8.5,
+          "Inserção legível da habilitação realmente encontrada na execução.",
+          "Uma habilitação pode iniciar\nsua próxima missão."
+        ],
+        [
+          8.5,
+          11,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: contraste com a sucata, descoberta da interação, habilitação como oportunidade de missão e convite. Ogilvy: a consequência do item dá valor à exploração.",
+      "capture": "Usar um Olga participante e um achado real. Não fabricar documento físico ou garantir drop. A fonte não confirma que todo carro destruído tenha a interação. Condensar somente o fim da abertura."
+    },
+    {
+      "id": 6,
+      "slug": "Lenhador",
+      "title": "Lenhador",
+      "duration": 10,
+      "takes": "2 takes captados separadamente",
+      "conditional": false,
+      "context": "Novo farm inicial de madeira, com venda de toras, gravetos e cascas ao Lenhador. É uma atividade diferente da missão de dumper. A peça desenvolve o produto obtido até seu comprador.",
+      "direction": "Um take da obtenção e coleta de produto de madeira aceito; outro do Lenhador e da venda verdadeira. Não é necessário registrar o deslocamento entre eles. Som da atividade marca a primeira parte; o comprador encerra a oportunidade.",
+      "beats": [
+        [
+          0,
+          2,
+          "Obtenção verdadeira de produto de madeira aceito pelo Lenhador.",
+          "Madeira também rende."
+        ],
+        [
+          2,
+          5,
+          "Continuar a coleta no mesmo take, tornando o produto reconhecível.",
+          "Novo farm: Lenhador\nColete madeira."
+        ],
+        [
+          5,
+          8,
+          "Segundo take: comprador real e conclusão da venda, sem destacar valores não conferidos.",
+          "Leve ao Lenhador\ne venda."
+        ],
+        [
+          8,
+          10,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: madeira associada a renda, novo farm, demonstração do comprador e venda, convite. Ogilvy: oportunidade concreta sem adjetivos de facilidade ou lucro maior.",
+      "capture": "Escolher produto aceito e mostrar venda real. Não prometer qualquer tipo de madeira, ganho fácil, rápido ou comparativamente maior. Os takes podem ser feitos separadamente."
+    },
+    {
+      "id": 7,
+      "slug": "Pedreiros",
+      "title": "Pedreiros",
+      "duration": 11,
+      "takes": "2 takes no mesmo evento",
+      "conditional": true,
+      "context": "Nova variante de inimigos em construções: tiros não causam dano, o combate é corpo a corpo e derrotar todos libera itens de construção. O desenvolvimento mostra por que trocar de abordagem e o que buscar.",
+      "direction": "No primeiro take, deixar claro que o pedreiro continua após receber tiros. Cortar para ação corpo a corpo elegível. Interromper o som dos disparos na mudança. Não é preciso concluir o combate nem abrir a recompensa.",
+      "beats": [
+        [
+          0,
+          2,
+          "Tiros atingem o pedreiro na execução verdadeira.",
+          "Pode guardar as balas."
+        ],
+        [
+          2,
+          5,
+          "O inimigo continua no confronto sem dano dos tiros.",
+          "Novo evento: Pedreiros\nTiros não causam dano."
+        ],
+        [
+          5,
+          8.5,
+          "Ação corpo a corpo válida. O take mostra parte do confronto, sem sugerir vitória por um golpe.",
+          "Derrote todos.\nLibere loot de construção."
+        ],
+        [
+          8.5,
+          11,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "AIDA: surpresa, demonstração da imunidade, combate válido com objetivo de construção e convite. Ogilvy: a regra distintiva gera o hook e seu motivo.",
+      "capture": "Captação condicionada à versão pronta. Confirmar armas ou ações elegíveis. Não inventar posse do loot, dano, recipiente ou recompensa específica. A liberação exige derrotar todos, não apenas o inimigo mostrado."
+    },
+    {
+      "id": 8,
+      "slug": "Ponte_da_Black",
+      "title": "Ponte da Black",
+      "duration": 10,
+      "takes": "1 take contínuo da ponte",
+      "conditional": false,
+      "context": "A Black recebe ponte nova, descrita como entrada obrigatória para o mercado negro. O teaser desenvolve a mudança desde a aproximação até a compreensão do acesso.",
+      "direction": "Um movimento contínuo reconhece a ponte e sua ligação à Black. Pode acompanhar uma travessia ou usar plano geral que se aproxima. Três momentos de enquadramento no mesmo take; ambiente e passos sustentam o movimento.",
+      "beats": [
+        [
+          0,
+          2,
+          "Começo da aproximação, com a ligação ainda se revelando.",
+          "A entrada da Black mudou."
+        ],
+        [
+          2,
+          5,
+          "O mesmo movimento torna a ponte nova claramente reconhecível.",
+          "Nova ponte da Black"
+        ],
+        [
+          5,
+          8,
+          "Continuar a travessia ou revelar a ligação da ponte à Black.",
+          "Para entrar,\natravesse a ponte."
+        ],
+        [
+          8,
+          10,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "Notícia, revelação de caminho e consequência prática, com convite final. AIDA orienta atenção e continuidade; não é preciso inventar benefício para forçar desejo.",
+      "capture": "Usar ponte e acesso reais. Não acrescentar emboscada, segurança garantida, atalho ou ganho econômico. Não é necessário filmar traders ou a chegada ao interior do mercado."
+    },
+    {
+      "id": 9,
+      "slug": "Patrol",
+      "title": "Patrol",
+      "duration": 9,
+      "takes": "1 take com revelação do céu",
+      "conditional": true,
+      "context": "Novo helicóptero de patrulha com rota e aparecimento por tempo. Sua função de entrada nas progressões era proposta. A peça desenvolve a percepção do som até a identificação do evento.",
+      "direction": "Começar com rotor fora de quadro. O mesmo movimento de câmera sobe e revela a passagem verdadeira do helicóptero. Seguir por um breve trecho, sem encenar combate. Som real e revelação visual são suficientes.",
+      "beats": [
+        [
+          0,
+          2,
+          "Ambiente real da passagem, com rotor audível antes da revelação completa.",
+          "O céu ganhou uma patrulha."
+        ],
+        [
+          2,
+          4,
+          "A câmera sobe e começa a revelar o helicóptero.",
+          "Sem texto novo. O hook sai aos 2 s."
+        ],
+        [
+          4,
+          7,
+          "Passagem do helicóptero verdadeiro na rota configurada.",
+          "Novo evento: Patrol\nHelicóptero de patrulha."
+        ],
+        [
+          7,
+          9,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "Atenção pelo som e hook, revelação visual, identificação específica e convite. O breve intervalo sem texto deixa a imagem desenvolver o anúncio.",
+      "capture": "Captação condicionada ao evento disponível. Não substituir por helicóptero de jogador, prometer disparos, perseguição ou chave. Não confundir com o helicóptero distinto acionado por área."
+    },
+    {
+      "id": 10,
+      "slug": "Pseudo_no_laboratorio",
+      "title": "Pseudo no laboratório",
+      "duration": 11,
+      "takes": "2 takes no laboratório",
+      "conditional": true,
+      "context": "Mudança descrita para o PseudoGiant: deixa a arena própria e integra o laboratório junto de mutantes. A peça desenvolve cenário, companhia e revelação da criatura, sem combate.",
+      "direction": "Primeiro take reconhece o laboratório e mostra os mutantes verdadeiros. Segundo revela o Pseudo nesse cenário. A aproximação e o som ambiente sustentam expectativa. Sem ataque, desmaio ou perseguição encenada.",
+      "beats": [
+        [
+          0,
+          2,
+          "Laboratório da versão nova; enquadramento estabelece o ambiente.",
+          "Ele mudou de endereço."
+        ],
+        [
+          2,
+          5,
+          "No mesmo take, mostrar mutantes realmente presentes no cenário correspondente.",
+          "Agora, no laboratório."
+        ],
+        [
+          5,
+          8.5,
+          "Segundo take revela o Pseudo junto dos mutantes, com continuidade do local.",
+          "Pseudo.\nE ele vem acompanhado."
+        ],
+        [
+          8.5,
+          11,
+          "Encerramento.",
+          "Black Bear\nAcompanhe a nova temporada."
+        ]
+      ],
+      "persuasion": "Curiosidade sobre quem mudou, cenário novo, presença da criatura e companhia, convite. Ogilvy: localização e mutantes sustentam o desenvolvimento factual do hook.",
+      "capture": "Captação condicionada à versão nova. Usar criatura e mutantes realmente presentes no laboratório. Não usar teste fora do local como representação, anunciar criatura inédita ou inventar acesso e recompensa."
+    }
+  ]
+}

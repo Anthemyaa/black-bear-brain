@@ -1,0 +1,107 @@
+{
+  "verified_at": "2026-10-09T14:35:05.773103+00:00",
+  "recording": "5Dki2CljVot2",
+  "operation": "Current file identity and recovered ASR coverage verification; no new transcription run",
+  "tracks": [
+    {
+      "source": "1-inocuo__.flac",
+      "speaker": "inocuo__",
+      "original_path": "C:\\Users\\Izabella Villar\\Downloads\\1-inocuo__.flac",
+      "attachment_path": "C:\\Users\\IZABEL~1\\AppData\\Local\\Temp\\codex-file-preview-T50cjv\\1-inocuo__.flac",
+      "sha256": "b4c40a757736e93f4df3218f7809e59d8e1332f8ec7bf01bef50db72ce724fb3",
+      "identical_to_referenced_attachment": true,
+      "duration_seconds": 9803.617395833333,
+      "processed_until": 9803.617375,
+      "previous_decoded_duration": 9803.617396,
+      "coverage": "complete_in_recovered_asr"
+    },
+    {
+      "source": "2-anthemya.flac",
+      "speaker": "anthemya",
+      "original_path": "C:\\Users\\Izabella Villar\\Downloads\\2-anthemya.flac",
+      "attachment_path": "C:\\Users\\IZABEL~1\\AppData\\Local\\Temp\\codex-file-preview-1s1cfb\\2-anthemya.flac",
+      "sha256": "9421376e3a0ea87019a179883645fdffde2b20893bb16a6ba89e35e4764c6331",
+      "identical_to_referenced_attachment": true,
+      "duration_seconds": 11381.6210625,
+      "processed_until": 11381.504,
+      "previous_decoded_duration": 11381.504,
+      "coverage": "complete_in_recovered_asr"
+    },
+    {
+      "source": "3-qmxhy2tczwfy.flac",
+      "speaker": "qmxhy2tczwfy",
+      "original_path": "C:\\Users\\Izabella Villar\\Downloads\\3-qmxhy2tczwfy.flac",
+      "attachment_path": "C:\\Users\\IZABEL~1\\AppData\\Local\\Temp\\codex-file-preview-KzMRXy\\3-qmxhy2tczwfy.flac",
+      "sha256": "cb28924afd6483f7c1d966aab5e3111118e88d69f03ee73eface6a85cf03b74b",
+      "identical_to_referenced_attachment": true,
+      "duration_seconds": 11366.1965,
+      "processed_until": 11366.1965,
+      "previous_decoded_duration": 11366.1965,
+      "coverage": "complete_in_recovered_asr"
+    },
+    {
+      "source": "4-blacksvks.flac",
+      "speaker": "blacksvks",
+      "original_path": "C:\\Users\\Izabella Villar\\Downloads\\4-blacksvks.flac",
+      "attachment_path": "C:\\Users\\IZABEL~1\\AppData\\Local\\Temp\\codex-file-preview-Ur73qW\\4-blacksvks.flac",
+      "sha256": "80252f30831d1d52709b21ba240734a56fbb618e4abeee2c52e820d5d01a7a3c",
+      "identical_to_referenced_attachment": true,
+      "duration_seconds": 8428.71825,
+      "processed_until": 8428.71825,
+      "previous_decoded_duration": 8428.71825,
+      "coverage": "complete_in_recovered_asr"
+    },
+    {
+      "source": "5-_lyingfromyou.flac",
+      "speaker": ".lyingfromyou",
+      "original_path": "C:\\Users\\Izabella Villar\\Downloads\\5-_lyingfromyou.flac",
+      "attachment_path": "C:\\Users\\IZABEL~1\\AppData\\Local\\Temp\\codex-file-preview-lOxPLc\\5-_lyingfromyou.flac",
+      "sha256": "504e28ed7975e21717fcae731c72640d40bbc3bd1284f59120bbb772691e0d96",
+      "identical_to_referenced_attachment": true,
+      "duration_seconds": 11388.068895833334,
+      "processed_until": 11388.068875,
+      "previous_decoded_duration": 11388.068896,
+      "coverage": "complete_in_recovered_asr"
+    },
+    {
+      "source": "6-censoreed_.flac",
+      "speaker": "censoreed_",
+      "original_path": "C:\\Users\\Izabella Villar\\Downloads\\6-censoreed_.flac",
+      "attachment_path": "C:\\Users\\IZABEL~1\\AppData\\Local\\Temp\\codex-file-preview-ZTWM0R\\6-censoreed_.flac",
+      "sha256": "e12ef30a98b30cd35ee4300dcee70be46694b98f41edfddec4c5726793319183",
+      "identical_to_referenced_attachment": true,
+      "duration_seconds": 11386.6353125,
+      "processed_until": 11386.5386875,
+      "previous_decoded_duration": 11386.538667,
+      "coverage": "complete_in_recovered_asr"
+    }
+  ],
+  "transcript_fragments": 1597,
+  "fragments_by_speaker": {
+    "qmxhy2tczwfy": 963,
+    "inocuo__": 180,
+    "anthemya": 152,
+    "blacksvks": 120,
+    ".lyingfromyou": 142,
+    "censoreed_": 40
+  },
+  "review_marked": 149,
+  "no_reliable_text": 50,
+  "source_transcript_sha256": "abf8016a94c30c7e0cf90301c1da19a7a6005310ea80fbc344ead46c6eade1d7",
+  "redacted_source_lines": [
+    1510
+  ],
+  "recovered_sync_evidence": {
+    "wav": "5Dki2CljVot2.wav",
+    "wav_duration_seconds": 11385.6,
+    "method": "Continuous full-recording comparison at shared timestamps: WAV waveform fitted to all six FLAC waveforms in two-second windows, excluding saturation. Silent windows have no identifiable voice. Gain can vary; this verifies timing/content correspondence, not a verbatim human transcription.",
+    "active_windows": 4956,
+    "correlation_above_0_9": 4956,
+    "fraction_above_0_9": 1.0
+  },
+  "limitations": [
+    "ASR is automatic, not a human verbatim review.",
+    "Existing waveform sync check was inspected, not rerun.",
+    "Source identity is verified now; server implementation is not tested."
+  ]
+}

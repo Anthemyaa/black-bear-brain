@@ -1,0 +1,367 @@
+{
+  "date": "09/10/2026",
+  "status": "Revisão proposta: CTA para Discord, textos em momentos distintos, Pedreiros refeito e ponte retirada da seleção de eventos. Sem aprovação, captação ou teste no servidor.",
+  "excluded": {
+    "title": "Ponte da Black",
+    "reason": "Mudança de acesso ao mercado negro, não evento. PDF anterior preservado apenas como histórico, fora da seleção ativa."
+  },
+  "scripts": [
+    {
+      "id": 1,
+      "slug": "Galpao",
+      "title": "Galpão",
+      "duration": 10.5,
+      "takes": "2 takes no galpão",
+      "conditional": false,
+      "context": "Nova missão de retirada de veículo aleatório para venda no desmanche do airfield. A oportunidade tem prazo: ao terminar, o carro desaparece. O teaser apresenta surpresa, objetivo e pressão de tempo.",
+      "direction": "Começar junto da porta, com o pé de cabra em ação. Revelar o carro antes de acompanhar sua saída. A última parte do segundo take sustenta o objetivo de venda. Porta, ignição e motor dão ritmo, sem diálogo ou locução.",
+      "beats": [
+        [
+          0,
+          2,
+          "A porta do galpão começa a abrir depois de o jogador usar o pé de cabra.",
+          "Qual carro vai sair?"
+        ],
+        [
+          2,
+          3.5,
+          "A porta revela o carro da missão.",
+          "Nova missão: Galpão"
+        ],
+        [
+          3.5,
+          7.5,
+          "Segundo take: o carro sai do galpão, iniciando o deslocamento.",
+          "Veículo aleatório.\nVenda no desmanche antes do prazo."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento: logo oficial, identificação da temporada e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: curiosidade pelo carro, revelação da missão, oportunidade de venda com prazo e convite ao Discord. Ogilvy: aleatoriedade e prazo sustentam o hook e a consequência.",
+      "capture": "Captar a porta abrindo após a interação com o pé de cabra. Na edição, aproveitar apenas os últimos instantes dessa interação. Não é preciso filmar o caminho até o desmanche. Não informar minutos, preço ou presença de seguranças ainda sem confirmação.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 2,
+      "slug": "Porto",
+      "title": "Porto",
+      "duration": 10.5,
+      "takes": "2 takes no mesmo porto",
+      "conditional": false,
+      "context": "Nova missão iniciada com Habilitação Náutica. O jogador retira um barco e o vende em outro porto, dentro do prazo. Cada porto compra uma cor específica: o barco precisa chegar ao comprador que aceita sua cor. A relação exata entre cores e portos ainda não foi informada.",
+      "direction": "Começar com o barco no cais. Usar o primeiro take também para destacar sua cor. Cortar para o mesmo barco se afastando. Água e motor conduzem a peça; enquadramento limpo e continuidade de jogador e veículo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Barco da missão no cais, pronto para sair.",
+          "Esse barco tem destino."
+        ],
+        [
+          2,
+          3.5,
+          "Enquadramento que deixa a cor do barco visível.",
+          "Nova missão: Porto"
+        ],
+        [
+          3.5,
+          7.5,
+          "Segundo take: o mesmo barco se afasta do cais, iniciando a viagem.",
+          "Venda no porto que compra\na cor do seu barco."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: curiosidade pelo destino, identificação da nova missão, oportunidade de venda ao comprador correto e ação de entrar no Discord. Ogilvy: explicar a regra específica com uma frase completa e imagem coerente.",
+      "capture": "Não gravar porto errado, recusa ou entrega completa. Conferir cor e barco reais. A venda é no comprador compatível; qualquer porto não serve. Não inventar valor, prazo numérico ou desaparecimento do barco.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 3,
+      "slug": "Madeireira",
+      "title": "Madeireira",
+      "duration": 10.5,
+      "takes": "2 takes na madeireira",
+      "conditional": false,
+      "context": "Nova missão com Habilitação de Caminhão: retirar o dumper, levá-lo a uma das duas pedreiras, estacionar e vender pelo trader no prazo. A peça apresenta o porte do serviço e seu destino.",
+      "direction": "Começar baixo, perto da roda e da frente. Abrir o plano para reconhecer a madeireira e acompanhar a saída do dumper. O segundo take pode fornecer revelação e movimento. Som do motor valoriza o peso do veículo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Roda e frente do dumper passam perto da câmera.",
+          "Olha o tamanho do serviço."
+        ],
+        [
+          2,
+          3.5,
+          "O plano aberto situa o veículo na madeireira.",
+          "Nova missão: Madeireira"
+        ],
+        [
+          3.5,
+          7.5,
+          "Continuar o segundo take, acompanhando a saída do dumper.",
+          "Retire na madeireira.\nLeve à pedreira e venda."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: escala do veículo, identificação do novo serviço, objetivo de transporte e venda, convite ao Discord. Ogilvy: usar a forma física e o processo real como matéria do anúncio.",
+      "capture": "Não filmar trajeto completo, toras ou carregamento inventado. Na missão real, estacionar e vender são ações distintas. Não anunciar preço, minutos ou conclusão automática ao chegar.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 4,
+      "slug": "Postos_militares",
+      "title": "Postos militares",
+      "duration": 10.5,
+      "takes": "2 takes no mesmo posto",
+      "conditional": false,
+      "context": "Novos postos defendidos por bots e zumbis, com uma sala de recompensa que exige Cartão do Posto Militar. A peça desenvolve o contraste entre resistência no caminho e acesso ao objetivo.",
+      "direction": "Primeiro take reconhece o posto e um defensor verdadeiro. No segundo, captar o fim da interação com o cartão e a abertura da sala. A câmera passa da área defendida ao objetivo, sem encenar combate completo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Posto reconhecível, com defensor visível.",
+          "Trouxe o cartão?"
+        ],
+        [
+          2,
+          3.5,
+          "O primeiro take mantém o posto e sua defesa reconhecíveis.",
+          "Novos postos militares"
+        ],
+        [
+          3.5,
+          7.5,
+          "Segundo take: após o uso do cartão, a porta abre e revela a sala de recompensa.",
+          "Enfrente os defensores.\nO cartão abre a sala de loot."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: pergunta sobre o requisito, descoberta de um posto defendido, acesso ao loot como objetivo e convite ao Discord. Ogilvy: cartão e porta demonstram a promessa específica.",
+      "capture": "O jogador já possui o cartão. Captar os últimos instantes da interação na porta e a abertura da sala. Não inventar origem do cartão, leitor eletrônico, loot específico ou obrigação de eliminar todos para abrir.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 5,
+      "slug": "Olgas",
+      "title": "Olgas destruídos",
+      "duration": 10.5,
+      "takes": "1 captura com 2 enquadramentos",
+      "conditional": false,
+      "context": "Abrir o porta-malas de um Olga participante com lockpick pode fornecer Habilitação Náutica ou de Caminhão. O achado permite iniciar outra atividade. A chance e a elegibilidade não devem virar garantia.",
+      "direction": "Começar na carcaça e no porta-malas. Mostrar o fim da abertura e, depois, o item verdadeiro obtido, com inserção curta de inventário quando necessária. A descoberta desenvolve a mesma cena, sem viagem à missão seguinte.",
+      "beats": [
+        [
+          0,
+          2,
+          "Carcaça e porta-malas de um Olga participante.",
+          "Parece só sucata."
+        ],
+        [
+          2,
+          3.5,
+          "Mostrar o uso de lockpick e o porta-malas abrindo.",
+          "Olgas destruídos"
+        ],
+        [
+          3.5,
+          7.5,
+          "Inserção legível de uma habilitação realmente encontrada.",
+          "Uma habilitação pode iniciar\nsua próxima missão."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: contraste com a sucata, descoberta da interação, habilitação como oportunidade de missão e convite ao Discord. Ogilvy: a consequência do item dá valor à exploração.",
+      "capture": "Usar Olga participante e achado real. Captar a abertura do porta-malas e o item obtido; a edição usa os últimos instantes da interação. Habilitação é possibilidade, não garantia. A fonte não confirma que todo carro destruído participe.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 6,
+      "slug": "Lenhador",
+      "title": "Lenhador",
+      "duration": 10.5,
+      "takes": "2 takes captados separadamente",
+      "conditional": false,
+      "context": "Novo farm inicial de madeira, com venda de toras, gravetos e cascas ao Lenhador. É uma atividade diferente da missão de dumper. A peça desenvolve o produto obtido até seu comprador.",
+      "direction": "Um take da obtenção e coleta de produto de madeira aceito; outro do Lenhador e da venda verdadeira. Não é necessário registrar o deslocamento entre eles. Som da atividade marca a primeira parte; o comprador encerra a oportunidade.",
+      "beats": [
+        [
+          0,
+          2,
+          "Obtenção de produto de madeira aceito pelo Lenhador.",
+          "Madeira também rende."
+        ],
+        [
+          2,
+          3.5,
+          "Continuar a coleta, mantendo o produto reconhecível.",
+          "Novo farm: Lenhador"
+        ],
+        [
+          3.5,
+          7.5,
+          "Segundo take: comprador real e venda do produto, sem destacar valores não conferidos.",
+          "Colete madeira.\nLeve ao Lenhador e venda."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: madeira associada a renda, novo farm, demonstração do comprador e venda, convite ao Discord. Ogilvy: oportunidade concreta sem adjetivos de facilidade ou lucro maior.",
+      "capture": "Escolher produto aceito e mostrar venda real. Não prometer qualquer tipo de madeira, ganho fácil, rápido ou comparativamente maior. Os takes podem ser feitos separadamente.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 7,
+      "slug": "Pedreiros",
+      "title": "Pedreiros",
+      "duration": 12,
+      "takes": "2 takes de confronto no mesmo local",
+      "conditional": true,
+      "context": "Nova variante de inimigos em construções. Eles são imunes a tiros; devem ser derrotados corpo a corpo. Eliminar todos libera itens de construção. A ideia é confrontar a expectativa de vencer com uma arma de fogo e mostrar a mudança de abordagem.",
+      "direction": "Abrir com uma rajada curta, mostrando jogador e alvo na mesma ação. Quando os tiros param, o inimigo ainda está ativo: essa é a quebra de expectativa. Cortar para confronto próximo com ação corpo a corpo elegível. O contraste entre distância e proximidade dá força ao vídeo.",
+      "beats": [
+        [
+          0,
+          2,
+          "Rajada curta atinge o pedreiro, que continua no confronto. O resultado deve ser registrado no evento real.",
+          "Tiro nenhum resolve aqui."
+        ],
+        [
+          2,
+          3.5,
+          "Os disparos param; manter o inimigo ativo no quadro.",
+          "Novo evento: Pedreiros"
+        ],
+        [
+          3.5,
+          6,
+          "Segundo take: jogador enfrenta o inimigo de perto com ação corpo a corpo válida.",
+          "Aqui, é corpo a corpo."
+        ],
+        [
+          6,
+          9,
+          "Continuar o confronto próximo. O texto apresenta o objetivo, sem encenar o fim da missão.",
+          "Derrote todos.\nLibere loot de construção."
+        ],
+        [
+          9,
+          12,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "AIDA: rajada sem resultado chama atenção; o inimigo ativo revela a regra; a troca para combate próximo mostra o desafio e o objetivo de construção; Discord é a ação. Ogilvy: o contraste demonstrável entre tiros e corpo a corpo sustenta o conceito.",
+      "capture": "Captação condicionada à versão pronta. Confirmar ação ou arma corpo a corpo elegível. Não fabricar ausência de dano ou resistência por edição. Não mostrar liberação de loot por um único golpe. Eliminar todos é condição; posse e recompensa específica não estão definidas.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 9,
+      "slug": "Patrol",
+      "title": "Patrol",
+      "duration": 10.5,
+      "takes": "1 take com revelação do céu",
+      "conditional": true,
+      "context": "Novo helicóptero de patrulha com rota e aparecimento por tempo. Sua função de entrada nas progressões era proposta. A peça desenvolve a percepção do som até a identificação do evento.",
+      "direction": "Começar com rotor fora de quadro. O mesmo movimento de câmera sobe e revela a passagem verdadeira do helicóptero. Seguir por um breve trecho, sem encenar combate. Som real e revelação visual são suficientes.",
+      "beats": [
+        [
+          0,
+          2,
+          "Rotor fora de quadro anuncia a passagem no ambiente real do evento.",
+          "O céu ganhou uma patrulha."
+        ],
+        [
+          2,
+          3.5,
+          "A câmera sobe e revela o helicóptero na rota.",
+          "Novo evento: Patrol"
+        ],
+        [
+          3.5,
+          7.5,
+          "O mesmo take acompanha um breve trecho da passagem verdadeira.",
+          "Helicóptero de patrulha\nna nova temporada."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "Atenção pelo rotor e pelo hook, identificação do novo evento, passagem real da patrulha e convite ao Discord. Nome e explicação aparecem em momentos distintos; a imagem desenvolve a revelação.",
+      "capture": "Captação condicionada ao evento disponível. Não substituir por helicóptero de jogador, prometer disparos, perseguição ou chave. Não confundir com o helicóptero distinto acionado por área.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    },
+    {
+      "id": 10,
+      "slug": "Pseudo_no_laboratorio",
+      "title": "Pseudo no laboratório",
+      "duration": 10.5,
+      "takes": "2 takes no laboratório",
+      "conditional": true,
+      "context": "Mudança descrita para o PseudoGiant: deixa a arena própria e integra o laboratório junto de mutantes. A peça desenvolve cenário, companhia e revelação da criatura, sem combate.",
+      "direction": "Primeiro take reconhece o laboratório e mostra os mutantes verdadeiros. Segundo revela o Pseudo nesse cenário. A aproximação e o som ambiente sustentam expectativa. Sem ataque, desmaio ou perseguição encenada.",
+      "beats": [
+        [
+          0,
+          2,
+          "Laboratório da versão nova; enquadramento estabelece o cenário.",
+          "Ele mudou de endereço."
+        ],
+        [
+          2,
+          3.5,
+          "Mutantes presentes no laboratório aparecem no primeiro take.",
+          "Pseudo no laboratório"
+        ],
+        [
+          3.5,
+          7.5,
+          "Segundo take revela o Pseudo junto dos mutantes no mesmo cenário.",
+          "E ele vem acompanhado."
+        ],
+        [
+          7.5,
+          10.5,
+          "Encerramento com logo oficial e convite ao Discord.",
+          "Logo Black Bear\nPróxima temporada PVE\nEntre no Discord"
+        ]
+      ],
+      "persuasion": "Curiosidade sobre quem mudou, cenário novo, presença da criatura e companhia, convite ao Discord. Ogilvy: localização e mutantes sustentam o desenvolvimento factual do hook.",
+      "capture": "Captação condicionada à versão nova. Usar criatura e mutantes realmente presentes no laboratório. Não usar teste fora do local como representação, anunciar criatura inédita ou inventar acesso e recompensa.",
+      "cta_note": "No encerramento, usar o logo oficial Black Bear. Próxima temporada PVE e Entre no Discord aparecem juntos abaixo dele por três segundos. O convite do Discord deve estar no link ou botão da publicação; nenhum endereço foi inventado."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}Configurações | Black Bear Suporte{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div>
+    <p class="eyebrow">ADMINISTRAÇÃO</p>
+    <h1>Configurações do bot</h1>
+    <p class="muted">Altere o funcionamento do bot sem editar arquivos na máquina.</p>
+  </div>
+</header>
+
+<form action="/settings" method="post" class="settings-stack">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+  <section class="panel settings-panel">
+    <div class="panel-heading"><div><h2>Funcionamento</h2><p>Estas alterações passam a valer nas próximas mensagens.</p></div></div>
+    <div class="settings-body form-grid">
+      <label class="toggle-row span-2">
+        <input type="checkbox" name="bot_enabled" {% if config.bot_enabled %}checked{% endif %}>
+        <div class="toggle-copy"><span class="toggle-title">Respostas automáticas ativas</span><small>Desative para pausar o bot sem desconectar o serviço.</small></div>
+      </label>
+      <label>Intervalo entre respostas
+        <div class="input-suffix"><input type="number" name="bot_cooldown_seconds" min="0" max="300" value="{{ config.bot_cooldown_seconds }}" required><span>segundos</span></div>
+      </label>
+      <label>Retenção de sessões
+        <div class="input-suffix"><input type="number" name="session_retention_days" min="1" max="3650" value="{{ config.session_retention_days }}" required><span>dias</span></div>
+      </label>
+    </div>
+  </section>
+
+  <section class="panel settings-panel">
+    <div class="panel-heading"><div><h2>Discord</h2><p>Use o modo desenvolvedor do Discord para copiar os IDs.</p></div></div>
+    <div class="settings-body form-grid">
+      <label>ID do servidor
+        <input name="discord_guild_id" inputmode="numeric" value="{{ config.discord_guild_id or '' }}" placeholder="Ex.: 123456789012345678">
+      </label>
+      <label>ID do cargo de suporte
+        <input name="support_role_id" inputmode="numeric" value="{{ config.support_role_id or '' }}" placeholder="Cargo mencionado no encaminhamento">
+      </label>
+      <label class="span-2">Categorias de ticket
+        <input name="ticket_category_ids" value="{{ config.ticket_category_ids | sort | join(',') }}" placeholder="Um ou mais IDs separados por vírgula">
+      </label>
+      <label class="span-2">Cargos da equipe ignorados pelo bot
+        <input name="staff_role_ids" value="{{ config.staff_role_ids | sort | join(',') }}" placeholder="IDs separados por vírgula">
+      </label>
+      <label class="span-2">Token do bot
+        <input type="password" name="discord_token" autocomplete="new-password" placeholder="{% if discord_token_configured %}Configurado. Digite somente para substituir.{% else %}Ainda não configurado{% endif %}">
+        <small>O token nunca é exibido novamente. Alterá-lo exige reiniciar o serviço.</small>
+      </label>
+      {% if discord_token_configured %}
+      <label class="check-row span-2"><input type="checkbox" name="remove_discord_token"><span>Remover o token atualmente salvo no painel</span></label>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="panel settings-panel">
+    <div class="panel-heading"><div><h2>Gemini e busca</h2><p>Controle a IA e o nível de confiança exigido para responder.</p></div></div>
+    <div class="settings-body form-grid">
+      <label class="span-2">Chave da API Gemini
+        <input type="password" name="gemini_api_key" autocomplete="new-password" placeholder="{% if gemini_key_configured %}Configurada. Digite somente para substituir.{% else %}Ainda não configurada{% endif %}">
+        <small>A chave nunca é exibida novamente e a alteração vale na próxima mensagem.</small>
+      </label>
+      {% if gemini_key_configured %}
+      <label class="check-row span-2"><input type="checkbox" name="remove_gemini_api_key"><span>Remover a chave atualmente salva no painel</span></label>
+      {% endif %}
+      <label class="span-2">Modelo
+        <input name="gemini_model" value="{{ config.gemini_model }}" required>
+      </label>
+      <label>Confiança mínima para responder
+        <input type="number" name="min_match_score" min="0" max="1" step="0.01" value="{{ config.min_match_score }}" required>
+      </label>
+      <label>Confiança mínima para esclarecer
+        <input type="number" name="clarify_match_score" min="0" max="1" step="0.01" value="{{ config.clarify_match_score }}" required>
+      </label>
+      <label>Máximo de artigos por resposta
+        <input type="number" name="max_articles_per_answer" min="1" max="5" value="{{ config.max_articles_per_answer }}" required>
+      </label>
+    </div>
+  </section>
+
+  <div class="sticky-actions">
+    <span>As chaves ficam armazenadas no banco local da instalação.</span>
+    <button class="primary" type="submit">Salvar configurações</button>
+  </div>
+</form>
+
+<section class="panel settings-panel maintenance-panel">
+  <div class="panel-heading"><div><h2>Manutenção</h2><p>Crie uma cópia consistente do banco mesmo com o bot ligado.</p></div></div>
+  <div class="settings-body maintenance-row">
+    <div><strong>Backup do banco</strong><small>O arquivo será salvo na pasta de backups da instalação.</small></div>
+    <form action="/maintenance/backup" method="post">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <button class="secondary" type="submit">Criar backup agora</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

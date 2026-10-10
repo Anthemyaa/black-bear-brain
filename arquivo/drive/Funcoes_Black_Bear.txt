@@ -1,0 +1,307 @@
+Função: Black Bear - Alan
+
+## 1. VISÃO E DIREÇÃO DO PROJETO
+
+- Definir como o servidor será — sua identidade, economia interna, mecânicas, progressão e experiência oferecida ao jogador.
+- Idealizar e aprovar a estrutura do Discord, dos sistemas internos e de tudo que compõe o projeto como um todo.
+- Estabelecer os padrões de qualidade esperados em cada área e garantir que a equipe os compreenda e os siga.
+- Tomar as decisões finais sobre qualquer mudança relevante no projeto, seja no jogo, na comunidade ou na equipe.
+
+.
+
+## 2. GESTÃO E CONFIGURAÇÃO DO SERVIDOR
+
+- Ser o único com acesso irrestrito à máquina que hospeda o servidor via RDP — esse acesso não é delegado a nenhum outro membro da equipe.
+- Configurar e gerir os mods ativos no servidor: quais entram, quais saem, como se comportam dentro da economia e do gameplay.
+- Gerenciar o modpack do servidor na Oficina da Steam — o DEV desenvolve e envia os arquivos, mas o upload e a publicação são responsabilidade exclusiva do coordenador.
+- Dirigir a economia interna do jogo: valores, raridades, balanceamento, progressão e qualquer parâmetro que impacte a experiência do jogador.
+
+.
+
+## 3. GESTÃO DA EQUIPE E DIRECIONAMENTO
+
+- Definir as funções, responsabilidades e limites de atuação de cada membro da equipe.
+- Direcionar as demandas para cada área — o que o DEV desenvolve, o que o marketing produz, como os administradores atuam — parte do coordenador.
+- Criar e manter os processos internos, POPs, documentações e materiais de base que permitem à equipe atuar com autonomia e consistência.
+- Aprovar ou reprovar decisões e entregas relevantes de qualquer área, especialmente enquanto os processos ainda estão sendo consolidados.
+- Conduzir a evolução da equipe no sentido de maior autonomia operacional, de forma que o coordenador possa progressivamente focar no estratégico.
+
+.
+
+## 4. GESTÃO FINANCEIRA
+
+- Controlar integralmente as finanças do projeto: receitas, custos, investimentos e qualquer movimentação financeira.
+- Nenhum outro membro da equipe tem acesso ou ingerência sobre a parte financeira — todas as decisões de investimento e gasto partem exclusivamente do coordenador.
+- Avaliar a viabilidade financeira de novas ideias, contratações e iniciativas antes de aprová-las.
+
+.
+
+## 5. NEGOCIAÇÕES E PARCERIAS EXTERNAS
+
+- Conduzir todas as negociações com fornecedores, outros servidores e parceiros estratégicos.
+- Negociar e definir os termos de parcerias com streamers e criadores de conteúdo — o acompanhamento do dia a dia fica com o marketing, mas as condições são estabelecidas pelo coordenador.
+- Avaliar e aprovar novas oportunidades de parceria apresentadas pela equipe ou por terceiros.
+
+.
+
+## 6. CONTROLE DE QUALIDADE E APROVAÇÕES
+
+- Revisar e aprovar conteúdos, decisões e entregas relevantes antes que sejam executados ou publicados — artes, mods, punições de maior impacto, comunicados oficiais, entre outros.
+- À medida que os processos internos se consolidam, delegar progressivamente as aprovações cotidianas à equipe, mantendo para si apenas as decisões de maior impacto.
+- Garantir que tudo que representa o servidor publicamente esteja alinhado com a identidade e os padrões definidos.
+
+.
+
+## 7. DESENVOLVIMENTO E EVOLUÇÃO DO PROJETO
+
+- Identificar oportunidades de melhoria, crescimento e inovação no servidor, na comunidade e nos processos internos.
+- Definir as prioridades do projeto em cada momento — o que é urgente, o que é importante e o que pode esperar.
+- Acompanhar o cenário de servidores de DayZ, tendências da comunidade e movimentos relevantes para embasar decisões estratégicas.
+
+----------------------------------
+
+Função: Nitsah - Marcos
+
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+- Conhecer profundamente o servidor, suas mecânicas, eventos, funcionalidades e proposta, pois é impossível comunicar bem o que não se conhece.
+- Dominar a identidade visual do servidor — paleta de cores, fontes, estilo gráfico e tom de comunicação — e garantir que tudo produzido esteja alinhado com ela.
+- Conhecer o perfil da comunidade e do público-alvo para adaptar a comunicação conforme o contexto e o canal.
+- Manter-se atualizado sobre o DayZ e o cenário de servidores para identificar oportunidades de posicionamento e diferenciação.
+
+.
+
+## 2. GESTÃO DE REDES SOCIAIS
+
+- Planejar, produzir e publicar conteúdo regularmente nas redes sociais do servidor, mantendo consistência de frequência, estilo e tom.
+- Monitorar e responder comentários, mensagens e interações, representando o servidor com profissionalismo e alinhamento à identidade da comunidade.
+- Adaptar o conteúdo ao formato e linguagem de cada plataforma — o que funciona no Instagram não necessariamente funciona no TikTok ou no Twitter/X.
+- Acompanhar tendências e oportunidades de conteúdo relevantes para o universo do jogo e da comunidade.
+
+.
+
+## 3. PRODUÇÃO DE CONTEÚDO E MATERIAL GRÁFICO
+
+- Desenvolver imagens, artes, banners e demais materiais visuais solicitados, sempre respeitando a identidade visual do servidor.
+- Redigir anúncios, comunicados e textos promocionais de forma clara, atrativa e coerente com o tom do servidor.
+- Criar tutoriais relacionados ao servidor e ao jogo conforme demanda, com base nas instruções recebidas — de mecânicas, sistemas, comandos ou qualquer outra funcionalidade relevante para o jogador.
+- Todo material produzido deve passar por aprovação antes de ser publicado ou distribuído.
+
+.
+
+## 4. PROMOÇÕES E CAMPANHAS
+
+- Propor promoções, campanhas e ações de divulgação, apresentando a ideia ao coordenador para aprovação antes de qualquer execução.
+- Planejar e executar as campanhas aprovadas, garantindo que estejam alinhadas com o calendário do servidor e com os objetivos definidos.
+- Acompanhar o desempenho das campanhas e registrar os resultados para embasar decisões futuras.
+
+.
+
+## 5. RELACIONAMENTO COM STREAMERS E CRIADORES DE CONTEÚDO
+
+- Manter contato ativo com streamers e criadores parceiros, acompanhando sua presença, engajamento e representação do servidor.
+- Ser o ponto de contato direto no dia a dia — negociações e definições estratégicas são conduzidas pelo coordenador, mas o acompanhamento contínuo é responsabilidade do marketing.
+- Identificar novos criadores com potencial de parceria e apresentar ao coordenador para avaliação.
+- Garantir que os criadores parceiros tenham o suporte e as informações necessárias para representar o servidor adequadamente.
+
+.
+
+## 6. GESTÃO E ENGAJAMENTO DA COMUNIDADE
+
+- Fomentar o engajamento da comunidade no Discord e nas redes sociais, criando iniciativas que estimulem a participação ativa dos membros.
+- Planejar e organizar eventos comunitários dentro e fora do jogo — os eventos dentro do jogo são executados pelos administradores, mas a organização, divulgação e coordenação geral são responsabilidade do marketing.
+- Manter o ambiente da comunidade alinhado com a identidade e os valores do servidor.
+
+.
+
+## 7. ANÁLISE DE MÉTRICAS E RESULTADOS
+
+- Acompanhar e registrar periodicamente as métricas relevantes: crescimento de seguidores, alcance, engajamento, desempenho de publicações e resultado de campanhas.
+- Interpretar os dados e identificar o que está funcionando e o que precisa ser ajustado.
+- Apresentar os resultados ao coordenador de forma clara e objetiva, com base nos números — não em percepções.
+
+----------------------------------
+
+Função: Black Bear - Alan
+Função: Pedroso - Felipe
+
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+- Ter domínio sólido do DayZ e de suas ferramentas de modding: enfScript, scripts de missão, configs de tipos, economia do jogo e estrutura geral dos mods.
+- Conhecer profundamente o servidor: suas mecânicas customizadas, mods ativos, como interagem entre si e o que cada um faz.
+- Manter-se atualizado sobre atualizações do DayZ que possam impactar os mods ativos, antecipando quebras e incompatibilidades.
+- Ler e entender a documentação interna do servidor para compreender o contexto e os objetivos de cada demanda recebida.
+
+.
+
+## 2. DESENVOLVIMENTO DE MODS CUSTOMIZADOS
+
+- Desenvolver mods e funcionalidades customizadas para o servidor conforme as demandas definidas pelo coordenador do projeto.
+- Garantir que o que é desenvolvido esteja alinhado com a proposta e a experiência que o servidor quer oferecer — dúvidas sobre escopo ou direção devem ser esclarecidas com o coordenador antes de iniciar o desenvolvimento.
+- Realizar testes antes de qualquer entrega para validar o funcionamento e minimizar impactos no servidor.
+
+.
+
+## 3. MANUTENÇÃO E CORREÇÃO DE MODS
+
+- Monitorar o comportamento dos mods ativos e identificar falhas, bugs ou comportamentos inesperados.
+- Realizar correções em mods próprios e em mods de terceiros quando necessário, mantendo o servidor estável.
+- Avaliar o impacto de atualizações do DayZ sobre os mods ativos e aplicar as adaptações necessárias para manter a compatibilidade.
+- Em situações esporádicas e quando necessário, realizar verificações e correções em configurações do servidor e de mods.
+
+.
+
+## 4. DOCUMENTAÇÃO TÉCNICA
+
+- Documentar tudo o que é desenvolvido ou modificado: o que o mod faz, como funciona, quais arquivos foram alterados e por quê.
+- Manter um changelog atualizado de todas as alterações realizadas, com data e descrição clara de cada mudança.
+- Garantir que toda documentação esteja acessível e compreensível o suficiente para que outra pessoa consiga dar continuidade ao trabalho se necessário.
+- Manter os arquivos-fonte de todos os mods organizados e disponíveis — nenhum mod desenvolvido para o servidor pode existir apenas localmente sem entrega dos fontes ao coordenador.
+
+.
+
+## 5. COMUNICAÇÃO E ALINHAMENTO
+
+- Receber e interpretar as demandas do coordenador, esclarecendo dúvidas antes de iniciar qualquer desenvolvimento para evitar retrabalho.
+- Comunicar ao coordenador estimativas de prazo, impedimentos técnicos e riscos identificados durante o desenvolvimento.
+- Reportar proativamente qualquer instabilidade, incompatibilidade ou situação técnica que possa impactar o servidor, mesmo que não seja uma demanda ativa.
+- Manter o coordenador informado sobre o andamento do que está sendo desenvolvido.
+
+----------------------------------
+
+Função: Enndl - Marcos
+
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+Assim como o administrador, o Analista de Segurança precisa de uma base sólida antes de qualquer coisa — com ênfase no lado técnico e investigativo.
+
+- Ler, entender e internalizar todas as regras, procedimentos e documentação do servidor.
+- Conhecer profundamente o DayZ: mecânicas, comportamento padrão de jogadores, movimentação no mapa, padrões de combate e o que constitui uma jogabilidade anormal.
+- Dominar o uso do Echo: geração de links de scan, leitura e interpretação do relatório, identificação de falsos positivos, uso da busca de aliases por HWID e análise de logs de arquivos e processos.
+- Conhecer os métodos mais comuns de bypass utilizados por cheaters, como uso de limpadores de rastros, Veracrypt, renomeação de executáveis e desativação de processos do Windows.
+- Manter-se atualizado sobre novos métodos de cheat e bypass, pois a área evolui constantemente.
+- Em caso de dúvida sobre um veredito, discutir com a equipe ou reportar a um superior antes de aplicar qualquer punição.
+
+.
+
+## 2. MONITORAMENTO E INVESTIGAÇÃO PROATIVA
+
+A função central do Analista de Segurança — identificar suspeitos antes mesmo de serem denunciados.
+
+- Realizar rondas ativas no servidor com foco em comportamento suspeito: movimentação atípica, precisão fora do padrão, awareness inexplicável, looting excessivamente rápido, comportamento em combate inconsistente com o nível aparente do jogador.
+- Analisar logs do servidor em busca de padrões anômalos: dano, posicionamento, frequência de abates, interações com IAs e outros jogadores.
+- Cruzar informações de logs com a gameplay observada em campo para construir um histórico investigativo do suspeito.
+- Registrar suspeitas com evidências antes de acionar o processo de verificação — o histórico documentado é parte fundamental do veredito.
+- Verificar aliases e HWIDs de jogadores suspeitos pelo Echo para identificar possíveis contas alternativas ou histórico de bans em outros servidores.
+
+.
+
+## 3. PROCESSO DE VERIFICAÇÃO (SCREENSHARE)
+
+Etapa formal de investigação — conduzida com rigor e, sempre que possível, acompanhada de outro membro da equipe.
+
+- Acionar o processo de verificação conforme os critérios e procedimentos estabelecidos.
+- Convocar o jogador suspeito e conduzi-lo para o canal de voz no Discord destinado ao screenshare.
+- Realizar o screenshare via AnyDesk ou compartilhamento de tela no Discord, verificando o ambiente do jogador antes de iniciar o scan.
+- Gerar e enviar o link de scan do Echo ao suspeito, acompanhando o processo em tempo real.
+- Analisar o relatório gerado pelo Echo: detecções, processos, arquivos, logs de execução, softwares de gravação ativos e quaisquer indícios de bypass.
+- Conduzir o processo com imparcialidade — o objetivo é chegar ao veredito correto, não confirmar uma suspeita prévia.
+- Toda verificação deve ser realizada, sempre que possível, com outro membro da equipe presente — seja outro Analista ou um Administrador.
+
+.
+
+## 4. APLICAÇÃO DE PUNIÇÕES E REGISTRO
+
+- Aplicar o ban conforme os critérios e procedimentos estabelecidos, em casos de comprovação ou forte suspeita de cheat.
+- Registrar o caso completo no sistema: suspeitas iniciais, evidências coletadas, resultado do scan, veredito e punição aplicada.
+- Em casos limítrofes — onde há suspeita mas as evidências não são conclusivas — discutir com a equipe antes de tomar uma decisão.
+- Registrar HWIDs de banidos para controle de contas alternativas e tentativas de evasão de ban.
+
+.
+
+## 5. COMUNICAÇÃO INTERNA
+
+- Manter a equipe informada sobre casos relevantes, padrões de cheat identificados e situações que possam indicar uma onda de invasão de cheaters no servidor.
+- Compartilhar com a equipe novos métodos de bypass ou comportamentos suspeitos recorrentes que outros membros devem saber reconhecer.
+- Atualizar os registros e checklists no Discord interno conforme necessário.
+
+----------------------------------
+
+Função: Enndl - Marcos
+Função: NarcoX - Richard 
+
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+Base de tudo — um administrador que não conhece o servidor não tem condições de geri-lo.
+
+- Ler, entender e internalizar todas as regras, procedimentos, termos e documentos do servidor antes de iniciar qualquer atividade administrativa.
+- Conhecer o servidor dentro do jogo: itens, comandos, mecânicas, eventos dinâmicos, áreas do mapa, comportamento dos BOTs e ferramentas de administrador.
+- Ter conhecimento sólido de DayZ em geral — entender o jogo é fundamental para identificar abusos, orientar jogadores e tomar decisões coerentes.
+- Manter-se atualizado sobre mudanças nas regras, procedimentos e no próprio servidor, revisando a documentação sempre que houver atualizações.
+- Em caso de dúvida sobre qualquer informação, regra ou procedimento, consultar a documentação antes de agir — e se a dúvida persistir, discutir com a equipe ou reportar a um superior antes de tomar uma decisão.
+
+.
+
+## 2. FISCALIZAÇÃO E APLICAÇÃO DE REGRAS
+
+Função proativa — o administrador não espera os problemas chegarem até ele.
+
+**No jogo:**
+- Realizar rondas periódicas para verificar comportamento de jogadores, construções irregulares, uso indevido de áreas e qualquer situação que viole as regras.
+- Monitorar eventos dinâmicos e áreas de alta movimentação de IAs para identificar abuso de mecânicas.
+- Observar interações entre jogadores em áreas seguras e traders.
+- Identificar e registrar comportamentos suspeitos, mesmo que ainda não configurem quebra de regra evidente.
+
+**No Discord:**
+- Acompanhar os canais públicos para identificar toxicidade, propaganda de outros servidores ou violações de conduta.
+- Garantir que nenhum ticket fique sem resposta por tempo excessivo.
+
+**Punições:**
+- Aplicar advertências, kicks, bans temporários ou permanentes conforme as regras e procedimentos estabelecidos.
+- Agir com imparcialidade — a relação pessoal com o jogador não interfere na decisão.
+- Em casos ambíguos ou de grande impacto, discutir com a equipe ou reportar a um superior antes de agir.
+- Documentar toda punição aplicada no sistema de registros, com motivo, prazo e evidências.
+
+.
+
+## 3. ATENDIMENTO AO JOGADOR E PÓS-VENDA
+
+Ponto de contato direto entre o servidor e o jogador — deve ser ágil, claro e consistente.
+
+- Abrir, conduzir e encerrar tickets conforme os procedimentos definidos.
+- Coletar informações, verificar logs e provas apresentadas antes de tomar qualquer decisão.
+- Aplicar os procedimentos de forma fiel — em casos não cobertos pela documentação, discutir com a equipe ou reportar a um superior.
+- Quando necessário, dar continuidade ao atendimento de forma presencial dentro do jogo.
+- Orientar o jogador sobre regras, mecânicas e procedimentos do servidor de forma clara e paciente.
+- Durante o atendimento, identificar oportunidades de indicar recursos pagos do servidor que sejam relevantes para a situação — sem pressão, mas com naturalidade.
+- Verificar e resolver problemas relacionados a compras de Bear Coins não entregues ou entregues incorretamente, corrigindo a situação dentro do jogo após confirmação da compra.
+- Registrar toda ocorrência de pós-venda no sistema. Problemas recorrentes com o sistema de compras devem ser reportados a um superior.
+
+.
+
+## 4. REGISTRO E COMUNICAÇÃO INTERNA
+
+Toda ação relevante precisa estar documentada — o registro é a memória da administração.
+
+- Registrar no sistema todas as ocorrências relevantes: punições, devoluções, recuperações de veículos, pós-vendas, compras de base e decisões tomadas fora do padrão.
+- Manter os registros completos o suficiente para que outro administrador consiga entender o histórico sem precisar perguntar.
+- Utilizar os checklists e canais do Discord interno para comunicar situações relevantes à equipe.
+- Compartilhar com a equipe qualquer situação nova que possa virar precedente ou que outros administradores precisem conhecer.
+
+.
+
+## 5. REALIZAÇÃO DE EVENTOS
+
+- Executar os eventos predefinidos seguindo o script estabelecido, incluindo setup, condução e premiação.
+- Manter a ordem durante o evento, intervindo em casos de comportamento inadequado.
+- Registrar o evento realizado, incluindo participantes, premiados e qualquer ocorrência durante a execução.
+- Situações fora do script que exijam adaptação devem ser discutidas com a equipe ou reportadas a um superior.
+
+.
+
+## 6. ORGANIZAÇÃO E CONSERVAÇÃO DO SERVIDOR
+
+- Remover bases com validade vencida ou irregulares conforme os procedimentos definidos.
+- Posicionar e remover outdoors de notificação nas bases conforme necessário.
+- Verificar veículos abandonados, construções fora de área e qualquer elemento que comprometa a integridade ou experiência do servidor.
+- Manter o Discord público organizado: canais sem mensagens fora do contexto, tickets encerrados devidamente arquivados.

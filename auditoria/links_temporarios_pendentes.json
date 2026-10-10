@@ -1,0 +1,37 @@
+[
+  {
+    "conversation_id": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "title": "Ler arquivo sobre AIDA",
+    "link": "sandbox:/mnt/data/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v2.pdf",
+    "status": "PDF original recuperado pelo navegador em 09/10/2026",
+    "repository_path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v2.pdf"
+  },
+  {
+    "conversation_id": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "title": "Ler arquivo sobre AIDA",
+    "link": "sandbox:/mnt/data/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v3.pdf",
+    "status": "PDF original recuperado pelo navegador em 09/10/2026",
+    "repository_path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v3.pdf"
+  },
+  {
+    "conversation_id": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "title": "Ler arquivo sobre AIDA",
+    "link": "sandbox:/mnt/data/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v4.pdf",
+    "status": "PDF original recuperado pelo navegador em 09/10/2026",
+    "repository_path": "arquivo/briefings_recuperados/Briefing_Texto_Outdoor_VIP_Rust_Black_Bear_v4.pdf"
+  },
+  {
+    "conversation_id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+    "title": "Briefing para eventos",
+    "link": "sandbox:/mnt/data/black_bear_a_procura_de_tesouros_final.pdf",
+    "status": "PDF original recuperado pelo navegador em 09/10/2026",
+    "repository_path": "arquivo/briefings_recuperados/black_bear_a_procura_de_tesouros_final.pdf"
+  },
+  {
+    "conversation_id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+    "title": "Briefing para eventos",
+    "link": "sandbox:/mnt/data/black_bear_helicrash_misterioso_final.pdf",
+    "status": "PDF original recuperado pelo navegador em 09/10/2026",
+    "repository_path": "arquivo/briefings_recuperados/black_bear_helicrash_misterioso_final.pdf"
+  }
+]

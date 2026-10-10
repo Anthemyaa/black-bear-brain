@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Black Bear Suporte{% endblock %}</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', path='/brand-mark.png') }}">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', path='/app.css') }}">
+  <script src="{{ url_for('static', path='/app.js') }}" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Black Bear — início">
+        <img class="brand-mark-image" src="{{ url_for('static', path='/brand-mark.png') }}" alt="">
+        <img class="brand-logo" src="{{ url_for('static', path='/brand-wordmark.png') }}" alt="Black Bear">
+        <span class="brand-description">Painel de administração<br>do bot de suporte Discord.</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a class="nav-link nav-overview" href="/#overview"><i class="bi bi-house-door" aria-hidden="true"></i><span>Visão geral</span></a>
+        <a class="nav-link nav-knowledge {% if request.url.path == '/' or '/articles' in request.url.path %}active{% endif %}" href="/#articles"><i class="bi bi-book" aria-hidden="true"></i><span>Base de conhecimento</span></a>
+        <a class="nav-link {% if '/unresolved' in request.url.path %}active{% endif %}" href="/unresolved"><i class="bi bi-question-circle" aria-hidden="true"></i><span>Perguntas não resolvidas</span></a>
+        <a class="nav-link {% if '/logs' in request.url.path %}active{% endif %}" href="/logs"><i class="bi bi-clock-history" aria-hidden="true"></i><span>Histórico</span></a>
+        <a class="nav-link {% if '/settings' in request.url.path %}active{% endif %}" href="/settings"><i class="bi bi-gear" aria-hidden="true"></i><span>Configurações</span></a>
+      </nav>
+      <div class="sidebar-status">
+        <span class="status-dot {% if bot_enabled %}online{% else %}paused{% endif %}" aria-hidden="true"></span>
+        <div><strong>{% if bot_enabled %}Bot online{% else %}Bot pausado{% endif %}</strong><small>Black Bear v0.1.0</small></div>
+      </div>
+    </aside>
+    <section class="workspace">
+      <header class="topbar">
+        <button class="mobile-menu" type="button" aria-label="Abrir menu" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+        <div class="administrator">
+          <span class="avatar" aria-hidden="true">A</span>
+          <span>Administrador</span>
+          <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </div>
+      </header>
+      <main class="content">
+        {% if message %}<div class="flash"><i class="bi bi-check-circle" aria-hidden="true"></i>{{ message }}</div>{% endif %}
+        {% if error %}<div class="error-box"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>{{ error }}</div>{% endif %}
+        {% block content %}{% endblock %}
+      </main>
+    </section>
+  </div>
+</body>
+</html>

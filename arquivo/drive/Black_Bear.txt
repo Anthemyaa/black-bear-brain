@@ -1,0 +1,8 @@
+Narco:
+- Acompanhar e entender alguns eventos
+
+------------------------------------------------
+
+Servidor:
+- Alguém para fazer eventos
+- Aplicativo pra notificação interna

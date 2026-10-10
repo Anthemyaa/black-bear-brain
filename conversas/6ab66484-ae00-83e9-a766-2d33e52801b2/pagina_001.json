@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "thread": {
+    "id": "6ab66484-ae00-83e9-a766-2d33e52801b2",
+    "kind": "chatgpt",
+    "title": "Transcrição do vídeo",
+    "preview": "Consigo transcrever, mas para ouvir/processar o áudio desse MP4 eu precisaria abrir o arquivo no Work. O redirecionamento para o Work foi recusado agora, então não consigo fazer uma transcrição fiel deste vídeo neste chat sem arriscar inventar trechos.\n\nO vídeo tem **37,5 segundos**. Se você abrir esta conversa no **Work** e enviar o mesmo arquivo, pode usar exatamente esta instrução:\n\n> **Transcreva integralmente este vídeo em português. Preserve exatamente o conteúdo falado, na ordem, sem resumir nem reescrever. Corrija apenas pontuação e segmentação para facilitar a leitura. Se houver qualquer palavra realmente inaudível ou incerta, sinalize isso em vez de inventar. Entregue a transcrição em texto aberto.**",
+    "status": {
+      "type": "idle"
+    },
+    "cwd": null,
+    "createdAt": 1790338181.176098,
+    "updatedAt": 1790338759.254113
+  },
+  "page": {
+    "order": "newest_first",
+    "limit": 10,
+    "nextCursor": null,
+    "hasMore": false
+  },
+  "recoveredAt": "2026-10-09",
+  "scope": "User and assistant visible messages only; internal reasoning and tool command arguments excluded",
+  "turns": [
+    {
+      "id": "f7bfbd3a-6e88-46a3-aed9-79b25fc1ba2b",
+      "status": "completed",
+      "error": null,
+      "startedAt": 1790338165.555,
+      "completedAt": 1790338243.583467,
+      "durationMs": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "id": "f7bfbd3a-6e88-46a3-aed9-79b25fc1ba2b",
+          "content": [
+            {
+              "type": "text",
+              "text": "Eu preciso que você transcreva escreva esse vídeo pra poder passar pro Work, por favor.\n\n[User attached 1 file; file contents were not included]"
+            }
+          ]
+        },
+        {
+          "type": "agentMessage",
+          "id": "9c4e6cab-78fb-43ab-a887-6403d5ccd8aa",
+          "text": "Consigo transcrever, mas para ouvir/processar o áudio desse MP4 eu precisaria abrir o arquivo no Work. O redirecionamento para o Work foi recusado agora, então não consigo fazer uma transcrição fiel deste vídeo neste chat sem arriscar inventar trechos.\n\nO vídeo tem **37,5 segundos**. Se você abrir esta conversa no **Work** e enviar o mesmo arquivo, pode usar exatamente esta instrução:\n\n> **Transcreva integralmente este vídeo em português. Preserve exatamente o conteúdo falado, na ordem, sem resumir nem reescrever. Corrija apenas pontuação e segmentação para facilitar a leitura. Se houver qualquer palavra realmente inaudível ou incerta, sinalize isso em vez de inventar. Entregue a transcrição em texto aberto.**"
+        }
+      ]
+    }
+  ]
+}

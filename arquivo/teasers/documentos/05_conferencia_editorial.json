@@ -1,0 +1,34 @@
+[
+  {
+    "script": "01. Galpão | PVE",
+    "cut_seconds": 30,
+    "spoken_words": 30,
+    "estimated_speech_seconds_at_125_wpm": 14.4,
+    "timing_is_estimated": true,
+    "no_forbidden_punctuation": true
+  },
+  {
+    "script": "02. Porto | PVE",
+    "cut_seconds": 30,
+    "spoken_words": 30,
+    "estimated_speech_seconds_at_125_wpm": 14.4,
+    "timing_is_estimated": true,
+    "no_forbidden_punctuation": true
+  },
+  {
+    "script": "03. Madeireira | PVE",
+    "cut_seconds": 29,
+    "spoken_words": 32,
+    "estimated_speech_seconds_at_125_wpm": 15.4,
+    "timing_is_estimated": true,
+    "no_forbidden_punctuation": true
+  },
+  {
+    "script": "04. Galpão | PVP | Rascunho de alcance limitado",
+    "cut_seconds": 30,
+    "spoken_words": 35,
+    "estimated_speech_seconds_at_125_wpm": 16.8,
+    "timing_is_estimated": true,
+    "no_forbidden_punctuation": true
+  }
+]
