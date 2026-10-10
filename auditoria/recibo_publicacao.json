@@ -1,0 +1,30 @@
+{
+  "commit": "644022522467b514609dca338133f8315b98c808",
+  "tree": "0f7e5000c1f3fb2fb959451a2b96e3cced8babeb",
+  "files": 338,
+  "bytes": 54560038,
+  "visibility": "private",
+  "all_paths_sizes_and_git_hashes_match": true,
+  "truncated": false,
+  "verified_at_utc": "2026-10-10T02:03:49Z",
+  "repository": "Anthemyaa/black-bear-brain",
+  "repository_url": "https://github.com/Anthemyaa/black-bear-brain",
+  "status": "published_and_verified",
+  "documents": {
+    "pdfs": 38,
+    "docx": 1,
+    "pngs": 32,
+    "conversation_records": 16,
+    "browser_complements": 6
+  },
+  "verification": {
+    "branch_head_checked": true,
+    "visibility_checked": true,
+    "recursive_remote_tree_checked": true,
+    "all_338_blob_hashes_and_sizes_match": true,
+    "central_documents_read_back": true,
+    "original_sources_unchanged": true
+  },
+  "coverage_limitations": "Preserva todo o conteúdo recuperado. Integralidade de chats antigos e de anexos não expostos continua não comprovada. As mídias brutas da reunião não foram transferidas.",
+  "receipt_notes": "Este recibo verifica o commit de dados listado acima. O commit posterior adiciona este recibo sem modificar os 338 arquivos verificados."
+}
