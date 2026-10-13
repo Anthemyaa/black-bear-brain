@@ -1,0 +1,18 @@
+{
+  "verified_on": "2026-10-13",
+  "project": "Black Bear | Chat e Work",
+  "repository": "Anthemyaa/black-bear-brain",
+  "visibility": "private",
+  "scope_correction_commit": "88b4146cc29f336ccde1fec13b1e3ba2723c21ca",
+  "scope_correction_tree": "c73fe7d26a94b9b87192ef1623d7f8f713380bf7",
+  "files_in_verified_tree_before_this_receipt": 462,
+  "changed_files_verified_by_git_blob_sha_and_size": 13,
+  "removed_paths_verified_absent": 6,
+  "mixed_conversation_records_removed_from_current_tree": 3,
+  "project_repository_policy_read_back_from_github": true,
+  "original_local_sources_preserved": true,
+  "git_history_rewritten": false,
+  "other_project_repositories_created_or_migrated": false,
+  "full_historical_project_recovery_proven": false,
+  "automatic_resumption_reenabled": false
+}
