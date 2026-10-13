@@ -64,7 +64,7 @@ Foram recuperados dois arquivos textuais da conta Google Drive Black Bear: Funç
 
 ## Recuperação adicional do Claude | 10/10 a 13/10/2026
 
-O chat Ler arquivo sobre AIDA respondeu ao pedido de dossiê e disponibilizou os três ZIPs originais do export Claude. Eles foram baixados e tiveram integridade registrada. O arquivo de conversas contém 355 chats de assuntos variados; a incorporação seleciona 24 históricos relacionados ao Black Bear e extratos de duas conversas mistas, preservando 632 mensagens visíveis. Foram recuperados 52 anexos em texto extraído e sete arquivos/extratos de memória. Não foram incluídos raciocínio interno, resultados de ferramentas nem o export inteiro de outros projetos.
+O chat Ler arquivo sobre AIDA respondeu ao pedido de dossiê e disponibilizou os três ZIPs originais do export Claude. Eles foram baixados e tiveram integridade registrada. O arquivo de conversas contém 355 chats de assuntos variados. Após a correção de escopo de 13/10, a versão atual contém 23 registros históricos sobre o Black Bear, 618 mensagens visíveis selecionadas e um documento contextual específico. Três registros de conversas mistas foram retirados da versão atual. Foram recuperados 52 anexos em texto extraído e sete arquivos/extratos de memória. Não foram incluídos raciocínio interno, resultados de ferramentas nem o export inteiro de outros projetos.
 
 Essa recuperação resolve a ausência da fonte importada principal do Claude. Não resolve todos os bytes dos PDFs, imagens e vídeos referenciados ali. Os três uploads-base O que aprendemos - Claude, Briefing - Outdoor DayZ.pdf e Briefing - VIP Rust.pdf têm contexto no dossiê, mas a cópia dos bytes originais ainda não foi obtida; a Biblioteca exibiu falha de carregamento. Não é necessário pedir novamente os ZIPs da memória/conversas já recuperados.
 
@@ -73,3 +73,8 @@ O projects-000.zip foi examinado: 21 registros, quase todos sem nome, com docume
 Todos os chats do projeto receberam solicitação para reunir seu próprio contexto; somente resposta recebida e preservada é marcada como recuperação. A leitura posterior de 13/10 mostra resposta do chat E-mails de parceria AIDA, atividade no chat Tutoriais Discord Black Bear e falha por limite no chat relacionado Bot Discord IA Black Bear. Outros pedidos não expuseram resposta naquela leitura. Não presumir execução pelo recibo de envio.
 
 Foi configurada retomada automática no chat central e posteriormente cancelada por pedido explícito da usuária em 13/10/2026. A automação foi excluída com confirmação do aplicativo. A continuação atual é manualmente solicitada pela usuária; nenhuma agenda foi reativada. Não existe sincronização automática de novos chats do projeto.
+
+
+## Organização por projeto | 13/10/2026
+
+Um repositório privado por projeto. Os chats do mesmo projeto compartilham sua base. Chats avulsos ficam fora do GitHub. Nesta base, somente documentação e contexto pertinentes ao Black Bear. [Regra de organização](../ORGANIZACAO_POR_PROJETO.md).

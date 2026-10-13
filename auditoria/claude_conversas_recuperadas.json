@@ -1,22 +1,6 @@
 [
   {
     "source": "Claude export conversations-000.zip",
-    "uuid": "7d45b42c-d5cb-4c39-a902-8156451f9d10",
-    "name": "Briefing de performance de bônus CREOV",
-    "created_at": "2026-05-20T21:56:43.947538Z",
-    "updated_at": "2026-05-21T11:50:30.444677Z",
-    "scope": "explicit_black_bear_excerpts",
-    "export_message_count": 20,
-    "selected_message_count": 2,
-    "excluded_content_block_types": [
-      "thinking",
-      "tool_use",
-      "tool_result"
-    ],
-    "record_path": "arquivo/claude/conversas/7d45b42c-d5cb-4c39-a902-8156451f9d10/registro.md"
-  },
-  {
-    "source": "Claude export conversations-000.zip",
     "uuid": "746171aa-63e4-4cd9-b22e-171f73cadd37",
     "name": "Diferença entre Gamer Master e Owner",
     "created_at": "2026-06-11T02:39:19.872040Z",
@@ -78,22 +62,6 @@
       "tool_result"
     ],
     "record_path": "arquivo/claude/conversas/361cb8a3-519f-42c7-9efb-c457676e9c11/registro.md"
-  },
-  {
-    "source": "Claude export conversations-000.zip",
-    "uuid": "77015e31-260d-4c83-a28f-a5611eaa5431",
-    "name": "Organização de projetos em arquivo consolidado",
-    "created_at": "2026-06-18T23:52:27.648078Z",
-    "updated_at": "2026-06-18T23:54:12.984369Z",
-    "scope": "all_visible_messages_in_export",
-    "export_message_count": 4,
-    "selected_message_count": 4,
-    "excluded_content_block_types": [
-      "thinking",
-      "tool_use",
-      "tool_result"
-    ],
-    "record_path": "arquivo/claude/conversas/77015e31-260d-4c83-a28f-a5611eaa5431/registro.md"
   },
   {
     "source": "Claude export conversations-000.zip",
@@ -302,22 +270,6 @@
       "tool_result"
     ],
     "record_path": "arquivo/claude/conversas/fe56a06a-8850-4049-a0a2-399da7cdac68/registro.md"
-  },
-  {
-    "source": "Claude export conversations-000.zip",
-    "uuid": "af52e700-cc60-4551-9ffd-bcc3ddf7cf6c",
-    "name": "Banco de dados de temas no Supabase",
-    "created_at": "2026-09-01T21:59:21.713137Z",
-    "updated_at": "2026-09-11T02:13:55.898115Z",
-    "scope": "explicit_black_bear_excerpts",
-    "export_message_count": 38,
-    "selected_message_count": 8,
-    "excluded_content_block_types": [
-      "thinking",
-      "tool_use",
-      "tool_result"
-    ],
-    "record_path": "arquivo/claude/conversas/af52e700-cc60-4551-9ffd-bcc3ddf7cf6c/registro.md"
   },
   {
     "source": "Claude export conversations-000.zip",

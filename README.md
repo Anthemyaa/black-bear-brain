@@ -45,6 +45,10 @@ Segredos de autenticação e bancos que os contêm não fazem parte desta base. 
 
 ## Ampliação do histórico e revisão de produção | 13/10/2026
 
-O [arquivo Claude](arquivo/claude/LEIA_PRIMEIRO.md) amplia esta base com 24 registros de históricos, extratos pertinentes de mais dois chats, 632 mensagens visíveis selecionadas, 52 anexos em texto extraído e sete arquivos/extratos de memória. [Gestão, eventos e comunicação históricos](conhecimento/08_historico_Claude_e_gestao.md) organiza as fontes e conflitos de data. Essa ampliação não comprova recuperação universal de todos os chats e anexos.
+O [arquivo Claude](arquivo/claude/LEIA_PRIMEIRO.md) amplia esta base com 23 registros históricos sobre o Black Bear, 618 mensagens visíveis selecionadas e um documento contextual específico, 52 anexos em texto extraído e sete arquivos/extratos de memória. [Gestão, eventos e comunicação históricos](conhecimento/08_historico_Claude_e_gestao.md) organiza as fontes e conflitos de data. Essa ampliação não comprova recuperação universal de todos os chats e anexos.
 
 A [matriz de produção](conhecimento/05_producao_e_aprovacoes.md) passa a refletir o combate de Postos militares a partir de 3,7 segundos, Pedreiros descartado por agora e PseudoGiant no laboratório adiado. PDFs antigos continuam preservados como histórico.
+
+## Organização por projeto | 13/10/2026
+
+Um repositório privado por projeto. Os chats do mesmo projeto compartilham sua base. Chats avulsos ficam fora do GitHub. Nesta base, somente documentação e contexto pertinentes ao Black Bear. [Regra de organização](ORGANIZACAO_POR_PROJETO.md).

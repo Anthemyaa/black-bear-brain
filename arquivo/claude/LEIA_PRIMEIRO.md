@@ -6,12 +6,10 @@ As mensagens visíveis do export são preservadas com data, autor e identificado
 
 | Conversa | Criada em UTC | Mensagens do export selecionadas | Escopo | Registro |
 | --- | --- | ---: | --- | --- |
-| Briefing de performance de bônus CREOV | 2026-05-20 | 2 | Trechos Black Bear | [Mensagens](conversas/7d45b42c-d5cb-4c39-a902-8156451f9d10/registro.md) |
 | Diferença entre Gamer Master e Owner | 2026-06-11 | 32 | Histórico do export | [Mensagens](conversas/746171aa-63e4-4cd9-b22e-171f73cadd37/registro.md) |
 | Plano de gestão - Black Bear | 2026-06-12 | 58 | Histórico do export | [Mensagens](conversas/bb28db50-02e1-48ba-9db0-b9f252f2a917/registro.md) |
 | Continuação do plano de gestão Black Bear | 2026-06-16 | 6 | Histórico do export | [Mensagens](conversas/c1927888-d412-49f0-9fc2-3375402a5664/registro.md) |
 | Ícone de urso negro para foto de grupo | 2026-06-17 | 6 | Histórico do export | [Mensagens](conversas/361cb8a3-519f-42c7-9efb-c457676e9c11/registro.md) |
-| Organização de projetos em arquivo consolidado | 2026-06-18 | 4 | Histórico do export | [Mensagens](conversas/77015e31-260d-4c83-a28f-a5611eaa5431/registro.md) |
 | Documentação completa do projeto Black Bear | 2026-06-18 | 4 | Histórico do export | [Mensagens](conversas/559d095b-0da4-4b52-9cad-f7e163e17757/registro.md) |
 | Documentação do projeto Black Bear | 2026-07-08 | 2 | Histórico do export | [Mensagens](conversas/ddf70e89-9c59-4327-b049-a39eaf4ff36b/registro.md) |
 | Projeto servidor DayZ Black Bear | 2026-07-08 | 18 | Histórico do export | [Mensagens](conversas/bbd28e87-195c-4ef9-89a5-98e5297842d9/registro.md) |
@@ -25,7 +23,6 @@ As mensagens visíveis do export são preservadas com data, autor e identificado
 | Textos publicitários AIDA para servidores Rust e DayZ | 2026-09-10 | 110 | Histórico do export | [Mensagens](conversas/2f383624-0437-4a6b-b87c-fa765c28c830/registro.md) |
 | Textos para outdoor Black Bear | 2026-09-04 | 14 | Histórico do export | [Mensagens](conversas/908c9f39-226d-4233-962d-ba88e9d84115/registro.md) |
 | Descrição do servidor Black Bear | 2026-09-04 | 4 | Histórico do export | [Mensagens](conversas/fe56a06a-8850-4049-a0a2-399da7cdac68/registro.md) |
-| Banco de dados de temas no Supabase | 2026-09-01 | 8 | Trechos Black Bear | [Mensagens](conversas/af52e700-cc60-4551-9ffd-bcc3ddf7cf6c/registro.md) |
 | NarcoX e Endeller | 2026-08-26 | 50 | Histórico do export | [Mensagens](conversas/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/registro.md) |
 | Legenda e título para vídeo sobre gripe | 2026-08-23 | 23 | Histórico do export | [Mensagens](conversas/094532d4-980e-4ce6-8833-9254b28f969c/registro.md) |
 | Transcrições para roteiro de vídeo | 2026-08-21 | 18 | Histórico do export | [Mensagens](conversas/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/registro.md) |
@@ -52,3 +49,7 @@ As mensagens visíveis do export são preservadas com data, autor e identificado
 [Manifesto de textos extraídos](../../auditoria/claude_anexos_textuais_recuperados.json). [Arquivos referenciados sem bytes](../../auditoria/claude_arquivos_referenciados_sem_bytes.json).
 
 O projects-000.zip recuperado contém 21 registros, quase todos sem nome e com documentos vazios, sem material identificável do Black Bear. Essa fonte foi examinada e não fornece documentos adicionais. O extrato bruto gerado pelo chat de origem não foi publicado, porque seu campo text combina blocos de raciocínio interno; os registros acima preservam somente os textos visíveis de cada mensagem.
+
+## Correção de escopo | 13/10/2026
+
+A regra da usuária é um repositório por projeto. Chats avulsos não são incluídos no GitHub. Três registros de conversas mistas foram retirados da versão atual. Os exports originais permanecem locais. O [contexto histórico do Black Bear de junho](documentos/contexto_Black_Bear_2026-06-18.md) é um recorte documental específico, com atribuição e data. Os demais registros deste arquivo são fontes sobre o Black Bear fornecidas ao projeto; o export não informa a associação original de cada conversa a um projeto Claude. Não afirmar que essa associação foi verificada. Não importar outros chats a partir do export global.

@@ -172,11 +172,16 @@ Os títulos abaixo mantêm a redação e o estado das respectivas versões. Os d
 ## Ampliação recuperada em outubro
 
 - [Contexto histórico Claude e gestão](conhecimento/08_historico_Claude_e_gestao.md)
-- [Índice de 24 históricos Claude e dois extratos](arquivo/claude/LEIA_PRIMEIRO.md)
-- [Manifesto das 632 mensagens selecionadas](auditoria/claude_conversas_recuperadas.json)
+- [Índice de 23 registros históricos Claude sobre o Black Bear](arquivo/claude/LEIA_PRIMEIRO.md)
+- [Manifesto das 618 mensagens selecionadas](auditoria/claude_conversas_recuperadas.json)
+- [Documento contextual do Black Bear de junho](arquivo/claude/documentos/contexto_Black_Bear_2026-06-18.md)
 - [52 anexos com conteúdo extraído](auditoria/claude_anexos_textuais_recuperados.json)
 - [Memórias Claude recuperadas](auditoria/claude_memorias_recuperadas.json)
 - [Dossiê de outdoors e VIP Rust do chat de origem](arquivo/claude/dossie_outdoors_vip_rust_recuperado.md)
 - [Postos militares com combate: revisão 21](arquivo/teasers/pdfs/revisao_21/04_Postos_militares.pdf)
 - [Seleção de produção e pausas](arquivo/teasers/documentos/21_revisao_combate_e_pausas.md)
 - [Estado da recuperação solicitada aos chats](auditoria/recuperacao_solicitada_aos_chats.json)
+
+## Organização por projeto | 13/10/2026
+
+Um repositório privado por projeto. Os chats do mesmo projeto compartilham sua base. Chats avulsos ficam fora do GitHub. Nesta base, somente documentação e contexto pertinentes ao Black Bear. [Regra de organização](ORGANIZACAO_POR_PROJETO.md).

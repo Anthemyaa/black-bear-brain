@@ -28,3 +28,8 @@ CTA atual: logo Black Bear, Próxima temporada PVE, Entre no Discord. Consulte a
 ## Preservação
 
 Não apague histórico para resolver conflitos. Acrescente versões ou correções e indique o que substitui o quê. Arquivo histórico não é fonte vigente por padrão. Fontes copiadas de um projeto sincronizado permanecem referências; não altere os arquivos de origem.
+
+
+## Escopo do repositório
+
+Leia ORGANIZACAO_POR_PROJETO.md. Um repositório privado por projeto; os chats desse projeto compartilham a base. Chats avulsos ficam fora do GitHub. Não importar conversas avulsas nem documentação de outros projetos. Recortes de documentos mistos precisam de origem explícita e somente conteúdo pertinente ao Black Bear.

@@ -1,6 +1,6 @@
 # Contexto histórico, gestão e comunicação recuperados do Claude
 
-Recuperado em 10/10/2026; organizado em 13/10/2026. A fonte é um export original do Claude disponibilizado no chat Ler arquivo sobre AIDA. São 24 conversas com seus textos visíveis presentes no export, dois extratos de conversas mistas, 632 mensagens selecionadas, 52 anexos com conteúdo extraído e sete arquivos ou extratos de memória. Consulte o [índice completo e seus registros](../arquivo/claude/LEIA_PRIMEIRO.md).
+Recuperado em 10/10/2026; organizado em 13/10/2026. A fonte é um export original do Claude disponibilizado no chat Ler arquivo sobre AIDA. São 23 registros históricos sobre o Black Bear, 618 mensagens selecionadas e um recorte documental específico, 52 anexos com conteúdo extraído e sete arquivos ou extratos de memória. Consulte o [índice completo e seus registros](../arquivo/claude/LEIA_PRIMEIRO.md).
 
 ## Gestão de pessoas e evolução da equipe
 
@@ -46,9 +46,7 @@ O dossiê relata o kit VIP Rust com três resgates por wipe semanal e cooldown d
 
 ## Fronteiras entre servidores e projetos
 
-Os trechos de Banco de dados de temas no Supabase preservam a correção da usuária: Alfa e Black Bear são servidores de pessoas e equipes diferentes. Compartilhar aprendizado de produção não permite transferir uma regra, membro ou evento de um para o outro. Outros projetos presentes no export geral não foram publicados.
-
-[Trechos da conversa sobre a base de temas](../arquivo/claude/conversas/af52e700-cc60-4551-9ffd-bcc3ddf7cf6c/registro.md).
+A decisão atual da usuária é um repositório privado por projeto, com seus chats e documentos pertinentes. Chats avulsos ficam fora do GitHub. Informações de outros servidores não constituem fatos do Black Bear. Os registros de conversas mistas foram retirados da versão atual; os originais permanecem locais. Consulte a [regra de organização](../ORGANIZACAO_POR_PROJETO.md).
 
 ## O que a recuperação ainda não comprova
 

@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-13",
+  "project": "Black Bear | Chat e Work",
+  "repository": "Anthemyaa/black-bear-brain",
+  "visibility_verified": "private",
+  "rule": "one_private_repository_per_project; no_github_archive_for_projectless_chats",
+  "mixed_records_removed_from_current_tree": [
+    {
+      "uuid": "7d45b42c-d5cb-4c39-a902-8156451f9d10",
+      "name": "Briefing de performance de bônus CREOV",
+      "selected_message_count": 2
+    },
+    {
+      "uuid": "77015e31-260d-4c83-a28f-a5611eaa5431",
+      "name": "Organização de projetos em arquivo consolidado",
+      "selected_message_count": 4
+    },
+    {
+      "uuid": "af52e700-cc60-4551-9ffd-bcc3ddf7cf6c",
+      "name": "Banco de dados de temas no Supabase",
+      "selected_message_count": 8
+    }
+  ],
+  "deleted_repository_paths": [
+    "arquivo/claude/conversas/77015e31-260d-4c83-a28f-a5611eaa5431/mensagens_visiveis.json",
+    "arquivo/claude/conversas/77015e31-260d-4c83-a28f-a5611eaa5431/registro.md",
+    "arquivo/claude/conversas/7d45b42c-d5cb-4c39-a902-8156451f9d10/mensagens_visiveis.json",
+    "arquivo/claude/conversas/7d45b42c-d5cb-4c39-a902-8156451f9d10/registro.md",
+    "arquivo/claude/conversas/af52e700-cc60-4551-9ffd-bcc3ddf7cf6c/mensagens_visiveis.json",
+    "arquivo/claude/conversas/af52e700-cc60-4551-9ffd-bcc3ddf7cf6c/registro.md"
+  ],
+  "original_sources_preserved_locally": true,
+  "git_history_rewritten": false,
+  "claude_original_project_membership_available_in_export": false,
+  "other_project_repositories_created_or_migrated": false,
+  "full_historical_project_recovery_proven": false
+}
