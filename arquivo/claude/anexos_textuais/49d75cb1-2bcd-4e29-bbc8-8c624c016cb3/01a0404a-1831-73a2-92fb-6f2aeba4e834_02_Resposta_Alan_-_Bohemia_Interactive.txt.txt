@@ -1,0 +1,73 @@
+Dear Bohemia Interactive Support Team,
+
+Thank you for your response and for reinstating our server while this matter is being reviewed.
+
+We take Bohemia Interactive's monetization rules seriously, and we want to make clear that our intention is to operate our community in good faith and within the framework established by Bohemia Interactive. We appreciate the opportunity to address this properly rather than simply making assumptions about what may or may not be permitted.
+
+We would like to explain our current system in some detail and ask for your specific guidance, as we believe there may be an important distinction between how the system appears on the surface and how it actually operates within the server.
+
+Our server is strictly PvE. There is no PvP competition, competitive ranking system, or mechanic intended to give a financially supporting player an advantage over another player in a competitive environment. Every player has access to the same server, the same overall content, and the same progression path, regardless of whether they financially support the community.
+
+Our current monetization system revolves around an in-game currency. Players may obtain this currency through financial support, but the currency is not exclusive to supporting players. It can also be obtained entirely through normal gameplay, including completing missions, remaining active on the server, hunting specific creatures, and exchanging other in-game currencies through the server's economy.
+
+The currency can then be exchanged through an in-game marketplace for various items. Importantly, the items available through this system are not exclusive to it. The same or equivalent items can also be found naturally throughout the map, obtained through normal gameplay, or purchased from NPCs without any financial contribution.
+
+In other words, a player is not required to financially support the server in order to obtain the items or experience the content associated with the system. Everything necessary to progress through and complete the server's gameplay and storyline remains available through normal play.
+
+We understand that the current rules permit the sale of in-game items when those items do not affect gameplay. Rather than assuming that our interpretation of this provision is correct, we would like to ask for Bohemia Interactive's direct interpretation of our particular system.
+
+Would a system of this nature — where the currency can be earned entirely through gameplay, and the items obtained through that currency are also available through normal gameplay and are not exclusive to financially supporting players — be considered compliant with the current monetization rules?
+
+There is one point in particular on which we would appreciate clarification: if a financially supporting player can obtain a non-exclusive item somewhat sooner than a player who obtains the same item entirely through gameplay, does Bohemia Interactive consider that difference in progression speed to constitute an "effect on gameplay" under the monetization rules?
+
+If the answer is no, we would greatly appreciate knowing which specific element of the system must be changed. For example, whether the concern relates to the currency itself, the way it is obtained, the exchange rate, the particular items offered, or the relationship between financial support and progression.
+
+Having that distinction clarified would allow us to redesign the system correctly rather than making broad changes based on guesswork.
+
+Regarding the immediate compliance request, we understand your instruction that monetization should cease while the approval process is pending. We are actively reviewing the system and preparing the required changes, including the public website requested in your message. However, I want to be transparent that the transition has not yet been fully completed.
+
+We are a small community team, and the requested changes involve not only the monetization interface itself, but also server-side mechanics, documentation, and the creation of a publicly accessible website containing our server information, rules, and monetization terms.
+
+For that reason, we respectfully ask whether additional time beyond August 31, 2026 could be granted for us to complete this transition properly. We are committed to making the necessary changes and submitting the application, but doing so responsibly requires more time than making rushed changes that could destabilize the server or create further compliance problems.
+
+We would also like to raise a broader issue for Bohemia Interactive's consideration.
+
+We understand why monetization rules need to exist and why safeguards are necessary to prevent abusive or pay-to-win practices. At the same time, the DayZ community-server ecosystem has evolved considerably over the years, and we believe the current framework could eventually benefit from being revisited to reflect the modern realities of operating and maintaining community servers.
+
+For example, maintaining a properly provisioned server in Brazil currently costs our community approximately R$2,500 per month, roughly US$450–500 depending on the exchange rate. This is a significant recurring expense for a small community, especially when hosting, infrastructure, bandwidth, moderation and development costs are all considered.
+
+We understand that Bohemia Interactive must protect the integrity of DayZ and its players. However, highly restrictive monetization rules can also make it difficult for good-faith communities to sustainably maintain the infrastructure that keeps these servers alive.
+
+With that in mind, we would like to offer one possible idea for consideration rather than simply criticizing the existing model.
+
+Bohemia Interactive could potentially consider a more formal licensing or regulated monetization framework for community servers, in which approved server operators would pay a reasonable recurring fee or license cost in exchange for clearly defined monetization rights and compliance requirements.
+
+A model in this general direction already exists in other community-server ecosystems. For example, FiveM operates with Tebex as its authorized and exclusive monetization partner, creating a regulated framework around server monetization rather than leaving each community to navigate the issue independently.
+
+A similar approach for DayZ could potentially create a situation in which both sides benefit: Bohemia Interactive receives a direct and predictable source of revenue from the community-server ecosystem, while server operators gain a sustainable and clearly defined way to finance hosting, development and moderation without relying on questionable or ambiguous monetization practices.
+
+We are not presenting this as a demand or asking for an immediate policy change. We simply believe that, given the importance of community servers to the continued life of DayZ, it may be worth considering a more modern and sustainable framework in the future.
+
+For our immediate situation, however, our priority is straightforward: we want to understand exactly what Bohemia Interactive considers acceptable, make the necessary adjustments, and obtain official approval for our server.
+
+To help us move forward as efficiently as possible, could you please clarify the following:
+
+1. Would our current currency-and-marketplace system, as described above, be eligible for approval under the existing DayZ monetization rules?
+
+2. If not, which specific mechanic or mechanics would need to be changed in order for the system to become compliant?
+
+3. Does obtaining non-exclusive gameplay items more quickly through a financially supported currency constitute an "effect on gameplay" under your interpretation of the rules?
+
+4. Could we be granted additional time beyond August 31, 2026 to complete the required public website and any necessary server-side changes before submitting the final monetization application?
+
+5. Is there any additional documentation, system information, or evidence that you would recommend we provide with our application to ensure that our model is properly understood and to avoid further misunderstandings?
+
+We are fully willing to cooperate with Bohemia Interactive and to make the changes necessary to comply with the rules. Our intention is not to create an unfair or pay-to-win environment, but to maintain a sustainable PvE community around DayZ and continue providing a server that players can enjoy regardless of whether they financially support it.
+
+Thank you for your time and consideration. We appreciate the opportunity to clarify the situation and would be grateful for your guidance on the appropriate path toward official approval.
+
+Best regards,
+
+[YOUR NAME]
+[SERVER NAME]
+[WEBSITE, if available]

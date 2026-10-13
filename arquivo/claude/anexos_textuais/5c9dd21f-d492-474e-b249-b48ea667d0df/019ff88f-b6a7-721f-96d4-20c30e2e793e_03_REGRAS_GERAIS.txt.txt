@@ -1,0 +1,64 @@
+# 1 - REGRAS GERAIS
+1.1 - Proibido qualquer forma de toxicidade, discriminação ou desrespeito — incluindo ofensas, xingamentos, xenofobia, homofobia e racismo — contra qualquer pessoa no servidor, seja em jogo, no Discord ou em qualquer outro meio de comunicação relacionado.
+
+1.2 - Proibido o uso de cheats, hacks ou qualquer software não autorizado para obter vantagens, individuais ou coletivas.
+
+1.3 - Proibido divulgar ou fazer propaganda de outros servidores nos canais do Discord ou diretamente para outros membros.
+
+1.4 - Proibido explorar brechas, ambiguidades ou omissões nas regras. A ausência de uma proibição explícita não implica permissão. Em caso de dúvida, consulte a administração antes de agir.
+
+1.5 - A administração não se responsabiliza por itens, veículos ou progressos perdidos por qualquer motivo — bugs, falhas técnicas, mortes ou outros. Nada será devolvido.
+
+1.6 - Itens deixados no chão são de responsabilidade exclusiva do jogador. Caso se percam, desapareçam ou sejam coletados por outro jogador, a administração não irá intervir.
+
+1.7 - Proibido negociar itens do jogo em troca de dinheiro real ou qualquer bem externo ao jogo.
+
+1.8 - Proibido raid, roubo ou qualquer interação com pertences, bases ou veículos de outros jogadores sem autorização do dono.
+
+1.9 - Proibido perseguir ou assediar outros jogadores, dentro ou fora do jogo — incluindo interferir intencionalmente no personagem de outro, causando bugs, travamentos ou qualquer tipo de prejuízo.
+
+1.10 - Toda denúncia deve ser aberta via ticket e acompanhada de provas. Denúncias sem evidências não serão apuradas.
+
+.
+# 2 -DISCORD E COMUNICAÇÃO
+2.1 - Proibido mencionar (@) membros da Staff em qualquer canal do Discord, incluindo tickets. Descreva sua situação no ticket e aguarde o atendimento.
+
+2.2 - Proibido abrir tickets solicitando devolução de itens, veículos ou loot por qualquer motivo. Esse tipo de solicitação será encerrado sem atendimento.
+
+.
+# 3 - EVENTOS DINÂMICOS
+3.1 - Obrigatório executar o comando !claim na área antes de iniciar qualquer evento dinâmico. **NÃO FUNCIONAL, EM BREVE SERÁ LIBERADO**
+
+3.2 - Proibido intervir ou atrapalhar uma área de evento dinâmico já sob claim de outro jogador.
+
+3.3 - Proibido o abuso de mecânicas do jogo, como acionar repetidamente gatilhos de spawn de IAs para farmá-las de forma contínua. Qualquer exploração intencional de mecânicas para obter vantagem desproporcional é passível de punição.
+
+.
+# 4 - TRADERS
+4.1 - Proibido causar perturbação nas áreas seguras e traders, incluindo reproduzir músicas pelo microfone, gritar ou provocar outros jogadores.
+
+.
+# 5 - REGRAS SOBRE TELAGEM
+
+## QUALQUER TÓPICO ABAIXO RESULTA EM BANIMENTO PERMANENTE.
+
+- Windows Defender desabilitado.
+- Windows modificado.
+- Log de registros limpa ou bloqueada.
+- Log de registros de rede limpa ou bloqueada.
+- Serviços padrões do Windows desabilitados.
+
+## CONCORDÂNCIA COM MÉTODOS E REGRAS
+
+Ao entrar no servidor, o player concorda com os métodos e regras aplicados para averiguação e verificação de suspeita.
+
+> A recusa será considerada BAN EVADING, e o player será banido ⚠️
+
+## METODO DE TELAGEM UTILIZADO
+
+Nós usamos o programa Echo, ele é uma ferramenta avançada para detecção de trapaças em jogos online, comprometida com a segurança e privacidade dos dados dos usuários conforme a Lei Geral de Proteção de Dados (LGPD). 
+Utiliza criptografia Argon 2 para proteger senhas e garante que todas as transmissões de dados sejam criptografadas. 
+
+A coleta de dados é minimizada e focada apenas no necessário para análises precisas, e a política de transparência assegura aos usuários clareza sobre o uso de suas informações. 
+
+Echo é uma ferramenta confiável para administradores de servidores que buscam integridade no ambiente de jogo e proteção rigorosa de dados.

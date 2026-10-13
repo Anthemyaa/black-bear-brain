@@ -1,0 +1,37 @@
+{
+  "source": "Claude export conversations-000.zip",
+  "uuid": "ddf70e89-9c59-4327-b049-a39eaf4ff36b",
+  "name": "Documentação do projeto Black Bear",
+  "created_at": "2026-07-08T04:02:59.197643Z",
+  "updated_at": "2026-07-08T04:03:41.754917Z",
+  "scope": "all_visible_messages_in_export",
+  "export_message_count": 2,
+  "selected_message_count": 2,
+  "excluded_content_block_types": [
+    "thinking",
+    "tool_use",
+    "tool_result"
+  ],
+  "chat_messages": [
+    {
+      "uuid": "019f3fe2-e566-720b-8b45-c8f6c798228a",
+      "sender": "human",
+      "created_at": "2026-07-08T04:03:01.334311Z",
+      "updated_at": "2026-07-08T04:03:01.334311Z",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "visible_text": "O que é o Black Bear? O que estou fazendo nele? Qual é o projeto e minha função? O que já fizemos até agora? Descreva tudo em um PDF para que eu possa fazer upload em projeto aqui no Claude.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fe2-e566-72d8-bd36-c089e6e867b5",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:03:41.754917Z",
+      "updated_at": "2026-07-08T04:03:41.754917Z",
+      "parent_message_uuid": "019f3fe2-e566-720b-8b45-c8f6c798228a",
+      "visible_text": "",
+      "attachments": [],
+      "files": []
+    }
+  ]
+}

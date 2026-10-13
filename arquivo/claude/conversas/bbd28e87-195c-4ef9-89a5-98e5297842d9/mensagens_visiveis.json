@@ -1,0 +1,203 @@
+{
+  "source": "Claude export conversations-000.zip",
+  "uuid": "bbd28e87-195c-4ef9-89a5-98e5297842d9",
+  "name": "Projeto servidor DayZ Black Bear",
+  "created_at": "2026-07-08T04:06:03.777248Z",
+  "updated_at": "2026-09-11T02:14:38.171547Z",
+  "scope": "all_visible_messages_in_export",
+  "export_message_count": 18,
+  "selected_message_count": 18,
+  "excluded_content_block_types": [
+    "thinking",
+    "tool_use",
+    "tool_result"
+  ],
+  "chat_messages": [
+    {
+      "uuid": "019f3fe5-b66b-7870-9313-076e008faaf6",
+      "sender": "human",
+      "created_at": "2026-07-08T04:06:05.709543Z",
+      "updated_at": "2026-07-08T04:06:05.709543Z",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "visible_text": "Estou em um projeto de um servidor de DayZ chamado Black Bear. Pesquise na internet e você entenderá qual é a proposta. Vou te mandar um documento que você mesmo fez, descrevendo o que é o projeto e onde paramos.",
+      "attachments": [],
+      "files": [
+        {
+          "file_uuid": "d8b85ead-9cbf-4d8a-b2c8-75d4a693806e",
+          "file_name": "Projeto_Black_Bear_Anotacoes.pdf",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        }
+      ]
+    },
+    {
+      "uuid": "019f3fe5-b66b-72db-96e8-0cb53aa9db6c",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:06:20.571388Z",
+      "updated_at": "2026-07-08T04:06:20.571388Z",
+      "parent_message_uuid": "019f3fe5-b66b-7870-9313-076e008faaf6",
+      "visible_text": "Confirmei: o Black Bear existe e bate exatamente com o que está no documento — o servidor tem eventos como traincrash, helicrash, KOTH, PseudoGiant, bunkers e áreas customizadas em Chernarus, com reunião bimestral pra melhorar a comunidade, e o Discord confirmado tem em torno de 2.251 membros — bem próximo dos ~2.200 do documento.\n\nPeguei toda a estrutura do PDF. Pra situar rapidamente onde estamos, Izabella:\n\n**Fechado:** cultura do servidor (5 valores + termo de aceite, com o tom do aceite ainda em aberto), as 3 SWOTs individuais (Nitsah, NarcoX, Enndl), o Guia de Verificação do Enndl, a Avaliação de Profundidade do NarcoX, o Calendário Operacional e o Roadmap vivo.\n\n**Estacionado por opção:** a Visão de lucro — não trava nada, mas reentra antes das pesquisas/SWOT/contratação.\n\n**Próximo passo imediato:** Passo 3 · Parte A — definir o que é \"ser líder\" no Black Bear, ancorado nos 5 valores da cultura já fechada (mapeamento 1:1). Isso vem antes da Parte B, que é a decisão final entre Nitsah e NarcoX pra liderança.\n\n**Pontos em aberto pra confirmar:**\n- Se o servidor |2| (Namalsk/hardcore) entra no seu escopo de gestão\n- Quem é \"Dumerican\"\n- Tom do termo de aceite (firme ou leve)\n- Redundância na verificação (treinar um 2º verificador pro Enndl não ser ponto único de falha)\n\nQuer que eu já comece a montar a Parte A (modelo de liderança ancorado na cultura), ou prefere primeiro resolver algum desses pontos em aberto?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fe7-4904-7a36-8662-f9ae92083684",
+      "sender": "human",
+      "created_at": "2026-07-08T04:07:48.856200Z",
+      "updated_at": "2026-07-08T04:07:48.856200Z",
+      "parent_message_uuid": "019f3fe5-b66b-72db-96e8-0cb53aa9db6c",
+      "visible_text": "* \"Dumerican\" não existe, foi tradução errada do TurboScribe.\n\n* O servidor Namalsk não existe mais.\n* Tom do termo de aceite: não entendi",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fe7-4904-78f6-b4fd-e43af9cf2903",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:08:00.312824Z",
+      "updated_at": "2026-07-08T04:08:00.312824Z",
+      "parent_message_uuid": "019f3fe7-4904-7a36-8662-f9ae92083684",
+      "visible_text": "Entendido, vou atualizar o quadro mental:\n\n- **\"Dumerican\"** — resolvido, era erro de transcrição do TurboScribe, não existe essa pessoa. Risco fechado.\n- **Servidor Namalsk (Black Bear |2|)** — não existe mais. Isso simplifica o escopo: a gestão é só sobre o servidor |1| (Chernarus), sem precisar decidir se o hardcore entra ou não.\n\nSobre o **tom do termo de aceite**, deixa eu explicar melhor o que essa pendência significa:\n\nO documento \"Nossa Cultura\" termina virando um termo que o colaborador lê e assina (formalmente ou não) — tipo um pacto de entrada na equipe. A parte que ficou em aberto é *como esse bloco final deve soar*. Duas direções possíveis:\n\n**Tom firme** — mais sério, quase institucional. Passa a mensagem de \"isso aqui é compromisso, não sugestão\". Algo como:\n> \"Ao seguir no Black Bear, você concorda com os valores acima. Se não concorda, este não é o lugar certo pra você — e está livre pra sair agora. Se concorda, seja bem-vindo(a).\"\n\n**Tom leve** — mais próximo da cultura \"sem sobrecarga, sem ambiente abusivo\" que vocês definiram. Passa o mesmo recado mas com menos peso de \"assinatura de contrato\". Algo como:\n> \"Se esses valores fazem sentido pra você, bora junto. Se não fazem, sem ressentimento — mas esse não é o servidor certo pra você.\"\n\nA pergunta central é: vocês querem que esse bloco final soe como **um filtro sério de entrada** (mais parecido com um RH tradicional, reforça peso da decisão) ou como **um convite alinhado ao \"jeito leve de trabalhar\"** que já está nos valores (menos formal, mas ainda claro)?\n\nQual das duas direções combina mais com o Black Bear?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fe8-1288-71ae-8578-5d7054b48e05",
+      "sender": "human",
+      "created_at": "2026-07-08T04:08:40.367900Z",
+      "updated_at": "2026-07-08T04:08:40.367900Z",
+      "parent_message_uuid": "019f3fe7-4904-78f6-b4fd-e43af9cf2903",
+      "visible_text": "Certo, antes de irmos pra isso, preciso do seguinte:\n\nVou abrir formulário de candidatura. Preciso de um texto no formato AIDA para postar nos avisos do Discord.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fe8-1288-79fd-9602-fb160d1b0780",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:09:24.866426Z",
+      "updated_at": "2026-07-08T04:09:24.866426Z",
+      "parent_message_uuid": "019f3fe8-1288-71ae-8578-5d7054b48e05",
+      "visible_text": "Baseado no que já sei do projeto (cultura, valores, comunidade de ~2.200 no Discord, jeito acolhedor e nada corporativo), aqui vai uma versão pronta pra postar, seguindo AIDA:\n\n---\n\n**📢 O BLACK BEAR TÁ PROCURANDO GENTE PRA JOGAR DESSE LADO DO TECLADO**\n\nVocê já morou em cada bunker desse mapa. Já enfrentou o PseudoGiant achando que ia morrer. Já ficou puto quando um evento travou e já ficou muito feliz quando um admin resolveu seu ticket em 5 minutos.\n\nE se a próxima pessoa resolvendo ticket, criando evento ou cuidando da comunidade fosse você?\n\nO Black Bear não é o melhor PVE do Brasil por acaso — é porque tem gente de verdade cuidando dele: administração presente, zero corrupção, e um time que trata o servidor como se fosse dele mesmo (porque é). Estamos abrindo espaço pra quem quer entrar nesse time — não pra tocar tarefa, mas pra fazer parte de algo que ainda vai crescer muito.\n\nAqui não tem hierarquia esmagando ninguém, nem clima pesado. Tem proatividade, cuidado com quem joga, gente que se desenvolve em vez de estagnar, e espaço de verdade pra opinar e evoluir.\n\nSe isso soa como o seu tipo de comunidade, preenche o formulário e bora conversar 👇\n**[LINK DO FORMULÁRIO]**\n\n---\n\nDeixei o link como placeholder porque ainda não temos o formulário pronto (é o item 9 do roadmap, \"em aberto\"). Duas perguntas rápidas pra fechar:\n\n1. Quer que eu deixe genérico (várias funções) ou já mencione vagas específicas (ex.: admin, marketing)?\n2. Quer variações de tom — uma mais provocativa, outra mais séria — ou essa direção já serve?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fea-0a78-7e05-a902-3e22b20b8f0c",
+      "sender": "human",
+      "created_at": "2026-07-08T04:10:52.347989Z",
+      "updated_at": "2026-07-08T04:10:52.347989Z",
+      "parent_message_uuid": "019f3fe8-1288-79fd-9602-fb160d1b0780",
+      "visible_text": "Acho que está muito grande, jogador de DayZ é bem preguiçoso. E a atenção não está legal. Mas, o tom eu gostei.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fea-0a78-7115-b2d7-c3573a8e0678",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:11:00.348723Z",
+      "updated_at": "2026-07-08T04:11:00.348723Z",
+      "parent_message_uuid": "019f3fea-0a78-7e05-a902-3e22b20b8f0c",
+      "visible_text": "Faz sentido — jogador de DayZ quer scroll rápido. Aqui vai uma versão bem mais enxuta, com um gancho mais direto:\n\n---\n\n**📢 BLACK BEAR TÁ CONTRATANDO**\n\nCansado de xingar o admin quando um evento buga? Agora é sua vez de resolver.\n\nTime crescendo, vagas abertas. Se você curte o servidor de verdade — não só joga, cuida — bora conversar.\n\nSem hierarquia travada, sem clima pesado. Só gente que evolui e cuida de quem joga.\n\n👉 Preenche aqui: **[LINK DO FORMULÁRIO]**\n\n---\n\nMais curto, gancho mais afiado (dor real de jogador de PVE: evento bugado / admin devagar), e mantém o tom que você curtiu. Quer que eu teste outro gancho de Atenção pra comparar, ou essa já bate?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fea-a755-7161-a9ef-5c7651e0cece",
+      "sender": "human",
+      "created_at": "2026-07-08T04:11:29.950293Z",
+      "updated_at": "2026-07-08T04:11:29.950293Z",
+      "parent_message_uuid": "019f3fea-0a78-7115-b2d7-c3573a8e0678",
+      "visible_text": "Não gostei... principalmente da primeira frase",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3fea-a755-7558-be59-70f6cc3608cb",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:11:49.411099Z",
+      "updated_at": "2026-07-08T04:11:49.411099Z",
+      "parent_message_uuid": "019f3fea-a755-7161-a9ef-5c7651e0cece",
+      "visible_text": "Vou mudar de direção — em vez de ajustar a mesma frase, vou trocar o ângulo do gancho. Aqui vão 3 aberturas diferentes, bem curtas:\n\n**1. Direta, sem rodeio:**\n> Black Bear tá contratando.\n\n**2. Identificação (te coloca do outro lado):**\n> Você já critica cada evento, cada bug, cada decisão do servidor. Hora de decidir você.\n\n**3. Específica, puxando o lore:**\n> Quem segura o PseudoGiant, os 4 castelos e as hordas da noite também precisa de reforço.\n\nCom a gancho #2 (a que eu acho mais forte pro público certo), o texto fecha assim:\n\n---\n\n**📢 VAGAS ABERTAS — BLACK BEAR**\n\nVocê já critica cada evento, cada bug, cada decisão do servidor. Hora de decidir você.\n\nTime crescendo, vagas abertas pra quem cuida de verdade — sem hierarquia travada, sem clima pesado.\n\n👉 Preenche aqui: **[LINK DO FORMULÁRIO]**\n\n---\n\nQual dos três ganchos combina mais, ou nenhum ainda acertou o tom que você quer?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3feb-84a6-7922-962c-ffd10eec6769",
+      "sender": "human",
+      "created_at": "2026-07-08T04:12:26.073378Z",
+      "updated_at": "2026-07-08T04:12:26.073378Z",
+      "parent_message_uuid": "019f3fea-a755-7558-be59-70f6cc3608cb",
+      "visible_text": "Nenhum ainda acertou... E esse é o link: https://form.respondi.app/eoibP86A",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3feb-84a6-77b9-8be6-984cc8510292",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:12:46.364503Z",
+      "updated_at": "2026-07-08T04:12:46.364503Z",
+      "parent_message_uuid": "019f3feb-84a6-7922-962c-ffd10eec6769",
+      "visible_text": "Beleza, vou tirar o dedo da tecla nesse ângulo de \"cobrar/criticar\" — pode ser isso que não pegou. Vou trocar o núcleo: em vez de culpa (\"você reclama, resolve\"), vou pra pertencimento/orgulho (\"você já é parte disso, falta um passo\").\n\n4 direções novas, bem diferentes entre si:\n\n**1. Contraste direto (fórmula \"não é X, é Y\"):**\n> Não é só jogar o Black Bear. É ajudar a construir ele.\n\n**2. Pertencimento/orgulho:**\n> O Black Bear virou o que é porque teve gente que quis mais que só jogar.\n\n**3. Específica, concreta:**\n> Alguém decide onde entra o próximo bunker. Alguém escreve o próximo evento. Podia ser você.\n\n**4. Seca, quase institucional:**\n> Vaga aberta pra quem trata o Black Bear como se fosse seu.\n\nAlguma dessas acerta o tom, ou ainda não é isso? Se puder me dizer o que exatamente incomodou nas anteriores (genérico demais? agressivo? não parece o Black Bear?), eu miro melhor no próximo lance.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3ff1-7809-779a-a5d1-f08759b63353",
+      "sender": "human",
+      "created_at": "2026-07-08T04:18:55.866489Z",
+      "updated_at": "2026-07-08T04:18:55.866489Z",
+      "parent_message_uuid": "019f3feb-84a6-77b9-8be6-984cc8510292",
+      "visible_text": "# 📢 ESTAMOS CONTRATANDO!\n\nTrabalhar de casa, com flexibilidade de horário, em algo que você gosta...\n \n\nEstamos abrindo espaço pra quem quer entrar nesse time. Não pra tocar tarefa, mas pra fazer parte de algo que ainda vai crescer muito.\n\n* Juntei o que você tinha falado e pensei em algo por esse caminho",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3ff1-7809-79f4-b014-b5ed5d4bb031",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:19:07.452695Z",
+      "updated_at": "2026-07-08T04:19:07.452695Z",
+      "parent_message_uuid": "019f3ff1-7809-779a-a5d1-f08759b63353",
+      "visible_text": "Boa direção — bateu no motivo real: trabalho remoto e fazer algo que gosta é o que puxa mesmo nessa comunidade. Vou lapidar em cima disso, cortando repetição e deixando mais enxuto pro perfil DayZ:\n\n---\n\n**📢 ESTAMOS CONTRATANDO**\n\nTrabalhar de casa, com horário flexível, em algo que você já gosta de fazer — jogar Black Bear.\n\nTime crescendo, vagas abertas pra quem quer fazer parte de verdade. Não é tocar tarefa, é ajudar a construir o que ainda vai crescer muito.\n\nSem hierarquia travada, sem clima pesado — só gente que cuida.\n\n👉 **https://form.respondi.app/eoibP86A**\n\n---\n\nCortei a repetição de \"espaço pra quem quer entrar\" / \"fazer parte\", juntei os dois numa frase só, e amarrei o \"algo que você gosta\" direto ao Black Bear (fica mais específico, menos genérico de vaga de emprego comum). Ficou perto do tamanho ideal pra Discord.\n\nBateu certo agora, ou ainda falta ajustar alguma parte?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3ff2-126c-7066-b08b-bfd12464ceb8",
+      "sender": "human",
+      "created_at": "2026-07-08T04:19:35.623670Z",
+      "updated_at": "2026-07-08T04:19:35.623670Z",
+      "parent_message_uuid": "019f3ff1-7809-79f4-b014-b5ed5d4bb031",
+      "visible_text": "Sem travessão nas frases. Fica óbvio que é IA. Anota isso",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3ff2-126c-7061-a7f1-2a40f9cdc397",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:19:43.368956Z",
+      "updated_at": "2026-07-08T04:19:43.368956Z",
+      "parent_message_uuid": "019f3ff2-126c-7066-b08b-bfd12464ceb8",
+      "visible_text": "Anotado. Aqui vai a versão sem travessão:\n\n---\n\n**📢 ESTAMOS CONTRATANDO**\n\nTrabalhar de casa, com horário flexível, em algo que você já gosta de fazer: jogar Black Bear.\n\nTime crescendo, vagas abertas pra quem quer fazer parte de verdade. Não é tocar tarefa, é ajudar a construir o que ainda vai crescer muito.\n\nSem hierarquia travada, sem clima pesado. Só gente que cuida.\n\n👉 **https://form.respondi.app/eoibP86A**\n\n---\n\nTrocei o travessão por dois-pontos na primeira frase e quebrei a última em duas frases curtas. Ficou bom assim?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3ff3-9666-7a72-af64-d9d6c63b428d",
+      "sender": "human",
+      "created_at": "2026-07-08T04:21:18.281974Z",
+      "updated_at": "2026-07-08T04:21:18.281974Z",
+      "parent_message_uuid": "019f3ff2-126c-7061-a7f1-2a40f9cdc397",
+      "visible_text": "Só gente que cuida - isso achei ruim",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019f3ff3-9666-76a3-bbfc-686c908f1054",
+      "sender": "assistant",
+      "created_at": "2026-07-08T04:21:25.088741Z",
+      "updated_at": "2026-07-08T04:21:25.088741Z",
+      "parent_message_uuid": "019f3ff3-9666-7a72-af64-d9d6c63b428d",
+      "visible_text": "Faz sentido, ficou vago e meio clichê de vaga de emprego genérica. Algumas opções pra fechar essa frase:\n\n**1. Mais concreta:**\n> Sem hierarquia travada, sem clima pesado. Aqui ninguém resolve sozinho.\n\n**2. Puxando o senso de equipe (valor real da cultura):**\n> Sem hierarquia travada, sem clima pesado. Time que joga pro mesmo lado.\n\n**3. Mais seca:**\n> Sem hierarquia travada, sem clima pesado.\n\n(a 3 simplesmente corta a frase e deixa o \"sem hierarquia travada, sem clima pesado\" carregar o peso sozinho, sem precisar de fechamento)\n\nQual dessas ou nenhuma ainda?",
+      "attachments": [],
+      "files": []
+    }
+  ]
+}

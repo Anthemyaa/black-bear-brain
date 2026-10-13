@@ -1,0 +1,80 @@
+## PROPÓSITO DA FUNÇÃO
+
+Responsável por manter o servidor limpo de cheaters. Investiga, monitora, conduz as verificações e aplica as punições por cheat, sempre com base em evidência. É uma função técnica e de confiança. O objetivo é chegar ao veredito correto, e não confirmar uma suspeita prévia.
+
+.
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+Base sólida antes de qualquer coisa, com ênfase no lado técnico e investigativo.
+
+- Ler, entender e internalizar todas as regras, procedimentos e documentação do servidor.
+- Conhecer profundamente o DayZ: mecânicas, comportamento padrão de jogadores, movimentação no mapa, padrões de combate e o que constitui uma jogabilidade anormal.
+- Dominar o uso do Echo: geração de links de scan, leitura e interpretação do relatório, identificação de falsos positivos, busca de aliases por HWID e análise de logs de arquivos e processos.
+- Conhecer os métodos mais comuns de bypass utilizados por cheaters, como limpadores de rastros, Veracrypt, renomeação de executáveis e desativação de processos do Windows.
+- Manter-se atualizado sobre novos métodos de cheat e bypass, pois a área evolui constantemente.
+- Em caso de dúvida sobre um veredito, discutir com a equipe ou reportar à coordenação antes de aplicar qualquer punição.
+
+.
+## 2. MONITORAMENTO E INVESTIGAÇÃO PROATIVA
+
+Função central. Identificar suspeitos antes mesmo de serem denunciados.
+
+- Realizar rondas ativas no servidor com foco em comportamento suspeito: movimentação atípica, precisão fora do padrão, awareness inexplicável, looting excessivamente rápido, comportamento em combate inconsistente com o nível aparente do jogador.
+- Analisar logs do servidor em busca de padrões anômalos: dano, posicionamento, frequência de abates, interações com IAs e outros jogadores.
+- Cruzar informações de logs com a gameplay observada em campo para construir um histórico investigativo do suspeito.
+- Registrar suspeitas com evidências antes de acionar o processo de verificação, pois o histórico documentado é parte fundamental do veredito.
+- Verificar aliases e HWIDs de jogadores suspeitos pelo Echo para identificar contas alternativas ou histórico de bans em outros servidores.
+
+.
+## 3. PROCESSO DE VERIFICAÇÃO (SCREENSHARE)
+
+Etapa formal de investigação, conduzida com rigor e, sempre que possível, acompanhada de outro membro da equipe.
+
+- Acionar o processo de verificação conforme os critérios e procedimentos estabelecidos.
+- Convocar o jogador suspeito e conduzi-lo ao canal de voz destinado ao screenshare.
+- Realizar o screenshare via AnyDesk ou compartilhamento de tela no Discord, verificando o ambiente do jogador antes de iniciar o scan.
+- Gerar e enviar o link de scan do Echo ao suspeito, acompanhando o processo em tempo real.
+- Analisar o relatório gerado pelo Echo: detecções, processos, arquivos, logs de execução, softwares de gravação ativos e quaisquer indícios de bypass.
+- Conduzir a verificação seguindo o Guia de Condução da Verificação, mantendo postura firme, ritmo próprio e condução ativa da conversa.
+- Gravar a verificação para registro e para revisão posterior.
+- Conduzir o processo com imparcialidade.
+
+.
+## 4. APLICAÇÃO DE PUNIÇÕES E REGISTRO
+
+- Aplicar o ban conforme os critérios e procedimentos estabelecidos, em casos de comprovação ou forte suspeita de cheat.
+- Registrar o caso completo: suspeitas iniciais, evidências coletadas, resultado do scan, veredito e punição aplicada.
+- Em casos limítrofes, onde há suspeita mas as evidências não são conclusivas, discutir com a equipe antes de decidir.
+- Registrar HWIDs de banidos para controle de contas alternativas e tentativas de evasão de ban.
+
+.
+## 5. COMUNICAÇÃO INTERNA
+
+- Manter a equipe informada sobre casos relevantes, padrões de cheat identificados e situações que possam indicar uma onda de cheaters no servidor.
+- Compartilhar novos métodos de bypass ou comportamentos suspeitos recorrentes que outros membros devem saber reconhecer.
+- Orientar os administradores sobre o que observar e como reportar suspeita.
+- Atualizar os registros e checklists no Discord interno conforme necessário.
+
+.
+## 6. AUTONOMIA DE DECISÃO
+
+Decide sozinho:
+- Quem investigar, quando investigar e como conduzir a investigação.
+- Acionamento e condução da verificação.
+- Veredito e punição por cheat, quando a evidência for conclusiva.
+
+Decide e comunica à coordenação:
+- Ban aplicado, com o registro do caso.
+- Liberação de jogador após verificação.
+
+Sobe para a coordenação:
+- Caso limítrofe, em que há suspeita sem evidência conclusiva.
+- Situação que exija mudança de critério, de procedimento ou de ferramenta.
+- Necessidade de nova ferramenta ou de renovação de licença.
+
+.
+## 7. ACÚMULO COM A FUNÇÃO DE ADMINISTRADOR
+
+- Quem acumula as duas funções segue integralmente as funções do administrador no que diz respeito a atendimento, tickets, fiscalização, eventos e registros.
+- Nessa parte do trabalho, responde ao supervisor de atendimento como qualquer administrador.
+- A trilha de segurança permanece separada e não passa pela supervisão de atendimento.

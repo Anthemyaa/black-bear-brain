@@ -1,0 +1,77 @@
+# FUNÇÕES DO ESTRATEGISTA DE CONTEÚDO
+
+## PROPÓSITO DA FUNÇÃO
+
+Responsável por decidir o que será comunicado, para quem, em qual canal e com qual objetivo. É a cabeça do marketing: define a direção, organiza o calendário, aciona a produção e mede o resultado. Faz publicações nas redes do servidor. O estrategista define o que precisa ser produzido e por quê.
+
+.
+## 1. ESTRATÉGIA E DIREÇÃO
+
+- Definir os objetivos de comunicação de cada período: atrair jogador novo, reativar jogador antigo, aumentar engajamento, divulgar evento, sustentar vendas.
+- Definir o público de cada ação e a mensagem central que será passada.
+- Manter a identidade e o tom de voz do Black Bear em toda comunicação, dentro e fora do servidor.
+- Decidir os canais de cada ação: Discord, redes sociais, plataformas de stream, sites e listas de servidores.
+- Acompanhar o que outros servidores estão fazendo e identificar oportunidade ou ameaça.
+- Propor campanhas, promoções e ações sazonais alinhadas ao calendário do servidor.
+
+.
+## 2. PLANEJAMENTO E CALENDÁRIO
+
+Ponto mais sensível da função. É o que garante previsibilidade e evita publicação no impulso.
+
+- Manter um calendário de conteúdo com o que sai, quando sai e em qual canal.
+- Planejar cada ação antes da execução: objetivo, formato, prazo, responsável e material necessário.
+- Validar a viabilidade de qualquer ação antes de anunciá-la publicamente, junto às áreas envolvidas.
+- Manter rascunho de ideias e demandas priorizado e visível.
+- Trabalhar com antecedência, garantindo tempo de produção para quem executa.
+
+.
+## 3. ACIONAMENTO E ACOMPANHAMENTO DA PRODUÇÃO
+
+- Abrir a demanda para a área de produção com instruções claras: objetivo, formato, referências, prazo e onde será publicado.
+- Acompanhar o andamento da produção e destravar o que for necessário.
+- Revisar e aprovar o material antes da publicação, verificando se atende ao objetivo e à identidade do servidor.
+- Garantir que o material aprovado seja publicado como está, sem retrabalho após o aval.
+- Organizar e manter o acervo de materiais produzidos.
+
+.
+## 4. RELAÇÃO COM COMUNIDADE E CRIADORES
+
+- Acompanhar o clima e o comportamento da comunidade e ajustar a comunicação conforme a reação.
+- Cuidar do relacionamento com streamers e criadores de conteúdo que divulgam o servidor.
+- Definir contrapartidas e condições de parceria, dentro do que for aprovado pela coordenação.
+- Estimular conteúdo produzido pelos próprios jogadores.
+
+.
+## 5. MÉTRICAS E ANÁLISE
+
+- Acompanhar os números de cada ação: alcance, engajamento, entrada de jogadores novos, conversão em vendas.
+- Registrar o resultado de cada campanha e usar o histórico para decidir a próxima.
+- Apresentar à coordenação uma leitura periódica do que funcionou, do que não funcionou e do porquê.
+- Calcular custo e retorno de toda bonificação e promoção antes de propor, considerando o impacto na economia do servidor.
+
+.
+## 6. AUTONOMIA DE DECISÃO
+
+Decide sozinho:
+- Calendário, formato e canal das ações de rotina.
+- Pauta de conteúdo e briefing enviado à produção.
+- Ajustes de comunicação e tom.
+
+Decide e comunica à coordenação:
+- Campanha nova fora da rotina.
+- Parceria com criador de conteúdo dentro das condições já aprovadas.
+
+Sobe para a coordenação:
+- Qualquer ação com custo, desconto, bonificação ou impacto na economia do servidor.
+- Mudança de posicionamento ou de identidade da marca.
+- Parceria com condição fora do padrão aprovado.
+- Comunicação sobre crise, mudança de regra ou assunto sensível à comunidade.
+
+---------------------------------
+
+# HIERARQUIA
+
+- Responde a: Coordenação.
+- Responde a ele: Zvonyet, no que diz respeito às demandas de produção.
+- Trabalha em contato direto com: Zvonyet.

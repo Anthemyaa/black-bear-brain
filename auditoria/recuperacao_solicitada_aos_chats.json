@@ -1,0 +1,371 @@
+{
+  "observed_at": "2026-10-13",
+  "status": "incomplete_recovery_in_progress",
+  "chat_requests": [
+    {
+      "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+      "title": "Criar título descrição multiformato",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
+      "title": "Roteiros De Teasers PVP PVE",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+      "title": "Continuar projeto bot",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
+      "title": "Analisar dashboard do bot",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab66484-ae00-83e9-a766-2d33e52801b2",
+      "title": "Transcrição do vídeo",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+      "title": "Transcrever vídeos",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+      "title": "Briefing para eventos",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab1a50c-99c4-83e9-b3de-196ef6c285b3",
+      "title": "Roteiros AIDA Black Bear",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "title": "Criar títulos para vídeo",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+      "title": "Legenda AIDA e títulos",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d",
+      "title": "Roteiro AIDA Detect",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6ab2ff98-d304-83e9-b9b4-6ac86c9bcd67",
+      "title": "E-mails de parceria AIDA",
+      "kind": "chatgpt",
+      "status_observed": {
+        "type": "idle"
+      },
+      "latest_turn_status": "completed",
+      "error": null,
+      "dossier_received_and_archived": true,
+      "truncated": false
+    },
+    {
+      "id": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "title": "Tutoriais Discord Black Bear",
+      "kind": "codex",
+      "status_observed": {
+        "type": "active",
+        "activeFlags": []
+      },
+      "latest_turn_status": "inProgress",
+      "error": null,
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "01a0b6e0-3cd7-73f3-8c62-13dbf6f90618",
+      "title": "Bot Discord IA Black Bear",
+      "kind": "codex",
+      "status_observed": {
+        "type": "notLoaded"
+      },
+      "latest_turn_status": "failed",
+      "error": {
+        "message": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Oct 15th, 2026 4:33 AM.",
+        "additionalDetails": null
+      },
+      "dossier_received_and_archived": false,
+      "truncated": false
+    },
+    {
+      "id": "6aad8da3-ff60-83e9-826c-609be10f1606",
+      "title": "Ler arquivo sobre AIDA",
+      "kind": "chatgpt",
+      "dossier_received_and_archived": true,
+      "original_claude_exports_downloaded": true,
+      "dossier_path": "arquivo/claude/dossie_outdoors_vip_rust_recuperado.md"
+    }
+  ],
+  "initial_approval_review_limit_failure_resolved_for_dispatch": true,
+  "delivery_receipts": [
+    {
+      "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
+      "title": "Roteiros De Teasers PVP PVE",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ac80bba-8f30-83e9-9350-35170782feb5\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+      "title": "Continuar projeto bot",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6abd8789-85ec-83e8-a3ae-86293b8bc4e0\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
+      "title": "Analisar dashboard do bot",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab6ab2d-1b38-83e9-b14d-99d494537f35\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab66484-ae00-83e9-a766-2d33e52801b2",
+      "title": "Transcrição do vídeo",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab66484-ae00-83e9-a766-2d33e52801b2\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+      "title": "Transcrever vídeos",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab663f9-8c1c-83e9-baef-5a6c474a0b77\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+      "title": "Briefing para eventos",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab452d4-a1a0-83e9-83dc-e9b949ded6da\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab1a50c-99c4-83e9-b3de-196ef6c285b3",
+      "title": "Roteiros AIDA Black Bear",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab1a50c-99c4-83e9-b3de-196ef6c285b3\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "title": "Criar títulos para vídeo",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab08e8f-34f4-83e9-92f3-9224161ffb40\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+      "title": "Legenda AIDA e títulos",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6aae8864-7024-83e9-8e18-4b910d45491a\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d",
+      "title": "Roteiro AIDA Detect",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "6ab2ff98-d304-83e9-b9b4-6ac86c9bcd67",
+      "title": "E-mails de parceria AIDA",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"6ab2ff98-d304-83e9-b9b4-6ac86c9bcd67\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "title": "Tutoriais Discord Black Bear",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"01a10dc5-0b82-72e2-b6da-caa3e48073cb\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "id": "01a0b6e0-3cd7-73f3-8c62-13dbf6f90618",
+      "title": "Bot Discord IA Black Bear",
+      "requested_at": "2026-10-10",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"threadId\":\"01a0b6e0-3cd7-73f3-8c62-13dbf6f90618\"}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

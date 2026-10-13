@@ -1,0 +1,72 @@
+## PROPÓSITO DA FUNÇÃO
+
+Ponte entre os jogadores e a equipe. Recebe quem chega, acompanha quem já está, escuta o que a comunidade fala e transforma isso em informação organizada para quem decide. É a função que garante que o jogador se sinta acolhido no servidor e que a percepção da comunidade chegue à equipe, em vez de morrer no chat. O foco da função é a curadoria da comunidade. O apoio a outras áreas é complementar e acontece quando há necessidade, sem substituir a atividade principal.
+
+.
+## 1. RECEPÇÃO E INTEGRAÇÃO
+
+- Receber os jogadores novos, apresentar o servidor e orientar os primeiros passos.
+- Tirar dúvidas de quem está chegando sobre regras, mecânicas, canais e funcionamento do Black Bear.
+- Acompanhar o jogador novo e verificar se ele conseguiu se ambientar.
+- Direcionar o jogador para o canal ou para o responsável certo quando a dúvida for de outra área.
+- Identificar quem chegou e sumiu, e entender o motivo quando possível.
+
+.
+## 2. RELACIONAMENTO E PRESENÇA
+
+- Estar presente na comunidade, dentro do jogo e no Discord, mantendo contato próximo com os jogadores.
+- Acompanhar o clima geral: o que está agradando, o que está gerando insatisfação, o que está sendo comentado.
+- Aproximar jogadores antigos que estejam se afastando.
+- Manter a relação cordial mesmo em situação de reclamação, sem entrar em discussão nem prometer o que não pode cumprir.
+
+.
+## 3. PESQUISA DE CAMPO E ESCUTA
+
+Função central. É o termômetro da comunidade que hoje não existe.
+
+- Conversar com os jogadores para captar percepção, sugestão, reclamação e expectativa.
+- Aplicar pesquisas e enquetes junto à comunidade quando solicitado.
+- Registrar o que ouve em formulário de campos fixos, com periodicidade definida, e não em texto livre.
+- Separar o que é caso isolado do que é padrão recorrente, informando com que frequência algo aparece.
+- Levantar percepção sobre eventos, atualizações e mudanças recentes, logo depois que acontecem.
+
+.
+## 4. REPASSE DA INFORMAÇÃO
+
+- Entregar o relatório de escuta na periodicidade combinada, sempre no mesmo formato.
+- Reportar imediatamente o que for urgente ou sensível, sem esperar o relatório: revolta coletiva, acusação grave, problema que está fazendo jogador sair.
+- Encaminhar cada assunto ao responsável da área: administração para o supervisor, bug pelo canal de reporte, conteúdo para a estratégia de conteúdo, segurança para o analista.
+- Devolver à comunidade o retorno das decisões, quando autorizado, para que o jogador perceba que foi ouvido.
+
+.
+## 5. PROPOSTAS E IDEIAS
+
+- Propor melhorias com base no que ouviu da comunidade, e não apenas em impressão pessoal.
+- Apresentar toda proposta por escrito, formulário quinzenal.
+- Aguardar a resposta antes de qualquer movimento, e considerar a decisão encerrada quando ela for dada.
+- Não anunciar, sondar nem consultar a comunidade sobre nada que ainda não foi aprovado.
+
+.
+## 6. AUTONOMIA DE DECISÃO
+
+Decide sozinho:
+- Como conduzir a recepção e o acompanhamento dos jogadores.
+- Com quem conversar, quando e de que forma captar a percepção da comunidade.
+- Organização da própria rotina de escuta e de registro.
+
+Sobe para o responsável da área ou para a coordenação:
+- Qualquer promessa, compensação, exceção ou benefício a jogador.
+- Publicação ou comunicado dirigido à comunidade.
+- Mudança de regra, procedimento ou funcionamento do servidor.
+- Conflito envolvendo membro da equipe.
+- Consulta pública sobre qualquer assunto.
+
+.
+## 7. APOIO ÀS DEMAIS ÁREAS
+
+Atuação complementar. Existe para dar folga à equipe em momentos de necessidade, e não para virar rotina paralela.
+
+- Auxiliar o Unicórnio quando necessário (dentro do que for solicitado).
+- Atuar pontualmente na administração quando houver demanda, ausência ou pico de atendimento, sem assumir a rotina de administrador.
+- Contribuir com o que sabe da comunidade para as ações de conteúdo e para as decisões das demais áreas.
+- Comunicar à supervisão quando o volume de apoio começar a comprometer a função principal.

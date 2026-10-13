@@ -1,0 +1,55 @@
+# QUEM PROCURAR PARA CADA ASSUNTO
+
+Antes de chamar alguém, veja aqui quem resolve.
+
+.
+## ADMINISTRAÇÃO E ATENDIMENTO
+**Falar com: NarcoX**
+
+Dúvida sobre regra ou procedimento, ticket parado ou complicado, punição em caso duvidoso, escala e divisão de tarefas entre admins, organização de rondas e execução de eventos, conflito com jogador, dúvida sobre pós-venda.
+
+.
+## SEGURANÇA E ANTI-CHEAT
+**Falar com: Enndl**
+
+Suspeita de cheat, denúncia de jogador, dúvida sobre verificação, comportamento estranho no servidor, jogador reincidente.
+
+.
+## CONTEÚDO E DIVULGAÇÃO
+**Falar com: Kodama**
+
+Ideia de campanha ou promoção, divulgação de evento, o que vai ser publicado e quando, redes sociais, parceria com streamer ou criador de conteúdo, comunicação com a comunidade.
+
+.
+## PRODUÇÃO DE MÍDIA
+**Falar com: Zvonyet**
+
+Vídeo, arte, banner, thumbnail, capa, material de tutorial, edição e captura de material.
+
+.
+## COMUNIDADE E NOVOS JOGADORES
+**Falar com: Nitsah**
+
+Recepção e integração de jogador novo, dúvida de quem está chegando, clima e reclamações recorrentes da comunidade, pesquisa e feedback dos jogadores.
+
+.
+## DESENVOLVIMENTO E SERVIDOR
+**Falar com: Alan e Pedroso**
+
+Bug, erro de sistema, mod, configuração do servidor, loot, evento dentro do jogo, atualização. Bug vai sempre pelo canal de reporte, e não no privado.
+
+.
+## COORDENAÇÃO
+**Falar com: Alan**
+
+Conflito entre membros da equipe, entrada ou saída de membro, mudança de regra ou de procedimento, qualquer coisa com custo ou impacto financeiro, decisão que ninguém tem autonomia para tomar.
+
+.
+---------------------------------
+
+## COMO FUNCIONA
+
+- Procure primeiro o responsável da área. Se o assunto é de administração, fale com o NarcoX. Se é de conteúdo, com o Kodama. Ir direto na coordenação atrasa a sua própria resposta.
+- Bug vai no canal de reporte. Sempre, mesmo que você já tenha avisado alguém.
+- Não sabe com quem falar? Pergunte pra alguém e irão te responder.
+- Toda decisão vem com o porquê. Se você recebeu um não sem explicação, pode pedir o motivo.

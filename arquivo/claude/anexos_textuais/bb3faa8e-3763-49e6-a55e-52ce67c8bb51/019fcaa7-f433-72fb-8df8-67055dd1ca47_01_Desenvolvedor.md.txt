@@ -1,0 +1,64 @@
+## PROPÓSITO DA FUNÇÃO
+
+Responsável por desenvolver, manter e corrigir os mods e as funcionalidades customizadas do servidor. Recebe a demanda da coordenação, desenvolve, testa, documenta e entrega.
+
+.
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+- Ter domínio sólido do DayZ e de suas ferramentas de modding: enfScript, scripts de missão, configs de tipos, economia do jogo e estrutura geral dos mods.
+- Conhecer profundamente o servidor: mecânicas customizadas, mods ativos, como interagem entre si e o que cada um faz.
+- Manter-se atualizado sobre atualizações do DayZ que possam impactar os mods ativos, antecipando quebras e incompatibilidades.
+- Ler e entender a documentação interna do servidor para compreender o contexto e o objetivo de cada demanda recebida.
+
+.
+## 2. DESENVOLVIMENTO DE MODS CUSTOMIZADOS
+
+- Desenvolver mods e funcionalidades customizadas conforme as demandas definidas pela coordenação.
+- Garantir que o que é desenvolvido esteja alinhado com a proposta e a experiência que o servidor quer oferecer. Dúvida sobre escopo ou direção é esclarecida com a coordenação antes de iniciar.
+- Realizar testes antes de qualquer entrega, para validar o funcionamento e minimizar impacto no servidor.
+
+.
+## 3. MANUTENÇÃO E CORREÇÃO DE MODS
+
+- Monitorar o comportamento dos mods ativos e identificar falhas, bugs ou comportamentos inesperados.
+- Acompanhar o canal de reporte de bugs e tratar o que chega da administração e da comunidade.
+- Realizar correções em mods próprios e em mods de terceiros quando necessário, mantendo o servidor estável.
+- Avaliar o impacto de atualizações do DayZ sobre os mods ativos e aplicar as adaptações necessárias para manter a compatibilidade.
+- Em situações esporádicas e quando necessário, realizar verificações e correções em configurações do servidor e de mods.
+
+.
+## 4. DOCUMENTAÇÃO TÉCNICA
+
+- Documentar tudo o que é desenvolvido ou modificado: o que o mod faz, como funciona, quais arquivos foram alterados e por quê.
+- Manter um changelog atualizado de todas as alterações realizadas, com data e descrição clara de cada mudança.
+- Garantir que a documentação esteja acessível e compreensível o suficiente para que outra pessoa consiga dar continuidade ao trabalho.
+- Manter os arquivos-fonte de todos os mods organizados e entregues à coordenação.
+
+.
+## 5. COMUNICAÇÃO E ALINHAMENTO
+
+- Receber e interpretar as demandas da coordenação, esclarecendo dúvidas antes de iniciar o desenvolvimento, para evitar retrabalho.
+- Comunicar estimativa de prazo, impedimento técnico e risco identificado durante o desenvolvimento.
+- Reportar proativamente qualquer instabilidade, incompatibilidade ou situação técnica que possa impactar o servidor, mesmo que não seja uma demanda ativa.
+- Manter a coordenação informada sobre o andamento do que está sendo desenvolvido.
+- Devolver retorno à administração sobre os bugs reportados: se foi corrigido, se está em análise ou se não será tratado agora.
+
+.
+## 6. AUTONOMIA DE DECISÃO
+
+Decide sozinho:
+- Soluções técnicas e forma de implementação dentro do escopo definido.
+- Organização do próprio fluxo de trabalho e ordem das tarefas dentro dos prazos combinados.
+- Correção emergencial de falha que esteja quebrando o servidor.
+
+Decide e comunica à coordenação:
+- Ajuste técnico que não altere o comportamento percebido pelo jogador.
+- Priorização entre correções pequenas.
+
+Sobe para a coordenação:
+- Mudança de escopo ou de objetivo da demanda.
+- Alteração que afete a economia, o balanceamento ou a experiência do jogador.
+- Prazo que não será cumprido.
+- Entrada ou saída de mod do servidor.
+- Publicação ou atualização do modpack na Oficina da Steam.
+- Uso de mod, biblioteca ou código de terceiros com restrição de licença.

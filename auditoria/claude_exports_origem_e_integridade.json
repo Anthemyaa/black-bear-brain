@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "conversations-000.zip",
+    "local_original": "C:\\Users\\Izabella Villar\\Downloads\\conversations-000.zip",
+    "sha256": "d80290b05c5f9bead20049e825cc2ba3a87611a46a3558344f3b9ae37c1923b0",
+    "bytes": 24497456,
+    "source_chat": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "retrieved_at": "2026-10-10",
+    "published_as_whole": false,
+    "reason": "O export inteiro contém assuntos pessoais e outros projetos; somente o material pertinente ao Black Bear é incorporado."
+  },
+  {
+    "filename": "memories-000.zip",
+    "local_original": "C:\\Users\\Izabella Villar\\Downloads\\memories-000.zip",
+    "sha256": "42517754896f9caece426134e3bbcb74eca9b85df299d62d57b1447b9d93717f",
+    "bytes": 18539,
+    "source_chat": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "retrieved_at": "2026-10-10",
+    "published_as_whole": false,
+    "reason": "O export inteiro contém assuntos pessoais e outros projetos; somente o material pertinente ao Black Bear é incorporado."
+  },
+  {
+    "filename": "projects-000.zip",
+    "local_original": "C:\\Users\\Izabella Villar\\Downloads\\projects-000.zip",
+    "sha256": "b80c0d70e16465f8f55e92096f68f2aa92a92b0d3f574610877d9e68b797fd9e",
+    "bytes": 9121,
+    "source_chat": "6aad8da3-ff60-83e9-826c-609be10f1606",
+    "retrieved_at": "2026-10-10",
+    "published_as_whole": false,
+    "reason": "O export inteiro contém assuntos pessoais e outros projetos; somente o material pertinente ao Black Bear é incorporado."
+  }
+]

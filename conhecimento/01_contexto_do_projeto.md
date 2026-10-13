@@ -37,3 +37,12 @@ A produção audiovisual é coordenada por anthemya. Outros membros captam takes
 - [Roteiros AIDA históricos](comunicacao/roteiros_AIDA.md).
 - [Briefing VIP Rust](comunicacao/briefing_VIP_Rust.md).
 - [E-mails e objetivo comercial](comunicacao/parcerias.md).
+
+
+## Ampliação histórica pelo export Claude | Recuperada em 10/10/2026
+
+O histórico de junho a setembro foi recuperado do export original do Claude. Em relato de 12/06/2026, a usuária identifica Alan como dono e fundador, também desenvolvedor junto de Pedroso; descreve sua própria entrada temporária na gestão de pessoas. O conteúdo explica uma frente de organização da equipe que não aparecia integralmente na primeira consolidação. A documentação atual não comprova a composição societária ou jurídica vigente.
+
+A fonte de 04/09 traz duas correções humanas que prevalecem sobre as respostas anteriores do assistente: existe wipe conforme atualização do DayZ pela Bohemia, e os eventos citados eram apenas parte do conjunto, não exatamente sete. Essas são afirmações históricas; frequência e regras de outubro continuam sujeitas às fontes atuais. O PVP já aparece como abertura planejada em agosto; o enquadramento apenas PVE não pode substituir a tarefa atual de novos PVP e PVE.
+
+Fontes: [Plano de gestão](../arquivo/claude/conversas/bb28db50-02e1-48ba-9db0-b9f252f2a917/registro.md), [Descrição do servidor e correções](../arquivo/claude/conversas/fe56a06a-8850-4049-a0a2-399da7cdac68/registro.md), [arquivo histórico Claude](../arquivo/claude/LEIA_PRIMEIRO.md).

@@ -58,3 +58,8 @@ Rascunho não é envio. Não há comprovação de contato efetivamente enviado, 
 A conversa de AIDA/VIP Rust expôs mensagens anteriores sobre hierarquia do briefing, QR e redação de benefícios. A usuária esclarece que “suas imagens por link” significava divulgação em outdoor do servidor, e questiona o uso de /sil no texto. A direção adotada passa a comunicar o benefício de divulgação, sem depender do comando técnico como proposta principal. Os detalhes estão no [complemento do navegador](../conversas/6aad8da3-ff60-83e9-826c-609be10f1606/complemento_navegador.md).
 
 [PDFs históricos originais recuperados](../auditoria/pdfs_originais_recuperados.json): quatro versões do briefing VIP Rust e dois briefings finais dos eventos. São preservados byte a byte após download, sem reconstruir o layout.
+
+
+## Novas fontes de comunicação recuperadas do Claude
+
+Foram incorporados os históricos de legendas, títulos, roteiros para narração de Kodama, bio, outdoors, template de briefing e análise de site. Há transcrições de vídeos e exemplos de texto entre os anexos recuperados. Consulte o [histórico por assunto](08_historico_Claude_e_gestao.md) e o [índice das fontes integrais visíveis do export](../arquivo/claude/LEIA_PRIMEIRO.md). Roteiros falados antigos não alteram o pedido atual de teasers sem diálogo e sem locução.

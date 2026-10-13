@@ -1,0 +1,115 @@
+# 📋 PROVAS E TICKETS
+
+**Regra geral de provas:** Sempre que não for possível confirmar uma situação via logs do servidor, é obrigatório apresentar vídeo como contraprova. Sem confirmação em log ou vídeo, a demanda não será atendida.
+
+**🔹 Tickets:**
+- Tickets com informações faltantes, confusas ou contraditórias serão encerrados sem atendimento.
+- Descreva o ocorrido com o máximo de detalhes possível na aba "DESCRIÇÃO" e informe sua Steam ID. [(Veja como obter sua Steam ID aqui.)](https://discord.com/channels/1142139780713431040/1331845412679847979)
+
+---
+# 🚗 VEÍCULOS E HELICÓPTEROS
+
+**🔹 Roubo de veículo:**
+- Abra um ticket relatando o ocorrido. O infrator será banido por prazo definido pelo administrador.
+
+**🔹 Roubo de itens em veículo deixado aberto:**
+- Não há ressarcimento via logs.
+- O ressarcimento ocorre somente se os itens forem encontrados no mapa. Nada além disso será entregue.
+- O infrator será banido por prazo definido pelo administrador.
+
+**🔹 Sumiço ou destruição de veículo:**
+- **Com seguro vinculado:** o veículo é recuperado mediante o valor de recuperação do seguro, via painel de seguro. Em caso de bug comprovado em vídeo, a recuperação é feita sem custos.
+- **Sem seguro vinculado:** o veículo é considerado perdido. A administração pode oferecer um veículo equivalente por metade do valor original. Em caso de bug comprovado em vídeo, o veículo será restituído sem custos.
+- **Destruição causada por outro jogador:** o veículo será recuperado sem custos e o infrator banido por prazo definido pelo administrador.
+
+**🔹 Acionamento do seguro veicular:**
+- O acionamento custa 81 Bear Coins, descontados automaticamente pelo sistema.
+- Itens que estavam dentro do veículo no momento da destruição podem não ser recuperados — itens não recuperados são considerados perdidos.
+- Dúvidas ou problemas no acionamento: abra um ticket.
+
+**🔹 Problemas com helicópteros:**
+- Se o servidor cair ou o jogador for desconectado enquanto voava, utilize o rastreador do seguro veicular para localizar o helicóptero. Se ele tiver desaparecido, acione o seguro.
+- A administração não se responsabiliza por bugs do jogo ou por problemas de conexão do lado do jogador.
+- Se a queda afetar vários jogadores simultaneamente (crash do servidor), a administração auxiliará na recuperação.
+
+**🔹 Áreas proibidas ou inacessíveis:**
+- Entrou em área proibida ou em área inacessível do mapa (limbo) e não conseguiu sair: acione o seguro veicular.
+.
+**🔹 Venda de veículo a outro jogador:**
+- O vendedor é obrigado a resetar a chave e desvincular o seguro antes da entrega ao comprador.
+- Caso não faça isso, a administração o instruirá a regularizar.
+- Se o vendedor recuperar o veículo já vendido por qualquer meio, será banido permanentemente e o veículo entregue ao comprador.
+
+**🔹 Outros problemas com veículos:**
+- Abra um ticket com o máximo de detalhes possível. O administrador avaliará e definirá como proceder.
+
+---
+# 🎒 ITENS E INVENTÁRIO
+
+**🔹 Itens sumindo da base:**
+- Se confirmado nos logs, o item será devolvido. Em caso de roubo ou outras situações, o administrador avaliará como proceder.
+
+**🔹 Itens sumindo do personagem (ex: após restart):**
+- Se confirmado nos logs:
+  - Item encontrado no mapa: devolvido no estado em que se encontra.
+  - Item não encontrado no mapa: devolvido conforme análise do administrador.
+  - Nada além do que constar nos logs será entregue.
+- Se não for possível confirmar via logs: vídeo obrigatório, conforme regra geral de provas.
+
+**🔹 Itens perdidos após morte em combate contra BOTs:**
+- Os BOTs coletam os itens deixados no chão ao eliminar um jogador, exceto os que estiverem dentro do BodyBag. Itens perdidos dessa forma são considerados definitivamente perdidos.
+
+**🔹 Loot deixado no chão:**
+- Loot no chão sem jogadores próximos não tem dono. Caso desapareça por qualquer motivo, não será restituído.
+
+**🔹 Trocas ou vendas de itens com a administração:**
+- Não são realizadas trocas ou vendas de itens entre jogadores e membros da equipe administrativa.
+
+**🔹 Outros sumiços ou problemas com itens:**
+- Abra um ticket com o máximo de detalhes possível. O administrador avaliará como proceder. Conforme a regra geral de provas, vídeo pode ser obrigatório.
+
+---
+# 🏠 BASES
+
+**🔹 Base roubada (estava fechada):**
+- Ressarcimento somente com base em logs de movimentação ou itens encontrados no mapa. Nada além disso será entregue.
+- O infrator será banido permanentemente.
+
+**🔹 Base roubada (deixada aberta pelo jogador):**
+- Não há ressarcimento via logs.
+- Ressarcimento somente se o loot for encontrado no mapa. Nada além disso será entregue.
+- O infrator será banido permanentemente.
+
+**🔹 Construção irregular:**
+- Bases com mais estruturas do que o permitido serão lacradas com um outdoor notificando o proprietário, que deverá regularizá-la via ticket.
+- Não sendo regularizada, as construções excedentes serão removidas sem aviso prévio.
+
+**🔹 Base adquirida via doação — jogador inativo:**
+- Se a bandeira baixar completamente e os itens desaparecerem por inatividade, a estrutura será removida do mapa.
+- Caso o jogador retorne, será necessário entregar um voucher de 300 Bear Coins ao administrador para reposicionamento da base.
+
+**🔹 Validade da base vencida:**
+- Um outdoor será posicionado na base, e o jogador terá 3 dias para regularizar a situação via ticket.
+- Se regularizada, o prazo de validade passa a contar a partir da data de regularização.
+- Se não regularizada no prazo, a estrutura será removida sem aviso prévio, independentemente de haver itens dentro. Os itens que estiverem na base ficam disponíveis para outros jogadores, sem punições.
+
+---
+# 🌐 BUGS, CONEXÃO E PROBLEMAS TÉCNICOS
+
+**🔹 Problemas de conexão em massa:**
+- Se o problema afetar muitos jogadores simultaneamente, a administração avaliará e resolverá conforme os logs.
+
+**🔹 Problemas de conexão individuais e bugs do jogo:**
+- A administração não se responsabiliza por perdas decorrentes de bugs do jogo ou de problemas de conexão do lado do jogador.
+- Conforme a regra geral de provas, vídeo é obrigatório para análise. Sem confirmação em log ou vídeo, a demanda não será atendida.
+
+---
+# 🔄 VENDAS VIA P2P TRADER
+
+**🔹 Venda de itens bloqueados, sem utilidade, residuais ou vazios:**
+- O item será recolhido pela administração e o equivalente a 3x o seu valor será descontado diretamente da conta bancária do jogador.
+- Em caso de reincidência, o desconto passa a ser de 10x o valor do item.
+- Se não houver saldo suficiente, itens da base do jogador serão recolhidos a critério do administrador para cobrir a dívida.
+- Se não houver nenhuma forma de quitar a dívida, o jogador será banido por tempo determinado pelo administrador.
+
+---

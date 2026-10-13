@@ -1,0 +1,91 @@
+## PROPÓSITO DA FUNÇÃO
+
+Presença ativa do servidor no dia a dia. Fiscaliza, atende o jogador, aplica as regras, executa os eventos e mantém o servidor organizado. É o ponto de contato direto entre o Black Bear e quem joga. Toda ação relevante do administrador precisa estar registrada. O registro é a memória da administração.
+
+.
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+Base de tudo. Um administrador que não conhece o servidor não tem condições de geri-lo.
+
+- Ler, entender e internalizar todas as regras, procedimentos, termos e documentos do servidor antes de iniciar qualquer atividade administrativa.
+- Conhecer o servidor dentro do jogo: itens, comandos, mecânicas, eventos dinâmicos, áreas do mapa, comportamento dos BOTs e ferramentas de administrador.
+- Ter conhecimento sólido de DayZ em geral, o que é fundamental para identificar abusos, orientar jogadores e tomar decisões coerentes.
+- Manter-se atualizado sobre mudanças nas regras, procedimentos e no próprio servidor, revisando a documentação sempre que houver atualização.
+- Em caso de dúvida, consultar a documentação antes de agir. Se a dúvida persistir, levar ao supervisor antes de tomar a decisão.
+
+.
+## 2. FISCALIZAÇÃO E APLICAÇÃO DE REGRAS
+
+Função proativa. O administrador não espera os problemas chegarem até ele.
+
+No jogo:
+- Realizar rondas periódicas para verificar comportamento de jogadores, construções irregulares, uso indevido de áreas e qualquer situação que viole as regras.
+- Monitorar eventos dinâmicos e áreas de alta movimentação de IAs para identificar abuso de mecânicas.
+- Observar interações entre jogadores em áreas seguras e traders.
+- Identificar e registrar comportamentos suspeitos, mesmo que ainda não configurem quebra de regra evidente.
+
+No Discord:
+- Acompanhar os canais públicos para identificar toxicidade, propaganda de outros servidores ou violações de conduta.
+- Garantir que nenhum ticket fique sem resposta por tempo excessivo.
+
+Punições:
+- Aplicar advertências, kicks, bans temporários ou permanentes conforme as regras e procedimentos estabelecidos.
+- Agir com imparcialidade. A relação pessoal com o jogador não interfere na decisão.
+- Em casos ambíguos ou de grande impacto, levar ao supervisor antes de agir.
+- Documentar toda punição aplicada no sistema de registros, com motivo, prazo e evidências.
+
+.
+## 3. ATENDIMENTO AO JOGADOR E PÓS-VENDA
+
+Ponto de contato direto entre o servidor e o jogador. Deve ser ágil, claro e consistente.
+
+- Abrir, conduzir e encerrar tickets conforme os procedimentos definidos.
+- Coletar informações, verificar logs e provas apresentadas antes de tomar qualquer decisão.
+- Aplicar os procedimentos de forma fiel. Em casos não cobertos pela documentação, levar ao supervisor.
+- Quando necessário, dar continuidade ao atendimento de forma presencial dentro do jogo.
+- Orientar o jogador sobre regras, mecânicas e procedimentos do servidor de forma clara e paciente.
+- Durante o atendimento, identificar oportunidades de indicar recursos pagos do servidor que sejam relevantes para a situação, sem pressão, mas com naturalidade.
+- Verificar e resolver problemas de compras de Bear Coins não entregues ou entregues incorretamente, corrigindo dentro do jogo após confirmação da compra.
+- Registrar toda ocorrência de pós-venda. Problema recorrente com o sistema de compras deve ser reportado ao supervisor.
+
+.
+## 4. REGISTRO E COMUNICAÇÃO INTERNA
+
+- Registrar no sistema todas as ocorrências relevantes: punições, devoluções, recuperações de veículos, pós-vendas, compras de base e decisões tomadas fora do padrão.
+- Manter os registros completos o suficiente para que outro administrador entenda o histórico sem precisar perguntar.
+- Utilizar os checklists e canais do Discord interno para comunicar situações relevantes à equipe.
+- Compartilhar qualquer situação nova que possa virar precedente ou que outros administradores precisem conhecer.
+- Reportar ao supervisor o que trava o atendimento: bug recorrente, falha de sistema, reclamação repetida ou decisão pendente.
+
+.
+## 5. REALIZAÇÃO DE EVENTOS
+
+- Executar os eventos predefinidos seguindo o script estabelecido, incluindo setup, condução e premiação.
+- Manter a ordem durante o evento, intervindo em casos de comportamento inadequado.
+- Registrar o evento realizado, incluindo participantes, premiados e qualquer ocorrência durante a execução.
+- Situação fora do script que exija adaptação deve ser levada ao supervisor.
+
+.
+## 6. ORGANIZAÇÃO E CONSERVAÇÃO DO SERVIDOR
+
+- Remover bases com validade vencida ou irregulares conforme os procedimentos definidos.
+- Posicionar e remover outdoors de notificação nas bases conforme necessário.
+- Verificar veículos abandonados, construções fora de área e qualquer elemento que comprometa a integridade ou a experiência do servidor.
+- Manter o Discord público organizado: canais sem mensagens fora do contexto e tickets encerrados devidamente arquivados.
+
+.
+## 7. AUTONOMIA DE DECISÃO
+
+Decide sozinho:
+- Atendimento de rotina e encerramento de ticket dentro do procedimento.
+- Punições previstas e já cobertas pela documentação.
+- Condução das próprias rondas e da organização do servidor.
+- Correção de pós-venda após confirmação da compra.
+
+Sobe para o supervisor:
+- Caso não previsto na documentação ou em zona cinzenta.
+- Conflito com jogador que ultrapasse o atendimento comum.
+- Suspeita de cheat, que é encaminhada ao Analista de Segurança.
+- Problema recorrente de sistema, pós-venda ou compras.
+- Qualquer situação com impacto financeiro.
+- Pedido de exceção ou benefício a jogador.

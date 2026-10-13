@@ -1,0 +1,96 @@
+# FUNÇÕES DO SUPERVISOR DE ATENDIMENTO
+
+## PROPÓSITO DA FUNÇÃO
+
+Camada de acompanhamento entre os administradores e a coordenação. Existe para manter o padrão de qualidade do atendimento, garantir que nada fique parado e ser o ponto único por onde os assuntos da administração sobem. O supervisor continua atuando como administrador. A supervisão soma à função atual, não substitui.
+
+.
+## 1. CONHECIMENTO E CAPACITAÇÃO
+
+Base da função. Não se supervisiona o que não se domina.
+
+- Dominar integralmente as regras, procedimentos, termos e documentação do servidor, em nível suficiente para orientar outro administrador sem precisar consultar.
+- Conhecer o servidor dentro do jogo: itens, comandos, mecânicas, eventos dinâmicos, áreas do mapa, comportamento dos BOTs e ferramentas de administrador.
+- Ter conhecimento sólido de DayZ em geral, para julgar decisões tomadas por outros administradores e identificar erro de critério.
+- Acompanhar toda atualização de regra, procedimento ou sistema, e garantir que a mudança chegue a todos os administradores.
+- Ser a primeira referência de consulta da equipe de administração em caso de dúvida, antes de a dúvida subir para a coordenação.
+
+.
+## 2. ACOMPANHAMENTO E QUALIDADE DA ADMINISTRAÇÃO
+
+Função central. É o que diferencia supervisionar de apenas administrar.
+
+- Revisar periodicamente os registros da equipe: tickets, punições, pós-vendas, eventos e ocorrências.
+- Verificar se cada registro está completo o suficiente para que outro administrador entenda o histórico sem precisar perguntar.
+- Verificar se o procedimento foi seguido à risca ou se houve improviso fora do padrão, e corrigir o desvio.
+- Garantir que nenhum ticket fique parado por tempo excessivo e acompanhar o tempo de resposta da equipe.
+- Acompanhar a consistência das punições aplicadas, para que casos parecidos recebam tratamento parecido.
+- Identificar padrões: erro que se repete, procedimento que ninguém segue, regra que gera dúvida recorrente.
+
+.
+## 3. CONDUÇÃO DA EQUIPE
+
+- Dar retorno direto e regular a cada administrador sobre o que está bom e o que precisa mudar, sem esperar que o erro se acumule.
+- Orientar e corrigir procedimento de forma objetiva, sem exposição pública e sem constrangimento.
+- Cobrar pendências com constância, e não apenas quando o problema já estourou.
+- Distribuir tarefas e organizar a escala entre os administradores, considerando disponibilidade e carga de cada um.
+- Delegar de fato: encaminhar casos para os administradores resolverem em vez de resolver tudo pessoalmente, garantindo que a equipe ganhe autonomia e experiência.
+- Acompanhar a integração e o desenvolvimento de administradores novos.
+- Sustentar imparcialidade nas decisões e nas cobranças, independentemente da relação pessoal com o membro ou com o jogador.
+- Manter a ordem e o comando em situações de pressão, como imprevisto durante evento ou conflito com vários jogadores ao mesmo tempo.
+
+.
+## 4. FLUXO DE INFORMAÇÃO E ESCALONAMENTO
+
+Razão de ser da função. É por aqui que a informação da administração deixa de morrer na base.
+
+- Reunir e levar à coordenação o que trava a administração: bugs recorrentes, falhas de sistema, reclamações repetidas e decisões pendentes.
+- Consolidar o que chega dos jogadores pelo atendimento (reclamações, sugestões, percepção de satisfação) e reportar de forma organizada, e não caso a caso.
+- Reportar situações que possam virar precedente ou que exijam mudança de regra ou procedimento.
+- Repassar à equipe de administração as decisões e orientações vindas da coordenação, garantindo que todos fiquem sabendo.
+- Manter os canais e registros do Discord interno atualizados com o que a equipe precisa saber.
+
+.
+## 5. AUTONOMIA DE DECISÃO
+
+Define onde a função começa e onde ela para. Decisão tomada dentro da zona de autonomia é decisão legítima e não é revista por padrão.
+
+Decide sozinho:
+- Distribuição de tarefas e escala entre administradores.
+- Cobrança de pendências, orientação e correção de procedimento.
+- Casos de rotina já cobertos pela documentação.
+- Organização de rondas e execução de eventos previstos.
+
+Decide e comunica à coordenação:
+- Decisão em caso não previsto na documentação.
+- Exceção aberta a um jogador.
+
+Sobe para a coordenação:
+- Conflito entre membros da equipe.
+- Entrada, saída ou mudança de função de administrador.
+- Mudança de regra ou de procedimento.
+- Problema recorrente de sistema, incluindo pós-venda e compras.
+- Qualquer situação com impacto financeiro.
+
+.
+## 6. CONTINUIDADE DO ATENDIMENTO
+
+- Permanece atuando como administrador: atendimento ao jogador, fiscalização e organização do servidor.
+- Assume pessoalmente os casos de maior complexidade ou sensibilidade.
+- Cuida para que a própria atuação no atendimento não substitua a da equipe, preservando espaço para que os demais administradores resolvam e evoluam.
+
+.
+## 7. ABRANGÊNCIA
+
+- A supervisão cobre a equipe de administração de DayZ e acompanha todos os servidores de DayZ do projeto, atuais e futuros.
+- Quem acumula a função de Analista de Segurança responde à supervisão apenas pelo trabalho de administração: atendimento, tickets, fiscalização, eventos e registros.
+- A trilha de Analista de Segurança segue separada e sobe direto para a coordenação. Verificação de cheaters, uso das ferramentas de análise, veredito e punição por cheat não passam pela supervisão de administração.
+- O supervisor não avalia nem revisa a condução de verificações. Se identificar algo que precise de atenção nessa frente, reporta à coordenação.
+
+---------------------------------
+
+# HIERARQUIA
+
+- Responde a: Coordenação.
+- Respondem a ele: os administradores. Quem acumula a função de Analista de Segurança responde apenas pelo trabalho de administração, e o Curador da Comunidade responde a esta supervisão.
+- Trabalha em contato direto com: Enndl, Nitsah.

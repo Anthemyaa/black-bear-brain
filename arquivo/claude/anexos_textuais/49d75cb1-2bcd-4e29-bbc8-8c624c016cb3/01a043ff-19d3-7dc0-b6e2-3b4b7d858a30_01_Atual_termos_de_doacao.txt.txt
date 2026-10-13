@@ -1,0 +1,155 @@
+> # TERMOS DE DOAÇÃO 📜 
+> 
+> ## ***CLÁUSULA 1ª – NATUREZA DA DOAÇÃO***  
+> ### 1.1. Natureza da doação 
+> - O DOADOR declara estar ciente de que o valor entregue ao servidor constitui uma contribuição voluntária para apoiar o projeto e sua manutenção.  
+.
+> ## ***CLÁUSULA 2ª – AGRADECIMENTO PELA DOAÇÃO***  
+> ### 2.1. Agradecimento pela doação
+> - Como forma de agradecimento pelo apoio, o ADMINISTRADOR poderá disponibilizar ao DOADOR moedas virtuais ou benefícios digitais dentro do servidor, sem que isso configure obrigação de entrega de produto ou serviço.  
+> ### 2.2. Entrega de conteúdo virtual
+> - Os itens virtuais disponibilizados como agradecimento serão entregues ao DOADOR conforme especificado na postagem oficial do servidor.  
+.
+> ## ***CLÁUSULA 3ª – RESPONSABILIDADES DO ADMINISTRADOR***  
+> ### 3.1. Suporte ao usuário
+> - O DOADOR poderá solicitar esclarecimentos ou suporte por meio dos canais oficiais de comunicação do servidor (ex.: Discord).  
+> ### 3.2. Alterações nos benefícios virtuais
+> - O servidor poderá, a qualquer momento, alterar características, valores ou funcionalidades dos benefícios virtuais concedidos como agradecimento, devendo comunicar previamente os DOADORES por meio dos canais oficiais.
+.
+> ## ***CLÁUSULA 4ª – RESPONSABILIDADES DO DOADOR***  
+> ### 4.1. Responsabilidade do usuário 
+> - O DOADOR é responsável por manter sua conta protegida contra acessos não autorizados. O ADMINISTRADOR não se responsabiliza por perdas decorrentes de negligência do DOADOR, mas responderá por falhas de segurança atribuíveis ao servidor.  
+.
+> ## ***CLÁUSULA 5ª – CANCELAMENTO E SUSPENSÃO***  
+> ### 5.1. Cancelamento e suspensão de conta
+> - O descumprimento destes Termos poderá resultar em suspensão ou banimento da conta, com perda de acesso aos benefícios virtuais concedidos. O servidor reserva-se o direito de suspender ou cancelar benefícios em caso de suspeita de fraude ou violação destes Termos, mediante comunicação ao DOADOR.  
+.
+> ## ***CLÁUSULA 6ª – IRREVERSIBILIDADE DA DOAÇÃO***  
+> ### 6.1. Irreversibilidade da doação
+> - As doações efetuadas são voluntárias e não reembolsáveis, salvo em casos excepcionais de erro técnico comprovado.  
+.
+> ## ***CLÁUSULA 7ª – ITENS VIRTUAIS, MOEDA E DOAÇÕES***
+> ### 7.1. Conteúdo Virtual
+> O termo “Conteúdo Virtual” abrange itens como moeda do jogo (“Bear Coins”) e produtos virtuais (armaduras, veículos, mochilas etc.). Ao apoiar o projeto Black Bear por meio de doações, o DOADOR poderá receber, como forma de agradecimento, Bear Coins associadas à sua conta. As Bear Coins destinam-se exclusivamente ao uso dentro do servidor e não possuem valor monetário fora dele.  
+> ### 7.2. Obtenção das Bear Coins
+> - O DOADOR poderá receber Bear Coins como agradecimento por:  
+>   - Apoio financeiro voluntário ao servidor;  
+>   - Recebimento como presente; ou  
+>   - Participação em missões ou tarefas no jogo.
+> ### 7.3. Propriedade das Bear Coins e Conteúdo Virtual
+> - Ao receber Bear Coins, o DOADOR adquire apenas uma licença limitada e intransferível para utilizá-las dentro do servidor. Não há transferência de propriedade sobre tais moedas ou itens virtuais. As Bear Coins não possuem valor monetário real e não podem ser convertidas em dinheiro, nem negociadas fora das regras expressamente autorizadas pelo servidor.  
+> - As Bear Coins têm validade de **UMA** temporada. Uma temporada é o período completo de jogo entre um wipe e o próximo. Ela começa quando o servidor é zerado e termina quando ocorre o próximo wipe. Após esse periodo as Bear Coins remanescentes não utilizadas serão zeradas e somente serão devolvidas conforme políticas descritas nesse termo.
+> ### 7.4. Direitos sobre a conta e Conteúdo Virtual
+> - O DOADOR reconhece que não possui direitos exclusivos sobre as Bear Coins ou itens adquiridos com elas, independentemente da contribuição realizada. Salvo em casos de má conduta dolosa ou negligência grave, ou quando previsto em lei, o servidor Black Bear não se responsabiliza por danos ou perdas relacionados ao Conteúdo Virtual – incluindo exclusão, modificação ou alterações decorrentes da evolução dos serviços.  
+> ### 7.5. Disponibilidade e alterações 
+> - O servidor Black Bear reserva-se o direito de:  
+>   - Modificar, excluir, mover, reempacotar ou reprecificar qualquer item virtual ou Bear Coins, na forma permitida por lei;  
+>   - Alterar o poder de compra das Bear Coins, com aviso prévio nos canais oficiais, caso tais mudanças afetem significativamente o uso;  
+>   - Em situações em que benefícios virtuais recentemente concedidos sejam completamente retirados, oferecer substituição ou compensação equivalente em Bear Coins.
+> ### 7.6. Prazo estendido para VIP
+> - O DOADOR que mantiver o VIP ativo por pelo menos um mês terá direito a prazo de carência estendido para reaver Bear Coins, conforme regras internas do servidor.  
+> ### 7.7. Irreversibilidade da doação
+> - As contribuições financeiras são voluntárias e não reembolsáveis. As Bear Coins concedidas como agradecimento não serão restituídas em caso de wipe, salvo exceções previstas em regras específicas.  
+> ### 7.8. Troca de veículos e itens
+> - O DOADOR poderá utilizar Bear Coins para solicitar a troca de seu veículo por outro de valor **igual**, mediante pagamento de uma taxa de 150 Bear Coins.  
+> - O DOADOR poderá utilizar Bear Coins para solicitar a troca de seu veículo por outro de valor **superior**, mediante pagamento da diferença em Bear Coins.  
+> - Todas as trocas estão sujeitas à disponibilidade dos veículos e itens no servidor.  
+> ### 7.9. Regras sobre wipe
+> - Qualquer Bear Coins concedidas como agradecimento até **35 dias antes do wipe** serão devolvidas após o wipe, permitindo ao DOADOR readquirir veículos, kits ou itens conforme as regras vigentes.
+.
+> # LICENÇA DE USO DAS ARMADURAS DISPONÍVEIS NA LOJA IN-GAME
+> 
+> ### 1. Direitos de uso
+> - 1.1. Ao adquirir a armadura, você estará comprando os direitos de uso da mesma, ou seja, poderá usá-la enquanto estiver com a licença válida.
+.
+> ### 2. "O que é a licença?"
+> - A licença é a compra inicial válida segundo a armadura que o jogador escolher.
+> - Você poderá conceder o direito de uso da armadura para outro jogador, sendo que o mesmo deverá pagar o valor fixo de R$180,00 da qual terá o vencimento de 4 meses, não podendo revogar o direito de uso.
+.
+> ### 3. "O que acontece quando termina a licença da armadura?"
+> - Será necessário adquirir novamente a armadura na loja in-game.
+.
+> ### 4. Itens extras
+> - Caso sua armadura possua mochila personalizada própria, será necessário obter a mochila invisível para trocá-la.
+.
+> ### 5. Itens exclusos
+> - Você precisará comprar máscara e filtro de gás, pois elas não estão inclusas na armadura.
+.
+> ### 6. Sobre troca de modelos ou cor da armadura
+> - Não realizaremos trocas de modelo ou cor de armaduras adquiridas.
+.
+> # LICENÇA DE USO DAS ARMADURAS NÃO DISPONÍVEIS NA LOJA IN-GAME (QUE ESTÃO DISPONÍVEIS APENAS NO DISCORD, MAS QUE NÃO HÁ ESTOQUE):
+> 
+> ### 1. Direitos de uso
+> - Ao adquirir a armadura, você estará comprando os direitos de uso da mesma, ou seja, poderá usá-la enquanto estiver com a licença válida.
+> - Apenas você poderá usar a armadura durante 4 meses, fazendo da mesma, sua exclusividade.
+.
+> ### 2. "O que é a licença?"
+> - A licença é a compra inicial válida segundo a armadura que o jogador escolher.
+> - Você poderá conceder o direito de uso da armadura para outro jogador, sendo que o mesmo deverá pagar o valor fixo de R$180,00 da qual terá o vencimento de 4 meses, não podendo revogar o direito de uso.
+.
+> ### 3. "O que acontece quando termina a licença da armadura?"
+> - Será necessário adquirir novamente a armadura na loja in-game.
+> - A armadura perde exclusividade e se torna de uso público (qualquer jogador poderá usá-la).
+.
+> ### 4. Itens extras
+> - Caso sua armadura possua mochila personalizada própria, será necessário obter a mochila invisível para trocá-la.
+.
+> ### 5. Itens exclusos
+> - Você precisará comprar máscara e filtro de gás, pois elas não estão inclusas na armadura.
+.
+> ### 6. Sobre troca de modelos ou cor de armaduras personalizadas
+> - Não realizaremos trocas de modelo ou cor de armaduras adquiridas.
+.
+> # LICENÇA DE USO DAS BASES COM LIMITE DE JOGADORES
+> 
+> ### 1. Direitos de uso
+> - Ao adquirir a base, você estará comprando os direitos de uso da mesma, ou seja, poderá usá-la enquanto estiver com a licença válida.
+.
+> ### 2. "O que é a licença?"
+> - A licença é a compra inicial válida segundo a base que o jogador escolher.
+.
+> ### 3. Caso o jogador não pague a mensalidade na data de vencimento da base:
+> - No 1º dia as senhas dos codelocks serão trocadas;
+> - O jogador tem até 3 dias para pagar, do contrário, no 4º dia é deletado o que há dentro da base e a mesma é anunciada novamente.
+.
+> ### 4. Membros da base
+> - É necessário ter um registro de TODOS os membros da base.
+.
+> ### 5. Regras de farm 
+> - A regra de itens de farm são válidas POR JOGADOR REGISTRADO na base, ou seja, cada jogador registrado na base tem direito a 2 estufas ou 3 vaso de plantação, 1 colmeia, 1 destiladora, 1 processador de ouro.
+.
+> ### 6. Construções na base
+> - Estruturas BBP são posicionadas pelo adm durante o momento de entrega, não sendo permitido construções pelo próprio jogador.
+.
+> ### 7. Exclusividade 
+> - O modelo da base não é exclusivo.
+.
+> # LICENÇA DE USO DAS BASES SEM LIMITE DE JOGADORES
+> 
+> ### 1. Direitos de uso
+> - Ao adquirir a base, você estará comprando os direitos de uso da mesma, ou seja, poderá usá-la enquanto estiver com a licença válida.
+.
+> ### 2. "O que é a licença?"
+> - A licença é a compra inicial válida segundo a base que o jogador escolher.
+.
+> ### 3. Caso o jogador não pague a mensalidade na data de vencimento da base:
+> - No 1º dia as senhas dos codelocks serão trocadas;
+> - O jogador tem até 3 dias para pagar, do contrário, no 4º dia é deletado o que há dentro da base e a mesma é anunciada novamente.
+.
+> ### 4. Membros da base
+> - É necessário ter um registro de TODOS os membros da base.
+.
+> ### 5. Regras de farm 
+> - A regra de itens de farm são válidas POR JOGADOR REGISTRADO na base, ou seja, cada jogador registrado na base tem direito a 2 estufas ou 3 vaso de plantação, 1 colmeia, 1 destiladora, 1 processador de ouro.
+.
+> ### 6. Construções na base
+> - Estruturas BBP são posicionadas pelo adm durante o momento de entrega, não sendo permitido construções pelo próprio jogador.
+.
+> ### 7. Exclusividade 
+> - O modelo da base não é exclusivo.
+.
+------------------------- ------------------------- ------------------------- -------------------------
+# ✅ **ACEITAÇÃO DOS TERMOS:**
+
+Ao realizar uma doação ao servidor, o usuário declara ter lido, compreendido e aceitado estes Termos de Doação, comprometendo-se a aderir a todas as condições aqui estabelecidas.

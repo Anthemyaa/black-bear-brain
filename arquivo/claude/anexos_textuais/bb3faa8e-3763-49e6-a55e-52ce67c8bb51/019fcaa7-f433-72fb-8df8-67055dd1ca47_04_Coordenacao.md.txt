@@ -1,0 +1,66 @@
+## PROPÓSITO DA FUNÇÃO
+
+Direção do projeto. Define o que o Black Bear é, para onde vai e quais são os padrões de qualidade de cada área. Toma as decisões finais, controla as finanças e conduz as negociações externas. A coordenação conduz a equipe no sentido de maior autonomia operacional, para poder concentrar-se progressivamente no estratégico.
+
+.
+## 1. VISÃO E DIREÇÃO DO PROJETO
+
+- Definir como o servidor será: identidade, economia interna, mecânicas, progressão e experiência oferecida ao jogador.
+- Idealizar e aprovar a estrutura do Discord, dos sistemas internos e de tudo que compõe o projeto.
+- Estabelecer os padrões de qualidade esperados em cada área e garantir que a equipe os compreenda e os siga.
+- Tomar as decisões finais sobre qualquer mudança relevante no projeto, seja no jogo, na comunidade ou na equipe.
+
+.
+## 2. GESTÃO E CONFIGURAÇÃO DO SERVIDOR
+
+- Ser o único com acesso irrestrito à máquina que hospeda o servidor via RDP. Esse acesso não é delegado a nenhum outro membro da equipe.
+- Configurar e gerir os mods ativos no servidor: quais entram, quais saem e como se comportam dentro da economia e do gameplay.
+- Gerenciar o modpack do servidor na Oficina da Steam. O desenvolvedor produz e envia os arquivos, mas o upload e a publicação são responsabilidade exclusiva da coordenação.
+- Dirigir a economia interna do jogo: valores, raridades, balanceamento, progressão e qualquer parâmetro que impacte a experiência do jogador.
+
+.
+## 3. GESTÃO DA EQUIPE E DIRECIONAMENTO
+
+- Definir as funções, responsabilidades e limites de atuação de cada membro da equipe.
+- Direcionar as demandas para cada área e respeitar a cadeia definida, encaminhando ao responsável da área em vez de resolver diretamente o que já tem dono.
+- Criar e manter os processos internos, documentações e materiais de base que permitem à equipe atuar com autonomia e consistência.
+- Aprovar ou reprovar decisões e entregas relevantes de qualquer área, respeitando as zonas de autonomia já definidas: decisão tomada dentro da zona do responsável não é revista por padrão.
+- Dar retorno regular a cada área, sempre acompanhado do motivo. Toda decisão que afeta alguém vem com o porquê.
+- Responder dentro de prazo razoável ao que sobe para decisão, para que nada fique parado esperando.
+- Conduzir a evolução da equipe no sentido de maior autonomia operacional.
+
+.
+## 4. GESTÃO FINANCEIRA
+
+- Controlar integralmente as finanças do projeto: receitas, custos, investimentos e qualquer movimentação financeira.
+- Nenhum outro membro da equipe tem acesso ou ingerência sobre a parte financeira.
+- Avaliar a viabilidade financeira de novas ideias, contratações e iniciativas antes de aprová-las.
+- Definir e revisar a remuneração de cada função, acompanhando mudanças de cargo e de responsabilidade.
+
+.
+## 5. NEGOCIAÇÕES E PARCERIAS EXTERNAS
+
+- Conduzir todas as negociações com fornecedores, outros servidores e parceiros estratégicos.
+- Negociar e definir os termos de parcerias com streamers e criadores de conteúdo. O acompanhamento do dia a dia fica com a estratégia de conteúdo, mas as condições são estabelecidas pela coordenação.
+- Avaliar e aprovar novas oportunidades de parceria apresentadas pela equipe ou por terceiros.
+
+.
+## 6. CONTROLE DE QUALIDADE E APROVAÇÕES
+
+- Revisar e aprovar o que é relevante antes de ser executado ou publicado: mods, comunicados oficiais, campanhas com custo e decisões de maior impacto.
+- Delegar progressivamente as aprovações cotidianas à equipe, mantendo para si apenas as decisões de maior impacto.
+- Garantir que tudo que representa o servidor publicamente esteja alinhado com a identidade e os padrões definidos.
+
+.
+## 7. DESENVOLVIMENTO E EVOLUÇÃO DO PROJETO
+
+- Identificar oportunidades de melhoria, crescimento e inovação no servidor, na comunidade e nos processos internos.
+- Definir as prioridades do projeto em cada momento: o que é urgente, o que é importante e o que pode esperar.
+- Acompanhar o cenário de servidores de DayZ, tendências da comunidade e movimentos relevantes para embasar decisões estratégicas.
+
+.
+## 8. ACOMPANHAMENTO DA EQUIPE
+
+- Preencher o resumo semanal, mantendo registro do que travou, do que aguarda decisão e da situação de cada membro.
+- Ler os relatórios que sobem das áreas: escuta da comunidade, consolidação da administração e leitura de resultados do conteúdo.
+- Acompanhar os ciclos de teste e as mudanças de função, dando retorno ao final de cada ciclo.

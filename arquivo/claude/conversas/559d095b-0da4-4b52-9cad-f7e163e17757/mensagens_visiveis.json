@@ -1,0 +1,63 @@
+{
+  "source": "Claude export conversations-000.zip",
+  "uuid": "559d095b-0da4-4b52-9cad-f7e163e17757",
+  "name": "Documentação completa do projeto Black Bear",
+  "created_at": "2026-06-18T23:56:05.156541Z",
+  "updated_at": "2026-06-19T00:08:27.133554Z",
+  "scope": "all_visible_messages_in_export",
+  "export_message_count": 4,
+  "selected_message_count": 4,
+  "excluded_content_block_types": [
+    "thinking",
+    "tool_use",
+    "tool_result"
+  ],
+  "chat_messages": [
+    {
+      "uuid": "019edd28-d216-713d-8668-4f2260e55124",
+      "sender": "human",
+      "created_at": "2026-06-18T23:56:05.880116Z",
+      "updated_at": "2026-06-18T23:56:05.880116Z",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "visible_text": "Faça um PDF explicando, detalhadamente, o que é o Black Bear e o que conversamos sobre. Qual era o projeto? O que estávamos fazendo? Depois, vou subir toda a conversa num projeto porque vou começar a separar os assuntos e acumular tudo em um lugar só. Aqui no chat avulso vou usar pra perguntar coisas pontuais. Mas, preciso de um arquivo extenso que de fato tenha conteúdo e explique certinho pra que eu possa fazer upload aqui no projeto, sabe? Preciso de literalmente tudo o que você sabe sobre o projeto, informações densas. Pode levar o tempo que precisar, não tem problema. E pode colocar todas as informações que você achar relevantes, sem precisar ficar me perguntando.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019edd28-d216-74b6-a585-8174f2616046",
+      "sender": "assistant",
+      "created_at": "2026-06-19T00:05:08.413492Z",
+      "updated_at": "2026-06-19T00:05:08.413492Z",
+      "parent_message_uuid": "019edd28-d216-713d-8668-4f2260e55124",
+      "visible_text": "Bom material. Vou buscar mais detalhes para garantir que o documento fique completo.\n\nMais uma rodada de busca para fechar os detalhes de cultura, valores e a estrutura de cargo.\n\nVou buscar a parte de conteúdo/YouTube e estratégia de canal do Black Bear para completar o quadro.\n\nTenho tudo que preciso. Vou ler o skill de PDF antes de montar o arquivo.\n\nMaterial completo reunido. Vou preparar o ambiente e montar o documento.\n\nAmbiente pronto, fontes Oswald + Barlow baixadas. Agora vou construir o documento — vai ser extenso e denso, exatamente como você pediu. Começo pela estrutura HTML com a identidade visual do Black Bear (laranja/preto, estilo esports).\n\nParte 1 criada. Agora as seções de papel e equipe.\n\nO arquivo termina sem fechar `body`. Vou anexar o conteúdo restante via append.\n\nAgora o anexo factual e o fechamento.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019edd31-77cc-7ae1-839d-44dcde53be84",
+      "sender": "human",
+      "created_at": "2026-06-19T00:05:32.993112Z",
+      "updated_at": "2026-06-19T00:05:32.993112Z",
+      "parent_message_uuid": "019edd28-d216-74b6-a585-8174f2616046",
+      "visible_text": "Eu não quero um documento totalmente lindo e personalizado. É só uma anotação básica.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "019edd31-77cc-7424-9b40-c55f76388eae",
+      "sender": "assistant",
+      "created_at": "2026-06-19T00:08:27.133554Z",
+      "updated_at": "2026-06-19T00:08:27.133554Z",
+      "parent_message_uuid": "019edd31-77cc-7ae1-839d-44dcde53be84",
+      "visible_text": "Entendi — corto o capricho visual. Mesmo conteúdo, mesma densidade, mas em formato de anotação simples: texto preto no branco, sem capa, sem cores, sem firula. Vou refazer assim.\n\nFicou no formato de anotação — texto preto no branco, sem capa nem cores. Limpo e denso.\n\nPronto. 9 páginas, formato anotação simples, mas com tudo dentro. O que está no arquivo:\n\n1. **O que é o Black Bear** — servidor PVE, identidade, os dois servidores (Chernarus e Namalsk), eventos, economia, comunidade.\n2. **Seu papel** — gestora geral temporária, escopo de pessoas, restrição de tempo, a discussão do cargo (\"Chefe\").\n3. **A equipe** — organograma e perfil de cada um (Alan, Pedroso, Nitsah, NarcoX, Enndl, Kodama).\n4. **O projeto** — o porquê, a lógica da ordem, a visão de lucro estacionada.\n5. **A trilha** — os 9 itens com status.\n6. **As SWOTs** — Nitsah, NarcoX, Enndl em quadrantes.\n7. **Leitura crua das calls** — o que apareceu de Enndl e NarcoX, incluindo a higiene de nomes das transcrições.\n8. **Cultura e termo de aceite** — as 4 respostas, os 5 valores, o aceite assinável.\n9. **Decisão de liderança** — Nitsah × NarcoX, os cuidados e os instrumentos de teste.\n10. **Calendário operacional** — as 4 cadências.\n11. **Frente de conteúdo** — o canal e o próximo vídeo proposto.\n12. **Onde paramos** — fechado, estacionado, próximo passo, pontos a confirmar.\n13. **Anexo factual** — links, IP, mapas (marcados como \"a confirmar\").\n\nDeixei marcados os pontos que estavam ambíguos no histórico (o \"Dumerican\", se o servidor |2| entra no escopo, o tom do aceite) em vez de inventar. Pode subir no projeto.",
+      "attachments": [],
+      "files": [
+        {
+          "file_uuid": "3e5f3a93-397b-4064-87be-1d21a88c23a6",
+          "file_name": "chk-1.png",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        }
+      ]
+    }
+  ]
+}

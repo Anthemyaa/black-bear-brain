@@ -1,0 +1,418 @@
+[
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "7d45b42c-d5cb-4c39-a902-8156451f9d10",
+    "name": "Briefing de performance de bônus CREOV",
+    "created_at": "2026-05-20T21:56:43.947538Z",
+    "updated_at": "2026-05-21T11:50:30.444677Z",
+    "scope": "explicit_black_bear_excerpts",
+    "export_message_count": 20,
+    "selected_message_count": 2,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/7d45b42c-d5cb-4c39-a902-8156451f9d10/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "746171aa-63e4-4cd9-b22e-171f73cadd37",
+    "name": "Diferença entre Gamer Master e Owner",
+    "created_at": "2026-06-11T02:39:19.872040Z",
+    "updated_at": "2026-06-11T03:00:32.828150Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 32,
+    "selected_message_count": 32,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/746171aa-63e4-4cd9-b22e-171f73cadd37/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "bb28db50-02e1-48ba-9db0-b9f252f2a917",
+    "name": "Plano de gestão - Black Bear",
+    "created_at": "2026-06-12T02:14:27.970763Z",
+    "updated_at": "2026-09-11T02:14:32.649456Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 58,
+    "selected_message_count": 58,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/bb28db50-02e1-48ba-9db0-b9f252f2a917/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "c1927888-d412-49f0-9fc2-3375402a5664",
+    "name": "Continuação do plano de gestão Black Bear",
+    "created_at": "2026-06-16T22:57:14.696363Z",
+    "updated_at": "2026-06-18T23:50:46.722742Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 6,
+    "selected_message_count": 6,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/c1927888-d412-49f0-9fc2-3375402a5664/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "361cb8a3-519f-42c7-9efb-c457676e9c11",
+    "name": "Ícone de urso negro para foto de grupo",
+    "created_at": "2026-06-17T15:40:53.745453Z",
+    "updated_at": "2026-06-17T15:52:44.992503Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 6,
+    "selected_message_count": 6,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/361cb8a3-519f-42c7-9efb-c457676e9c11/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "77015e31-260d-4c83-a28f-a5611eaa5431",
+    "name": "Organização de projetos em arquivo consolidado",
+    "created_at": "2026-06-18T23:52:27.648078Z",
+    "updated_at": "2026-06-18T23:54:12.984369Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 4,
+    "selected_message_count": 4,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/77015e31-260d-4c83-a28f-a5611eaa5431/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "559d095b-0da4-4b52-9cad-f7e163e17757",
+    "name": "Documentação completa do projeto Black Bear",
+    "created_at": "2026-06-18T23:56:05.156541Z",
+    "updated_at": "2026-06-19T00:08:27.133554Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 4,
+    "selected_message_count": 4,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/559d095b-0da4-4b52-9cad-f7e163e17757/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "ddf70e89-9c59-4327-b049-a39eaf4ff36b",
+    "name": "Documentação do projeto Black Bear",
+    "created_at": "2026-07-08T04:02:59.197643Z",
+    "updated_at": "2026-07-08T04:03:41.754917Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 2,
+    "selected_message_count": 2,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/ddf70e89-9c59-4327-b049-a39eaf4ff36b/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "bbd28e87-195c-4ef9-89a5-98e5297842d9",
+    "name": "Projeto servidor DayZ Black Bear",
+    "created_at": "2026-07-08T04:06:03.777248Z",
+    "updated_at": "2026-09-11T02:14:38.171547Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 18,
+    "selected_message_count": 18,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/bbd28e87-195c-4ef9-89a5-98e5297842d9/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "de3c5f23-16af-4450-b692-9935178d9bc3",
+    "name": "Planejamento da equipe",
+    "created_at": "2026-07-20T22:55:11.474147Z",
+    "updated_at": "2026-09-11T02:14:34.711849Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 10,
+    "selected_message_count": 10,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/de3c5f23-16af-4450-b692-9935178d9bc3/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "281ec289-77a0-4524-852b-c9cb5c34a2a6",
+    "name": "Definindo cargos novos",
+    "created_at": "2026-07-22T04:09:18.545959Z",
+    "updated_at": "2026-09-11T02:14:31.344952Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 56,
+    "selected_message_count": 56,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/281ec289-77a0-4524-852b-c9cb5c34a2a6/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "bb3faa8e-3763-49e6-a55e-52ce67c8bb51",
+    "name": "Reorganização de cargos e descrições de funções",
+    "created_at": "2026-08-04T02:43:55.339742Z",
+    "updated_at": "2026-09-11T02:14:18.341407Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 8,
+    "selected_message_count": 8,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "5c9dd21f-d492-474e-b249-b48ea667d0df",
+    "name": "Análise comparativa de sites de servidores com foco em conversão",
+    "created_at": "2026-08-12T22:39:43.913756Z",
+    "updated_at": "2026-09-11T02:14:12.977819Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 14,
+    "selected_message_count": 14,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/5c9dd21f-d492-474e-b249-b48ea667d0df/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "8e5f7760-64f2-4748-a6d8-62371ff1d671",
+    "name": "Legenda AIDA para vídeos do Black Bear",
+    "created_at": "2026-08-14T23:18:07.311755Z",
+    "updated_at": "2026-09-11T02:14:11.174774Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 24,
+    "selected_message_count": 24,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/8e5f7760-64f2-4748-a6d8-62371ff1d671/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "69b47ff3-024f-449e-9ca0-91b811088b01",
+    "name": "Descrição para Instagram",
+    "created_at": "2026-08-16T03:42:51.722489Z",
+    "updated_at": "2026-09-11T02:14:14.778990Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 16,
+    "selected_message_count": 16,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/69b47ff3-024f-449e-9ca0-91b811088b01/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "b7d9cc3b-39a7-4442-a183-248c71cad239",
+    "name": "Título de cargo para organizador de eventos",
+    "created_at": "2026-09-14T21:02:56.811331Z",
+    "updated_at": "2026-09-14T21:08:15.390025Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 14,
+    "selected_message_count": 14,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/b7d9cc3b-39a7-4442-a183-248c71cad239/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "2f383624-0437-4a6b-b87c-fa765c28c830",
+    "name": "Textos publicitários AIDA para servidores Rust e DayZ",
+    "created_at": "2026-09-10T19:54:03.721869Z",
+    "updated_at": "2026-09-11T02:13:32.600371Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 110,
+    "selected_message_count": 110,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/2f383624-0437-4a6b-b87c-fa765c28c830/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "908c9f39-226d-4233-962d-ba88e9d84115",
+    "name": "Textos para outdoor Black Bear",
+    "created_at": "2026-09-04T19:15:22.334314Z",
+    "updated_at": "2026-09-11T02:13:37.409280Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 14,
+    "selected_message_count": 14,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/908c9f39-226d-4233-962d-ba88e9d84115/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "fe56a06a-8850-4049-a0a2-399da7cdac68",
+    "name": "Descrição do servidor Black Bear",
+    "created_at": "2026-09-04T18:30:09.498633Z",
+    "updated_at": "2026-09-11T02:13:36.081047Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 4,
+    "selected_message_count": 4,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/fe56a06a-8850-4049-a0a2-399da7cdac68/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "af52e700-cc60-4551-9ffd-bcc3ddf7cf6c",
+    "name": "Banco de dados de temas no Supabase",
+    "created_at": "2026-09-01T21:59:21.713137Z",
+    "updated_at": "2026-09-11T02:13:55.898115Z",
+    "scope": "explicit_black_bear_excerpts",
+    "export_message_count": 38,
+    "selected_message_count": 8,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/af52e700-cc60-4551-9ffd-bcc3ddf7cf6c/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "49d75cb1-2bcd-4e29-bbc8-8c624c016cb3",
+    "name": "NarcoX e Endeller",
+    "created_at": "2026-08-26T22:27:53.856300Z",
+    "updated_at": "2026-09-11T02:13:52.426148Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 50,
+    "selected_message_count": 50,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "094532d4-980e-4ce6-8833-9254b28f969c",
+    "name": "Legenda e título para vídeo sobre gripe",
+    "created_at": "2026-08-23T01:06:53.730636Z",
+    "updated_at": "2026-09-11T02:14:02.918446Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 23,
+    "selected_message_count": 23,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/094532d4-980e-4ce6-8833-9254b28f969c/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28",
+    "name": "Transcrições para roteiro de vídeo",
+    "created_at": "2026-08-21T22:24:17.266121Z",
+    "updated_at": "2026-09-11T02:14:07.215941Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 18,
+    "selected_message_count": 18,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "8a8814bb-4c72-435d-9155-8fd2f1edfcbd",
+    "name": "Criando roteiro para novo vídeo",
+    "created_at": "2026-08-19T22:12:55.657379Z",
+    "updated_at": "2026-09-11T02:14:06.025173Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 82,
+    "selected_message_count": 82,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/8a8814bb-4c72-435d-9155-8fd2f1edfcbd/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "0378a48b-188f-4afe-aff5-25c22af8fbb8",
+    "name": "Roteiros AIDA para narração Kodama",
+    "created_at": "2026-08-18T02:31:58.072227Z",
+    "updated_at": "2026-09-11T02:14:04.452685Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 37,
+    "selected_message_count": 37,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/0378a48b-188f-4afe-aff5-25c22af8fbb8/registro.md"
+  },
+  {
+    "source": "Claude export conversations-000.zip",
+    "uuid": "a7196ebe-9deb-4220-bc99-80f97a88bbc8",
+    "name": "Legendas DayZ para redes sociais",
+    "created_at": "2026-08-16T18:24:49.290833Z",
+    "updated_at": "2026-09-11T02:14:08.366818Z",
+    "scope": "all_visible_messages_in_export",
+    "export_message_count": 12,
+    "selected_message_count": 12,
+    "excluded_content_block_types": [
+      "thinking",
+      "tool_use",
+      "tool_result"
+    ],
+    "record_path": "arquivo/claude/conversas/a7196ebe-9deb-4220-bc99-80f97a88bbc8/registro.md"
+  }
+]

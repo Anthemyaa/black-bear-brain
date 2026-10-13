@@ -49,3 +49,8 @@ A Black/mercado negro recebe ilha, muros e acesso por ponte. **Ponte é mudança
 A comparação explícita recuperada confirma a lógica do Galpão e prazo maior do que PVE, sem valor definitivo. Os demais eventos e regras PVP não podem ser preenchidos com as regras PVE.
 
 Fontes completas: [revisão de mecânicas](../consulta_documental/arquivo/reuniao_e_tutoriais/documentos/Black_Bear_mecanicas_do_servidor_revisao.md), [transcrição por participante](../arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_por_participante.txt), [dados e conferências](../arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_dados.json).
+
+
+## Limite de vigência do histórico Claude e decisão posterior
+
+[Contexto histórico recuperado](08_historico_Claude_e_gestao.md) amplia as informações sobre eventos de agosto e setembro. Esse material não define a configuração dos novos servidores de outubro. Em decisão posterior da usuária, Pedreiros foi descartado por agora por existência incerta, e PseudoGiant no laboratório foi adiado por falta de finalização. Não selecionar esses dois para produção atual. A Arena histórica do PseudoGiant é outra referência.

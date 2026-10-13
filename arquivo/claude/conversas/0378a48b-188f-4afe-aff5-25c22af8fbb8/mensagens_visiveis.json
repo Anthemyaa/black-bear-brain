@@ -1,0 +1,589 @@
+{
+  "source": "Claude export conversations-000.zip",
+  "uuid": "0378a48b-188f-4afe-aff5-25c22af8fbb8",
+  "name": "Roteiros AIDA para narração Kodama",
+  "created_at": "2026-08-18T02:31:58.072227Z",
+  "updated_at": "2026-09-11T02:14:04.452685Z",
+  "scope": "all_visible_messages_in_export",
+  "export_message_count": 37,
+  "selected_message_count": 37,
+  "excluded_content_block_types": [
+    "thinking",
+    "tool_use",
+    "tool_result"
+  ],
+  "chat_messages": [
+    {
+      "uuid": "01a012b5-799e-7809-94a4-bccb1a06aea1",
+      "sender": "human",
+      "created_at": "2026-08-18T02:31:59.433354Z",
+      "updated_at": "2026-08-18T02:31:59.433354Z",
+      "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+      "visible_text": "Claude, vou te passar algumas transcrições de vídeos de referência que peguei. Vamos fazer um roteiro para cada um, simples, no modelo AIDA para  que o Kodama possa narrar. Coisa simples, seguindo exatamente as mesmas dicas que é falada no vídeo original. Se eu te mandar todos as transcrições de uma vez, consegue me enviar os roteiros separadamente? Todos são curtos.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012b5-799e-7142-99f2-d3595a7ee985",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:32:11.645008Z",
+      "updated_at": "2026-08-18T02:32:11.645008Z",
+      "parent_message_uuid": "01a012b5-799e-7809-94a4-bccb1a06aea1",
+      "visible_text": "Consigo, sim. Manda todas de uma vez que eu devolvo um roteiro por transcrição, numerados e separados, na ordem que você enviar.\n\nSó três coisas pra alinhar antes:\n\n**1.** Vou seguir exatamente as dicas do vídeo original, sem inventar mecânica nem trocar por dica do Black Bear. Se alguma transcrição tiver informação que não bate com o servidor, eu sinalizo em vez de adaptar por conta própria.\n\n**2.** Cada roteiro vem só como texto de narração pro Kodama, em AIDA, com marcação de fala. Sem legenda de Instagram, TikTok e YouTube, a não ser que você peça junto.\n\n**3.** Se as transcrições vierem coladas em sequência, separa cada uma com um título ou uma linha divisória. Ajuda a não misturar dica de um vídeo com outro.\n\nPode mandar.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012b5-f657-780a-bac6-d47118fa1a7b",
+      "sender": "human",
+      "created_at": "2026-08-18T02:32:32.365091Z",
+      "updated_at": "2026-08-18T02:32:32.365091Z",
+      "parent_message_uuid": "01a012b5-799e-7142-99f2-d3595a7ee985",
+      "visible_text": "",
+      "attachments": [
+        {
+          "file_name": "Como curar a gripe no DayZ.txt",
+          "file_size": 933,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_01_Como_curar_a_gripe_no_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "014b1cf1d689f760920d2dd4c6f7aaa23188bf2531944e3ee1e91ede3e2c9aae"
+        },
+        {
+          "file_name": "Como acertar mais tiros no DayZ… #dayz #shorts.txt",
+          "file_size": 695,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_02_Como_acertar_mais_tiros_no_DayZ..._dayz_shorts.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "cc3d42fc4836a568910b19d10caa2057f24e20f905ce7dfbeb9abcd9c001791e"
+        },
+        {
+          "file_name": "Easter Egg no DayZ.txt",
+          "file_size": 627,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_03_Easter_Egg_no_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "4f73c2227037174cf29f1c8d93d924dc41bc7983f86c451b71baf91f176dd477"
+        },
+        {
+          "file_name": "10 dicas de DayZ que você provavelmente não sabia.txt",
+          "file_size": 932,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_04_10_dicas_de_DayZ_que_voce_provavelmente_nao_sabia.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "021ecbbaafc0269001e8109164b1623567dec68e7fa11510b6e0ea71f03ec714"
+        },
+        {
+          "file_name": "Como curar a cólera no DayZ.txt",
+          "file_size": 945,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_05_Como_curar_a_colera_no_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "740eb3c8230d195ff1618bada169a1501e7d0a63d9e84c2c3a45359c6ea04e53"
+        },
+        {
+          "file_name": "As melhores dicas para iniciantes no DayZ! 🎯🎮#shorts #dayz.txt",
+          "file_size": 858,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_06_As_melhores_dicas_para_iniciantes_no_DayZ_shorts_dayz.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "4ba4d2d86576301493fe4b6e5958e971c75a06f3a2f3e72536bddff2e76f0fbc"
+        },
+        {
+          "file_name": "12 novas dicas malignas de DayZ.txt",
+          "file_size": 940,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_07_12_novas_dicas_malignas_de_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "85f94daf0ab2ccd34a4fa0229569d12be62ba3f74a5718122b60e23cbc0a9c9f"
+        },
+        {
+          "file_name": "Como parar de acumular loot no DayZ.txt",
+          "file_size": 901,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_08_Como_parar_de_acumular_loot_no_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "878017fb6b06972e86cc74eee8d650d7d348b0853fde62a8756207ffd75aded2"
+        },
+        {
+          "file_name": "Como fazer uma fogueira fácil no DayZ.txt",
+          "file_size": 561,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_09_Como_fazer_uma_fogueira_facil_no_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "5f86fd0265f03484b87f0dcae7bd6eac14af0cbd41a4aa5ac3810586f025b0ba"
+        },
+        {
+          "file_name": "As melhores dicas para iniciantes no DayZ!😎🎮#shorts #dayz.txt",
+          "file_size": 781,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_10_As_melhores_dicas_para_iniciantes_no_DayZ_shorts_dayz.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "5f7da65ac909bcb62418997fae09bab5b4b28fffb9ffe7c3b0b6d8194ebade41"
+        },
+        {
+          "file_name": "10 dicas que você precisa saber.txt",
+          "file_size": 938,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_11_10_dicas_que_voce_precisa_saber.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "6a217ae950e414ac03ca29fb595b23775eec60d70bf8580f839b75736bd1b565"
+        },
+        {
+          "file_name": "3 dicas que você provavelmente não sabia sobre DayZ… #dayz #shorts.txt",
+          "file_size": 474,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_12_3_dicas_que_voce_provavelmente_nao_sabia_sobre_DayZ..._dayz_shorts.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "f1043abe2d64270fe63562767544e48a54f9a30e56db9176cd7514acd922d0bf"
+        },
+        {
+          "file_name": "10 dicas de DayZ que você precisa saber.txt",
+          "file_size": 938,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_13_10_dicas_de_DayZ_que_voce_precisa_saber.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "6a217ae950e414ac03ca29fb595b23775eec60d70bf8580f839b75736bd1b565"
+        },
+        {
+          "file_name": "As melhores dicas de DayZ que provavelmente você não conhece...😎🎮#shorts #dayz.txt",
+          "file_size": 795,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_14_As_melhores_dicas_de_DayZ_que_provavelmente_voce_nao_conhece..._shorts_dayz.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "2127ada4a3dd0de4025c0ff5f5ff1b4e7b3ae4a9dfb3127329005fb27e9a69f3"
+        },
+        {
+          "file_name": "O que significa esse som no DayZ.txt",
+          "file_size": 406,
+          "file_type": "text/plain",
+          "repository_path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_15_O_que_significa_esse_som_no_DayZ.txt.txt",
+          "preservation": "Texto extraído preservado; bytes originais não presentes no export",
+          "sha256_text": "12e674d9065b8611397f1b8d2e27e5ba438bd0b24d63971f123dca0a114d5012"
+        }
+      ],
+      "files": [
+        {
+          "file_uuid": "ff0c87f8-43f0-4350-a5a6-725cb81d7fee",
+          "file_name": "Como encontrar itens melhores no dayz em 2023!😎🎮#shorts #dayz.mp4",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "093f8f5c-fa19-40a2-abb4-553b24f00476",
+          "file_name": "Como curar a gripe no DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "b67cd6d7-91f6-491d-ae95-70ae255b6ce5",
+          "file_name": "Como acertar mais tiros no DayZ… #dayz #shorts.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "5274692d-cb87-4604-8b45-d788449a7f72",
+          "file_name": "Easter Egg no DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "cdc142c0-603c-4609-aac0-514f2223416a",
+          "file_name": "10 dicas de DayZ que você provavelmente não sabia.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "ae283020-dc01-44e7-9da1-eb3a9f969ec6",
+          "file_name": "Como curar a cólera no DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "b44db5d6-52b1-43d3-951d-c81179e08e08",
+          "file_name": "As melhores dicas para iniciantes no DayZ! 🎯🎮#shorts #dayz.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "cc0cdae5-05f4-43b8-a4d3-18d95ff92e49",
+          "file_name": "12 novas dicas malignas de DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "8ec7f736-4b81-4430-a0a3-8c0a43eff89c",
+          "file_name": "Como parar de acumular loot no DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "d33da97e-a3b4-4560-bf22-399a6399f6eb",
+          "file_name": "Como fazer uma fogueira fácil no DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "6a7c3bda-fecd-474d-b4f6-61e559b18ed7",
+          "file_name": "As melhores dicas para iniciantes no DayZ!😎🎮#shorts #dayz.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "923baef7-6d00-4519-9b95-5466205dd9e1",
+          "file_name": "10 dicas que você precisa saber.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "7c33faf3-3e93-4ab0-b36f-96d6b4beee9a",
+          "file_name": "3 dicas que você provavelmente não sabia sobre DayZ… #dayz #shorts.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "39e771bd-2ec1-41b6-a9d9-0f96c4d9d0e8",
+          "file_name": "10 dicas de DayZ que você precisa saber.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "971dd4f3-a6ec-4f32-adca-33ba7f32db5e",
+          "file_name": "As melhores dicas de DayZ que provavelmente você não conhece...😎🎮#shorts #dayz.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        },
+        {
+          "file_uuid": "f421c113-bc07-432b-a029-d3de8fb2cc79",
+          "file_name": "O que significa esse som no DayZ.txt",
+          "status": "Referência preservada; bytes do arquivo ausentes no export de conversas"
+        }
+      ]
+    },
+    {
+      "uuid": "01a012b5-f657-7a03-8aae-a09210b38705",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:34:22.801745Z",
+      "updated_at": "2026-08-18T02:34:22.801745Z",
+      "parent_message_uuid": "01a012b5-f657-780a-bac6-d47118fa1a7b",
+      "visible_text": "Recebi 16 arquivos. Antes dos roteiros, quatro observações rápidas:\n\n**O mp4 não tem transcrição.** \"Como encontrar itens melhores no dayz em 2023\" veio como vídeo, e eu não consigo extrair o áudio. Passa pelo TurboScribe e me manda o texto que eu faço o roteiro.\n\n**Dois arquivos estão duplicados.** \"10 dicas que você precisa saber\" e \"10 dicas de DayZ que você precisa saber\" têm o mesmo conteúdo. As duas versões de \"As melhores dicas para iniciantes\" também são quase idênticas, então juntei numa só.\n\n**Três transcrições são de PVP puro** (as \"evil tips\"). Estão no fim, separadas, com o motivo.\n\n**Uma é de Livonia**, não de Chernarus. Também sinalizada no fim.\n\nSeguem os 10 que dá pra gravar como estão.\n\n---\n\n## 1. Como curar gripe e resfriado\n\n**A:** Você está espirrando e tremendo de frio no DayZ. Se ignorar, vira gripe.\n\n**I:** O resfriado comum aparece quando você fica exposto a baixa temperatura sem roupa adequada, ou com a roupa molhada. Os sintomas são espirros e calafrios. Se você não tratar cedo, evolui pra gripe, que adiciona tosse e febre.\n\n**D:** Pra curar o resfriado, tome tetraciclina. Pra gripe, tome uma quantidade maior. Se você não tem tetraciclina, dá pra curar o resfriado com multivitamínico, mantendo todos os seus sinais vitais no branco pra reforçar o sistema imunológico. E lembra: resfriado e gripe são contagiosos. Use máscara e não chegue perto de quem está com sintomas.\n\n**Ação:** Salva esse vídeo antes da próxima nevasca.\n\n---\n\n## 2. Como curar a cólera\n\n**A:** Você está vomitando toda vez que come. Isso é cólera, e ela mata rápido.\n\n**I:** Você pega cólera bebendo de rios, lagos ou açudes contaminados, ou de garrafas e cantis desconhecidos. Os sintomas são vômito frequente, principalmente enquanto você come ou bebe, febre alta que dá pra confirmar com um termômetro, e desidratação, que você vê pelo símbolo de água caindo rápido.\n\n**D:** Pra tratar, tome tetraciclina pra acabar com a bactéria e tabletes de carvão antes de comer ou beber pra prevenir o vômito. Se você não tem carvão, come e bebe em intervalos bem pequenininhos pra não acabar vomitando. E um segundo detalhe: se não tem fonte por perto, encha sua garrafa ou cantil num rio ou lago e potabilize com pastilhas purificadoras.\n\n**Ação:** Comenta aqui se você já morreu de cólera.\n\n---\n\n## 3. Como fazer uma fogueira fácil\n\n**A:** Fazer fogueira no DayZ trava mais gente do que zumbi.\n\n**I:** Encontre um pau longo nos arredores. Divida ele em três pedaços. Agora você precisa combinar com um elemento que pegue fogo fácil: pode ser casca de árvore, que você extrai de qualquer árvore com uma faca, pode ser bandagem, pode ser papel.\n\n**D:** Pra acender, no começo o mais fácil é craftar um kit de fogo manual. Você precisa de um pau curto e uma casca. Combina os dois e escolhe com o mouse a opção de craftar o kit de fogo.\n\n**Ação:** Testa hoje à noite e me conta se pegou de primeira.\n\n---\n\n## 4. As melhores dicas para iniciantes\n\n**A:** Você nasceu no litoral, sem faca, sem comida e sem ideia de onde está.\n\n**I:** Pra se localizar, procure as placas na entrada ou na saída da cidade mais próxima de onde você nasceu. Com o nome da cidade, pesquisa DayZ Map no Google e você acha sua posição. Se você encontrar uma estradinha de terra ou um trilho de trem, procure por pedrinhas.\n\n**D:** Uma pedrinha já basta pra fazer sua primeira faca. Aí você tem duas escolhas: se finalizar pra procurar um spawn melhor, caso você jogue com amigos e tenha nascido muito longe deles, ou usar a faca pra conseguir seus primeiros alimentos. Em algumas árvores, dependendo do mapa ou do servidor, você encontra frutas. Mas os melhores métodos de conseguir comida são caçar galinhas dentro ou perto das cidades, entrar em estufas, casas e mercadinhos, ou pescar.\n\n**Ação:** Salva pra não esquecer no próximo spawn.\n\n---\n\n## 5. Como parar de acumular loot\n\n**A:** Sua mochila está cheia e mesmo assim você morre sem usar nada.\n\n**I:** Primeiro: coma sua comida. Não faz sentido guardar comida quando você não está cheio, porque provavelmente vai ter mais comida por aí mesmo. Segundo: fique com duas ou três armas. Duas no ombro e uma secundária pro que você precisar.\n\n**D:** Você pode pegar kit de costura e esse tipo de coisa, mas esteja sempre pronto pra largar e pra usar quando precisar, porque ficar com frio e doente não vale a pena pra economizar um kit de costura. Você também não precisa carregar cinco epinefrinas e cinco morfinas, porque você sempre encontra mais. E por último, tente manter a mochila quase vazia, pra ter espaço de sobra quando aparecer algo que realmente vale a pena.\n\n**Ação:** Comenta o item que você acumula e nunca usa.\n\n> **Atenção:** no original, o motivo da mochila vazia é \"pra saquear o jogador que você matar\". Troquei por espaço genérico. Se você preferir que eu mantenha literal ou corte a dica inteira, me fala.\n\n---\n\n## 6. Três dicas que você provavelmente não sabia\n\n**A:** Três coisas que o DayZ nunca te contou.\n\n**I:** Número um: você recarrega um pouco mais rápido agachando e levantando repetidamente, porque às vezes o jogo carrega duas balas no carregador em sequência muito rápida.\n\n**D:** Número dois: você pode usar uma chave de fenda num detonador remoto mesmo depois de ele já ter sido usado, pra tirar uma bateria de nove volts. Número três, e essa é a que mais mata: quando você está com frio, você gasta comida mais rápido. E quando você está com calor demais, gasta água mais rápido.\n\n**Ação:** Manda pro amigo que morre de fome no inverno.\n\n---\n\n## 7. Dez dicas que você provavelmente não conhece\n\n**A:** Dez detalhes do DayZ que a maioria dos jogadores ignora.\n\n**I:** Diferente de muitos lugares, nesses galpões você pode fazer uma fogueira escondida. Além de curativo ou retalho, você também pode usar kit de costura pra se curar. E nunca deixe as mãos ensanguentadas, porque quando você comer vai ficar doente e pode morrer. Você pode lavar as mãos em qualquer fonte de água do jogo.\n\n**D:** Você passa com segurança por uma armadilha de arame simplesmente caminhando. Mas jamais tente desativar uma mina terrestre se não for com lockpick, ou você morre. Se seus sapatos forem destruídos, ande caminhando pra não sofrer cortes. Com uma pá, você pode enterrar uma bolsa com seus loots favoritos. E você pode chutar inimigos mesmo estando deitado de costas.\n\n**Ação:** Comenta qual dessas você não sabia.\n\n---\n\n## 8. O que significa esse som\n\n**A:** Esse som aí. Você já ouviu ele mil vezes e nunca soube o que era.\n\n**I:** Esse som é o canto de um pássaro, o chapim de cabeça preta. Na vida real ele é conhecido como o pássaro cheeseburger.\n\n**D:** Dentro do jogo, ele é só um ruído ambiente. Ou não. Existe uma teoria popular de que esse canto significa que tem um jogador a menos de cento e cinquenta metros, ou que uma ameaça está a caminho.\n\n**Ação:** Na próxima vez que você ouvir o senhor cheeseburger, talvez valha se perguntar.\n\n> **Atenção:** a teoria original é sobre jogador próximo. No Black Bear isso não configura ameaça. Se for postar no canal do servidor, sugiro manter só \"uma ameaça está a caminho\" e cortar a parte do jogador.\n\n---\n\n## 9. Como acertar mais tiros\n\n**A:** Você atira e erra. O problema quase nunca é a arma.\n\n**I:** Primeiro: não dê tiros que você já sabe que não vai acertar. A menos que sua posição já esteja entregue, seja paciente e espere uma oportunidade real. Você também reduz a oscilação da mira agachando ou deitando, sendo que deitado é a posição com menos oscilação de todas.\n\n**D:** E o que mais gente erra: a zeragem da arma. Se você tem uma Tundra, que vem zerada em duzentos metros, e o alvo está a cem, mire abaixo da cabeça. Se sua arma está zerada em cem metros e o alvo está a duzentos, mire acima da cabeça. Ou simplesmente zere sua arma pra uma distância maior.\n\n**Ação:** Salva e testa no próximo tiro longo.\n\n> **Atenção:** o vídeo original é de sniping em jogador. Escrevi sem citar alvo humano, então serve pra bot e zumbi. A mecânica de sway e zeragem é a mesma.\n\n---\n\n## 10. Easter egg da mochila Hunter\n\n**A:** Tem uma mochila no DayZ que é diferente de todas as outras, e quase ninguém percebeu.\n\n**I:** Existem duas variantes da mochila Hunter. A normal e a Hannah's bag, que spawna no bunker de Livonia. O que essa mochila tem de especial não são só os patches e os easter eggs nela.\n\n**D:** É que ela se posiciona de forma diferente no seu personagem, porque falta uma alça. Dá pra ver isso num cinematic de dois anos atrás, onde ela aparece caindo solta quando o cara pega, claramente deixada no bunker.\n\n**Ação:** Comenta se você já encontrou.\n\n> **Atenção:** isso é conteúdo de Livonia. O Black Bear roda Chernarus. Serve como curiosidade de DayZ, mas não como dica jogável no nosso servidor. Decisão sua.\n\n---\n\n## Os três que eu não escrevi\n\n**\"10 dicas de DayZ que você provavelmente não sabia\"**, **\"12 novas dicas malignas\"** e **\"10 dicas que você precisa saber\"** (esse último duplicado em dois arquivos).\n\nEsses três são listas de griefing em PVP. Granada no bolso de outro jogador, algemar e prender gente em cela pra sempre, forçar canibalismo, socar jogador rendido, atirar em quem está inconsciente, base-armadilha pra trancar visitante. Fora a violência, o problema prático é que nenhuma dessas mecânicas funciona no Black Bear. São roteiros que ensinam a matar jogador num servidor onde jogador não mata jogador.\n\nDuas saídas se você quiser aproveitar:\n\nEu separo só as dicas que funcionam em PVE, que existem: minas com granada química, urso de armadilha, torch como arma corpo a corpo, armadura medieval e espada, lenha como escudo, arma sacada rápido do chão, quebrar perna à distância. Vira um vídeo de \"gambiarras de sobrevivência\" em vez de \"dicas malignas\".\n\nOu a gente descarta e você me manda outras referências.\n\nMe fala qual você prefere e eu já escrevo.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012b9-0612-76c6-a7cd-efccd5d2d6e9",
+      "sender": "human",
+      "created_at": "2026-08-18T02:35:52.134056Z",
+      "updated_at": "2026-08-18T02:35:52.134056Z",
+      "parent_message_uuid": "01a012b5-f657-7a03-8aae-a09210b38705",
+      "visible_text": "\"Dois arquivos estão duplicados. \"10 dicas que você precisa saber\" e \"10 dicas de DayZ que você precisa saber\" têm o mesmo conteúdo. As duas versões de \"As melhores dicas para iniciantes\" também são quase idênticas, então juntei numa só.\" - o que for muito similar você pode juntar em um vídeo só pra ficar mais fácil, é melhor.\n\nSobre transcrições de PVP, não tem problema, em breve vai ser aberto um servidor PVP no DayZ e mais pra frente, um PVP no Rust, tudo do Black Bear.\n\nSobre o mp4, eu mandei sem querer.\n\nAh, a atenção precisa estar melhor, está meio fraca.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012b9-0612-7f6c-ba14-e46c55b7bdc5",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:36:49.609819Z",
+      "updated_at": "2026-08-18T02:36:49.609819Z",
+      "parent_message_uuid": "01a012b9-0612-76c6-a7cd-efccd5d2d6e9",
+      "visible_text": "Beleza. Fiz os três ajustes.\n\nSobre a atenção: você tem razão, a maioria estava descrevendo a situação em vez de cutucar o jogador. Reescrevi todas as dez. Interesse, desejo e ação continuam iguais, então é só trocar a primeira linha.\n\n## Atenções novas (roteiros 1 a 10)\n\n**1. Gripe:** Você está espirrando há dez minutos e achou que era detalhe gráfico.\n\n**2. Cólera:** Você vomitou a comida que levou vinte minutos pra encontrar. E vai vomitar a próxima também.\n\n**3. Fogueira:** Você tem os gravetos, tem a casca, e o jogo continua dizendo que não dá. Falta uma etapa que ninguém explica.\n\n**4. Iniciantes:** Você acordou na praia sem faca, sem comida e sem saber pra que lado fica o norte. Os próximos quarenta segundos resolvem os três.\n\n**5. Loot:** Você morreu com quatro morfinas na mochila. Nenhuma delas te salvou.\n\n**6. Três dicas:** Você joga DayZ há meses e provavelmente não sabe por que passa fome mais rápido no inverno.\n\n**7. Dez dicas:** Você já morreu por causa de pelo menos uma dessas dez. Provavelmente sem entender o que aconteceu.\n\n**8. Som:** Esse som toca e você continua andando. Tem gente que para na hora.\n\n**9. Tiros:** Você errou o tiro e culpou a arma. A arma estava certa. Estava zerada pra outra distância.\n\n**10. Easter egg:** Uma das mochilas do DayZ está com uma alça a menos. Isso não é bug.\n\nAgora os três de PVP. Escrevi sem suavizar, porque o contexto é servidor PVP.\n\n---\n\n## 11. Dez dicas malignas que você provavelmente não sabia\n\n**A:** Existe uma diferença entre matar alguém e fazer a pessoa se arrepender de ter dado spawn. Essas dez são a segunda.\n\n**I:** Se você fica em pé em cima de um jogador deitado, ele não consegue levantar. Mina terrestre com granada química é uma combinação letal: a vítima acorda do desmaio e vai desejar ter morrido. Tochas acesas e vassouras são armas corpo a corpo mortais e de aparência completamente inofensiva. Você pode se fingir de morto deitando e apontando a arma pro lado.\n\n**D:** Você pode socar um jogador rendido pra resetar a animação de fuga dele. Dá pra quebrar pernas à distância com as armas certas. Não faz o menor sentido, mas você pode colocar uma armadilha de urso embaixo de um carro e ainda assim quebrar a perna de quem entrar. Garrafa cheia de gasolina de bomba se parece muito com garrafa de água. Quando você acorda de um desmaio, seus pés apontam pra direção de onde o tiro veio. E se você enfaixar um jogador sangrando com pano sujo, ele ganha uma infecção de graça.\n\n**Ação:** Comenta a sua dica maligna aí embaixo.\n\n---\n\n## 12. Dez dicas malignas que você precisa saber\n\n**A:** Nove dessas dez são crueldade. A décima é uma prisão da qual literalmente não existe saída.\n\n**I:** Coloque uma granada no bolso de alguém e saia andando. Espirre na cara dos jogadores pra dividir sua doença com eles. Se esconda dentro de corpos de zumbi e embosque quem passar. Corte suas vítimas e force outros a comer a carne. Troque de arma em silêncio arrastando ela pro chão primeiro e pegando de volta depois.\n\n**D:** Derrube jogadores com balas de borracha. Aí você troca a roupa deles e rouba os sapatos, pros pés sangrarem quando tentarem correr. Monte uma claymore e prenda o detonador num arame pra criar a armadilha mais letal do jogo. Tranque alguém atrás de uma porta de metal com lockpick e assista a pessoa se debater pra sair. Você pode atirar através de algumas paredes, pisos e portas. E construa uma base armadilha: espere alguém entrar e tranque a porta atrás dele. Pra sempre.\n\n**Ação:** Se aprendeu algo novo, deixa o like.\n\n---\n\n## 13. Doze novas dicas malignas\n\n**A:** Doze formas de arruinar o dia de alguém. A da cela de prisão é a única de onde ninguém nunca saiu.\n\n**I:** Nocauteie alguém dentro de uma zona tóxica e roube a máscara de gás. Saque armas do chão rapidamente pra escapar de situações apertadas. Quebre uma quantidade infinita de pernas com a besta. Vire um juggernaut com a armadura medieval e a espada. Essas janelas funcionam basicamente como vidro espelhado, então é o lugar perfeito pra atirar de longe.\n\n**D:** Tranque alguém numa dessas celas de prisão e a pessoa nunca mais sai. E eu digo nunca. Ela não consegue dar respawn, e se sair do servidor, volta dentro da cela. O combo de pancada seguida de headshot de pistola é letal no início de jogo. Soque alguém segurando uma granada muito danificada pra matar na hora. Use lenha como escudo à prova de balas. Mate alguém com impacto direto de pistola de sinalização ou lança granadas. Monte todas as armadilhas de uma vez. Você pode resgatar alguém acertando um tiro nas algemas. E mate alguém com fogos de artifício pra comemorar a morte.\n\n**Ação:** Deixa o like e se inscreve pra mais dicas.\n\n---\n\nDuas notas de publicação: esses três só fazem sentido depois que o servidor PVP estiver no ar, senão viram promessa de mecânica que o Black Bear ainda não entrega. E a dica da cela de prisão pode confundir com a Prisão do PVE, que é outra coisa. Vale o Kodama não usar a palavra sozinha.\n\nFicaram três notas dos roteiros anteriores em aberto: a mochila vazia no roteiro 5, o alvo humano no 9 e o Livonia no 10. Me fala como quer resolver e eu fecho.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012ba-b464-70e8-bace-52328ddb03e1",
+      "sender": "human",
+      "created_at": "2026-08-18T02:37:41.899069Z",
+      "updated_at": "2026-08-18T02:37:41.899069Z",
+      "parent_message_uuid": "01a012b9-0612-7f6c-ba14-e46c55b7bdc5",
+      "visible_text": "Acho que algumas vezes suas frases de atenção perdem um pouco de sentido. O jogador não vai confundir espirro com detalhe gráfico, por exemplo.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012ba-b464-7fa6-a902-95f8c1faa644",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:37:48.344022Z",
+      "updated_at": "2026-08-18T02:37:48.344022Z",
+      "parent_message_uuid": "01a012ba-b464-70e8-bace-52328ddb03e1",
+      "visible_text": "",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012ba-d3b7-78e5-9f10-187d5e16af5f",
+      "sender": "human",
+      "created_at": "2026-08-18T02:37:49.482826Z",
+      "updated_at": "2026-08-18T02:37:49.482826Z",
+      "parent_message_uuid": "01a012b9-0612-7f6c-ba14-e46c55b7bdc5",
+      "visible_text": "Acho que algumas vezes suas frases de atenção perdem um pouco de sentido. O jogador não vai confundir espirro com detalhe gráfico, por exemplo. E ainda está meio fraco.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012ba-d3b7-7416-9a4a-f5c0b62880e8",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:38:04.945925Z",
+      "updated_at": "2026-08-18T02:38:04.945925Z",
+      "parent_message_uuid": "01a012ba-d3b7-78e5-9f10-187d5e16af5f",
+      "visible_text": "Justo. O problema não é força, é que eu inventei uma premissa falsa pra criar tensão. \"Achou que era detalhe gráfico\" ninguém achou. Isso quebra a confiança logo no primeiro segundo, e o resto do vídeo paga o preço.\n\nReescrevi partindo só do que o jogador realmente vive.\n\n**1. Gripe:** Espirro é o primeiro aviso. Se você ignorar, vem a febre, e aí a cura custa o dobro.\n\n**2. Cólera:** Cólera não mata pela doença. Mata porque você vomita tudo que come até desidratar.\n\n**3. Fogueira:** Todo mundo trava no mesmo ponto: o jogo pede um kit de fogo que não spawna em lugar nenhum.\n\n**4. Iniciantes:** A primeira hora define se você vai jogar ou dar respawn. Faca, comida e localização, nessa ordem.\n\n**5. Loot:** Toda morte no DayZ tem um item na mochila que teria evitado ela.\n\n**6. Três dicas:** No frio você gasta comida mais rápido. No calor, água. Isso muda tudo que você faz no inverno.\n\n**7. Dez dicas:** Comer com a mão suja de sangue te deixa doente. Essa é a mais barata das dez.\n\n**8. Som:** Esse canto de pássaro tem uma teoria por trás que muito jogador leva a sério.\n\n**9. Tiros:** Sua arma vem zerada em uma distância só. Se o alvo não está nela, você erra por metros.\n\n**10. Easter egg:** Existem duas mochilas Hunter no DayZ. Uma delas está com uma alça a menos, de propósito.\n\n**11. Dez malignas (parte 1):** Armadilha de urso embaixo de carro quebra a perna de quem entrar. Essa é só a sexta da lista.\n\n**12. Dez malignas (parte 2):** Tem uma cela nesse jogo de onde o jogador não sai nem dando respawn.\n\n**13. Doze malignas:** Lenha segura bala. Espada medieval te deixa quase imortal. Doze coisas que o DayZ deixa você fazer.\n\nO padrão que funcionou aqui: abrir com um fato específico e verificável do jogo, não com uma suposição sobre o que o jogador pensou. Ogilvy puro, a especificidade é que segura.\n\nSe ainda estiver curto de impacto, o próximo passo é trocar de eixo: abrir pelo custo em tempo perdido em vez de pela mecânica. Me fala se quer que eu teste esse ângulo.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bb-5e40-7bed-addf-fdb5c78908ba",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:38:56.069446Z",
+      "updated_at": "2026-08-18T02:38:56.069446Z",
+      "parent_message_uuid": "01a012ba-b464-70e8-bace-52328ddb03e1",
+      "visible_text": "Justo. Eu inventei premissa pra soar afiado e a frase perdeu o pé na realidade do jogo. O critério certo é: a atenção tem que descrever algo que o jogador realmente viveu.\n\nRevisei as que não passam nesse teste.\n\n**1. Gripe**\nEspirro não mata. Gripe mata. E um vira o outro enquanto você não faz nada.\n\n**2. Cólera**\nVocê comeu, vomitou. Comeu de novo, vomitou de novo. Não é a comida.\n\n**3. Fogueira**\nVocê tem graveto e tem casca de árvore, e mesmo assim a opção de acender não aparece. Falta uma etapa entre as duas coisas.\n\n**7. Dez dicas**\nVocê já morreu de fome com comida na mochila, ou de infecção sem levar tiro. Pelo menos uma dessas dez explica o motivo.\n\n**9. Tiros**\nA Tundra sai zerada em duzentos metros. Se o alvo está a cem e você mira na cabeça, o tiro passa por cima. Toda vez.\n\n**12. Dez dicas malignas que você precisa saber**\nDez formas de estragar a run de alguém. A última tranca a pessoa dentro da sua base e não devolve.\n\nCorrigi essa 12 também porque eu tinha dito \"prisão\" e a dica da cela está no roteiro 13, não nesse. Era erro meu de leitura.\n\nAs outras seis eu mantive: cólera reescrita acima, e as de loot, três dicas, som, iniciantes e easter egg já descrevem coisa que acontece de verdade. Se alguma delas ainda te soar montada, me aponta que eu refaço.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bd-f4c7-7acb-978a-1b03c0ffec9d",
+      "sender": "human",
+      "created_at": "2026-08-18T02:41:14.861574Z",
+      "updated_at": "2026-08-18T02:41:14.861574Z",
+      "parent_message_uuid": "01a012bb-5e40-7bed-addf-fdb5c78908ba",
+      "visible_text": "Analise. Está bom, David Ogilvy?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bd-f4c8-7e22-b1cf-cce0ae525516",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:41:31.516111Z",
+      "updated_at": "2026-08-18T02:41:31.516111Z",
+      "parent_message_uuid": "01a012bd-f4c7-7acb-978a-1b03c0ffec9d",
+      "visible_text": "Não, ainda não. Passo o Ogilvy nas dez e digo onde cada uma cai.\n\n**O que ele aprovaria**\n\nA 9 é a melhor do conjunto. \"A Tundra sai zerada em duzentos metros\" é um fato verificável, específico, e o \"toda vez\" fecha com a consequência. Isso é Ogilvy: especificidade acima de esperteza.\n\nA 1 e a 2 também passam. A 1 tem a estrutura de causa e efeito com o custo no meio da frase. A 2 usa repetição pra construir o padrão e depois nega a explicação óbvia. Não é brilhante, mas é honesto e o leitor se reconhece.\n\nA 3 e a 7 passam raspando. Descrevem coisa real, mas a 7 é uma promessa vaga: \"pelo menos uma dessas dez explica\" não diz qual nem entrega nada concreto no gancho.\n\n**O que ele reprovaria**\n\nA 5 e a 6 são as mais fracas. \"Você morreu com quatro morfinas na mochila\" é bom, mas \"nenhuma delas te salvou\" é redundante, é a mesma informação dita duas vezes. Ogilvy cortaria a segunda frase inteira. A 6 anuncia que o vídeo tem informação sem dizer nada da informação, o que é o defeito clássico do gancho preguiçoso.\n\nA 4 tem \"os próximos quarenta segundos resolvem os três\", que é linguagem de criador de conteúdo falando do próprio vídeo, não do problema do leitor. Ogilvy não gostava de anúncio que fala de si mesmo.\n\nA 8 e a 10 dependem de mistério puro. \"Isso não é bug\" e \"tem gente que para na hora\" seguram atenção por curiosidade, mas não entregam benefício nenhum. Funcionam pro formato short, onde o custo de continuar assistindo é quase zero. Não sobreviveriam como headline impressa.\n\n**O problema estrutural**\n\nNenhuma das dez diz o que o jogador ganha. Todas dizem o que ele está perdendo ou errando. Ogilvy insistia que o benefício tem que estar na headline, e você está trabalhando só com o lado negativo do par.\n\nIsso não é necessariamente errado aqui. Vídeo curto de dica vive do reconhecimento do erro, e você já validou que ego-targeting funciona com o público veterano do Black Bear. Mas dez em dez pelo mesmo mecanismo cansa se essas peças forem ao ar em sequência.\n\n**O que eu faria**\n\nReescrevo 4, 5 e 6, que são as três fracas de verdade. E converto duas do conjunto pro lado do benefício, pra quebrar o padrão. Candidatas naturais: a 3, porque \"acender a fogueira\" já é ganho, e a 9, porque acertar o tiro é ganho.\n\nQuer que eu faça?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012be-b73e-7e06-9bf6-3a1fb1d2dfc7",
+      "sender": "human",
+      "created_at": "2026-08-18T02:42:04.397066Z",
+      "updated_at": "2026-08-18T02:42:04.397066Z",
+      "parent_message_uuid": "01a012bd-f4c8-7e22-b1cf-cce0ae525516",
+      "visible_text": "Então corrija.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012be-b73e-7814-b33e-81d2eab03fd7",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:42:16.325681Z",
+      "updated_at": "2026-08-18T02:42:16.325681Z",
+      "parent_message_uuid": "01a012be-b73e-7e06-9bf6-3a1fb1d2dfc7",
+      "visible_text": "Corrigido. Cinco linhas trocadas, cinco mantidas.\n\n**As três fracas, refeitas**\n\n**4. Iniciantes**\nFaca, comida e localização. Você consegue os três em dez minutos de praia, e a faca sai de uma pedra.\n\nCortei a autorreferência ao vídeo. Agora a promessa é o resultado, e a pedra vira o detalhe concreto que sustenta a frase.\n\n**5. Loot**\nVocê morreu com quatro morfinas na mochila e a mochila cheia demais pra pegar o que valia a pena.\n\nTirei a redundância. A segunda metade agora traz informação nova em vez de repetir a primeira.\n\n**6. Três dicas**\nNo frio você gasta comida mais rápido. No calor, água. O jogo nunca te contou isso.\n\nEssa era a que só anunciava ter informação. Agora entrega a informação no próprio gancho. É a dica mais forte das três do roteiro, então abrir com ela é o certo.\n\n**As duas convertidas pro lado do benefício**\n\n**3. Fogueira**\nFogueira acesa em menos de um minuto, com um pau e uma casca de árvore.\n\n**9. Tiros**\nTrês ajustes e seus tiros de longa distância param de passar por cima do alvo.\n\nPerdi a especificidade da Tundra na 9, que era a melhor coisa do conjunto. Ela não morre: entra no interesse, que é onde ela sempre coube melhor de qualquer forma.\n\n**Mantidas**\n\n1, 2, 7, 8 e 10. As duas primeiras porque funcionam, a 7 porque o formato de lista não comporta benefício específico no gancho sem mentir, e a 8 e a 10 porque são vídeos de curiosidade. Não existe benefício a prometer ali, e forçar um seria pior.\n\nO conjunto agora está em cinco de erro, duas de benefício, duas de curiosidade e uma de lista. Publicando alternado, não cansa.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bf-6277-70d9-aba0-dba5746aeabb",
+      "sender": "human",
+      "created_at": "2026-08-18T02:42:48.627191Z",
+      "updated_at": "2026-08-18T02:42:48.627191Z",
+      "parent_message_uuid": "01a012be-b73e-7814-b33e-81d2eab03fd7",
+      "visible_text": "Analise.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bf-6277-7305-9c2b-7ab99c04e4f4",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:42:59.023854Z",
+      "updated_at": "2026-08-18T02:42:59.023854Z",
+      "parent_message_uuid": "01a012bf-6277-70d9-aba0-dba5746aeabb",
+      "visible_text": "Segunda passada, agora nas cinco que acabei de mexer.\n\n**A 6 é a melhor do conjunto inteiro.** Melhor até que a 9 original. Ela entrega o fato completo em duas frases curtas e paralelas, e a terceira frase é o gancho. Ogilvy aprovaria sem ressalva. É o modelo do que as outras deveriam ser.\n\n**A 4 está boa mas tem um problema de ordem.** \"A faca sai de uma pedra\" é o detalhe mais forte e está enterrado no fim, depois de uma promessa genérica de tempo. Invertido ficaria melhor: a pedra primeiro, a promessa depois.\n\n**A 5 está pior do que a versão anterior.** Eu resolvi a redundância criando uma contradição. Morrer com quatro morfinas e não ter espaço são dois problemas diferentes, e a frase tenta carregar os dois. Ogilvy cortaria um. O da mochila cheia é o que o vídeo realmente ensina, então é esse que fica.\n\n**A 3 perdeu força.** \"Menos de um minuto\" é uma promessa de tempo que eu não posso verificar e que o vídeo não faz. Ogilvy era rigoroso com isso: número na headline tem que ser real. E o benefício ficou abstrato demais, porque a dor concreta do jogador não é demorar, é a opção de acender não aparecer.\n\n**A 9 é a que mais me incomoda.** Eu troquei um fato específico e verificável por uma promessa numérica vazia. \"Três ajustes\" é a fórmula de listicle que ele detestava. A conversão pro benefício foi certa, a execução não.\n\n**Resumo:** 6 está certa, 4 precisa de inversão, 5 e 3 e 9 precisam de correção real.\n\nCorrijo as quatro?",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bf-a47c-7023-b7b2-91a3e84e94eb",
+      "sender": "human",
+      "created_at": "2026-08-18T02:43:05.182247Z",
+      "updated_at": "2026-08-18T02:43:05.182247Z",
+      "parent_message_uuid": "01a012bf-6277-7305-9c2b-7ab99c04e4f4",
+      "visible_text": "Sim.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012bf-a47c-7edf-a859-bc422344c585",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:43:14.514688Z",
+      "updated_at": "2026-08-18T02:43:14.514688Z",
+      "parent_message_uuid": "01a012bf-a47c-7023-b7b2-91a3e84e94eb",
+      "visible_text": "Quatro corrigidas.\n\n**4. Iniciantes**\nSua primeira faca sai de uma pedra que está no chão da estrada de terra. E ela resolve fome e localização junto.\n\nDetalhe concreto na frente, promessa atrás. Invertido como devia estar.\n\n**5. Loot**\nVocê achou uma arma melhor que a sua e não tinha espaço pra levar.\n\nUm problema só. Cortei as morfinas, que eram o outro tema. Elas continuam no interesse do roteiro, que é onde cabem.\n\n**3. Fogueira**\nA opção de acender não aparece porque falta a casca de árvore, e ela sai de qualquer tronco com uma faca.\n\nSem promessa de tempo. A dor é a opção que não aparece, e o benefício é a causa nomeada na mesma frase.\n\n**9. Tiros**\nSua arma está zerada em duzentos metros. Se o alvo está a cem e você mira na cabeça, o tiro passa por cima.\n\nVoltei ao fato específico e tirei a marca da arma, que prendia a linha à Tundra. A Tundra fica no interesse como exemplo. Isso é o oposto de benefício, então o conjunto volta a ficar com seis de erro, uma de benefício, duas de curiosidade e uma de lista. Se você quiser manter o equilíbrio, a 3 é a única que já está do lado do ganho e dá pra deixar assim.\n\nEstado atual das dez: 1, 2, 7, 8 e 10 intactas da rodada anterior. 6 aprovada sem mexer. 3, 4, 5 e 9 nesta versão.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c0-246c-7ac7-925e-cf1aa1a17244",
+      "sender": "human",
+      "created_at": "2026-08-18T02:43:38.069722Z",
+      "updated_at": "2026-08-18T02:43:38.069722Z",
+      "parent_message_uuid": "01a012bf-a47c-7edf-a859-bc422344c585",
+      "visible_text": "Analise.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c0-246c-7b47-8502-c85dea365fd4",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:43:48.318744Z",
+      "updated_at": "2026-08-18T02:43:48.318744Z",
+      "parent_message_uuid": "01a012c0-246c-7ac7-925e-cf1aa1a17244",
+      "visible_text": "Terceira passada. E a coisa mais útil que posso dizer é que estou começando a girar em falso.\n\n**As quatro novas estão boas.** A 9 recuperou o fato verificável, a 5 tem um problema só, a 4 está na ordem certa, a 3 nomeia causa e solução na mesma linha. Nenhuma delas tem defeito que eu conseguiria apontar sem inventar critério novo.\n\n**E é aí que está o problema.** Se eu analisar de novo, vou achar coisa. Sempre acho. Mas as últimas rodadas mudaram de natureza: a primeira corrigiu erro real (premissa inventada), a segunda corrigiu erro real (redundância, promessa vazia), e essa aqui produziria ajuste de gosto disfarçado de princípio. Ogilvy vira régua elástica quando você o aplica cinco vezes seguidas no mesmo texto: sempre dá pra dizer que algo poderia ser mais específico.\n\n**A única observação que ainda vale** é a que eu já levantei e você não decidiu: seis das dez atacam pelo erro do jogador. Isso não é defeito de linha, é decisão de calendário. Resolve na ordem de publicação, não reescrevendo.\n\n**E tem três coisas em aberto há quatro mensagens** que valem mais que qualquer polimento agora: a mochila vazia no roteiro 5, o alvo humano no 9 e o Livonia no 10.\n\nMinha recomendação é fechar essas três e mandar pro Kodama. As atenções estão no ponto em que a diferença entre a versão atual e a próxima não aparece na retenção.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c1-03f6-7544-9c3d-f6fa6da641d4",
+      "sender": "human",
+      "created_at": "2026-08-18T02:44:35.159204Z",
+      "updated_at": "2026-08-18T02:44:35.159204Z",
+      "parent_message_uuid": "01a012c0-246c-7b47-8502-c85dea365fd4",
+      "visible_text": "O do Livonia você pode excluir. Me mande os roteiros corretos abaixo, por favor.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c1-03f6-7fa4-b7e0-4e106b10be5b",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:45:32.229723Z",
+      "updated_at": "2026-08-18T02:45:32.229723Z",
+      "parent_message_uuid": "01a012c1-03f6-7544-9c3d-f6fa6da641d4",
+      "visible_text": "Roteiro 10 excluído. Sobre as outras duas notas em aberto: mantive as versões já ajustadas, o roteiro 5 com a mochila e o 9 sem alvo humano. Se quiser mudar depois que o PVP abrir, é só trocar duas frases.\n\n---\n\n## 1. Como curar gripe e resfriado\n\n**A:** Espirro não mata. Gripe mata. E um vira o outro enquanto você não faz nada.\n\n**I:** O resfriado comum aparece quando você fica exposto a baixa temperatura sem roupa adequada, ou com a roupa molhada. Os sintomas são espirros e calafrios. Se você não tratar cedo, evolui pra gripe, que adiciona tosse e febre.\n\n**D:** Pra curar o resfriado, tome tetraciclina. Pra gripe, tome uma quantidade maior. Se você não tem tetraciclina, dá pra curar o resfriado com multivitamínico, mantendo todos os seus sinais vitais no branco pra reforçar o sistema imunológico. E lembra: resfriado e gripe são contagiosos. Use máscara e não chegue perto de quem está com sintomas.\n\n**Ação:** Salva esse vídeo antes da próxima nevasca.\n\n---\n\n## 2. Como curar a cólera\n\n**A:** Você comeu, vomitou. Comeu de novo, vomitou de novo. Não é a comida.\n\n**I:** Você pega cólera bebendo de rios, lagos ou açudes contaminados, ou de garrafas e cantis desconhecidos. Os sintomas são vômito frequente, principalmente enquanto você come ou bebe, febre alta que dá pra confirmar com um termômetro, e desidratação, que você vê pelo símbolo de água caindo rápido.\n\n**D:** Pra tratar, tome tetraciclina pra acabar com a bactéria e tabletes de carvão antes de comer ou beber pra prevenir o vômito. Se você não tem carvão, come e bebe em intervalos bem pequenininhos pra não acabar vomitando. E um segundo detalhe: se não tem fonte por perto, encha sua garrafa ou cantil num rio ou lago e potabilize com pastilhas purificadoras.\n\n**Ação:** Comenta aqui se você já morreu de cólera.\n\n---\n\n## 3. Como fazer uma fogueira fácil\n\n**A:** A opção de acender não aparece porque falta a casca de árvore, e ela sai de qualquer tronco com uma faca.\n\n**I:** Encontre um pau longo nos arredores. Divida ele em três pedaços. Agora você precisa combinar com um elemento que pegue fogo fácil: pode ser casca de árvore, que você extrai de qualquer árvore com uma faca, pode ser bandagem, pode ser papel.\n\n**D:** Pra acender, no começo o mais fácil é craftar um kit de fogo manual. Você precisa de um pau curto e uma casca. Combina os dois e escolhe com o mouse a opção de craftar o kit de fogo.\n\n**Ação:** Testa hoje à noite e me conta se pegou de primeira.\n\n---\n\n## 4. As melhores dicas para iniciantes\n\n**A:** Sua primeira faca sai de uma pedra que está no chão da estrada de terra. E ela resolve fome e localização junto.\n\n**I:** Pra se localizar, procure as placas na entrada ou na saída da cidade mais próxima de onde você nasceu. Com o nome da cidade, pesquisa DayZ Map no Google e você acha sua posição. Se você encontrar uma estradinha de terra ou um trilho de trem, procure por pedrinhas.\n\n**D:** Uma pedrinha já basta pra fazer sua primeira faca. Aí você tem duas escolhas: se finalizar pra procurar um spawn melhor, caso você jogue com amigos e tenha nascido muito longe deles, ou usar a faca pra conseguir seus primeiros alimentos. Em algumas árvores, dependendo do mapa ou do servidor, você encontra frutas. Mas os melhores métodos de conseguir comida são caçar galinhas dentro ou perto das cidades, entrar em estufas, casas e mercadinhos, ou pescar.\n\n**Ação:** Salva pra não esquecer no próximo spawn.\n\n---\n\n## 5. Como parar de acumular loot\n\n**A:** Você achou uma arma melhor que a sua e não tinha espaço pra levar.\n\n**I:** Primeiro: coma sua comida. Não faz sentido guardar comida quando você não está cheio, porque provavelmente vai ter mais comida por aí mesmo. Segundo: fique com duas ou três armas. Duas no ombro e uma secundária pro que você precisar.\n\n**D:** Você pode pegar kit de costura e esse tipo de coisa, mas esteja sempre pronto pra largar e pra usar quando precisar, porque ficar com frio e doente não vale a pena pra economizar um kit de costura. Você também não precisa carregar cinco epinefrinas e cinco morfinas, porque você sempre encontra mais. E por último, tente manter a mochila quase vazia, pra ter espaço de sobra quando aparecer algo que realmente vale a pena.\n\n**Ação:** Comenta o item que você acumula e nunca usa.\n\n---\n\n## 6. Três dicas que você provavelmente não sabia\n\n**A:** No frio você gasta comida mais rápido. No calor, água. O jogo nunca te contou isso.\n\n**I:** Número um: você recarrega um pouco mais rápido agachando e levantando repetidamente, porque às vezes o jogo carrega duas balas no carregador em sequência muito rápida.\n\n**D:** Número dois: você pode usar uma chave de fenda num detonador remoto mesmo depois de ele já ter sido usado, pra tirar uma bateria de nove volts. Número três, e essa é a que mais mata: quando você está com frio, você gasta comida mais rápido. E quando você está com calor demais, gasta água mais rápido.\n\n**Ação:** Manda pro amigo que morre de fome no inverno.\n\n---\n\n## 7. Dez dicas que você provavelmente não conhece\n\n**A:** Você já morreu de fome com comida na mochila, ou de infecção sem levar tiro. Pelo menos uma dessas dez explica o motivo.\n\n**I:** Diferente de muitos lugares, nesses galpões você pode fazer uma fogueira escondida. Além de curativo ou retalho, você também pode usar kit de costura pra se curar. E nunca deixe as mãos ensanguentadas, porque quando você comer vai ficar doente e pode morrer. Você pode lavar as mãos em qualquer fonte de água do jogo.\n\n**D:** Você passa com segurança por uma armadilha de arame simplesmente caminhando. Mas jamais tente desativar uma mina terrestre se não for com lockpick, ou você morre. Se seus sapatos forem destruídos, ande caminhando pra não sofrer cortes. Com uma pá, você pode enterrar uma bolsa com seus loots favoritos. E você pode chutar inimigos mesmo estando deitado de costas.\n\n**Ação:** Comenta qual dessas você não sabia.\n\n---\n\n## 8. O que significa esse som\n\n**A:** Esse som toca e você continua andando. Tem gente que para na hora.\n\n**I:** Esse som é o canto de um pássaro, o chapim de cabeça preta. Na vida real ele é conhecido como o pássaro cheeseburger.\n\n**D:** Dentro do jogo, ele é só um ruído ambiente. Ou não. Existe uma teoria popular de que esse canto significa que tem um jogador a menos de cento e cinquenta metros, ou que uma ameaça está a caminho.\n\n**Ação:** Na próxima vez que você ouvir o senhor cheeseburger, talvez valha se perguntar.\n\n---\n\n## 9. Como acertar mais tiros\n\n**A:** Sua arma está zerada em duzentos metros. Se o alvo está a cem e você mira na cabeça, o tiro passa por cima.\n\n**I:** Primeiro: não dê tiros que você já sabe que não vai acertar. A menos que sua posição já esteja entregue, seja paciente e espere uma oportunidade real. Você também reduz a oscilação da mira agachando ou deitando, sendo que deitado é a posição com menos oscilação de todas.\n\n**D:** E o que mais gente erra: a zeragem da arma. Se você tem uma Tundra, que vem zerada em duzentos metros, e o alvo está a cem, mire abaixo da cabeça. Se sua arma está zerada em cem metros e o alvo está a duzentos, mire acima da cabeça. Ou simplesmente zere sua arma pra uma distância maior.\n\n**Ação:** Salva e testa no próximo tiro longo.\n\n---\n\n## 10. Dez dicas malignas que você provavelmente não sabia\n\n**A:** Existe uma diferença entre matar alguém e fazer a pessoa se arrepender de ter dado spawn. Essas dez são a segunda.\n\n**I:** Se você fica em pé em cima de um jogador deitado, ele não consegue levantar. Mina terrestre com granada química é uma combinação letal: a vítima acorda do desmaio e vai desejar ter morrido. Tochas acesas e vassouras são armas corpo a corpo mortais e de aparência completamente inofensiva. Você pode se fingir de morto deitando e apontando a arma pro lado.\n\n**D:** Você pode socar um jogador rendido pra resetar a animação de fuga dele. Dá pra quebrar pernas à distância com as armas certas. Não faz o menor sentido, mas você pode colocar uma armadilha de urso embaixo de um carro e ainda assim quebrar a perna de quem entrar. Garrafa cheia de gasolina de bomba se parece muito com garrafa de água. Quando você acorda de um desmaio, seus pés apontam pra direção de onde o tiro veio. E se você enfaixar um jogador sangrando com pano sujo, ele ganha uma infecção de graça.\n\n**Ação:** Comenta a sua dica maligna aí embaixo.\n\n---\n\n## 11. Dez dicas malignas que você precisa saber\n\n**A:** Dez formas de estragar a run de alguém. A última tranca a pessoa dentro da sua base e não devolve.\n\n**I:** Coloque uma granada no bolso de alguém e saia andando. Espirre na cara dos jogadores pra dividir sua doença com eles. Se esconda dentro de corpos de zumbi e embosque quem passar. Corte suas vítimas e force outros a comer a carne. Troque de arma em silêncio arrastando ela pro chão primeiro e pegando de volta depois.\n\n**D:** Derrube jogadores com balas de borracha. Aí você troca a roupa deles e rouba os sapatos, pros pés sangrarem quando tentarem correr. Monte uma claymore e prenda o detonador num arame pra criar a armadilha mais letal do jogo. Tranque alguém atrás de uma porta de metal com lockpick e assista a pessoa se debater pra sair. Você pode atirar através de algumas paredes, pisos e portas. E construa uma base armadilha: espere alguém entrar e tranque a porta atrás dele. Pra sempre.\n\n**Ação:** Se aprendeu algo novo, deixa o like.\n\n---\n\n## 12. Doze novas dicas malignas\n\n**A:** Doze formas de arruinar o dia de alguém. A da cela de prisão é a única de onde ninguém nunca saiu.\n\n**I:** Nocauteie alguém dentro de uma zona tóxica e roube a máscara de gás. Saque armas do chão rapidamente pra escapar de situações apertadas. Quebre uma quantidade infinita de pernas com a besta. Vire um juggernaut com a armadura medieval e a espada. Essas janelas funcionam basicamente como vidro espelhado, então é o lugar perfeito pra atirar de longe.\n\n**D:** Tranque alguém numa dessas celas de prisão e a pessoa nunca mais sai. E eu digo nunca. Ela não consegue dar respawn, e se sair do servidor, volta dentro da cela. O combo de pancada seguida de headshot de pistola é letal no início de jogo. Soque alguém segurando uma granada muito danificada pra matar na hora. Use lenha como escudo à prova de balas. Mate alguém com impacto direto de pistola de sinalização ou lança granadas. Monte todas as armadilhas de uma vez. Você pode resgatar alguém acertando um tiro nas algemas. E mate alguém com fogos de artifício pra comemorar a morte.\n\n**Ação:** Deixa o like e se inscreve pra mais dicas.\n\n---\n\nOs roteiros 10, 11 e 12 ficam guardados até o servidor PVP abrir. Publicar antes disso promete mecânica que o Chernarus PVE não entrega.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c3-db9a-7da6-a7ec-a438e2ed3650",
+      "sender": "human",
+      "created_at": "2026-08-18T02:47:41.469492Z",
+      "updated_at": "2026-08-18T02:47:41.469492Z",
+      "parent_message_uuid": "01a012c1-03f6-7fa4-b7e0-4e106b10be5b",
+      "visible_text": "O 5 você pode excluir, não gostei do vídeo, não é realmente útil. Uma coisa: Pode deixar o CTA de comentar, PORÉM, adicione também pra pessoa curtir o vídeo e seguir o Black Bear nas redes sociais.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c3-db9a-76e9-87c2-c7d01d95d11f",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:48:30.671608Z",
+      "updated_at": "2026-08-18T02:48:30.671608Z",
+      "parent_message_uuid": "01a012c3-db9a-7da6-a7ec-a438e2ed3650",
+      "visible_text": "Roteiro 5 excluído, renumerei. CTA duplo em todos: mantive a linha original de engajamento e acrescentei curtida e seguir.\n\n---\n\n## 1. Como curar gripe e resfriado\n\n**A:** Espirro não mata. Gripe mata. E um vira o outro enquanto você não faz nada.\n\n**I:** O resfriado comum aparece quando você fica exposto a baixa temperatura sem roupa adequada, ou com a roupa molhada. Os sintomas são espirros e calafrios. Se você não tratar cedo, evolui pra gripe, que adiciona tosse e febre.\n\n**D:** Pra curar o resfriado, tome tetraciclina. Pra gripe, tome uma quantidade maior. Se você não tem tetraciclina, dá pra curar o resfriado com multivitamínico, mantendo todos os seus sinais vitais no branco pra reforçar o sistema imunológico. E lembra: resfriado e gripe são contagiosos. Use máscara e não chegue perto de quem está com sintomas.\n\n**Ação:** Salva esse vídeo antes da próxima nevasca. Curte aqui e segue o Black Bear pra não perder as próximas.\n\n---\n\n## 2. Como curar a cólera\n\n**A:** Você comeu, vomitou. Comeu de novo, vomitou de novo. Não é a comida.\n\n**I:** Você pega cólera bebendo de rios, lagos ou açudes contaminados, ou de garrafas e cantis desconhecidos. Os sintomas são vômito frequente, principalmente enquanto você come ou bebe, febre alta que dá pra confirmar com um termômetro, e desidratação, que você vê pelo símbolo de água caindo rápido.\n\n**D:** Pra tratar, tome tetraciclina pra acabar com a bactéria e tabletes de carvão antes de comer ou beber pra prevenir o vômito. Se você não tem carvão, come e bebe em intervalos bem pequenininhos pra não acabar vomitando. E um segundo detalhe: se não tem fonte por perto, encha sua garrafa ou cantil num rio ou lago e potabilize com pastilhas purificadoras.\n\n**Ação:** Comenta aqui se você já morreu de cólera. Deixa o like e segue o Black Bear pra mais dicas.\n\n---\n\n## 3. Como fazer uma fogueira fácil\n\n**A:** A opção de acender não aparece porque falta a casca de árvore, e ela sai de qualquer tronco com uma faca.\n\n**I:** Encontre um pau longo nos arredores. Divida ele em três pedaços. Agora você precisa combinar com um elemento que pegue fogo fácil: pode ser casca de árvore, que você extrai de qualquer árvore com uma faca, pode ser bandagem, pode ser papel.\n\n**D:** Pra acender, no começo o mais fácil é craftar um kit de fogo manual. Você precisa de um pau curto e uma casca. Combina os dois e escolhe com o mouse a opção de craftar o kit de fogo.\n\n**Ação:** Testa hoje à noite e comenta se pegou de primeira. Curte o vídeo e segue o Black Bear.\n\n---\n\n## 4. As melhores dicas para iniciantes\n\n**A:** Sua primeira faca sai de uma pedra que está no chão da estrada de terra. E ela resolve fome e localização junto.\n\n**I:** Pra se localizar, procure as placas na entrada ou na saída da cidade mais próxima de onde você nasceu. Com o nome da cidade, pesquisa DayZ Map no Google e você acha sua posição. Se você encontrar uma estradinha de terra ou um trilho de trem, procure por pedrinhas.\n\n**D:** Uma pedrinha já basta pra fazer sua primeira faca. Aí você tem duas escolhas: se finalizar pra procurar um spawn melhor, caso você jogue com amigos e tenha nascido muito longe deles, ou usar a faca pra conseguir seus primeiros alimentos. Em algumas árvores, dependendo do mapa ou do servidor, você encontra frutas. Mas os melhores métodos de conseguir comida são caçar galinhas dentro ou perto das cidades, entrar em estufas, casas e mercadinhos, ou pescar.\n\n**Ação:** Salva pra não esquecer no próximo spawn. Curte aqui e segue o Black Bear.\n\n---\n\n## 5. Três dicas que você provavelmente não sabia\n\n**A:** No frio você gasta comida mais rápido. No calor, água. O jogo nunca te contou isso.\n\n**I:** Número um: você recarrega um pouco mais rápido agachando e levantando repetidamente, porque às vezes o jogo carrega duas balas no carregador em sequência muito rápida.\n\n**D:** Número dois: você pode usar uma chave de fenda num detonador remoto mesmo depois de ele já ter sido usado, pra tirar uma bateria de nove volts. Número três, e essa é a que mais mata: quando você está com frio, você gasta comida mais rápido. E quando você está com calor demais, gasta água mais rápido.\n\n**Ação:** Manda pro amigo que morre de fome no inverno. Deixa o like e segue o Black Bear.\n\n---\n\n## 6. Dez dicas que você provavelmente não conhece\n\n**A:** Você já morreu de fome com comida na mochila, ou de infecção sem levar tiro. Pelo menos uma dessas dez explica o motivo.\n\n**I:** Diferente de muitos lugares, nesses galpões você pode fazer uma fogueira escondida. Além de curativo ou retalho, você também pode usar kit de costura pra se curar. E nunca deixe as mãos ensanguentadas, porque quando você comer vai ficar doente e pode morrer. Você pode lavar as mãos em qualquer fonte de água do jogo.\n\n**D:** Você passa com segurança por uma armadilha de arame simplesmente caminhando. Mas jamais tente desativar uma mina terrestre se não for com lockpick, ou você morre. Se seus sapatos forem destruídos, ande caminhando pra não sofrer cortes. Com uma pá, você pode enterrar uma bolsa com seus loots favoritos. E você pode chutar inimigos mesmo estando deitado de costas.\n\n**Ação:** Comenta qual dessas você não sabia. Curte o vídeo e segue o Black Bear pra mais.\n\n---\n\n## 7. O que significa esse som\n\n**A:** Esse som toca e você continua andando. Tem gente que para na hora.\n\n**I:** Esse som é o canto de um pássaro, o chapim de cabeça preta. Na vida real ele é conhecido como o pássaro cheeseburger.\n\n**D:** Dentro do jogo, ele é só um ruído ambiente. Ou não. Existe uma teoria popular de que esse canto significa que tem um jogador a menos de cento e cinquenta metros, ou que uma ameaça está a caminho.\n\n**Ação:** Na próxima vez que você ouvir o senhor cheeseburger, talvez valha se perguntar. Comenta o que você acha, curte e segue o Black Bear.\n\n---\n\n## 8. Como acertar mais tiros\n\n**A:** Sua arma está zerada em duzentos metros. Se o alvo está a cem e você mira na cabeça, o tiro passa por cima.\n\n**I:** Primeiro: não dê tiros que você já sabe que não vai acertar. A menos que sua posição já esteja entregue, seja paciente e espere uma oportunidade real. Você também reduz a oscilação da mira agachando ou deitando, sendo que deitado é a posição com menos oscilação de todas.\n\n**D:** E o que mais gente erra: a zeragem da arma. Se você tem uma Tundra, que vem zerada em duzentos metros, e o alvo está a cem, mire abaixo da cabeça. Se sua arma está zerada em cem metros e o alvo está a duzentos, mire acima da cabeça. Ou simplesmente zere sua arma pra uma distância maior.\n\n**Ação:** Salva e testa no próximo tiro longo. Deixa o like e segue o Black Bear.\n\n---\n\n## 9. Dez dicas malignas que você provavelmente não sabia\n\n**A:** Existe uma diferença entre matar alguém e fazer a pessoa se arrepender de ter dado spawn. Essas dez são a segunda.\n\n**I:** Se você fica em pé em cima de um jogador deitado, ele não consegue levantar. Mina terrestre com granada química é uma combinação letal: a vítima acorda do desmaio e vai desejar ter morrido. Tochas acesas e vassouras são armas corpo a corpo mortais e de aparência completamente inofensiva. Você pode se fingir de morto deitando e apontando a arma pro lado.\n\n**D:** Você pode socar um jogador rendido pra resetar a animação de fuga dele. Dá pra quebrar pernas à distância com as armas certas. Não faz o menor sentido, mas você pode colocar uma armadilha de urso embaixo de um carro e ainda assim quebrar a perna de quem entrar. Garrafa cheia de gasolina de bomba se parece muito com garrafa de água. Quando você acorda de um desmaio, seus pés apontam pra direção de onde o tiro veio. E se você enfaixar um jogador sangrando com pano sujo, ele ganha uma infecção de graça.\n\n**Ação:** Comenta a sua dica maligna aí embaixo. Curte o vídeo e segue o Black Bear.\n\n---\n\n## 10. Dez dicas malignas que você precisa saber\n\n**A:** Dez formas de estragar a run de alguém. A última tranca a pessoa dentro da sua base e não devolve.\n\n**I:** Coloque uma granada no bolso de alguém e saia andando. Espirre na cara dos jogadores pra dividir sua doença com eles. Se esconda dentro de corpos de zumbi e embosque quem passar. Corte suas vítimas e force outros a comer a carne. Troque de arma em silêncio arrastando ela pro chão primeiro e pegando de volta depois.\n\n**D:** Derrube jogadores com balas de borracha. Aí você troca a roupa deles e rouba os sapatos, pros pés sangrarem quando tentarem correr. Monte uma claymore e prenda o detonador num arame pra criar a armadilha mais letal do jogo. Tranque alguém atrás de uma porta de metal com lockpick e assista a pessoa se debater pra sair. Você pode atirar através de algumas paredes, pisos e portas. E construa uma base armadilha: espere alguém entrar e tranque a porta atrás dele. Pra sempre.\n\n**Ação:** Comenta qual dessas você já usou. Deixa o like e segue o Black Bear.\n\n---\n\n## 11. Doze novas dicas malignas\n\n**A:** Doze formas de arruinar o dia de alguém. A da cela de prisão é a única de onde ninguém nunca saiu.\n\n**I:** Nocauteie alguém dentro de uma zona tóxica e roube a máscara de gás. Saque armas do chão rapidamente pra escapar de situações apertadas. Quebre uma quantidade infinita de pernas com a besta. Vire um juggernaut com a armadura medieval e a espada. Essas janelas funcionam basicamente como vidro espelhado, então é o lugar perfeito pra atirar de longe.\n\n**D:** Tranque alguém numa dessas celas de prisão e a pessoa nunca mais sai. E eu digo nunca. Ela não consegue dar respawn, e se sair do servidor, volta dentro da cela. O combo de pancada seguida de headshot de pistola é letal no início de jogo. Soque alguém segurando uma granada muito danificada pra matar na hora. Use lenha como escudo à prova de balas. Mate alguém com impacto direto de pistola de sinalização ou lança granadas. Monte todas as armadilhas de uma vez. Você pode resgatar alguém acertando um tiro nas algemas. E mate alguém com fogos de artifício pra comemorar a morte.\n\n**Ação:** Comenta a que você vai testar primeiro. Curte e segue o Black Bear.\n\n---\n\nOs roteiros 9, 10 e 11 continuam guardados até o PVP abrir.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c8-36e3-7796-a439-7b3b485ed770",
+      "sender": "human",
+      "created_at": "2026-08-18T02:52:27.716712Z",
+      "updated_at": "2026-08-18T02:52:27.716712Z",
+      "parent_message_uuid": "01a012c3-db9a-76e9-87c2-c7d01d95d11f",
+      "visible_text": "Ah, uma coisa que esqueci: eu preciso de um título pro vídeo pra colocar como capa na miniatura do vídeo. Atenção, sabe? Manda só os títulos, por favor.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c8-36e3-7bf6-83ce-1e260cfce6d4",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:52:35.913007Z",
+      "updated_at": "2026-08-18T02:52:35.913007Z",
+      "parent_message_uuid": "01a012c8-36e3-7796-a439-7b3b485ed770",
+      "visible_text": "Títulos de miniatura, curtos pra ler em tela pequena. Dois por roteiro: o primeiro é o direto, o segundo é o provocativo.\n\n**1. Gripe**\nCURA A GRIPE NO DAYZ\nESPIRRO NÃO MATA. GRIPE MATA.\n\n**2. Cólera**\nCURA A CÓLERA NO DAYZ\nVOMITOU DE NOVO? NÃO É A COMIDA\n\n**3. Fogueira**\nFOGUEIRA EM 3 PASSOS\nFALTA A CASCA\n\n**4. Iniciantes**\nSUA PRIMEIRA FACA\nA FACA SAI DA PEDRA\n\n**5. Três dicas**\n3 DICAS QUE NINGUÉM TE CONTA\nFRIO GASTA COMIDA\n\n**6. Dez dicas**\n10 DICAS QUE VOCÊ NÃO SABE\nVOCÊ JÁ MORREU POR UMA DESSAS\n\n**7. Som**\nO QUE É ESSE SOM?\nESSE SOM É AVISO\n\n**8. Tiros**\nPARE DE ERRAR TIRO\nO TIRO PASSA POR CIMA\n\n**9. Dez malignas**\n10 DICAS MALIGNAS\nCRUELDADE NÍVEL DAYZ\n\n**10. Dez malignas 2**\n10 DICAS MALIGNAS\nA ÚLTIMA NÃO TEM SAÍDA\n\n**11. Doze malignas**\n12 DICAS MALIGNAS\nA CELA NÃO DEVOLVE NINGUÉM\n\nOs roteiros 9 e 10 têm o mesmo título direto. Se forem publicados perto um do outro, usa os provocativos nos dois pra diferenciar.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c9-07fa-782f-b0f9-7e3e431641b7",
+      "sender": "human",
+      "created_at": "2026-08-18T02:53:20.719705Z",
+      "updated_at": "2026-08-18T02:53:20.719705Z",
+      "parent_message_uuid": "01a012c8-36e3-7bf6-83ce-1e260cfce6d4",
+      "visible_text": "\"Os roteiros 9, 10 e 11 continuam guardados até o PVP abrir.\" - mas, não é pra você guardar. Me envia aqui e eu já passo o vídeo pra eles fazerem.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c9-07fb-7b6f-8883-0fa54cb27758",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:53:44.010398Z",
+      "updated_at": "2026-08-18T02:53:44.010398Z",
+      "parent_message_uuid": "01a012c9-07fa-782f-b0f9-7e3e431641b7",
+      "visible_text": "Entendi errado, foi mal. Eu quis dizer que eram os que ficam parados na fila de publicação, não que eu estivesse retendo alguma coisa. Já mandei os três completos na mensagem anterior e os títulos na última. Segue tudo junto pra você repassar sem ter que rolar pra trás.\n\n---\n\n## 9. Dez dicas malignas que você provavelmente não sabia\n\n**Título:** 10 DICAS MALIGNAS\n**Título alternativo:** CRUELDADE NÍVEL DAYZ\n\n**A:** Existe uma diferença entre matar alguém e fazer a pessoa se arrepender de ter dado spawn. Essas dez são a segunda.\n\n**I:** Se você fica em pé em cima de um jogador deitado, ele não consegue levantar. Mina terrestre com granada química é uma combinação letal: a vítima acorda do desmaio e vai desejar ter morrido. Tochas acesas e vassouras são armas corpo a corpo mortais e de aparência completamente inofensiva. Você pode se fingir de morto deitando e apontando a arma pro lado.\n\n**D:** Você pode socar um jogador rendido pra resetar a animação de fuga dele. Dá pra quebrar pernas à distância com as armas certas. Não faz o menor sentido, mas você pode colocar uma armadilha de urso embaixo de um carro e ainda assim quebrar a perna de quem entrar. Garrafa cheia de gasolina de bomba se parece muito com garrafa de água. Quando você acorda de um desmaio, seus pés apontam pra direção de onde o tiro veio. E se você enfaixar um jogador sangrando com pano sujo, ele ganha uma infecção de graça.\n\n**Ação:** Comenta a sua dica maligna aí embaixo. Curte o vídeo e segue o Black Bear.\n\n---\n\n## 10. Dez dicas malignas que você precisa saber\n\n**Título:** 10 DICAS MALIGNAS\n**Título alternativo:** A ÚLTIMA NÃO TEM SAÍDA\n\n**A:** Dez formas de estragar a run de alguém. A última tranca a pessoa dentro da sua base e não devolve.\n\n**I:** Coloque uma granada no bolso de alguém e saia andando. Espirre na cara dos jogadores pra dividir sua doença com eles. Se esconda dentro de corpos de zumbi e embosque quem passar. Corte suas vítimas e force outros a comer a carne. Troque de arma em silêncio arrastando ela pro chão primeiro e pegando de volta depois.\n\n**D:** Derrube jogadores com balas de borracha. Aí você troca a roupa deles e rouba os sapatos, pros pés sangrarem quando tentarem correr. Monte uma claymore e prenda o detonador num arame pra criar a armadilha mais letal do jogo. Tranque alguém atrás de uma porta de metal com lockpick e assista a pessoa se debater pra sair. Você pode atirar através de algumas paredes, pisos e portas. E construa uma base armadilha: espere alguém entrar e tranque a porta atrás dele. Pra sempre.\n\n**Ação:** Comenta qual dessas você já usou. Deixa o like e segue o Black Bear.\n\n---\n\n## 11. Doze novas dicas malignas\n\n**Título:** 12 DICAS MALIGNAS\n**Título alternativo:** A CELA NÃO DEVOLVE NINGUÉM\n\n**A:** Doze formas de arruinar o dia de alguém. A da cela de prisão é a única de onde ninguém nunca saiu.\n\n**I:** Nocauteie alguém dentro de uma zona tóxica e roube a máscara de gás. Saque armas do chão rapidamente pra escapar de situações apertadas. Quebre uma quantidade infinita de pernas com a besta. Vire um juggernaut com a armadura medieval e a espada. Essas janelas funcionam basicamente como vidro espelhado, então é o lugar perfeito pra atirar de longe.\n\n**D:** Tranque alguém numa dessas celas de prisão e a pessoa nunca mais sai. E eu digo nunca. Ela não consegue dar respawn, e se sair do servidor, volta dentro da cela. O combo de pancada seguida de headshot de pistola é letal no início de jogo. Soque alguém segurando uma granada muito danificada pra matar na hora. Use lenha como escudo à prova de balas. Mate alguém com impacto direto de pistola de sinalização ou lança granadas. Monte todas as armadilhas de uma vez. Você pode resgatar alguém acertando um tiro nas algemas. E mate alguém com fogos de artifício pra comemorar a morte.\n\n**Ação:** Comenta a que você vai testar primeiro. Curte e segue o Black Bear.\n\n---\n\nOs títulos diretos dos roteiros 9 e 10 são idênticos. Se saírem na mesma semana, vale usar os alternativos nos dois.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c9-8f7d-7799-8cfb-46a50b7bb229",
+      "sender": "human",
+      "created_at": "2026-08-18T02:53:55.258644Z",
+      "updated_at": "2026-08-18T02:53:55.258644Z",
+      "parent_message_uuid": "01a012c9-07fb-7b6f-8883-0fa54cb27758",
+      "visible_text": "Achei os títulos dos vídeos muito fracos",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012c9-8f7d-7cc9-8bb9-f125d34b296b",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:54:08.902341Z",
+      "updated_at": "2026-08-18T02:54:08.902341Z",
+      "parent_message_uuid": "01a012c9-8f7d-7799-8cfb-46a50b7bb229",
+      "visible_text": "Você tem razão, e o defeito é identificável: quase todos são rótulo, não gancho. \"CURA A GRIPE NO DAYZ\" descreve o vídeo. \"10 DICAS MALIGNAS\" descreve o vídeo. Miniatura não é índice, é a coisa que faz parar o dedo.\n\nRefiz com uma regra: ou o título entrega um fato surpreendente, ou promete uma consequência. Nunca só nomeia o assunto.\n\n**1. Gripe**\nISSO VIRA GRIPE E TE MATA\nVOCÊ ESTÁ MORRENDO DE FRIO\n\n**2. Cólera**\nNÃO É A COMIDA\nVOCÊ BEBEU DO RIO ERRADO\n\n**3. Fogueira**\nFALTA UMA COISA SÓ\nPOR ISSO NÃO ACENDE\n\n**4. Iniciantes**\nFACA DE GRAÇA NO CHÃO\nA PEDRA VIRA FACA\n\n**5. Três dicas**\nFRIO COME SUA COMIDA\nO JOGO NUNCA TE CONTOU\n\n**6. Dez dicas**\nMÃO SUJA TE MATA\n10 MORTES BURRAS\n\n**7. Som**\nESSE SOM É AVISO\nALGUÉM ESTÁ A 150M\n\n**8. Tiros**\nO TIRO PASSOU POR CIMA\nA CULPA NÃO É DA ARMA\n\n**9. Dez malignas**\nPISOU, NÃO LEVANTA MAIS\nMINA + GÁS = INFERNO\n\n**10. Dez malignas 2**\nGRANADA NO BOLSO DELE\nENTROU, NÃO SAI MAIS\n\n**11. Doze malignas**\nA CELA NÃO DEVOLVE\nNEM RESPAWN SALVA\n\nAgora nenhum repete o outro, então o problema dos títulos idênticos entre 9 e 10 sumiu.\n\nDois avisos práticos. O do roteiro 7 promete os 150 metros que no vídeo são teoria de jogador, não fato confirmado, então só usa se você aceitar o exagero de miniatura. E o do 6 escolheu a mão suja entre as dez dicas porque é a mais visual pra thumbnail, mas se o Kaimi tiver imagem melhor de outra dica, me fala qual que eu ajusto o título.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012cb-6534-7194-bde7-2923e4367642",
+      "sender": "human",
+      "created_at": "2026-08-18T02:55:55.495266Z",
+      "updated_at": "2026-08-18T02:55:55.495266Z",
+      "parent_message_uuid": "01a012c9-8f7d-7cc9-8bb9-f125d34b296b",
+      "visible_text": "Tá ruim ainda",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012cb-6534-74a0-be3e-3e9ccdcdd00a",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:56:01.819907Z",
+      "updated_at": "2026-08-18T02:56:01.819907Z",
+      "parent_message_uuid": "01a012cb-6534-7194-bde7-2923e4367642",
+      "visible_text": "Provavelmente porque eu ainda estou chutando no escuro. Duas rodadas e as duas erraram, então o problema não é a próxima tentativa, é que eu não sei o que é bom aqui.\n\nTrês coisas que eu preciso saber:\n\n**Quantos caracteres cabem?** Miniatura de short com texto grande aguenta umas 3 ou 4 palavras. Se o Kaimi trabalha com faixa de texto menor, ou se o título vai por cima da imagem em duas linhas, muda tudo.\n\n**Qual referência funcionou?** Se você tem um vídeo do Black Bear que performou bem, ou qualquer thumbnail de outro canal que te fez parar, isso vale mais do que dez tentativas minhas. Uma referência resolve.\n\n**O que exatamente está fraco?** Sem energia, previsível, formal demais, genérico, ou não combina com o tom do canal? Cada um desses puxa pra um lugar diferente e eu estaria adivinhando qual.\n\nSe responder só a segunda, já dá pra acertar.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012cc-85da-774d-b217-f352b7181985",
+      "sender": "human",
+      "created_at": "2026-08-18T02:57:09.492486Z",
+      "updated_at": "2026-08-18T02:57:09.492486Z",
+      "parent_message_uuid": "01a012cb-6534-74a0-be3e-3e9ccdcdd00a",
+      "visible_text": "Kaimi agora é Hellkid, ele mudou o nick.\n\nEm relação a caracteres, acho que até uns 5.\n\nO que está ruim é que é tudo básico, previsível, nada ali segura a atenção de fato. Tá genérico.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012cc-85da-7227-a265-c72f95fcee3f",
+      "sender": "assistant",
+      "created_at": "2026-08-18T02:57:23.249431Z",
+      "updated_at": "2026-08-18T02:57:23.249431Z",
+      "parent_message_uuid": "01a012cc-85da-774d-b217-f352b7181985",
+      "visible_text": "Anotado o Hellkid.\n\nSobre o resto: entendi o diagnóstico e ele bate com o que eu vinha fazendo. Eu estava resumindo a dica em palavra-chave. \"FALTA UMA COISA SÓ\", \"MÃO SUJA TE MATA\". É legenda do conteúdo, não isca.\n\nMudei o mecanismo. Cada título agora é uma frase incompleta, uma acusação direta ou um número que não fecha. O leitor precisa do vídeo pra resolver a tensão.\n\n**1. Gripe**\nVOCÊ VAI MORRER DISSO\nO ESPIRRO É O AVISO\n\n**2. Cólera**\nFOI VOCÊ QUE FEZ ISSO\nBEBEU E MORREU\n\n**3. Fogueira**\nNINGUÉM ACERTA ESSA\nTÁ FALTANDO UMA\n\n**4. Iniciantes**\nPISOU EM CIMA DELA\nVOCÊ PASSOU DIRETO\n\n**5. Três dicas**\nNINGUÉM TE CONTOU\nO JOGO ESCONDE ISSO\n\n**6. Dez dicas**\nDEZ MORTES BURRAS\nVOCÊ JÁ FEZ SEIS\n\n**7. Som**\nELE TÁ TE VENDO\nCORRE\n\n**8. Tiros**\nNUNCA FOI A ARMA\nVOCÊ MIRA ERRADO\n\n**9. Dez malignas**\nISSO É MALDADE PURA\nELE NÃO LEVANTA MAIS\n\n**10. Dez malignas 2**\nELE NUNCA MAIS SAIU\nDEZ FORMAS DE HUMILHAR\n\n**11. Doze malignas**\nNEM RESPAWN SALVA\nSEM SAÍDA. NUNCA.\n\nDuas notas de risco. O do roteiro 7 promete perigo real (\"ELE TÁ TE VENDO\", \"CORRE\") em cima de uma teoria de jogador. Vira o mais clicável do conjunto e o mais frágil se alguém cobrar. Decisão sua se aceita clickbait aqui. E o do roteiro 4 depende da miniatura mostrar a pedra no chão, senão ninguém entende o \"ela\".\n\nSe ainda estiver genérico, me manda uma thumbnail que você acha boa. Aí eu paro de adivinhar o padrão.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012de-6368-7170-aafd-79e9d7caef8d",
+      "sender": "human",
+      "created_at": "2026-08-18T03:16:40.744483Z",
+      "updated_at": "2026-08-18T03:16:40.744483Z",
+      "parent_message_uuid": "01a012cc-85da-7227-a265-c72f95fcee3f",
+      "visible_text": "Seus títulos ainda possuem alguns erros, mas vou te mandar algumas referências depois pra criamos uma habilidade pra fazer isso.",
+      "attachments": [],
+      "files": []
+    },
+    {
+      "uuid": "01a012de-6368-75ad-891f-bcec61aefa3d",
+      "sender": "assistant",
+      "created_at": "2026-08-18T03:16:45.767271Z",
+      "updated_at": "2026-08-18T03:16:45.767271Z",
+      "parent_message_uuid": "01a012de-6368-7170-aafd-79e9d7caef8d",
+      "visible_text": "Boa ideia. Uma skill resolve isso de vez: eu paro de reconstruir o padrão do zero a cada rodada e você para de corrigir a mesma coisa três vezes.\n\nQuando mandar as referências, o que mais ajuda é o par completo. Título mais o que aparecia na imagem, porque metade da força da miniatura está na relação entre os dois, e eu escrevendo só texto sempre vou perder isso. Se der pra separar as que performaram bem das que você só acha boas, melhor ainda.\n\nO que já dá pra deixar fechado nesse meio tempo: os 11 roteiros estão prontos com AIDA, CTA duplo e a nota do PVP. Só os títulos ficam pendentes.\n\nQuando quiser retomar, é só mandar as referências.",
+      "attachments": [],
+      "files": []
+    }
+  ]
+}

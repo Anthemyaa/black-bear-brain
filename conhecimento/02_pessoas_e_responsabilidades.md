@@ -51,3 +51,14 @@ Foi localizado o arquivo [Funções - Black Bear](../arquivo/drive/Funcoes_Black
 O documento histórico cita Echo. A conversa posterior sobre Detect confirma uso de Detect por relato da usuária; o histórico não define data de migração nem exclusividade de ferramenta. Não substituir nomes de tools ou membros dentro da fonte. Nitsah e Enndl compartilham o primeiro nome Marcos no documento, mas não foram automaticamente tratados como uma mesma pessoa.
 
 Uma [nota histórica de organização](../arquivo/drive/Black_Bear.txt) menciona necessidade de alguém para eventos, aplicativo de notificação interna e aprendizado de eventos por Narco. Esses itens são pendências daquela nota, não comprovação de implementação.
+
+
+## Mudanças de pessoas e funções no histórico Claude
+
+O relato direto da usuária em 04/08/2026 modifica o quadro de junho. Nitsah havia sido retirado; NarcoX estava como supervisor de atendimento; Enndl permanecia na análise de segurança e administração. Black/Kaimi era designer gráfico, Nyet/William editor de vídeo, Kodama/Vinícius responsável por criadores. Alan/Black Bear/Unicórnio era dono e desenvolvedor, Pedroso desenvolvedor, e Anthemya/Izabella estrategista e gestora de pessoas. Os nomes reais Kaimi, William e Vinícius foram explicitados em mensagem posterior no mesmo dia.
+
+Black/Kaimi não é Alan/Unicórnio. Esses dados não demonstram que blacksvks seja Kaimi, que inocuo__ seja Nyet ou que .lyingfromyou seja alguém do organograma antigo. Não fundir aliases por proximidade temática.
+
+A memória importada do Claude registra que NarcoX deixou de ser supervisor em setembro. Ela também conserva a antiga discussão de sucessão entre Nitsah e NarcoX. Isso é conflito cronológico dentro da memória, resolvido para consulta pela data e pela fonte: a discussão antiga é histórica e não prova que Nitsah permanecia na equipe. A composição atual de outubro ainda não foi validada integralmente.
+
+[Reorganização de cargos: mensagens diretas de 04/08](../arquivo/claude/conversas/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/registro.md). [Memória de gestão importada](../arquivo/claude/memorias/areas/black-bear-management.md). [Índice de gestão e decisões históricas](08_historico_Claude_e_gestao.md).

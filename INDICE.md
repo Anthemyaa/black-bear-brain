@@ -167,3 +167,16 @@ Os títulos abaixo mantêm a redação e o estado das respectivas versões. Os d
 ## Auditoria
 
 [Cobertura e lacunas](auditoria/COBERTURA_E_LACUNAS.md), [origem e hashes das cópias](auditoria/origem_dos_arquivos.json), [manifesto de conversas](auditoria/conversas_recuperadas.json), [arquivos temporários faltantes](auditoria/links_temporarios_pendentes.json), [mídias brutas não transferidas](auditoria/midias_originais_nao_transferidas.json).
+
+
+## Ampliação recuperada em outubro
+
+- [Contexto histórico Claude e gestão](conhecimento/08_historico_Claude_e_gestao.md)
+- [Índice de 24 históricos Claude e dois extratos](arquivo/claude/LEIA_PRIMEIRO.md)
+- [Manifesto das 632 mensagens selecionadas](auditoria/claude_conversas_recuperadas.json)
+- [52 anexos com conteúdo extraído](auditoria/claude_anexos_textuais_recuperados.json)
+- [Memórias Claude recuperadas](auditoria/claude_memorias_recuperadas.json)
+- [Dossiê de outdoors e VIP Rust do chat de origem](arquivo/claude/dossie_outdoors_vip_rust_recuperado.md)
+- [Postos militares com combate: revisão 21](arquivo/teasers/pdfs/revisao_21/04_Postos_militares.pdf)
+- [Seleção de produção e pausas](arquivo/teasers/documentos/21_revisao_combate_e_pausas.md)
+- [Estado da recuperação solicitada aos chats](auditoria/recuperacao_solicitada_aos_chats.json)

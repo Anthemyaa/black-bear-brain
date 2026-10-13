@@ -1,0 +1,44 @@
+[
+  {
+    "original_path": "/areas/black-bear-management.md",
+    "repository_path": "arquivo/claude/memorias/areas/black-bear-management.md",
+    "status": "Memória histórica importada; não confirma cargos ou regras atuais",
+    "complete_memory_file_content": true
+  },
+  {
+    "original_path": "/people/enndl.md",
+    "repository_path": "arquivo/claude/memorias/people/enndl.md",
+    "status": "Memória histórica importada; não confirma cargos ou regras atuais",
+    "complete_memory_file_content": true
+  },
+  {
+    "original_path": "/people/narcox.md",
+    "repository_path": "arquivo/claude/memorias/people/narcox.md",
+    "status": "Memória histórica importada; não confirma cargos ou regras atuais",
+    "complete_memory_file_content": true
+  },
+  {
+    "original_path": "/people/nitsah.md",
+    "repository_path": "arquivo/claude/memorias/people/nitsah.md",
+    "status": "Memória histórica importada; não confirma cargos ou regras atuais",
+    "complete_memory_file_content": true
+  },
+  {
+    "original_path": "/people/partner.md",
+    "repository_path": "arquivo/claude/memorias/extratos/people_partner.md.md",
+    "status": "Extrato contextual histórico; demais assuntos não incorporados",
+    "complete_memory_file_content": false
+  },
+  {
+    "original_path": "/preferences.md",
+    "repository_path": "arquivo/claude/memorias/extratos/preferences.md.md",
+    "status": "Extrato contextual histórico; demais assuntos não incorporados",
+    "complete_memory_file_content": false
+  },
+  {
+    "original_path": "/profile.md",
+    "repository_path": "arquivo/claude/memorias/extratos/profile.md.md",
+    "status": "Extrato contextual histórico; demais assuntos não incorporados",
+    "complete_memory_file_content": false
+  }
+]

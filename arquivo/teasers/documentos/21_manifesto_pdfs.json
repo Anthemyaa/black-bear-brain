@@ -1,0 +1,18 @@
+{
+  "date": "10/10/2026",
+  "status": "generated_rendered_text_checked_visual_review_pending",
+  "files": [
+    {
+      "id": 4,
+      "tema": "Postos militares",
+      "duration_seconds": 11.7,
+      "pdf": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\output\\pdf\\black_bear_teasers_v21\\04_Postos_militares.pdf",
+      "pages": 1,
+      "bytes": 63598,
+      "png": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\tmp\\pdfs\\black_bear_teasers_v21\\04_Postos_militares.png",
+      "missing_text_blocks": 0,
+      "conditional": false
+    }
+  ],
+  "mean_duration_seconds": 11.7
+}

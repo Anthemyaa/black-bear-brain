@@ -17,19 +17,19 @@ CTA atual: **logo Black Bear**, **Próxima temporada PVE**, **Entre no Discord**
 | Galpão | Aprovado na última rodada | [PDF](../arquivo/teasers/pdfs/01_Galpao.pdf) |
 | Porto | Aprovado na última rodada | [PDF](../arquivo/teasers/pdfs/02_Porto.pdf) |
 | Madeireira | Aprovado na última rodada | [PDF](../arquivo/teasers/pdfs/03_Madeireira.pdf) |
-| Postos militares | Aprovação anterior preservada | [PDF](../arquivo/teasers/pdfs/04_Postos_militares.pdf) |
+| Postos militares | Revisado com combate a partir de 3,7 s; novo aceite ainda não recebido | [PDF da revisão 21](../arquivo/teasers/pdfs/revisao_21/04_Postos_militares.pdf) |
 | Olgas | Aprovação anterior preservada | [PDF](../arquivo/teasers/pdfs/05_Olgas.pdf) |
 | Lenhador | Aprovado na última rodada | [PDF](../arquivo/teasers/pdfs/06_Lenhador.pdf) |
-| Pedreiros, nome provisório | Em revisão; nome e versão condicionados | [PDF](../arquivo/teasers/pdfs/07_Pedreiros.pdf) |
+| Pedreiros, nome provisório | Descartado por agora; existência incerta informada pela usuária | PDF anterior somente histórico |
 | Patrulha | Aprovado na última rodada; nome corrigido de Patrol | [PDF](../arquivo/teasers/pdfs/09_Patrulha.pdf) |
-| Pseudo no laboratório | Aprovação anterior preservada, captação condicionada à versão | [PDF](../arquivo/teasers/pdfs/10_Pseudo_no_laboratorio.pdf) |
+| PseudoGiant no laboratório | Adiado pela usuária; evento ainda não finalizado | PDF anterior somente histórico |
 | Ponte da Black | Removida da pauta de eventos | PDF anterior é somente histórico |
 
 O registro da rodada 20 interpreta a última aprovação como referente às cinco revisões recém-entregues. Não amplia esse aceite automaticamente ao roteiro de Pedreiros que já estava pendente. Isso preserva a matriz registrada.
 
 ## Conteúdo que os roteiros aprovados comunicam
 
-Galpão: roubar o carro é início; vender no desmanche antes do prazo é o objetivo. Porto: oportunidade de serviço, barco recebido e venda em outro porto; detalhes de cor não entram no texto do teaser. Madeireira: transporte do caminhão à pedreira e venda, sem inventar carga de toras. Lenhador: recolher uma tora e vendê-la ao trader, escrito de forma concreta. Patrulha: helicóptero e sua presença, com função de progressão não tratada como configuração final. Postos, Olgas e Pseudo mantêm as versões aprovadas anteriormente.
+Galpão: roubar o carro é início; vender no desmanche antes do prazo é o objetivo. Porto: oportunidade de serviço, barco recebido e venda em outro porto; detalhes de cor não entram no texto do teaser. Madeireira: transporte do caminhão à pedreira e venda, sem inventar carga de toras. Lenhador: recolher uma tora e vendê-la ao trader, escrito de forma concreta. Patrulha: helicóptero e sua presença, com função de progressão não tratada como configuração final. Olgas mantém a versão aprovada anteriormente. Postos militares recebeu a revisão 21. PseudoGiant no laboratório foi adiado.
 
 A aprovação criativa não confirma interação disponível no servidor, gravação realizada, edição concluída ou publicação.
 
@@ -49,3 +49,10 @@ Dezessete links enviados foram deduplicados em quinze vídeos de DayZ. A anális
 - [Roteiros, contexto, direção, tempos e estado da rodada 20](../consulta_documental/arquivo/teasers/documentos/20_roteiros_e_estado_de_aprovacao.md).
 - [Dados estruturados dos roteiros atuais](../arquivo/teasers/documentos/20_roteiros_revisados_e_aprovacoes.json).
 - [Manifesto dos PDFs](../arquivo/teasers/documentos/20_manifesto_pdfs.json).
+
+
+## Orientação humana posterior | Revisão 21
+
+Pedido da usuária em 10/10/2026: incluir combate depois de 3,7 segundos em Postos militares; descartar Pedreiros por agora, pois sua existência não é certa; pular PseudoGiant no laboratório, pois o evento ainda não está finalizado. A revisão de Postos militares dura 11,7 segundos e usa três takes curtos no mesmo posto: reconhecimento, combate, cartão e sala. CTA ocupa os últimos três segundos. O roteiro revisado não recebeu novo aceite explícito. Histórico de versões permanece preservado. Essa pausa no laboratório não estabelece pausa da Arena histórica.
+
+[Sequência e orientação de captação](../arquivo/teasers/documentos/21_revisao_combate_e_pausas.md). [Matriz estruturada atual](../arquivo/teasers/documentos/21_roteiros_e_status_producao.json).
