@@ -1,0 +1,33 @@
+[
+  {
+    "source_chat": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+    "source_local_original": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\recovered_exact_dossier_files_2026-10-14\\Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md",
+    "source_original_bytes": 46629,
+    "source_original_sha256": "45d7ccbc66c24598924550060e41ad1e60b8cd4464918ebb6f77b3a6eb307a54",
+    "exact_transfer_integrity_verified": true,
+    "repository_path": "arquivo/dossies_recuperados_2026-10-14/Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md",
+    "published_bytes": 46797,
+    "published_sha256": "5b1ff22e9e8737980b8ca9016ea533d91cee141377661f37ce1dd61f932314e6",
+    "published_as_original_bytes": false,
+    "omitted_other_project_content": [
+      {
+        "original_line": 598,
+        "reason": "Fact about another project, outside Black Bear scope"
+      }
+    ],
+    "recovered_on": "2026-10-14"
+  },
+  {
+    "source_chat": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+    "source_local_original": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\recovered_exact_dossier_files_2026-10-14\\dossie_black_bear_bot_continuidade_2026-10-14.md",
+    "source_original_bytes": 26198,
+    "source_original_sha256": "86af142dc546f3b7da3265f792722857e748a0f27f0a2ebfa423913307354c20",
+    "exact_transfer_integrity_verified": true,
+    "repository_path": "arquivo/dossies_recuperados_2026-10-14/dossie_black_bear_bot_continuidade_2026-10-14.md",
+    "published_bytes": 26198,
+    "published_sha256": "86af142dc546f3b7da3265f792722857e748a0f27f0a2ebfa423913307354c20",
+    "published_as_original_bytes": true,
+    "omitted_other_project_content": [],
+    "recovered_on": "2026-10-14"
+  }
+]

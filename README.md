@@ -72,3 +72,12 @@ A retomada automática central foi reautorizada pela usuária em 14/10 e está a
 - [29 turnos visíveis do chat de tutoriais](conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/historico_visivel_completo_exposto_2026-10-14.md).
 - [Diretrizes editoriais originais de 03/10](arquivo/comunicacao/Black_Bear_Diretrizes_Legendas_DayZ_2026-10-03.md).
 - [Origem e integridade dos novos documentos](auditoria/arquivos_e_dossies_adicionais_2026-10-14.json).
+
+
+## Fechamento da documentação recuperável | 14/10/2026
+
+- [Últimos arquivos completos e verificação](auditoria/ultimos_dossies_transferidos_2026-10-14.json).
+- [13 chats ChatGPT: dossiês recebidos e cobertura](auditoria/recuperacao_solicitada_aos_chats.json).
+- [Histórico visível completo exposto do chat do bot](conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/historico_visivel_completo_exposto_2026-10-14.md).
+
+Não há dossiê recebido pendente de incorporação. Os anexos e históricos não recuperáveis permanecem explicitados; não afirmar preservação universal nem sincronização permanente de novos chats.

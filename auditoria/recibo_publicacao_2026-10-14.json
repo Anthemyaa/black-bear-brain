@@ -1,0 +1,70 @@
+{
+  "verified_on": "2026-10-14",
+  "repository": "Anthemyaa/black-bear-brain",
+  "visibility_verified": "private",
+  "first_increment": {
+    "commit": "3d1b9f72b1cf2d3af55454867ee1494044226479",
+    "tree": "edf5125868c1b7c7d5a2e4139feefa0cf7917f19",
+    "changed_files_verified": 61
+  },
+  "second_increment": {
+    "commit": "2382006e4e7cd82c59d3217df3e63c034601faa4",
+    "tree": "222e5abffd9dc67c5e2c3460b32eb8e47df884be",
+    "changed_files_verified": 53
+  },
+  "entire_second_tree_local_remote_blob_hashes_checked": 562,
+  "entire_second_tree_mismatches": 0,
+  "entire_second_tree_missing_local_files": 0,
+  "tutorial_visible_history_pages": 3,
+  "tutorial_visible_history_turns": 29,
+  "tutorial_visible_history_truncated_messages": 0,
+  "central_links_verified": true,
+  "resumption_active": true,
+  "resumption_heartbeat_received": true,
+  "all_requested_chatgpt_dossier_responses_received": true,
+  "separate_native_bot_migration_completed_by_this_task": false,
+  "remaining_exact_markdown_transfers": [],
+  "full_historical_project_recovery_proven": false,
+  "raw_meeting_media_uploaded": false,
+  "original_sources_modified": false,
+  "other_project_documentation_imported_as_whole": false,
+  "verified_exact_dossier_transfers": [
+    {
+      "source_chat": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+      "source_local_original": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\recovered_exact_dossier_files_2026-10-14\\Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md",
+      "source_original_bytes": 46629,
+      "source_original_sha256": "45d7ccbc66c24598924550060e41ad1e60b8cd4464918ebb6f77b3a6eb307a54",
+      "exact_transfer_integrity_verified": true,
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md",
+      "published_bytes": 46797,
+      "published_sha256": "5b1ff22e9e8737980b8ca9016ea533d91cee141377661f37ce1dd61f932314e6",
+      "published_as_original_bytes": false,
+      "omitted_other_project_content": [
+        {
+          "original_line": 598,
+          "reason": "Fact about another project, outside Black Bear scope"
+        }
+      ],
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_chat": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+      "source_local_original": "C:\\Users\\Izabella Villar\\.codex\\.chatgpt-projects\\g-p-6ab2fa65083481919bfd89a25ee6052a\\work\\recovered_exact_dossier_files_2026-10-14\\dossie_black_bear_bot_continuidade_2026-10-14.md",
+      "source_original_bytes": 26198,
+      "source_original_sha256": "86af142dc546f3b7da3265f792722857e748a0f27f0a2ebfa423913307354c20",
+      "exact_transfer_integrity_verified": true,
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/dossie_black_bear_bot_continuidade_2026-10-14.md",
+      "published_bytes": 26198,
+      "published_sha256": "86af142dc546f3b7da3265f792722857e748a0f27f0a2ebfa423913307354c20",
+      "published_as_original_bytes": true,
+      "omitted_other_project_content": [],
+      "recovered_on": "2026-10-14"
+    }
+  ],
+  "native_bot_visible_history": {
+    "pages": 3,
+    "turns": 24,
+    "truncated_messages": 0
+  },
+  "accessible_documentation_consolidation_prepared": true
+}

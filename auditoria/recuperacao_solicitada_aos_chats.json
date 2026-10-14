@@ -1,6 +1,6 @@
 {
   "observed_at": "2026-10-14",
-  "status": "incomplete_recovery_in_progress",
+  "status": "accessible_documentation_consolidated; historical_attachment_gaps_explicit",
   "chat_requests": [
     {
       "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
@@ -11,8 +11,18 @@
       },
       "latest_turn_status": "completed",
       "error": null,
-      "dossier_received_and_archived": false,
-      "truncated": false
+      "dossier_received_and_archived": true,
+      "truncated": false,
+      "dossier_response_received": true,
+      "visible_response_archived": true,
+      "visible_response_truncated_messages": 1,
+      "original_dossier_download_pending": false,
+      "exact_file_transfer_requested": true,
+      "visible_dossier_path": "conversas/6ac1766a-7fbc-83e9-95c4-c63c53999d2d/dossie_resposta_visivel_2026-10-14.md",
+      "exact_file_transfer_verified": true,
+      "dossier_path": "arquivo/dossies_recuperados_2026-10-14/Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md",
+      "source_original_sha256": "45d7ccbc66c24598924550060e41ad1e60b8cd4464918ebb6f77b3a6eb307a54",
+      "published_as_original_bytes": false
     },
     {
       "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
@@ -36,8 +46,18 @@
       },
       "latest_turn_status": "completed",
       "error": null,
-      "dossier_received_and_archived": false,
-      "truncated": false
+      "dossier_received_and_archived": true,
+      "truncated": false,
+      "dossier_response_received": true,
+      "visible_response_archived": true,
+      "visible_response_truncated_messages": 0,
+      "original_dossier_download_pending": false,
+      "exact_file_transfer_requested": true,
+      "visible_dossier_path": "conversas/6abd8789-85ec-83e8-a3ae-86293b8bc4e0/dossie_resposta_visivel_2026-10-14.md",
+      "exact_file_transfer_verified": true,
+      "dossier_path": "arquivo/dossies_recuperados_2026-10-14/dossie_black_bear_bot_continuidade_2026-10-14.md",
+      "source_original_sha256": "86af142dc546f3b7da3265f792722857e748a0f27f0a2ebfa423913307354c20",
+      "published_as_original_bytes": true
     },
     {
       "id": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
@@ -189,7 +209,12 @@
         "additionalDetails": null
       },
       "dossier_received_and_archived": false,
-      "truncated": false
+      "truncated": false,
+      "visible_history_pages_exhausted": true,
+      "visible_history_turns": 24,
+      "visible_history_truncated_messages": 0,
+      "deep_context_sources_archived": true,
+      "visible_history_path": "conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/historico_visivel_completo_exposto_2026-10-14.md"
     },
     {
       "id": "6aad8da3-ff60-83e9-826c-609be10f1606",
@@ -391,18 +416,10 @@
     "interval_minutes": 30,
     "authorized_on": "2026-10-14",
     "prior_cancellation_superseded": true,
-    "execution_proven": false
+    "execution_proven": true,
+    "heartbeat_received_on": "2026-10-14",
+    "completion_proven": false
   },
-  "pending_project_chat_dossiers": [
-    {
-      "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
-      "title": "Criar título descrição multiformato",
-      "reason": "No substantive final dossier exposed yet"
-    },
-    {
-      "id": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
-      "title": "Continuar projeto bot",
-      "reason": "No substantive final dossier exposed yet"
-    }
-  ]
+  "pending_project_chat_dossiers": [],
+  "full_historical_project_recovery_proven": false
 }

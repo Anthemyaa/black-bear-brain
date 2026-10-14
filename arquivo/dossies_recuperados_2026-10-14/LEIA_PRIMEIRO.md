@@ -25,7 +25,9 @@ Versões antigas de somente PVE, claims anteriores e propostas não aprovadas pe
 - [Roteiro AIDA Detect](../../conversas/6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d/dossie_resposta_visivel_2026-10-14.md)
 - [Transcrição do vídeo](../../conversas/6ab66484-ae00-83e9-a766-2d33e52801b2/dossie_resposta_visivel_2026-10-14.md)
 
-## Respostas ainda pendentes
+## Últimos arquivos completos incorporados
 
-- Criar título descrição multiformato | 6ac1766a-7fbc-83e9-95c4-c63c53999d2d
-- Continuar projeto bot | 6abd8789-85ec-83e8-a3ae-86293b8bc4e0
+- [Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md](Dossie_Black_Bear_AIDA_10_Dicas_2026-10-14.md).
+- [dossie_black_bear_bot_continuidade_2026-10-14.md](dossie_black_bear_bot_continuidade_2026-10-14.md).
+
+Os dois arquivos foram recebidos em bytes exatos e conferidos por SHA-256 antes da incorporação. O dossiê multiformato tem uma cópia publicada com recorte explícito de uma linha de outro projeto; o original integral permanece local. Não há transferência de dossiê de chat pendente. Anexos históricos indisponíveis continuam descritos na cobertura.

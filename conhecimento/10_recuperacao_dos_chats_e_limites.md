@@ -23,3 +23,15 @@ Os briefings de Tesouros e Helicrash são históricos de setembro. O tipo exato 
 Os seis PDFs originais de referência AIDA, o original reabrível de O que aprendemos - Claude, alguns arquivos de imagens/ZIP de eventos e mídias grandes ainda têm bytes indisponíveis ou não transferidos. Os dossiês e manifestos indicam a situação por fonte. Os vídeos de Detect citados como preservados no ambiente do chat de origem não são automaticamente backups binários no GitHub. A memória pessoal completa e a documentação de outros projetos não foram publicadas para preencher lacunas do Black Bear.
 
 Os pedidos de recuperação que ainda não expõem resposta final continuam pendentes e serão acompanhados pela retomada autorizada. A publicação de um incremento não encerra por si só a recuperação integral do projeto.
+
+
+## Últimas respostas recebidas
+
+Criar título descrição multiformato e Continuar projeto bot concluíram suas respostas documentais. Os textos expostos foram preservados, com marcação de truncamento no primeiro. A cópia dos dois arquivos Markdown completos segue pendente de transferência exata; não equivale a ausência total de contexto desses chats. [Comprovante e pendências atuais](../auditoria/recibo_publicacao_2026-10-14.json).
+
+
+## Transferências completas verificadas e encerramento do levantamento disponível
+
+Os arquivos completos de Criar título descrição multiformato e Continuar projeto bot foram transferidos pela conexão dos chats, com tamanho e SHA-256 conferidos. [Origem, recorte e integridade](../auditoria/ultimos_dossies_transferidos_2026-10-14.json). O histórico visível do chat nativo do bot também foi percorrido até o fim: três páginas, 24 turnos, sem mensagens truncadas.
+
+Todos os dossiês solicitados aos 13 chats ChatGPT foram recebidos e incorporados ao levantamento. Os dois chats nativos relevantes têm seus históricos expostos preservados. Isso conclui a incorporação da documentação que esses meios conseguiram recuperar; não comprova recuperação universal de todas as mensagens antigas e anexos. Os arquivos indisponíveis seguem como lacunas explícitas, e as mídias brutas não foram transformadas em backup binário no GitHub. Não confundir uma fonte citada com seus bytes recuperados.

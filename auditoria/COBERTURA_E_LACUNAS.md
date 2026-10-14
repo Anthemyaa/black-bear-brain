@@ -96,3 +96,19 @@ Em 14/10 a usuária reautorizou a retomada automática até finalizar esta conso
 ## Dossiês adicionais recebidos | 14/10/2026
 
 [Registro de cobertura e interpretação](../conhecimento/10_recuperacao_dos_chats_e_limites.md). Foram recuperados sete dossiês originais adicionais, três imagens Claude de cólera, as diretrizes do Black Bear, duas versões iniciais de PDFs e os artefatos históricos de Mercenários. O histórico visível de Tutoriais Discord Black Bear foi percorrido integralmente até o fim das três páginas expostas, sem truncamento. Não publicar a exportação pessoal inteira do Claude nem documentação integral de outros projetos como se fosse do Black Bear. A leitura de um dossiê pode declarar ausência restrita ao seu ambiente; consultar a base central antes de generalizar. Respostas finais ainda não recebidas continuam pendentes.
+
+
+## Conferência da publicação e últimas respostas | 14/10/2026
+
+Os incrementos de 61 e 53 arquivos foram publicados e verificados. A comparação completa da segunda árvore, com 562 arquivos, encontrou zero divergências de objeto Git e zero arquivos ausentes na cópia local. [Comprovante](recibo_publicacao_2026-10-14.json).
+
+As duas últimas respostas documentais de Criar título descrição multiformato e Continuar projeto bot foram recebidas e seus textos visíveis preservados. O primeiro texto excede o limite de 20.000 caracteres do leitor. A transferência dos arquivos Markdown completos, sem alteração e com verificação de SHA-256, foi solicitada aos chats de origem pela conexão disponível. Ainda não classificar esses dois arquivos como originais integrais arquivados.
+
+A retomada automática permanece ACTIVE. Foi recebido um heartbeat nesta continuação, e o uso ordinário foi confirmado como permitido. A execução desta retomada não significa conclusão da recuperação universal dos históricos e anexos.
+
+
+## Últimas transferências verificadas | 14/10/2026
+
+As transferências dos dois Markdown completos foram concluídas pela conexão dos próprios chats, com tamanho e SHA-256 verificados. Não há dossiê solicitado aos chats ChatGPT pendente de incorporação. [Manifesto](ultimos_dossies_transferidos_2026-10-14.json). A cópia publicada do dossiê multiformato omite uma linha sobre outro projeto, com aviso e origem; o original integral recebido permanece local. O histórico nativo do bot foi recuperado em três páginas, 24 turnos, sem truncamento.
+
+O levantamento disponível foi incorporado. As limitações de histórico e anexos descritas acima continuam reais: esta entrega não declara que todo original existente em qualquer ambiente foi recuperado. A falta de acesso não foi convertida em recuperação integral.
