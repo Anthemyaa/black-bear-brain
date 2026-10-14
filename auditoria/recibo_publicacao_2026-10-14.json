@@ -19,7 +19,7 @@
   "tutorial_visible_history_turns": 29,
   "tutorial_visible_history_truncated_messages": 0,
   "central_links_verified": true,
-  "resumption_active": true,
+  "resumption_active": false,
   "resumption_heartbeat_received": true,
   "all_requested_chatgpt_dossier_responses_received": true,
   "separate_native_bot_migration_completed_by_this_task": false,
@@ -66,5 +66,13 @@
     "turns": 24,
     "truncated_messages": 0
   },
-  "accessible_documentation_consolidation_prepared": true
+  "accessible_documentation_consolidation_prepared": false,
+  "final_documentary_increment": {
+    "commit": "931dc95fc7e873016fb9fa49f120bf6102e43f96",
+    "tree": "2b6326d31d7074bb6bb6ad396ed1977cc6000bef",
+    "changed_files_verified": 17,
+    "files_in_tree": 568
+  },
+  "resumption_deleted_with_confirmation": true,
+  "accessible_documentation_consolidation_published_and_verified": true
 }

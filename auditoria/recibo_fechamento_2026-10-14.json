@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-14",
+  "repository": "Anthemyaa/black-bear-brain",
+  "visibility_verified": "private",
+  "documentary_commit": "931dc95fc7e873016fb9fa49f120bf6102e43f96",
+  "documentary_tree": "2b6326d31d7074bb6bb6ad396ed1977cc6000bef",
+  "documentary_tree_files": 568,
+  "verified_increments_changed_files": [
+    61,
+    53,
+    17
+  ],
+  "all_requested_chatgpt_dossiers_received_and_incorporated": 13,
+  "native_tutorial_visible_history": {
+    "pages": 3,
+    "turns": 29,
+    "truncated_messages": 0
+  },
+  "native_bot_visible_history": {
+    "pages": 3,
+    "turns": 24,
+    "truncated_messages": 0
+  },
+  "exact_final_markdown_transfers_verified": 2,
+  "current_mercenaries_rule_published": true,
+  "original_sources_modified": false,
+  "projectless_chats_archived": false,
+  "other_project_documentation_imported_as_whole": false,
+  "full_historical_project_recovery_proven": false,
+  "raw_meeting_media_uploaded": false,
+  "historical_unavailable_attachments_remain_documented": true,
+  "automatic_resumption": {
+    "id": "concluir-consolida-o-do-black-bear",
+    "status": "DELETED",
+    "tool_delete_status": "deleted",
+    "reason": "Accessible consolidation concluded and verified"
+  },
+  "local_backup": "output/Black_Bear_base_documental_2026-10-14.zip",
+  "local_backup_digest_sidecar": "output/Black_Bear_base_documental_2026-10-14.sha256",
+  "backup_verification_required_before_publication": "CRC and local file count, then SHA-256 sidecar",
+  "permanent_future_chat_sync_configured": false,
+  "other_project_repository_migrations_performed": false
+}

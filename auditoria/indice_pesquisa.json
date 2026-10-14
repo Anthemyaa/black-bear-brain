@@ -3387,9 +3387,10 @@
       "Complementos e continuidade | 14/10/2026",
       "Dossiês adicionais recebidos | 14/10/2026",
       "Conferência da publicação e últimas respostas | 14/10/2026",
-      "Últimas transferências verificadas | 14/10/2026"
+      "Últimas transferências verificadas | 14/10/2026",
+      "Encerramento verificado da consolidação acessível | 14/10/2026"
     ],
-    "text_characters": 12974
+    "text_characters": 13730
   },
   {
     "path": "conhecimento/01_contexto_do_projeto.md",
@@ -3515,9 +3516,10 @@
       "Mercenários e Airdrop",
       "Sete briefings de tutoriais para o Black",
       "Dossiê de Roteiros AIDA Black Bear",
-      "Continuidade desta consolidação"
+      "Continuidade desta consolidação",
+      "Encerramento verificado da consolidação acessível | 14/10/2026"
     ],
-    "text_characters": 4189
+    "text_characters": 4958
   },
   {
     "path": "conhecimento/10_recuperacao_dos_chats_e_limites.md",
@@ -3528,9 +3530,10 @@
       "Como interpretar as fontes",
       "Lacunas reais",
       "Últimas respostas recebidas",
-      "Transferências completas verificadas e encerramento do levantamento disponível"
+      "Transferências completas verificadas e encerramento do levantamento disponível",
+      "Encerramento verificado da consolidação acessível | 14/10/2026"
     ],
-    "text_characters": 4557
+    "text_characters": 5326
   },
   {
     "path": "conhecimento/bot/arquitetura_dashboard.md",
@@ -6178,9 +6181,10 @@
       "Organização por projeto | 13/10/2026",
       "Atualização de 14/10/2026",
       "Dossiês e fontes adicionais de 14/10/2026",
-      "Fechamento da documentação recuperável | 14/10/2026"
+      "Fechamento da documentação recuperável | 14/10/2026",
+      "Encerramento verificado da consolidação acessível | 14/10/2026"
     ],
-    "text_characters": 18622
+    "text_characters": 19388
   },
   {
     "path": "ORGANIZACAO_POR_PROJETO.md",
@@ -6204,8 +6208,9 @@
       "Organização por projeto | 13/10/2026",
       "Atualização de 14/10/2026",
       "Dossiês e fontes adicionais de 14/10/2026",
-      "Fechamento da documentação recuperável | 14/10/2026"
+      "Fechamento da documentação recuperável | 14/10/2026",
+      "Encerramento verificado da consolidação acessível | 14/10/2026"
     ],
-    "text_characters": 7259
+    "text_characters": 8025
   }
 ]

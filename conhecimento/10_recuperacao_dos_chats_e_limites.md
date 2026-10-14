@@ -35,3 +35,12 @@ Criar título descrição multiformato e Continuar projeto bot concluíram suas 
 Os arquivos completos de Criar título descrição multiformato e Continuar projeto bot foram transferidos pela conexão dos chats, com tamanho e SHA-256 conferidos. [Origem, recorte e integridade](../auditoria/ultimos_dossies_transferidos_2026-10-14.json). O histórico visível do chat nativo do bot também foi percorrido até o fim: três páginas, 24 turnos, sem mensagens truncadas.
 
 Todos os dossiês solicitados aos 13 chats ChatGPT foram recebidos e incorporados ao levantamento. Os dois chats nativos relevantes têm seus históricos expostos preservados. Isso conclui a incorporação da documentação que esses meios conseguiram recuperar; não comprova recuperação universal de todas as mensagens antigas e anexos. Os arquivos indisponíveis seguem como lacunas explícitas, e as mídias brutas não foram transformadas em backup binário no GitHub. Não confundir uma fonte citada com seus bytes recuperados.
+
+
+## Encerramento verificado da consolidação acessível | 14/10/2026
+
+Os dossiês solicitados aos 13 chats ChatGPT foram incorporados, as transferências finais foram verificadas e os históricos expostos de tutoriais e bot foram preservados. A rotina central de retomada foi excluída com confirmação do aplicativo após a conclusão e verificação dessa incorporação. O cancelamento não apaga os arquivos nem o histórico.
+
+Os anexos indisponíveis e os limites dos históricos continuam registrados; este encerramento não afirma recuperação universal de todos os originais, implantação do bot, produção de todas as artes, migração dos demais projetos ou sincronização permanente de novas conversas.
+
+[Comprovante do fechamento](../auditoria/recibo_fechamento_2026-10-14.json).

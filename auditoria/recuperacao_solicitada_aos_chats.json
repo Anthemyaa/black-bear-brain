@@ -412,13 +412,16 @@
   ],
   "central_resumption": {
     "id": "concluir-consolida-o-do-black-bear",
-    "status_verified": "ACTIVE",
+    "status_verified": "DELETED",
     "interval_minutes": 30,
     "authorized_on": "2026-10-14",
     "prior_cancellation_superseded": true,
     "execution_proven": true,
     "heartbeat_received_on": "2026-10-14",
-    "completion_proven": false
+    "completion_proven": false,
+    "delete_confirmed": true,
+    "ended_on": "2026-10-14",
+    "reason": "Accessible documentation incorporated and verified; historical gaps explicitly retained"
   },
   "pending_project_chat_dossiers": [],
   "full_historical_project_recovery_proven": false

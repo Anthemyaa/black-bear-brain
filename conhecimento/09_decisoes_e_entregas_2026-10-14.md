@@ -34,3 +34,12 @@ Os sete roteiros são propostas históricas, sem aprovação individual demonstr
 A usuária reautorizou em 14/10 a retomada automática deste chat até concluir a consolidação. A rotina central está ativa a cada 30 minutos. O cancelamento de 13/10 continua no registro histórico, mas foi substituído por este novo pedido. A configuração da agenda não comprova execução; o trabalho com arquivos locais depende do computador ligado e do aplicativo aberto. A rotina deve ser encerrada ao concluir a tarefa.
 
 Esta base não declara migração de todos os demais projetos, sincronização automática de novas conversas nem recuperação universal de todo histórico. Chats avulsos ficam fora do GitHub. A leitura recente do chat de bot registra uma solicitação separada de migração; a tentativa foi interrompida por limite. Não tratar isso como migração concluída.
+
+
+## Encerramento verificado da consolidação acessível | 14/10/2026
+
+Os dossiês solicitados aos 13 chats ChatGPT foram incorporados, as transferências finais foram verificadas e os históricos expostos de tutoriais e bot foram preservados. A rotina central de retomada foi excluída com confirmação do aplicativo após a conclusão e verificação dessa incorporação. O cancelamento não apaga os arquivos nem o histórico.
+
+Os anexos indisponíveis e os limites dos históricos continuam registrados; este encerramento não afirma recuperação universal de todos os originais, implantação do bot, produção de todas as artes, migração dos demais projetos ou sincronização permanente de novas conversas.
+
+[Comprovante do fechamento](../auditoria/recibo_fechamento_2026-10-14.json).

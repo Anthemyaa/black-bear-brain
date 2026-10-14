@@ -112,3 +112,12 @@ A retomada automática permanece ACTIVE. Foi recebido um heartbeat nesta continu
 As transferências dos dois Markdown completos foram concluídas pela conexão dos próprios chats, com tamanho e SHA-256 verificados. Não há dossiê solicitado aos chats ChatGPT pendente de incorporação. [Manifesto](ultimos_dossies_transferidos_2026-10-14.json). A cópia publicada do dossiê multiformato omite uma linha sobre outro projeto, com aviso e origem; o original integral recebido permanece local. O histórico nativo do bot foi recuperado em três páginas, 24 turnos, sem truncamento.
 
 O levantamento disponível foi incorporado. As limitações de histórico e anexos descritas acima continuam reais: esta entrega não declara que todo original existente em qualquer ambiente foi recuperado. A falta de acesso não foi convertida em recuperação integral.
+
+
+## Encerramento verificado da consolidação acessível | 14/10/2026
+
+Os dossiês solicitados aos 13 chats ChatGPT foram incorporados, as transferências finais foram verificadas e os históricos expostos de tutoriais e bot foram preservados. A rotina central de retomada foi excluída com confirmação do aplicativo após a conclusão e verificação dessa incorporação. O cancelamento não apaga os arquivos nem o histórico.
+
+Os anexos indisponíveis e os limites dos históricos continuam registrados; este encerramento não afirma recuperação universal de todos os originais, implantação do bot, produção de todas as artes, migração dos demais projetos ou sincronização permanente de novas conversas.
+
+[Comprovante do fechamento](recibo_fechamento_2026-10-14.json).

@@ -214,3 +214,12 @@ A retomada automática central foi reautorizada pela usuária em 14/10 e está a
 - [Histórico visível completo exposto do chat do bot](conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/historico_visivel_completo_exposto_2026-10-14.md).
 
 Não há dossiê recebido pendente de incorporação. Os anexos e históricos não recuperáveis permanecem explicitados; não afirmar preservação universal nem sincronização permanente de novos chats.
+
+
+## Encerramento verificado da consolidação acessível | 14/10/2026
+
+Os dossiês solicitados aos 13 chats ChatGPT foram incorporados, as transferências finais foram verificadas e os históricos expostos de tutoriais e bot foram preservados. A rotina central de retomada foi excluída com confirmação do aplicativo após a conclusão e verificação dessa incorporação. O cancelamento não apaga os arquivos nem o histórico.
+
+Os anexos indisponíveis e os limites dos históricos continuam registrados; este encerramento não afirma recuperação universal de todos os originais, implantação do bot, produção de todas as artes, migração dos demais projetos ou sincronização permanente de novas conversas.
+
+[Comprovante do fechamento](auditoria/recibo_fechamento_2026-10-14.json).
