@@ -1,0 +1,26 @@
+{
+  "thread": {
+    "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+    "title": "Legenda AIDA e títulos",
+    "kind": "chatgpt"
+  },
+  "observed_on": "2026-10-14",
+  "turns": [
+    {
+      "id": "d031cb28-2af1-438f-afc9-c6c78107c143",
+      "status": "completed",
+      "error": null,
+      "items": [
+        {
+          "type": "userMessage",
+          "content": [
+            {
+              "type": "text",
+              "text": "A usuária Izabella autorizou a recuperação integral do projeto Black Bear e pediu que cada chat reúna seu contexto para o repositório privado https://github.com/Anthemyaa/black-bear-brain. Reúna em um dossiê aprofundado TODO o conteúdo desta conversa que você realmente consegue acessar: contexto, fatos, eventos, mecânicas, decisões, correções, análises, aprovações e reprovações, documentos e anexos. Preserve os textos originais relevantes, data e autoria. Diferencie confirmado, proposta, histórico e incerto. Localize especialmente a documentação importada do Claude. Não invente o que estiver ausente e não gere novos roteiros. Não escreva diretamente no GitHub: a incorporação será centralizada neste chat. Entregue o dossiê nesta conversa e, quando possível, um arquivo Markdown com links para os anexos originais disponíveis. Diga exatamente quais fontes foram recuperadas integralmente, quais são parciais e quais arquivos faltam. Não inclua raciocínio interno nem credenciais. Se um pedido anterior equivalente não foi executado por limite de uso, retome a recuperação documental autorizada agora."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

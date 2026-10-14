@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-10-13",
+  "observed_at": "2026-10-14",
   "status": "incomplete_recovery_in_progress",
   "chat_requests": [
     {
@@ -95,8 +95,11 @@
       },
       "latest_turn_status": "completed",
       "error": null,
-      "dossier_received_and_archived": false,
-      "truncated": false
+      "dossier_received_and_archived": true,
+      "truncated": false,
+      "original_dossier_downloaded": true,
+      "dossier_path": "arquivo/comunicacao/dossies_recuperados/black_bear_dossie_roteiros_aida_transcricoes_dayz_2026-09-21.md",
+      "original_reference_pdf_bytes_recovered": false
     },
     {
       "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
@@ -151,13 +154,14 @@
       "title": "Tutoriais Discord Black Bear",
       "kind": "codex",
       "status_observed": {
-        "type": "active",
-        "activeFlags": []
+        "type": "idle"
       },
-      "latest_turn_status": "inProgress",
+      "latest_turn_status": "completed",
       "error": null,
       "dossier_received_and_archived": false,
-      "truncated": false
+      "truncated": false,
+      "latest_briefings_received_and_archived": true,
+      "briefings_path": "arquivo/tutoriais/briefings_para_Black_2026-10-14"
     },
     {
       "id": "01a0b6e0-3cd7-73f3-8c62-13dbf6f90618",
@@ -367,5 +371,13 @@
         "isError": false
       }
     }
-  ]
+  ],
+  "central_resumption": {
+    "id": "concluir-consolida-o-do-black-bear",
+    "status_verified": "ACTIVE",
+    "interval_minutes": 30,
+    "authorized_on": "2026-10-14",
+    "prior_cancellation_superseded": true,
+    "execution_proven": false
+  }
 }

@@ -1,0 +1,70 @@
+{
+  "updated": "2026-10-14",
+  "pages": 21,
+  "fonts": {
+    "Body": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\briefings_black\\fontes\\Inter-Regular.ttf",
+    "Bold": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\briefings_black\\fontes\\Inter-SemiBold.ttf",
+    "Heavy": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\briefings_black\\fontes\\Inter-ExtraBold.ttf"
+  },
+  "covers": 7,
+  "tutorial_pages": 28,
+  "total_assets": 35,
+  "events": [
+    {
+      "event": "Mercenários",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 5
+    },
+    {
+      "event": "Airdrop",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 4
+    },
+    {
+      "event": "Castelos",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 4
+    },
+    {
+      "event": "Postos Militares",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 3
+    },
+    {
+      "event": "Banco",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 4
+    },
+    {
+      "event": "Galpão",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 4
+    },
+    {
+      "event": "Madeireira",
+      "cover_size": [
+        1080,
+        1080
+      ],
+      "pieces": 4
+    }
+  ]
+}

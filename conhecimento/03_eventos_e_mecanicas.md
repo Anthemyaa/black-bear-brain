@@ -22,7 +22,7 @@ Banco: chave de grifo substitui marreta e é consumida; cinco minutos e raio de 
 
 Airdrop: bots e zumbis defendem contêiner; chave em zumbi abre; a conclusão da reunião atribui posse individual ao primeiro bot eliminado. Abridor não recebe posse só por abrir. Integração a grupo futura. Não foi estabelecida exigência de eliminar todos para abrir.
 
-Mercenários: evento existente renomeado/revisto; primeiro bot define posse, eliminar todos libera caixa. Não confundir com o trader Receptador, antes chamado Mercenário.
+Mercenários: Em Mercenários, o primeiro jogador a acertar qualquer bot ganha o claim, sem precisar eliminá-lo. Se pertence a um grupo, o claim fica para esse grupo. Eliminar todos os bots continua necessário para liberar a caixa. Esta alteração vale somente para Mercenários; Airdrop mantém o claim individual do primeiro bot eliminado. Não confundir com o trader Receptador, antes chamado Mercenário. [Decisão humana e fonte](09_decisoes_e_entregas_2026-10-14.md).
 
 Evento em construções: fontes usam Pedreiros/pedreiro de obra; inimigos imunes a tiros, combate corpo a corpo e loot de construção após eliminar todos. A usuária questionou o nome e sugeriu Pedreira. Pedreira é também destino de mineração/transporte. Não renomear silenciosamente a mecânica; nome oficial comercial aguarda confirmação.
 

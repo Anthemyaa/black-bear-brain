@@ -10,7 +10,7 @@ Foi discutido preparar o material numa categoria desativada, conferir um checkli
 
 É necessário conhecer: como começar; requisito/item; ação do jogador; condição de conclusão; acesso à recompensa; consequências de falha; e regras essenciais de posse/acesso. Um texto correto sobre parte do sistema ainda pode ser uma explicação parcial.
 
-A primeira rodada foi revisada para separar o que é explicado do que falta. A usuária relatou que Alan confirmou a revisão, mas continuou pedindo as regras ausentes. A versão 2 e sua auditoria são a referência mais recente recuperada desta frente.
+A primeira rodada foi revisada para separar o que é explicado do que falta. A usuária relatou que Alan confirmou a revisão, mas continuou pedindo as regras ausentes. A versão 2 e sua auditoria preservam a etapa anterior. Os briefings de 14/10 e as decisões humanas posteriores são a referência de produção mais recente; consulte a atualização abaixo.
 
 ## Materiais preservados
 
@@ -28,3 +28,8 @@ Versões 1 e explicações anteriores permanecem arquivadas. Não há novos par�
 A base do bot deve usar somente conteúdo aprovado e suficientemente definido. Um roteiro publicitário aprovado não deve virar regra operacional automaticamente. Uma sugestão ou descrição de planejamento deve permanecer fora das respostas ativas do suporte até a aprovação apropriada.
 
 O GitHub preserva a documentação; não existe nesta entrega uma integração automática que publique artigos no bot ou sincronize o Discord.
+
+
+## Briefings concluídos em 14/10/2026
+
+[Estado atual, regras e arquivos](09_decisoes_e_entregas_2026-10-14.md). Foram preservados sete briefings e o PDF de 21 páginas, com 7 capas quadradas e 28 páginas internas especificadas. A arte será produzida pelo Black. O claim de Mercenários foi atualizado para primeiro acerto com grupo; Airdrop mantém sua regra distinta. Não confundir PDF entregue com artes produzidas ou postagem no Discord.

@@ -1,0 +1,359 @@
+[
+  {
+    "name": "Mercenários",
+    "slug": "01_Mercenarios",
+    "scope": "Funcionamento do combate, claim individual ou de grupo e liberação da caixa.",
+    "objective": "Entender que acertar primeiro define o claim; matar todos libera a caixa. São condições diferentes.",
+    "source": "Correção direta da usuária em 13/10/2026: primeiro a acertar qualquer bot; somente Mercenários; claim também vale para o grupo de quem acertou. A condição de eliminar todos vem da revisão da reunião.",
+    "cards": [
+      {
+        "title": "Mercenários",
+        "text": "Bots defendem uma caixa de loot militar.",
+        "scene": "Cena de chegada a uma área militar genérica. Separar visualmente bots, jogador e caixa fechada. Mostrar os inimigos em pé; ainda não há combate. Não reproduzir um mapa ou afirmar um número total de bots.",
+        "labels": "Bots | Caixa de loot militar"
+      },
+      {
+        "title": "Acertou primeiro, ganhou o claim",
+        "text": "Quem acerta qualquer bot primeiro fica com o claim. Claim é o direito ao loot.",
+        "scene": "O jogador destacado em laranja acerta um bot que continua vivo. Uma marca discreta de impacto mostra o acerto; não usar X de morte. Relacionar o jogador à indicação de claim. A caixa permanece fechada. Um tiro que erra não recebe destaque de claim.",
+        "labels": "Primeiro acerto | Claim definido"
+      },
+      {
+        "title": "Está em grupo?",
+        "text": "Se quem acerta primeiro está em um grupo, o claim fica para esse grupo.",
+        "scene": "Repetir o jogador que acertou e acrescentar companheiros unidos por um contorno gráfico discreto. Uma legenda identifica o grupo. É um diagrama de associação, não um raio de proximidade nem uma tela real do jogo.",
+        "labels": "Grupo de quem acertou primeiro"
+      },
+      {
+        "title": "Ainda há bots vivos?",
+        "text": "Elimine todos os bots para liberar a caixa.",
+        "scene": "Contrapor inimigos já eliminados a um bot ainda vivo e à caixa fechada. Usar cadeado fechado como anotação de bloqueio; sem risco diagonal no cadeado e sem chave física. A indicação do claim permanece com o jogador ou grupo do exemplo.",
+        "labels": "Bot ainda vivo | Caixa bloqueada"
+      },
+      {
+        "title": "Todos eliminados. Caixa liberada.",
+        "text": "O loot fica para quem ganhou o claim: o jogador ou seu grupo.",
+        "scene": "Não deixar bot vivo na torre, janela ou fundo. A caixa está aberta. Relacionar a recompensa ao mesmo jogador ou grupo que acertou primeiro. Não atribuir o claim a quem matou o último bot ou abriu a caixa.",
+        "labels": "Todos eliminados | Loot liberado"
+      }
+    ],
+    "avoid": [
+      "Não usar “quem mata o primeiro bot” nem “dar o primeiro tiro não basta” como explicação do claim. O critério agora é o primeiro acerto em qualquer bot.",
+      "Não copiar a regra individual do Airdrop para este evento.",
+      "Não anunciar distância, necessidade de presença de todos os membros ou direito de membros offline; esses detalhes não foram esclarecidos."
+    ],
+    "pending": [
+      "Identificação exata do evento e da caixa; interação de abertura.",
+      "Alcance e condições de participação dos membros do grupo; efeito de morte, desconexão e mudanças de grupo.",
+      "Quantidade de bots, duração, intervalo e lista de loot."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Mercenários",
+      "subtitle": "Como funciona",
+      "scene": "Um bot e uma caixa militar fechada, em uma composição central simples. Silhueta discreta de área militar ao fundo. A capa apresenta o combate e a recompensa, sem ensinar claim por eliminação ou por acerto.",
+      "counted_as_step": false
+    }
+  },
+  {
+    "name": "Airdrop",
+    "slug": "02_Airdrop",
+    "scope": "Regra individual de posse e relação entre a chave e a abertura do contêiner.",
+    "objective": "Distinguir ganhar o claim de conseguir a chave e abrir o contêiner.",
+    "source": "Revisão da reunião aprovada conforme retorno da usuária. Em 13/10/2026 ela esclareceu que a mudança para primeiro acerto vale somente para Mercenários.",
+    "cards": [
+      {
+        "title": "Airdrop",
+        "text": "Bots e zumbis defendem o contêiner.",
+        "scene": "Apresentar o contêiner e distinguir os dois tipos de inimigo. O contêiner deve permanecer fechado. Se usar fumaça vermelha, tratá-la como referência visual da demonstração, sem inventar local, frequência ou marcador.",
+        "labels": "Bots | Zumbis | Contêiner"
+      },
+      {
+        "title": "O primeiro bot eliminado define o dono",
+        "text": "Quem elimina o primeiro bot tem direito ao loot.",
+        "scene": "O jogador elimina um bot; aqui o X de eliminação é correto. Um zumbi fica em outro ponto sem a marca de claim. Destacar que o critério é eliminar um bot, não um zumbi e não apenas acertar.",
+        "labels": "Primeiro bot eliminado | Claim individual"
+      },
+      {
+        "title": "Procure a chave",
+        "text": "A chave para abrir o contêiner é procurada em um zumbi.",
+        "scene": "Relacionar zumbi, busca e chave por uma composição simples. Não apontar um tipo específico de zumbi nem apresentar vários zumbis como se todos garantissem a chave. A aparência da chave depende da referência real.",
+        "labels": "Chave do contêiner"
+      },
+      {
+        "title": "A chave abre. Não muda o dono.",
+        "text": "Abrir o contêiner não transfere o direito ao loot.",
+        "scene": "Mostrar separadamente a chave abrindo o contêiner e a posse ligada ao jogador que eliminou o primeiro bot. Um segundo jogador pode representar a ação de abrir, sem receber a marca de claim.",
+        "labels": "Abertura | Direito ao loot"
+      }
+    ],
+    "avoid": [
+      "Não aplicar primeiro acerto ou claim de grupo: a mudança recebida é só de Mercenários.",
+      "Não afirmar que qualquer zumbi fornece a chave ou que a obtenção é garantida.",
+      "Não acrescentar “elimine todos para abrir” ao Airdrop; essa trava não foi confirmada para ele."
+    ],
+    "pending": [
+      "Identificação do evento e do zumbi elegível; aparência da chave.",
+      "Interação exata de abertura; regras em morte, desconexão e expiração do claim.",
+      "Intervalo, duração e conteúdo detalhado da recompensa."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Airdrop",
+      "subtitle": "Como funciona",
+      "scene": "Um contêiner de suprimentos como elemento central, com bot e zumbi secundários reconhecíveis. Se usar fumaça vermelha, representá-la de forma plana e discreta. Não desenhar claim ou promessa de chave garantida.",
+      "counted_as_step": false
+    }
+  },
+  {
+    "name": "Castelos",
+    "slug": "03_Castelos",
+    "scope": "Entrada no evento, identificação do chefe e função do item de acesso.",
+    "objective": "Ensinar a reconhecer o chefe pela braçadeira vermelha e entender o acesso à recompensa.",
+    "source": "Revisão da reunião: entrar na área gera inimigos; chefe de braçadeira vermelha fornece o acesso. O nome final do item alternava entre chave e cartão.",
+    "cards": [
+      {
+        "title": "Castelos",
+        "text": "Entrar na área faz os inimigos aparecerem.",
+        "scene": "Uma sequência curta dentro da mesma cena mostra aproximação, entrada e inimigos. Usar um castelo genérico. Não desenhar portal, comando ou botão para iniciar.",
+        "labels": "Entrada na área | Inimigos"
+      },
+      {
+        "title": "Procure a braçadeira vermelha",
+        "text": "Ela identifica o chefe do evento.",
+        "scene": "Chefe em primeiro plano com braçadeira vermelha legível e uma chamada curta apontando para ela. Outros inimigos neutros ao fundo. A braçadeira é vermelha, não laranja; essa cor é informação do jogo.",
+        "labels": "Chefe | Braçadeira vermelha"
+      },
+      {
+        "title": "Derrote o chefe",
+        "text": "Pegue o item de acesso à recompensa.",
+        "scene": "Relacionar o chefe derrotado ao rótulo “Item de acesso”. Não escolher um desenho de chave ou cartão enquanto o modelo final não for confirmado. O item pode ser indicado por uma anotação neutra, sem simular um inventário real.",
+        "labels": "Item de acesso"
+      },
+      {
+        "title": "Use o acesso na recompensa",
+        "text": "Não precisa concluir os níveis anteriores para enfrentar um nível maior.",
+        "scene": "Mostrar o item de acesso ligado ao compartimento de recompensa. Em uma pequena observação gráfica, níveis não formam uma escada obrigatória. Não inventar quantidade de níveis disponíveis nem chamar o nível 5 de pronto.",
+        "labels": "Compartimento de recompensa"
+      }
+    ],
+    "avoid": [
+      "Não chamar o item de “chave” ou “cartão” por suposição.",
+      "Não anunciar cinco níveis ativos; havia níveis ainda em desenvolvimento.",
+      "Não desenhar a braçadeira na cor laranja da identidade. Vermelho é um dado do evento."
+    ],
+    "pending": [
+      "Castelos disponíveis e respectivos níveis.",
+      "Nome e aparência final do item de acesso; compartimento e interação de abertura.",
+      "Lista de recompensas e intervalo por castelo."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Castelos",
+      "subtitle": "Como funciona",
+      "scene": "Silhueta de castelo e chefe em destaque com braçadeira vermelha visível. Simplificar o fundo. Não mostrar uma chave ou cartão de modelo ainda indefinido, nem anunciar níveis disponíveis.",
+      "counted_as_step": false
+    }
+  },
+  {
+    "name": "Postos Militares",
+    "slug": "04_Postos_Militares",
+    "scope": "Apresentação dos quatro postos de nível 1 e função do Cartão do Posto Militar.",
+    "objective": "Mostrar que o cartão abre a sala e que os quatro postos têm loot descrito como equivalente.",
+    "source": "Revisão da reunião: quatro postos de nível 1, bots e zumbis, sala exige Cartão do Posto Militar. A fonte do cartão era provisória.",
+    "cards": [
+      {
+        "title": "Quatro postos militares",
+        "text": "Todos são de nível 1 e têm loot equivalente.",
+        "scene": "Quatro miniaturas equivalentes do posto, identificadas apenas como diagramas. Não colocar pontos em um mapa fictício nem desenhar um posto maior com recompensa aparentemente superior.",
+        "labels": "4 postos | Nível 1"
+      },
+      {
+        "title": "Bots e zumbis defendem a área",
+        "text": "Prepare-se para enfrentar os defensores.",
+        "scene": "Cena simples de aproximação com os dois tipos de inimigo. O texto não define arma, quantidade de bots ou obrigação de eliminar todos para abrir a porta.",
+        "labels": "Bots | Zumbis"
+      },
+      {
+        "title": "Leve o Cartão do Posto Militar",
+        "text": "Ele é necessário para abrir a sala de recompensa.",
+        "scene": "Relacionar cartão à porta da sala e à recompensa atrás dela. A arte do cartão e da porta deve vir de referência real, se houver. Um esquema neutro pode explicar a relação sem fingir uma captura do jogo.",
+        "labels": "Cartão do Posto Militar | Sala de recompensa"
+      }
+    ],
+    "avoid": [
+      "Não ensinar que o cartão cai de qualquer bot. A fonte final ainda não foi fechada.",
+      "Não inventar uma trava de matar todos os defensores.",
+      "Não criar nomes, coordenadas ou diferenças de loot entre os quatro postos."
+    ],
+    "pending": [
+      "Fonte final do cartão e aparência real do item.",
+      "Locais dos quatro postos, porta correta e interação de abertura.",
+      "Loot detalhado e cooldown."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Postos Militares",
+      "subtitle": "Como funciona",
+      "scene": "Silhueta de posto e sala de recompensa fechada, com uma representação neutra do cartão. Não criar um modelo de cartão oficial nem um mapa de localização. A capa identifica a atividade sem explicar a obtenção do item.",
+      "counted_as_step": false
+    }
+  },
+  {
+    "name": "Banco",
+    "slug": "05_Banco",
+    "scope": "Item inicial, duração e regra de permanência ou cancelamento.",
+    "objective": "Explicar que precisa haver alguém na área durante o roubo, mesmo se o iniciador sair.",
+    "source": "Revisão da reunião: chave de grifo consumida; cinco minutos; raio de dez metros; ondas de bots; cancela se todos saem. Não foi confirmado vínculo a um grupo formal.",
+    "cards": [
+      {
+        "title": "Comece com a chave de grifo",
+        "text": "O item é consumido ao iniciar o roubo.",
+        "scene": "Chave de grifo em destaque e relação com o início do evento. Não mostrar marreta. Não apontar um alvo específico no banco sem referência confirmada.",
+        "labels": "Chave de grifo"
+      },
+      {
+        "title": "Mantenha alguém na área",
+        "text": "O roubo dura 5 minutos, com ondas de bots. O raio de permanência é de 10 metros.",
+        "scene": "Diagrama de uma área circular e uma pessoa dentro, com as medidas em chamadas. Usar ícone de relógio com “5 min”, sem inventar um cronômetro real. Bots aparecem em segundo plano para mostrar as ondas. Não escolher como centro uma mesa, cofre ou NPC desconhecido.",
+        "labels": "5 min | Raio de 10 m"
+      },
+      {
+        "title": "Quem iniciou pode sair",
+        "text": "O roubo continua se outra pessoa permanecer na área.",
+        "scene": "Dois momentos: iniciador sai, outra pessoa continua dentro. Identificar uma relação entre permanência e continuidade. Não usar cores iguais para exigir grupo formal nem sugerir que qualquer pessoa distante sustenta o evento.",
+        "labels": "Uma pessoa fica | Roubo continua"
+      },
+      {
+        "title": "Se todos saírem, cancela",
+        "text": "Não deixe a área vazia durante o roubo.",
+        "scene": "Contrastar área com alguém dentro e área vazia. Cancelamento deve ser marcado por X ou texto, nunca por uma caixa de dinheiro entregue. Ondas de inimigos podem aparecer de modo secundário.",
+        "labels": "Área vazia | Roubo cancelado"
+      }
+    ],
+    "avoid": [
+      "Não chamar as pessoas de membros de um grupo obrigatório.",
+      "Não inventar o ponto central do raio nem o alvo de uso da chave.",
+      "Não ilustrar pagamento automático, valor ou canal de recebimento desconhecido."
+    ],
+    "pending": [
+      "Alvo e interação para usar a chave; referência exata da área.",
+      "Como receber a recompensa; valores e cooldowns.",
+      "Eventuais condições de grupo formal."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Banco",
+      "subtitle": "Como funciona",
+      "scene": "Fachada genérica de banco e uma chave de grifo reconhecível como elemento de apoio. Não usar marreta, valores de dinheiro, cronômetro ou raio: esses detalhes ficam nas páginas internas.",
+      "counted_as_step": false
+    }
+  },
+  {
+    "name": "Galpão",
+    "slug": "06_Galpao",
+    "scope": "Retirada do veículo, destino de venda e consequência do prazo.",
+    "objective": "Explicar que o veículo é aleatório, deve ser vendido e desaparece ao fim do prazo.",
+    "source": "Revisão da reunião: pé de cabra abre galpão; veículo aleatório; venda no desmanche do airfield; valor varia; veículo desaparece ao vencer o prazo. Dez minutos e seguranças não foram tratados como configuração final.",
+    "cards": [
+      {
+        "title": "Abra com o pé de cabra",
+        "text": "Use o item na porta e aguarde a abertura.",
+        "scene": "Pé de cabra ligado à porta do galpão. Representar espera por um símbolo sem duração numérica. Não desenhar tecla ou abertura instantânea como regra.",
+        "labels": "Pé de cabra | Porta do galpão"
+      },
+      {
+        "title": "Retire o veículo",
+        "text": "O veículo recebido é aleatório.",
+        "scene": "Mostrar a porta aberta e uma possibilidade de veículo. Outras silhuetas podem ser opções esquemáticas sem prometer modelos. Não desenhar escolhe-o-seu-veículo ou um catálogo.",
+        "labels": "Veículo aleatório"
+      },
+      {
+        "title": "Venda no desmanche do airfield",
+        "text": "Conclua a venda antes do prazo. O valor depende do veículo.",
+        "scene": "Relacionar veículo, deslocamento e venda no desmanche. Escrever o destino confirmado; não desenhar coordenadas, estrada real, preço ou botão de venda.",
+        "labels": "Desmanche do airfield | Venda"
+      },
+      {
+        "title": "O prazo acabou?",
+        "text": "O veículo desaparece, mesmo se você estiver dentro.",
+        "scene": "Antes e depois: carro presente com jogador, depois contorno vazio do carro com indicação de desaparecimento. Não mostrar explosão ou morte do jogador. Relógio sem número, pois o prazo final ainda falta.",
+        "labels": "Prazo encerrado | Veículo desaparece"
+      }
+    ],
+    "avoid": [
+      "Não imprimir “10 minutos” como prazo definitivo.",
+      "Não inserir seguranças como inimigos já confirmados.",
+      "Não prometer modelo de veículo, preço ou morte do jogador no desaparecimento."
+    ],
+    "pending": [
+      "Local e porta do galpão; ponto do desmanche e interação de venda.",
+      "Prazo final e ação que inicia a contagem; duração da abertura.",
+      "Valores, cooldown e situação final dos seguranças."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Galpão",
+      "subtitle": "Como funciona",
+      "scene": "Porta de galpão, pé de cabra e silhueta simples de um veículo. Composição única, sem catálogo de carros. Não prometer um modelo de veículo nem desenhar seguranças ainda não confirmados.",
+      "counted_as_step": false
+    }
+  },
+  {
+    "name": "Madeireira",
+    "slug": "07_Madeireira",
+    "scope": "Habilitação, retirada do caminhão, opção de pedreira e venda.",
+    "objective": "Explicar que estacionar o caminhão não conclui a venda.",
+    "source": "Revisão da reunião: Habilitação de Caminhão apresentada no escritório da missão; caminhão caçamba para uma das duas pedreiras; estacionar e vender ao trader antes do prazo.",
+    "cards": [
+      {
+        "title": "Leve a Habilitação de Caminhão",
+        "text": "Apresente o item no escritório da missão na madeireira.",
+        "scene": "Relacionar habilitação e escritório. Pedir referência real do item; não desenhar uma CNH comum com dados pessoais nem ensinar uma tecla não confirmada.",
+        "labels": "Habilitação de Caminhão | Escritório da missão"
+      },
+      {
+        "title": "Retire o caminhão caçamba",
+        "text": "Leve-o a uma das duas pedreiras.",
+        "scene": "Caminhão caçamba e bifurcação esquemática para dois destinos equivalentes. Não inventar nomes, posições ou cores de marcadores. Não desenhar carga de madeira ou minério como requisito da missão.",
+        "labels": "Pedreira 1 | Pedreira 2"
+      },
+      {
+        "title": "Estacione no ponto de entrega",
+        "text": "Parar o caminhão ainda não conclui a venda.",
+        "scene": "Mostrar caminhão estacionado num ponto genérico de entrega e uma indicação “Ainda falta vender”. Não sugerir que qualquer lugar da pedreira é válido.",
+        "labels": "Ponto de entrega | Ainda falta vender"
+      },
+      {
+        "title": "Faça a venda na pedreira",
+        "text": "Venda pelo vendedor antes do fim do prazo.",
+        "scene": "Veículo no ponto e relação clara com o vendedor que recebe a venda. Mostrar conclusão da venda, sem valor ou interface fictícia. O timer, se usado, não traz minutos.",
+        "labels": "Vendedor da pedreira | Venda"
+      }
+    ],
+    "avoid": [
+      "Não prometer habilitação em qualquer Olga destruído.",
+      "Não confundir estacionar com vender nem vender carga com vender o caminhão.",
+      "Não aplicar o desaparecimento do Galpão a este caminhão; isso não foi confirmado."
+    ],
+    "pending": [
+      "Madeireira, escritório, duas pedreiras, pontos e vendedores identificáveis.",
+      "Interação de início e de venda; prazo final e início da contagem.",
+      "Consumo ou reutilização da habilitação, valores e cooldown."
+    ],
+    "cover": {
+      "width": 1080,
+      "height": 1080,
+      "title": "Madeireira",
+      "subtitle": "Como funciona",
+      "scene": "Caminhão caçamba como foco e uma silhueta discreta de ambiente industrial. Não desenhar carga de madeira ou minério como requisito nem reproduzir uma rota fictícia entre as pedreiras.",
+      "counted_as_step": false
+    }
+  }
+]

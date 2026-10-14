@@ -52,3 +52,14 @@ A [matriz de produção](conhecimento/05_producao_e_aprovacoes.md) passa a refle
 ## Organização por projeto | 13/10/2026
 
 Um repositório privado por projeto. Os chats do mesmo projeto compartilham sua base. Chats avulsos ficam fora do GitHub. Nesta base, somente documentação e contexto pertinentes ao Black Bear. [Regra de organização](ORGANIZACAO_POR_PROJETO.md).
+
+
+## Atualização de 14/10/2026
+
+- [Decisões atuais, Mercenários e entregas de tutoriais](conhecimento/09_decisoes_e_entregas_2026-10-14.md).
+- [PDF de 21 páginas dos briefings](arquivo/tutoriais/briefings_para_Black_2026-10-14/Black_Bear_briefings_para_Black.pdf).
+- [Textos editáveis e direções de arte](arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/Briefings_completos.md).
+- [Dossiê original de Roteiros AIDA Black Bear](arquivo/comunicacao/dossies_recuperados/black_bear_dossie_roteiros_aida_transcricoes_dayz_2026-09-21.md).
+- [Origem e hashes dos novos arquivos](auditoria/arquivos_originais_recuperados_2026-10-14.json).
+
+A retomada automática central foi reautorizada pela usuária em 14/10 e está ativa até concluir esta consolidação. Não confundir retomada desta tarefa com sincronização permanente de todos os chats.

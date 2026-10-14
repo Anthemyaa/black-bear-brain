@@ -7,9 +7,10 @@
       "Regras de factualidade e continuidade",
       "Produção editorial atual",
       "Preservação",
-      "Escopo do repositório"
+      "Escopo do repositório",
+      "Decisões humanas mais recentes"
     ],
-    "text_characters": 3103
+    "text_characters": 3656
   },
   {
     "path": "arquivo/bot/codigo/design-qa.md",
@@ -58,6 +59,523 @@
       "Antes de colocar no servidor"
     ],
     "text_characters": 6292
+  },
+  {
+    "path": "arquivo/bot/historico_exportado.txt",
+    "title": "# Bot IA Discord",
+    "headings": [
+      "Bot IA Discord",
+      "Comparação prática",
+      "Arquitetura recomendada",
+      "Cuidados importantes",
+      "Estrutura recomendada",
+      "Vantagens para vocês",
+      "Principal desvantagem",
+      "Cuidados obrigatórios",
+      "Minha recomendação final"
+    ],
+    "text_characters": 411770
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_01_Como_curar_a_gripe_no_DayZ.txt.txt",
+    "title": "00:00:00:01 - 00:00:22:07",
+    "headings": [],
+    "text_characters": 913
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_02_Como_acertar_mais_tiros_no_DayZ..._dayz_shorts.txt.txt",
+    "title": "Here's how to hit more shots in DayZ. First off, when you're sniping, don't take those shots you know you're not going to hit. Unless you've already given away your position, you need to be patient an",
+    "headings": [],
+    "text_characters": 695
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_03_Easter_Egg_no_DayZ.txt.txt",
+    "title": "00:00:00:01 - 00:00:15:08",
+    "headings": [],
+    "text_characters": 627
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_04_10_dicas_de_DayZ_que_voce_provavelmente_nao_sabia.txt.txt",
+    "title": "10 Evil Daisy Tips You Probably Don't Know If you stand on a prone player, they can't stand up. A landmine and a chem grenade make a deadly combination. The victim will wake up from being unconscious ",
+    "headings": [],
+    "text_characters": 932
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_05_Como_curar_a_colera_no_DayZ.txt.txt",
+    "title": "El cólera puedes llegar a contraerlo por las siguientes causas. Entre ellas están beber de ríos, estanques o lagos contaminados o de botellas de agua o cantimploras desconocidas. Los síntomas del cóle",
+    "headings": [],
+    "text_characters": 924
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_06_As_melhores_dicas_para_iniciantes_no_DayZ_shorts_dayz.txt.txt",
+    "title": "Essas são as melhores dicas para iniciantes no DayZ. Para se localizar, basta encontrar essas placas na entrada ou saída da cidade mais próxima que você nasceu e para saber em qual cidade você está, p",
+    "headings": [],
+    "text_characters": 839
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_07_12_novas_dicas_malignas_de_DayZ.txt.txt",
+    "title": "12 New evil daisy tips knock someone out in a toxic zone and then steal their gas mask quick draw guns off the floor to escape sticky situations break an infinite amount of legs with the crossbow beco",
+    "headings": [],
+    "text_characters": 940
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_08_Como_parar_de_acumular_loot_no_DayZ.txt.txt",
+    "title": "00:00:00:04 - 00:00:17:07",
+    "headings": [],
+    "text_characters": 901
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_09_Como_fazer_uma_fogueira_facil_no_DayZ.txt.txt",
+    "title": "Para prender la chimenea o craftear una hoguera deberás encontrar un palo largo en los alrededores cualquier repusto, dividirlo en 3 cachos y añadir o combinar un elemento que prenda fácil bien sea un",
+    "headings": [],
+    "text_characters": 550
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_10_As_melhores_dicas_para_iniciantes_no_DayZ_shorts_dayz.txt.txt",
+    "title": "Essas são as melhores dicas para iniciantes no DayZ. Para se localizar, basta saber em qual cidade você está. Para isso, encontre essas placas na entrada ou saída da cidade mais próxima que você nasce",
+    "headings": [],
+    "text_characters": 763
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_11_10_dicas_que_voce_precisa_saber.txt.txt",
+    "title": "Ten more Evil Daisy tips you need to know. Put a grenade in someone's pocket and run away. Sneeze in players'faces to share your illness with them. Hide in zombie corpses and ambush players. Cut up yo",
+    "headings": [],
+    "text_characters": 938
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_12_3_dicas_que_voce_provavelmente_nao_sabia_sobre_DayZ..._dayz_shorts.txt.txt",
+    "title": "Here's three tips you probably didn't know in day z number one you can actually reload slightly faster by crouching up and down because sometimes it'll load two bullets into a mag in very quick succes",
+    "headings": [],
+    "text_characters": 474
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_13_10_dicas_de_DayZ_que_voce_precisa_saber.txt.txt",
+    "title": "Ten more Evil Daisy tips you need to know. Put a grenade in someone's pocket and run away. Sneeze in players'faces to share your illness with them. Hide in zombie corpses and ambush players. Cut up yo",
+    "headings": [],
+    "text_characters": 938
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_14_As_melhores_dicas_de_DayZ_que_provavelmente_voce_nao_conhece..._shorts_dayz.txt.txt",
+    "title": "10 Dicas sobre DayZ que provavelmente você não conhece. Diferente de muitos lugares, nesses galpões você pode criar uma fogueira escondida. Além de poder usar um curativo ou retalho para se curar, tam",
+    "headings": [],
+    "text_characters": 772
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/0378a48b-188f-4afe-aff5-25c22af8fbb8/01a012b5-f657-780a-bac6-d47118fa1a7b_15_O_que_significa_esse_som_no_DayZ.txt.txt",
+    "title": "00:00:00:04 - 00:00:17:40",
+    "headings": [],
+    "text_characters": 406
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/01a0266b-fd71-7ff8-9d81-41801d11a34b_01_O_Humvee_e_o_veiculo_mais_superestimado_do_DayZ..._dayz_shorts.txt.txt",
+    "title": "(Transcrito por TurboScribe. Atualize para Ilimitado para remover esta mensagem.)",
+    "headings": [],
+    "text_characters": 948
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/01a0266b-fd71-7ff8-9d81-41801d11a34b_02_Os_melhores_craftings_que_voce_precisa_conhecer_no_DayZ_shorts_dayz.txt.txt",
+    "title": "(Transcrito por TurboScribe. Atualize para Ilimitado para remover esta mensagem.)",
+    "headings": [],
+    "text_characters": 1023
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/01a0266b-fd71-7ff8-9d81-41801d11a34b_03_Heres_Why_You_Should_Never_Combat_Log_in_DayZ..._dayz_shorts.txt.txt",
+    "title": "(Transcrito por TurboScribe. Atualize para Ilimitado para remover esta mensagem.)",
+    "headings": [],
+    "text_characters": 219
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/01a0266b-fd71-7ff8-9d81-41801d11a34b_04_Como_CURAR_la_SALMONELLA_en_DAYZ_Enfermedades_y_Curas_DAYZ_2024_dayz.txt.txt",
+    "title": "(Transcrito por TurboScribe. Atualize para Ilimitado para remover esta mensagem.)",
+    "headings": [],
+    "text_characters": 1143
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/1e2b0ebb-70ca-4c9a-b6f8-55fd7c781e28/01a0266b-fd71-7ff8-9d81-41801d11a34b_05_This_Sight_Has_a_Hidden_Feature_in_DayZ..._dayz_shorts.txt.txt",
+    "title": "(Transcrito por TurboScribe. Atualize para Ilimitado para remover esta mensagem.)",
+    "headings": [],
+    "text_characters": 682
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/281ec289-77a0-4524-852b-c9cb5c34a2a6/019f9152-eac9-75ef-a8ef-ee9c896c0c13_01_Funcoes_-_Editor_de_video_-_Zvonyet.md.txt",
+    "title": "# FUNÇÕES DO EDITOR DE VÍDEO",
+    "headings": [
+      "FUNÇÕES DO EDITOR DE VÍDEO",
+      "PROPÓSITO DA FUNÇÃO",
+      "1. PRODUÇÃO AUDIOVISUAL",
+      "2. PRODUÇÃO GRÁFICA",
+      "3. PADRÃO VISUAL E IDENTIDADE",
+      "4. FLUXO DE TRABALHO",
+      "5. AUTONOMIA DE DECISÃO",
+      "HIERARQUIA"
+    ],
+    "text_characters": 2635
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/281ec289-77a0-4524-852b-c9cb5c34a2a6/019f9152-eac9-75ef-a8ef-ee9c896c0c13_02_Funcoes_-_Estrategista_de_conteudo_-_Kodama.md.txt",
+    "title": "# FUNÇÕES DO ESTRATEGISTA DE CONTEÚDO",
+    "headings": [
+      "FUNÇÕES DO ESTRATEGISTA DE CONTEÚDO",
+      "PROPÓSITO DA FUNÇÃO",
+      "1. ESTRATÉGIA E DIREÇÃO",
+      "2. PLANEJAMENTO E CALENDÁRIO",
+      "3. ACIONAMENTO E ACOMPANHAMENTO DA PRODUÇÃO",
+      "4. RELAÇÃO COM COMUNIDADE E CRIADORES",
+      "5. MÉTRICAS E ANÁLISE",
+      "6. AUTONOMIA DE DECISÃO",
+      "HIERARQUIA"
+    ],
+    "text_characters": 3691
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/281ec289-77a0-4524-852b-c9cb5c34a2a6/019f9152-eac9-75ef-a8ef-ee9c896c0c13_03_Funcoes_-_Curador_da_Comunidade_-_Nitsah.md.txt",
+    "title": "# FUNÇÕES DO CURADOR DA COMUNIDADE",
+    "headings": [
+      "FUNÇÕES DO CURADOR DA COMUNIDADE",
+      "PROPÓSITO DA FUNÇÃO",
+      "1. RECEPÇÃO E INTEGRAÇÃO",
+      "2. RELACIONAMENTO E PRESENÇA",
+      "3. PESQUISA DE CAMPO E ESCUTA",
+      "4. REPASSE DA INFORMAÇÃO",
+      "5. PROPOSTAS E IDEIAS",
+      "6. AUTONOMIA DE DECISÃO",
+      "HIERARQUIA"
+    ],
+    "text_characters": 3746
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/281ec289-77a0-4524-852b-c9cb5c34a2a6/019f9152-eac9-75ef-a8ef-ee9c896c0c13_04_Funcoes_-_Supervisor_de_atendimento_-_NarcoX.md.txt",
+    "title": "# FUNÇÕES DO SUPERVISOR DE ATENDIMENTO",
+    "headings": [
+      "FUNÇÕES DO SUPERVISOR DE ATENDIMENTO",
+      "PROPÓSITO DA FUNÇÃO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. ACOMPANHAMENTO E QUALIDADE DA ADMINISTRAÇÃO",
+      "3. CONDUÇÃO DA EQUIPE",
+      "4. FLUXO DE INFORMAÇÃO E ESCALONAMENTO",
+      "5. AUTONOMIA DE DECISÃO",
+      "6. CONTINUIDADE DO ATENDIMENTO",
+      "7. ABRANGÊNCIA",
+      "HIERARQUIA"
+    ],
+    "text_characters": 5822
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/281ec289-77a0-4524-852b-c9cb5c34a2a6/019f9152-eac9-75ef-a8ef-ee9c896c0c13_05_Quem_procurar_pra_cada_coisa.md.txt",
+    "title": "# QUEM PROCURAR PARA CADA ASSUNTO",
+    "headings": [
+      "QUEM PROCURAR PARA CADA ASSUNTO",
+      "ADMINISTRAÇÃO E ATENDIMENTO",
+      "SEGURANÇA E ANTI-CHEAT",
+      "CONTEÚDO E DIVULGAÇÃO",
+      "PRODUÇÃO DE MÍDIA",
+      "COMUNIDADE E NOVOS JOGADORES",
+      "DESENVOLVIMENTO E SERVIDOR",
+      "COORDENAÇÃO",
+      "COMO FUNCIONA"
+    ],
+    "text_characters": 2039
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/281ec289-77a0-4524-852b-c9cb5c34a2a6/019f917c-296c-7dba-988c-f2a495aabbef_01_Funcoes_-_Curador_da_Comunidade_-_Nitsah.md.txt",
+    "title": "# FUNÇÕES DO CURADOR DA COMUNIDADE",
+    "headings": [
+      "FUNÇÕES DO CURADOR DA COMUNIDADE",
+      "PROPÓSITO DA FUNÇÃO",
+      "1. RECEPÇÃO E INTEGRAÇÃO",
+      "2. RELACIONAMENTO E PRESENÇA",
+      "3. PESQUISA DE CAMPO E ESCUTA",
+      "4. REPASSE DA INFORMAÇÃO",
+      "5. PROPOSTAS E IDEIAS",
+      "6. AUTONOMIA DE DECISÃO",
+      "HIERARQUIA"
+    ],
+    "text_characters": 3675
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/2f383624-0437-4a6b-b87c-fa765c28c830/01a08ce2-5e8a-7684-afd9-d092ebb9b04b_01_Exemplo_Mensagem_DayZ.txt.txt",
+    "title": "🧟 **QUE TAL DAR UMA PASSADA NO NOSSO SERVIDOR DE DAYZ?**",
+    "headings": [],
+    "text_characters": 507
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/2f383624-0437-4a6b-b87c-fa765c28c830/01a08ce2-5e8a-7684-afd9-d092ebb9b04b_02_Exemplo_Mensagem_vip_Rust.txt.txt",
+    "title": "💎 **QUER DEIXAR SUA EXPERIÊNCIA NO RUST AINDA MAIS PRÁTICA?**",
+    "headings": [],
+    "text_characters": 560
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/01a0404a-1831-73a2-92fb-6f2aeba4e834_01_Bohemia_Interactive_e-mail.txt.txt",
+    "title": "Thank you for contacting us. ",
+    "headings": [],
+    "text_characters": 1579
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/01a0404a-1831-73a2-92fb-6f2aeba4e834_02_Resposta_Alan_-_Bohemia_Interactive.txt.txt",
+    "title": "Dear Bohemia Interactive Support Team,",
+    "headings": [],
+    "text_characters": 8857
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/01a0404a-1831-73a2-92fb-6f2aeba4e834_03_Atual_termos_de_doacao.txt.txt",
+    "title": "> # TERMOS DE DOAÇÃO 📜 ",
+    "headings": [
+      "✅ **ACEITAÇÃO DOS TERMOS:**"
+    ],
+    "text_characters": 10980
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/01a041d8-633e-7e87-86ff-261b9536bf02_01_Atual_termos_de_doacao.txt.txt",
+    "title": "> # TERMOS DE DOAÇÃO 📜 ",
+    "headings": [
+      "✅ **ACEITAÇÃO DOS TERMOS:**"
+    ],
+    "text_characters": 10980
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/49d75cb1-2bcd-4e29-bbc8-8c624c016cb3/01a043ff-19d3-7dc0-b6e2-3b4b7d858a30_01_Atual_termos_de_doacao.txt.txt",
+    "title": "> # TERMOS DE DOAÇÃO 📜 ",
+    "headings": [
+      "✅ **ACEITAÇÃO DOS TERMOS:**"
+    ],
+    "text_characters": 10980
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/5c9dd21f-d492-474e-b249-b48ea667d0df/019ff88f-b6a7-721f-96d4-20c30e2e793e_01_VIP_ARMADURA.txt.txt",
+    "title": "VIP ARMADURA:",
+    "headings": [
+      "⭐・ADQUIRA SEU VIP E ELEVE SUA EXPERIÊNCIA NO SERVIDOR!",
+      "🎯 Benefícios do VIP",
+      "🛡️ Armadura com a melhor proteção",
+      "🗺️ Spawn em pontos exclusivos do mapa",
+      "🏠 Spawn em sua base",
+      "🎒 Inventário Seguro — 200 Slots",
+      "🚀 Fila Prioritária",
+      "🔫 Killfeed Personalizado",
+      "⏱️ Mais tempo para recuperar seus Bear Coins em wipes",
+      "🌟 PROMOÇÃO DE LANÇAMENTO!",
+      "De ~~R$109,90~~, por apenas **R$89,90**/mês",
+      "Para adquirir, entre em contato com a administração através do **<#1143229965551292476>**.",
+      "⚠️ Informações Importantes"
+    ],
+    "text_characters": 3084
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/5c9dd21f-d492-474e-b249-b48ea667d0df/019ff88f-b6a7-721f-96d4-20c30e2e793e_02_VIP_OURO.txt.txt",
+    "title": "VIP OURO:",
+    "headings": [
+      "⭐・ADQUIRA SEU VIP E ELEVE SUA EXPERIÊNCIA NO SERVIDOR!",
+      "🎯 Benefícios do VIP",
+      "🗺️ Spawn em pontos exclusivos do mapa",
+      "🏠 Spawn em sua base",
+      "🎒 Inventário Seguro — 200 Slots",
+      "🚀 Fila Prioritária",
+      "🔫 Killfeed Personalizado",
+      "⏱️ Mais tempo para recuperar seus Bear Coins em wipes",
+      "🌟 PROMOÇÃO DE LANÇAMENTO!",
+      "De ~~R$69,90~~, por apenas **R$49,90**/mês",
+      "Para adquirir, entre em contato com a administração através do ** <#1143229965551292476> **.",
+      "⚠️ Informações Importantes"
+    ],
+    "text_characters": 2592
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/5c9dd21f-d492-474e-b249-b48ea667d0df/019ff88f-b6a7-721f-96d4-20c30e2e793e_03_REGRAS_GERAIS.txt.txt",
+    "title": "# 1 - REGRAS GERAIS",
+    "headings": [
+      "1 - REGRAS GERAIS",
+      "2 -DISCORD E COMUNICAÇÃO",
+      "3 - EVENTOS DINÂMICOS",
+      "4 - TRADERS",
+      "5 - REGRAS SOBRE TELAGEM",
+      "QUALQUER TÓPICO ABAIXO RESULTA EM BANIMENTO PERMANENTE.",
+      "CONCORDÂNCIA COM MÉTODOS E REGRAS",
+      "METODO DE TELAGEM UTILIZADO"
+    ],
+    "text_characters": 3861
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/5c9dd21f-d492-474e-b249-b48ea667d0df/019ff88f-b6a7-721f-96d4-20c30e2e793e_04_REGRAS_SERVIDOR.txt.txt",
+    "title": "**1 — REGRAS SOBRE BASES**",
+    "headings": [],
+    "text_characters": 3631
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/5c9dd21f-d492-474e-b249-b48ea667d0df/019ff88f-b6a7-721f-96d4-20c30e2e793e_05_PROCEDIMENTOS.txt.txt",
+    "title": "# 📋 PROVAS E TICKETS",
+    "headings": [
+      "📋 PROVAS E TICKETS",
+      "🚗 VEÍCULOS E HELICÓPTEROS",
+      "🎒 ITENS E INVENTÁRIO",
+      "🏠 BASES",
+      "🌐 BUGS, CONEXÃO E PROBLEMAS TÉCNICOS",
+      "🔄 VENDAS VIA P2P TRADER"
+    ],
+    "text_characters": 6794
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/5c9dd21f-d492-474e-b249-b48ea667d0df/019ff88f-b6a7-721f-96d4-20c30e2e793e_06_IMPULSO_BEAR_COINS.txt.txt",
+    "title": "# IMPULSIONE O SERVIDOR E GANHE 200 BEAR COINS!! 🤑",
+    "headings": [
+      "IMPULSIONE O SERVIDOR E GANHE 200 BEAR COINS!! 🤑"
+    ],
+    "text_characters": 718
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/908c9f39-226d-4233-962d-ba88e9d84115/01a06dd7-805f-7f91-a74a-e3490f03bd37_01_Exemplo_Mensagem_vip_Rust.txt.txt",
+    "title": "💎 **QUER DEIXAR SUA EXPERIÊNCIA NO RUST AINDA MAIS PRÁTICA?**",
+    "headings": [],
+    "text_characters": 560
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/908c9f39-226d-4233-962d-ba88e9d84115/01a06dd7-805f-7f91-a74a-e3490f03bd37_02_Exemplo_Mensagem_DayZ.txt.txt",
+    "title": "🧟 **QUE TAL DAR UMA PASSADA NO NOSSO SERVIDOR DE DAYZ?**",
+    "headings": [],
+    "text_characters": 507
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb28db50-02e1-48ba-9db0-b9f252f2a917/019ecd81-4f40-7f1d-9e21-425b03d8b02c_01_Black_Bear.txt.txt",
+    "title": "Geral:",
+    "headings": [],
+    "text_characters": 313
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_01_Desenvolvedor.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. DESENVOLVIMENTO DE MODS CUSTOMIZADOS",
+      "3. MANUTENÇÃO E CORREÇÃO DE MODS",
+      "4. DOCUMENTAÇÃO TÉCNICA",
+      "5. COMUNICAÇÃO E ALINHAMENTO",
+      "6. AUTONOMIA DE DECISÃO"
+    ],
+    "text_characters": 3711
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_02_Administrador.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. FISCALIZAÇÃO E APLICAÇÃO DE REGRAS",
+      "3. ATENDIMENTO AO JOGADOR E PÓS-VENDA",
+      "4. REGISTRO E COMUNICAÇÃO INTERNA",
+      "5. REALIZAÇÃO DE EVENTOS",
+      "6. ORGANIZAÇÃO E CONSERVAÇÃO DO SERVIDOR",
+      "7. AUTONOMIA DE DECISÃO"
+    ],
+    "text_characters": 5530
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_03_Editor_de_video.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. PRODUÇÃO AUDIOVISUAL",
+      "3. PADRÃO VISUAL E IDENTIDADE",
+      "4. FLUXO DE TRABALHO",
+      "5. AUTONOMIA DE DECISÃO"
+    ],
+    "text_characters": 1869
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_04_Coordenacao.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. VISÃO E DIREÇÃO DO PROJETO",
+      "2. GESTÃO E CONFIGURAÇÃO DO SERVIDOR",
+      "3. GESTÃO DA EQUIPE E DIRECIONAMENTO",
+      "4. GESTÃO FINANCEIRA",
+      "5. NEGOCIAÇÕES E PARCERIAS EXTERNAS",
+      "6. CONTROLE DE QUALIDADE E APROVAÇÕES",
+      "7. DESENVOLVIMENTO E EVOLUÇÃO DO PROJETO",
+      "8. ACOMPANHAMENTO DA EQUIPE"
+    ],
+    "text_characters": 4432
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_05_Estrategista_de_conteudo.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. ESTRATÉGIA E DIREÇÃO",
+      "2. PLANEJAMENTO E CALENDÁRIO",
+      "3. ACIONAMENTO E ACOMPANHAMENTO DA PRODUÇÃO",
+      "4. RELAÇÃO COM COMUNIDADE E CRIADORES",
+      "5. MÉTRICAS E ANÁLISE",
+      "6. AUTONOMIA DE DECISÃO"
+    ],
+    "text_characters": 3437
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_06_Analista_de_seguranca.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. MONITORAMENTO E INVESTIGAÇÃO PROATIVA",
+      "3. PROCESSO DE VERIFICAÇÃO (SCREENSHARE)",
+      "4. APLICAÇÃO DE PUNIÇÕES E REGISTRO",
+      "5. COMUNICAÇÃO INTERNA",
+      "6. AUTONOMIA DE DECISÃO",
+      "7. ACÚMULO COM A FUNÇÃO DE ADMINISTRADOR"
+    ],
+    "text_characters": 5030
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_07_Streamer_oficial.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. PRODUÇÃO DE CONTEÚDO",
+      "2. FORNECIMENTO DE MATERIAL AO SERVIDOR",
+      "3. ALINHAMENTO COM A ESTRATÉGIA DE CONTEÚDO",
+      "4. PARTICIPAÇÃO EM EVENTOS",
+      "5. SORTEIOS E AÇÕES COMUNITÁRIAS",
+      "6. PRESENÇA NO DISCORD",
+      "7. EXCLUSIVIDADE E COMPROMETIMENTO",
+      "8. AUTONOMIA DE DECISÃO"
+    ],
+    "text_characters": 3619
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_08_Curador_da_Comunidade.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. RECEPÇÃO E INTEGRAÇÃO",
+      "2. RELACIONAMENTO E PRESENÇA",
+      "3. PESQUISA DE CAMPO E ESCUTA",
+      "4. REPASSE DA INFORMAÇÃO",
+      "5. PROPOSTAS E IDEIAS",
+      "6. AUTONOMIA DE DECISÃO",
+      "7. APOIO ÀS DEMAIS ÁREAS"
+    ],
+    "text_characters": 3993
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcaa7-f433-72fb-8df8-67055dd1ca47_09_Supervisor_de_atendimento.md.txt",
+    "title": "## PROPÓSITO DA FUNÇÃO",
+    "headings": [
+      "PROPÓSITO DA FUNÇÃO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. ACOMPANHAMENTO E QUALIDADE DA ADMINISTRAÇÃO",
+      "3. CONDUÇÃO DA EQUIPE",
+      "4. FLUXO DE INFORMAÇÃO E ESCALONAMENTO",
+      "5. AUTONOMIA DE DECISÃO",
+      "6. CONTINUIDADE DO ATENDIMENTO",
+      "7. ABRANGÊNCIA"
+    ],
+    "text_characters": 5467
+  },
+  {
+    "path": "arquivo/claude/anexos_textuais/bb3faa8e-3763-49e6-a55e-52ce67c8bb51/019fcab4-f218-7a2d-a96d-c3a402a0222b_01_Programa_de_Criadores_Black_Bear.rtf.txt",
+    "title": "Programa de Criadores Black Bear",
+    "headings": [],
+    "text_characters": 1837
   },
   {
     "path": "arquivo/claude/conversas/0378a48b-188f-4afe-aff5-25c22af8fbb8/registro.md",
@@ -441,9 +959,7 @@
       "O que não pode aparecer",
       "QR code",
       "Cores",
-      "Antes de aprovar",
-      "Usuária | 2026-09-10T23:17:06.544974Z",
-      "Assistente | 2026-09-10T23:17:59.878227Z"
+      "Antes de aprovar"
     ],
     "text_characters": 100546
   },
@@ -829,104 +1345,7 @@
       "Assistente | 2026-08-20T01:02:01.971082Z",
       "Usuária | 2026-08-20T01:02:53.599318Z",
       "Assistente | 2026-08-20T01:03:01.854761Z",
-      "Usuária | 2026-08-20T01:05:22.897035Z",
-      "Assistente | 2026-08-20T01:05:36.091498Z",
-      "▸ LEIA-ME",
-      "▸ INFORMAÇÕES",
-      "▸ DOAÇÕES",
-      "▸ APOIE O CHERNARUS",
-      "▸ SUPORTE",
-      "▸ CALL",
-      "▸ STREAMERS",
-      "▸ CHERNARUS",
-      "▸ CHERNARUS (voz)",
-      "Nome das categorias",
-      "Usuária | 2026-08-20T01:06:02.613274Z",
-      "Assistente | 2026-08-20T01:06:14.398263Z",
-      "▸ LEIA-ME",
-      "▸ INFORMAÇÕES",
-      "▸ DOAÇÕES",
-      "▸ APOIE O CHERNARUS",
-      "▸ SUPORTE",
-      "▸ CALL",
-      "▸ STREAMERS",
-      "▸ CHERNARUS",
-      "▸ CHERNARUS (voz)",
-      "Nome das categorias",
-      "Usuária | 2026-08-20T01:06:32.166550Z",
-      "Assistente | 2026-08-20T01:07:28.645943Z",
-      "▸ LEIA-ME",
-      "▸ INFORMAÇÕES",
-      "▸ DOAÇÕES",
-      "▸ APOIE O CHERNARUS",
-      "▸ SUPORTE",
-      "▸ CALL",
-      "▸ STREAMERS",
-      "▸ CHERNARUS",
-      "▸ CHERNARUS (voz)",
-      "Nome das categorias",
-      "Usuária | 2026-08-20T01:08:24.671225Z",
-      "Assistente | 2026-08-20T01:08:58.707516Z",
-      "▸ LEIA-ME",
-      "▸ INFORMAÇÕES",
-      "▸ DOAÇÕES",
-      "▸ APOIE O CHERNARUS",
-      "▸ SUPORTE",
-      "▸ CALL",
-      "▸ STREAMERS",
-      "▸ CHERNARUS",
-      "▸ CHERNARUS (voz)",
-      "Nome das categorias",
-      "Usuária | 2026-08-20T01:10:18.876003Z",
-      "Assistente | 2026-08-20T01:10:29.339124Z",
-      "Usuária | 2026-08-20T01:11:02.626919Z",
-      "Assistente | 2026-08-20T01:11:10.253645Z",
-      "▸ LEIA-ME",
-      "▸ INFORMAÇÕES",
-      "▸ DOAÇ",
-      "Usuária | 2026-08-20T01:11:17.076860Z",
-      "Assistente | 2026-08-20T01:11:43.931520Z",
-      "▸ LEIA-ME",
-      "▸ INFORMAÇÕES",
-      "▸ DOAÇÕES",
-      "▸ APOIE O CHERNARUS",
-      "▸ SUPORTE",
-      "▸ CALL",
-      "▸ STREAMERS",
-      "▸ CHERNARUS",
-      "▸ CHERNARUS (voz)",
-      "Nome das categorias",
-      "Usuária | 2026-08-20T01:24:10.799223Z",
-      "Assistente | 2026-08-20T01:24:13.344779Z",
-      "Usuária | 2026-08-20T01:32:16.954548Z",
-      "Assistente | 2026-08-20T01:32:22.595275Z",
-      "Usuária | 2026-08-20T01:35:50.996650Z",
-      "Assistente | 2026-08-20T01:36:04.720477Z",
-      "▸ CHERNARUS (texto)",
-      "▸ CHERNARUS (voz)",
-      "Usuária | 2026-08-20T01:37:07.995859Z",
-      "Assistente | 2026-08-20T01:37:19.632593Z",
-      "▸ CHERNARUS (texto)",
-      "▸ CHERNARUS (voz)",
-      "Usuária | 2026-08-20T01:49:36.402514Z",
-      "Assistente | 2026-08-20T01:49:49.430649Z",
-      "1. Manter o canal, com seta",
-      "2. Manter o canal, como linha divisória",
-      "3. Excluir o canal",
-      "Usuária | 2026-08-20T01:51:14.551161Z",
-      "Assistente | 2026-08-20T01:51:16.894962Z",
-      "Usuária | 2026-08-20T01:52:36.180053Z",
-      "Assistente | 2026-08-20T01:52:37.337734Z",
-      "Usuária | 2026-08-20T01:54:57.171392Z",
-      "Assistente | 2026-08-20T01:55:10.326333Z",
-      "Categoria COVIL DO URSO",
-      "Linhas divisórias das categorias",
-      "Usuária | 2026-08-20T01:56:40.317619Z",
-      "Assistente | 2026-08-20T01:56:50.303816Z",
-      "Usuária | 2026-08-20T01:58:00.985462Z",
-      "Assistente | 2026-08-20T01:58:06.748994Z",
-      "Usuária | 2026-08-20T22:19:42.514949Z",
-      "Assistente | 2026-08-20T22:19:45.307146Z"
+      "Usuária | 2026-08-20T01:05:22.897035Z"
     ],
     "text_characters": 76503
   },
@@ -1337,6 +1756,98 @@
     "text_characters": 182
   },
   {
+    "path": "arquivo/comunicacao/dossies_recuperados/black_bear_dossie_roteiros_aida_transcricoes_dayz_2026-09-21.md",
+    "title": "# Dossiê documental — Black Bear — roteiros AIDA a partir de transcrições DayZ",
+    "headings": [
+      "Dossiê documental — Black Bear — roteiros AIDA a partir de transcrições DayZ",
+      "1. Escopo desta recuperação",
+      "2. Resultado geral da recuperação",
+      "2.1 Conteúdo textual do chat atual",
+      "2.2 Anexos enviados no chat",
+      "2.3 Estado dos anexos nesta recuperação",
+      "3. Documentação importada do Claude localizada",
+      "3.1 `memoria-claude-izabella-villar-2026-09-15.md`",
+      "3.2 `Black_Bear_Diretrizes_Legendas_DayZ.md`",
+      "3.3 `CONTEXTO_PROJETO_CRIACAO_DE_HABILIDADES.md`",
+      "3.4 Documento histórico chamado `O que aprendemos - Claude`",
+      "4. Cronologia do chat atual",
+      "4.1 21/09/2026 — pedido inicial da Iza",
+      "4.2 21/09/2026 — análise editorial inicial do assistente",
+      "4.3 21/09/2026 — pedido da Iza sobre formato de entrega",
+      "4.4 21/09/2026 — sete roteiros produzidos pelo assistente",
+      "Roteiro 1 — Sacar a arma sem fazer barulho",
+      "Roteiro 2 — Como saber se alguém é amigável",
+      "Roteiro 3 — Use um capacete como isca",
+      "Roteiro 4 — Você não precisa encontrar uma faca",
+      "Roteiro 5 — Quanto seu capacete realmente protege?",
+      "Roteiro 6 — Você está ignorando a Mlock 91",
+      "Roteiro 7 — Bem vindo ao DayZ",
+      "5. Conteúdo recuperado dos materiais de referência",
+      "5.1 `Como-Ser-Silencioso-DayZ-Dicas-4.pdf`",
+      "5.2 `A-DayZ-TIP.pdf`",
+      "5.3 `This DayZ tip is so dumb….pdf`",
+      "5.4 `TODOS los CRAFTEOS de CUCHILLO en DAYZ!.pdf`",
+      "5.5 `Always-Use-Protection-in-DayZ.pdf`",
+      "5.6 `Don't Underestimate This Pistol... ✅.txt`",
+      "5.7 `Welcome to DayZ! 👋.pdf`",
+      "6. Decisões confirmadas neste chat",
+      "7. Propostas e análises que não devem ser confundidas com aprovação",
+      "8. Correções, rejeições e lacunas",
+      "Dentro deste chat",
+      "Vindas de documentação posterior do projeto",
+      "9. Fontes recuperadas integralmente, parcialmente e ausentes",
+      "Integralmente recuperadas",
+      "Parcialmente recuperadas",
+      "Arquivos ou fontes que faltam para uma recuperação byte a byte completa",
+      "10. Observação sobre anexos e links",
+      "11. Síntese operacional para o repositório Black Bear"
+    ],
+    "text_characters": 26052
+  },
+  {
+    "path": "arquivo/drive/Black_Bear.txt",
+    "title": "Narco:",
+    "headings": [],
+    "text_characters": 172
+  },
+  {
+    "path": "arquivo/drive/Funcoes_Black_Bear.txt",
+    "title": "Função: Black Bear - Alan",
+    "headings": [
+      "1. VISÃO E DIREÇÃO DO PROJETO",
+      "2. GESTÃO E CONFIGURAÇÃO DO SERVIDOR",
+      "3. GESTÃO DA EQUIPE E DIRECIONAMENTO",
+      "4. GESTÃO FINANCEIRA",
+      "5. NEGOCIAÇÕES E PARCERIAS EXTERNAS",
+      "6. CONTROLE DE QUALIDADE E APROVAÇÕES",
+      "7. DESENVOLVIMENTO E EVOLUÇÃO DO PROJETO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. GESTÃO DE REDES SOCIAIS",
+      "3. PRODUÇÃO DE CONTEÚDO E MATERIAL GRÁFICO",
+      "4. PROMOÇÕES E CAMPANHAS",
+      "5. RELACIONAMENTO COM STREAMERS E CRIADORES DE CONTEÚDO",
+      "6. GESTÃO E ENGAJAMENTO DA COMUNIDADE",
+      "7. ANÁLISE DE MÉTRICAS E RESULTADOS",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. DESENVOLVIMENTO DE MODS CUSTOMIZADOS",
+      "3. MANUTENÇÃO E CORREÇÃO DE MODS",
+      "4. DOCUMENTAÇÃO TÉCNICA",
+      "5. COMUNICAÇÃO E ALINHAMENTO",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. MONITORAMENTO E INVESTIGAÇÃO PROATIVA",
+      "3. PROCESSO DE VERIFICAÇÃO (SCREENSHARE)",
+      "4. APLICAÇÃO DE PUNIÇÕES E REGISTRO",
+      "5. COMUNICAÇÃO INTERNA",
+      "1. CONHECIMENTO E CAPACITAÇÃO",
+      "2. FISCALIZAÇÃO E APLICAÇÃO DE REGRAS",
+      "3. ATENDIMENTO AO JOGADOR E PÓS-VENDA",
+      "4. REGISTRO E COMUNICAÇÃO INTERNA",
+      "5. REALIZAÇÃO DE EVENTOS",
+      "6. ORGANIZAÇÃO E CONSERVAÇÃO DO SERVIDOR"
+    ],
+    "text_characters": 18937
+  },
+  {
     "path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/guia_reuniao_draft.md",
     "title": "# Black Bear — guia de leitura da reunião de 05/10/2026",
     "headings": [
@@ -1351,6 +1862,24 @@
       "Limites e pontos a conferir"
     ],
     "text_characters": 12217
+  },
+  {
+    "path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revisao_missoes_estaticos.txt",
+    "title": "[01:09:52] qmxhy2tczwfy: Enfim. Dá pra fazer o teaserzinho. E... E eu vou precisar de algumas placas pra algum deles. Então como...",
+    "headings": [],
+    "text_characters": 14643
+  },
+  {
+    "path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revisao_progressao.txt",
+    "title": "[01:58:57] qmxhy2tczwfy: E eles só morrem com porrada, não morrem com tiro.",
+    "headings": [],
+    "text_characters": 5751
+  },
+  {
+    "path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revisao_traders_farms.txt",
+    "title": "[00:51:44] qmxhy2tczwfy: Pode ser que mude alguma coisa depois, mas eu ajusto, eu atualizo vocês se for o caso, tá? Mas vamos lá então.",
+    "headings": [],
+    "text_characters": 14254
   },
   {
     "path": "arquivo/reuniao_e_tutoriais/dados_e_metodo/revision_document.md",
@@ -1417,6 +1946,12 @@
       "Como os materiais anteriores foram tratados"
     ],
     "text_characters": 5290
+  },
+  {
+    "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_complemento_transcricao_progressao.txt",
+    "title": "BLACK BEAR — COMPLEMENTO RECUPERADO DA PROGRESSÃO",
+    "headings": [],
+    "text_characters": 1175
   },
   {
     "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_conferencia_audio_unico.md",
@@ -1547,6 +2082,18 @@
     "text_characters": 10019
   },
   {
+    "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_cronologica.txt",
+    "title": "ESTADO: COMPLETA — seis faixas processadas.",
+    "headings": [],
+    "text_characters": 146755
+  },
+  {
+    "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_por_participante.txt",
+    "title": "ESTADO: COMPLETA — seis faixas processadas.",
+    "headings": [],
+    "text_characters": 126833
+  },
+  {
     "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_tutoriais_eventos_auditoria_v2.md",
     "title": "# Black Bear - auditoria dos tutoriais para iniciantes",
     "headings": [
@@ -1648,6 +2195,12 @@
     "text_characters": 10876
   },
   {
+    "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte1_transcricao_sincronizada.txt",
+    "title": "BLACK BEAR — FALAS ALINHADAS AO VÍDEO 1",
+    "headings": [],
+    "text_characters": 52785
+  },
+  {
     "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte2_alinhamento.md",
     "title": "# Black Bear — segunda parte do vídeo, alinhada à reunião",
     "headings": [
@@ -1662,6 +2215,18 @@
     "text_characters": 11243
   },
   {
+    "path": "arquivo/reuniao_e_tutoriais/documentos/Black_Bear_video_parte2_transcricao_sincronizada.txt",
+    "title": "BLACK BEAR — FALAS ALINHADAS AO VÍDEO 2",
+    "headings": [],
+    "text_characters": 41463
+  },
+  {
+    "path": "arquivo/reuniao_e_tutoriais/entregas/pdf/Black_Bear_revisao_completa_para_Alan.txt",
+    "title": "BLACK BEAR | Revisão para conferência | 06/10/2026",
+    "headings": [],
+    "text_characters": 26563
+  },
+  {
     "path": "arquivo/teasers/documentos/00_LEIA_PRIMEIRO.md",
     "title": "# Black Bear | Continuidade dos teasers PVP e PVE",
     "headings": [
@@ -1674,8 +2239,26 @@
     "text_characters": 6802
   },
   {
+    "path": "arquivo/teasers/documentos/01_complemento_progressao.txt",
+    "title": "BLACK BEAR — COMPLEMENTO RECUPERADO DA PROGRESSÃO",
+    "headings": [],
+    "text_characters": 1175
+  },
+  {
+    "path": "arquivo/teasers/documentos/01_transcricao_cronologica.txt",
+    "title": "ESTADO: COMPLETA — seis faixas processadas.",
+    "headings": [],
+    "text_characters": 146779
+  },
+  {
+    "path": "arquivo/teasers/documentos/01_transcricao_por_participante.txt",
+    "title": "ESTADO: COMPLETA — seis faixas processadas.",
+    "headings": [],
+    "text_characters": 126836
+  },
+  {
     "path": "arquivo/teasers/documentos/02_mapa_factual_PVP_PVE.md",
-    "title": "# Black Bear | Mapa factual para teasers PVP e PVE",
+    "title": "> Atualização humana posterior, incorporada em 14/10/2026: a regra de Mercenários neste mapa é histórica e foi substituída por primeiro acerto em qualquer bot, com claim de grupo quando aplicável. Eli",
     "headings": [
       "Black Bear | Mapa factual para teasers PVP e PVE",
       "1. Resultado e limites da reconstrução",
@@ -1693,7 +2276,7 @@
       "12. Pendências que mudam os teasers",
       "13. Materiais de apoio"
     ],
-    "text_characters": 28893
+    "text_characters": 29226
   },
   {
     "path": "arquivo/teasers/documentos/03_pauta_e_sequencia.md",
@@ -1963,6 +2546,218 @@
     "text_characters": 1976
   },
   {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/00_Identidade_visual.md",
+    "title": "# Black Bear: identidade da série de explicações visuais",
+    "headings": [
+      "Black Bear: identidade da série de explicações visuais",
+      "Capa de cada tutorial",
+      "Ideia central",
+      "Paleta proposta para replicação",
+      "Tipografia",
+      "Grade da peça",
+      "Ilustração e continuidade",
+      "Referências visuais existentes",
+      "O que evitar",
+      "Entrega do Black",
+      "Limite do pacote"
+    ],
+    "text_characters": 7708
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/01_Mercenarios.md",
+    "title": "# Briefing: Mercenários",
+    "headings": [
+      "Briefing: Mercenários",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/5",
+      "Peça 2/5",
+      "Peça 3/5",
+      "Peça 4/5",
+      "Peça 5/5",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 4392
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/02_Airdrop.md",
+    "title": "# Briefing: Airdrop",
+    "headings": [
+      "Briefing: Airdrop",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 3620
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/03_Castelos.md",
+    "title": "# Briefing: Castelos",
+    "headings": [
+      "Briefing: Castelos",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 3497
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/04_Postos_Militares.md",
+    "title": "# Briefing: Postos Militares",
+    "headings": [
+      "Briefing: Postos Militares",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/3",
+      "Peça 2/3",
+      "Peça 3/3",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 3083
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/05_Banco.md",
+    "title": "# Briefing: Banco",
+    "headings": [
+      "Briefing: Banco",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 3523
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/06_Galpao.md",
+    "title": "# Briefing: Galpão",
+    "headings": [
+      "Briefing: Galpão",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 3415
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/07_Madeireira.md",
+    "title": "# Briefing: Madeireira",
+    "headings": [
+      "Briefing: Madeireira",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes"
+    ],
+    "text_characters": 3430
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/08_Atualizacao_Mercenarios.md",
+    "title": "# Atualização de Mercenários - 13/10/2026",
+    "headings": [
+      "Atualização de Mercenários - 13/10/2026"
+    ],
+    "text_characters": 901
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/editaveis/Briefings_completos.md",
+    "title": "# Black Bear: identidade da série de explicações visuais",
+    "headings": [
+      "Black Bear: identidade da série de explicações visuais",
+      "Capa de cada tutorial",
+      "Ideia central",
+      "Paleta proposta para replicação",
+      "Tipografia",
+      "Grade da peça",
+      "Ilustração e continuidade",
+      "Referências visuais existentes",
+      "O que evitar",
+      "Entrega do Black",
+      "Limite do pacote",
+      "Briefing: Mercenários",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/5",
+      "Peça 2/5",
+      "Peça 3/5",
+      "Peça 4/5",
+      "Peça 5/5",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Briefing: Airdrop",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Briefing: Castelos",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Briefing: Postos Militares",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/3",
+      "Peça 2/3",
+      "Peça 3/3",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Briefing: Banco",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Briefing: Galpão",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Briefing: Madeireira",
+      "Capa do tutorial - 1080 x 1080 px",
+      "Peça 1/4",
+      "Peça 2/4",
+      "Peça 3/4",
+      "Peça 4/4",
+      "Cuidados de produção",
+      "Fora do texto público: dados ainda ausentes",
+      "Atualização de Mercenários - 13/10/2026"
+    ],
+    "text_characters": 33585
+  },
+  {
+    "path": "arquivo/tutoriais/briefings_para_Black_2026-10-14/fontes/LICENSE.txt",
+    "title": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+    "headings": [],
+    "text_characters": 4380
+  },
+  {
     "path": "auditoria/COBERTURA_E_LACUNAS.md",
     "title": "# Cobertura, lacunas e critérios da preservação",
     "headings": [
@@ -1975,9 +2770,10 @@
       "O que falta para fechar a preservação histórica integral",
       "Complementos recuperados após o levantamento inicial",
       "Recuperação adicional do Claude | 10/10 a 13/10/2026",
-      "Organização por projeto | 13/10/2026"
+      "Organização por projeto | 13/10/2026",
+      "Complementos e continuidade | 14/10/2026"
     ],
-    "text_characters": 8545
+    "text_characters": 10389
   },
   {
     "path": "conhecimento/01_contexto_do_projeto.md",
@@ -2019,7 +2815,7 @@
       "PVP",
       "Limite de vigência do histórico Claude e decisão posterior"
     ],
-    "text_characters": 5523
+    "text_characters": 5819
   },
   {
     "path": "conhecimento/04_tutoriais_e_discord.md",
@@ -2029,9 +2825,10 @@
       "Objetivo e estrutura",
       "Quando o texto pode ser chamado de tutorial completo",
       "Materiais preservados",
-      "Relação com suporte por IA"
+      "Relação com suporte por IA",
+      "Briefings concluídos em 14/10/2026"
     ],
-    "text_characters": 2607
+    "text_characters": 3150
   },
   {
     "path": "conhecimento/05_producao_e_aprovacoes.md",
@@ -2093,6 +2890,18 @@
       "O que a recuperação ainda não comprova"
     ],
     "text_characters": 8433
+  },
+  {
+    "path": "conhecimento/09_decisoes_e_entregas_2026-10-14.md",
+    "title": "# Decisões e entregas atualizadas | 14/10/2026",
+    "headings": [
+      "Decisões e entregas atualizadas | 14/10/2026",
+      "Mercenários e Airdrop",
+      "Sete briefings de tutoriais para o Black",
+      "Dossiê de Roteiros AIDA Black Bear",
+      "Continuidade desta consolidação"
+    ],
+    "text_characters": 4189
   },
   {
     "path": "conhecimento/bot/arquitetura_dashboard.md",
@@ -2743,7 +3552,7 @@
   },
   {
     "path": "consulta_documental/arquivo/teasers/documentos/02_mapa_factual_PVP_PVE.md",
-    "title": "# Black Bear | Mapa factual para teasers PVP e PVE",
+    "title": "> Atualização humana posterior, incorporada em 14/10/2026: a regra de Mercenários neste mapa é histórica e foi substituída por primeiro acerto em qualquer bot, com claim de grupo quando aplicável. Eli",
     "headings": [
       "Black Bear | Mapa factual para teasers PVP e PVE",
       "1. Resultado e limites da reconstrução",
@@ -2761,7 +3570,7 @@
       "12. Pendências que mudam os teasers",
       "13. Materiais de apoio"
     ],
-    "text_characters": 28811
+    "text_characters": 29144
   },
   {
     "path": "consulta_documental/arquivo/teasers/documentos/03_pauta_e_sequencia.md",
@@ -3019,6 +3828,22 @@
     "text_characters": 12718
   },
   {
+    "path": "conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/complemento_visivel_2026-10-14.md",
+    "title": "# Bot Discord IA Black Bear",
+    "headings": [
+      "Bot Discord IA Black Bear",
+      "Turno 01a1373f-61d2-7370-bcf6-75a3086a7469",
+      "Usuária",
+      "Assistente",
+      "Assistente",
+      "Turno 01a13743-f4b1-7102-bf89-30231b2d7645",
+      "Usuária",
+      "Assistente",
+      "Assistente"
+    ],
+    "text_characters": 2458
+  },
+  {
     "path": "conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/registro.md",
     "title": "# Bot Discord IA Black Bear",
     "headings": [
@@ -3158,6 +3983,35 @@
       "Assistente"
     ],
     "text_characters": 44253
+  },
+  {
+    "path": "conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/complemento_visivel_2026-10-14.md",
+    "title": "# Tutoriais Discord Black Bear",
+    "headings": [
+      "Tutoriais Discord Black Bear",
+      "Turno 01a13743-8b91-7483-8257-c5d344f358f9",
+      "Usuária",
+      "Assistente",
+      "Assistente",
+      "Usuária",
+      "Turno 01a1384d-27ae-74a3-bcb1-9fb1c3ac3300",
+      "Usuária",
+      "Assistente",
+      "Assistente",
+      "Assistente",
+      "Assistente",
+      "Assistente",
+      "Turno 01a1387c-3519-7221-99ee-7dd84005265b",
+      "Usuária",
+      "Assistente",
+      "Assistente",
+      "Turno 01a1387e-7d1d-79d2-894b-94b2da5c246d",
+      "Usuária",
+      "Assistente",
+      "Assistente",
+      "Assistente"
+    ],
+    "text_characters": 11408
   },
   {
     "path": "conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/registro.md",
@@ -3312,20 +4166,7 @@
       "3. Informações para os guias de farms e sistemas",
       "4. Complementos para consultar depois",
       "Prioridade para responder",
-      "Turno 01a11bc8-0f74-74a2-bc97-db1e8b28d169",
-      "Usuária",
-      "Assistente",
-      "Turno 01a11bcc-4466-7ae0-af5b-4edd6a746e05",
-      "Usuária",
-      "Assistente",
-      "Assistente",
-      "Turno 01a11cbc-fdc4-79a0-ae5c-5dbd42e0a1a0",
-      "Usuária",
-      "Assistente",
-      "Assistente",
-      "Turno 01a11cc2-107f-7043-b943-2a9ae646cd5b",
-      "Usuária",
-      "Assistente"
+      "Turno 01a11bc8-0f74-74a2-bc97-db1e8b28d169"
     ],
     "text_characters": 116754
   },
@@ -3428,6 +4269,16 @@
     "text_characters": 125136
   },
   {
+    "path": "conversas/6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d/complemento_visivel_2026-10-14.md",
+    "title": "# Roteiro AIDA Detect",
+    "headings": [
+      "Roteiro AIDA Detect",
+      "Turno ca360563-50f1-4615-b831-de586bffe0f3",
+      "Usuária"
+    ],
+    "text_characters": 1492
+  },
+  {
     "path": "conversas/6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d/registro.md",
     "title": "# Roteiro AIDA Detect",
     "headings": [
@@ -3528,6 +4379,16 @@
     "text_characters": 5197
   },
   {
+    "path": "conversas/6aae8864-7024-83e9-8e18-4b910d45491a/complemento_visivel_2026-10-14.md",
+    "title": "# Legenda AIDA e títulos",
+    "headings": [
+      "Legenda AIDA e títulos",
+      "Turno d031cb28-2af1-438f-afc9-c6c78107c143",
+      "Usuária"
+    ],
+    "text_characters": 1495
+  },
+  {
     "path": "conversas/6aae8864-7024-83e9-8e18-4b910d45491a/registro.md",
     "title": "# Legenda AIDA e títulos",
     "headings": [
@@ -3568,6 +4429,16 @@
     "text_characters": 7592
   },
   {
+    "path": "conversas/6ab08e8f-34f4-83e9-92f3-9224161ffb40/complemento_visivel_2026-10-14.md",
+    "title": "# Criar títulos para vídeo",
+    "headings": [
+      "Criar títulos para vídeo",
+      "Turno 239a5337-7071-49c9-a466-851c3e22effd",
+      "Usuária"
+    ],
+    "text_characters": 1497
+  },
+  {
     "path": "conversas/6ab08e8f-34f4-83e9-92f3-9224161ffb40/registro.md",
     "title": "# Criar títulos para vídeo",
     "headings": [
@@ -3590,6 +4461,43 @@
       "Assistente"
     ],
     "text_characters": 7725
+  },
+  {
+    "path": "conversas/6ab1a50c-99c4-83e9-b3de-196ef6c285b3/complemento_visivel_2026-10-14.md",
+    "title": "# Roteiros AIDA Black Bear",
+    "headings": [
+      "Roteiros AIDA Black Bear",
+      "Turno d4aff8a8-a923-4adc-9757-b51cb5d4393e",
+      "Usuária",
+      "Assistente",
+      "Turno 450c77e8-5734-4f34-81f2-ddfac073beb6",
+      "Usuária",
+      "Assistente",
+      "1. Sacar a arma sem fazer barulho",
+      "2. Como saber se alguém é amigável",
+      "3. Use um capacete como isca",
+      "4. Você não precisa encontrar uma faca",
+      "5. Quanto seu capacete realmente protege?",
+      "6. Você está ignorando a Mlock 91",
+      "7. Bem vindo ao DayZ",
+      "Turno 9761532a-f79d-4872-a46b-d44c175f3b10",
+      "Usuária",
+      "Assistente",
+      "Dossiê do chat",
+      "1. Escopo e origem",
+      "2. O que foi definido editorialmente neste chat",
+      "3. Análise original dos sete materiais",
+      "4. Mudança de formato solicitada pela Iza",
+      "5. Status dos sete roteiros",
+      "6. Documentação importada do Claude realmente localizada",
+      "Exportação literal da memória do Claude",
+      "Diretrizes Black Bear posteriores",
+      "Pesquisa de Roteiros DayZ",
+      "7. `O que aprendemos - Claude`",
+      "8. Estado dos anexos originais",
+      "9. Conclusão documental"
+    ],
+    "text_characters": 28585
   },
   {
     "path": "conversas/6ab1a50c-99c4-83e9-b3de-196ef6c285b3/registro.md",
@@ -3709,6 +4617,16 @@
     "text_characters": 9408
   },
   {
+    "path": "conversas/6ab452d4-a1a0-83e9-83dc-e9b949ded6da/complemento_visivel_2026-10-14.md",
+    "title": "# Briefing para eventos",
+    "headings": [
+      "Briefing para eventos",
+      "Turno 67910df4-ec45-4fc3-8b10-c75022698bfa",
+      "Usuária"
+    ],
+    "text_characters": 1494
+  },
+  {
     "path": "conversas/6ab452d4-a1a0-83e9-83dc-e9b949ded6da/registro.md",
     "title": "# Briefing para eventos",
     "headings": [
@@ -3735,6 +4653,16 @@
     "text_characters": 3955
   },
   {
+    "path": "conversas/6ab663f9-8c1c-83e9-baef-5a6c474a0b77/complemento_visivel_2026-10-14.md",
+    "title": "# Transcrever vídeos",
+    "headings": [
+      "Transcrever vídeos",
+      "Turno 17f925b0-652b-45e1-9a46-da766fb55414",
+      "Usuária"
+    ],
+    "text_characters": 1491
+  },
+  {
     "path": "conversas/6ab663f9-8c1c-83e9-baef-5a6c474a0b77/registro.md",
     "title": "# Transcrever vídeos",
     "headings": [
@@ -3746,6 +4674,16 @@
     "text_characters": 1048
   },
   {
+    "path": "conversas/6ab66484-ae00-83e9-a766-2d33e52801b2/complemento_visivel_2026-10-14.md",
+    "title": "# Transcrição do vídeo",
+    "headings": [
+      "Transcrição do vídeo",
+      "Turno f2c28de9-66ad-4b6e-9edd-8f38aa2d4190",
+      "Usuária"
+    ],
+    "text_characters": 1493
+  },
+  {
     "path": "conversas/6ab66484-ae00-83e9-a766-2d33e52801b2/registro.md",
     "title": "# Transcrição do vídeo",
     "headings": [
@@ -3755,6 +4693,16 @@
       "Assistente"
     ],
     "text_characters": 1180
+  },
+  {
+    "path": "conversas/6ab6ab2d-1b38-83e9-b14d-99d494537f35/complemento_visivel_2026-10-14.md",
+    "title": "# Analisar dashboard do bot",
+    "headings": [
+      "Analisar dashboard do bot",
+      "Turno 22b77234-f13e-4aab-af84-07df406c8469",
+      "Usuária"
+    ],
+    "text_characters": 1498
   },
   {
     "path": "conversas/6ab6ab2d-1b38-83e9-b14d-99d494537f35/registro.md",
@@ -3834,6 +4782,16 @@
     "text_characters": 27990
   },
   {
+    "path": "conversas/6abd8789-85ec-83e8-a3ae-86293b8bc4e0/complemento_visivel_2026-10-14.md",
+    "title": "# Continuar projeto bot",
+    "headings": [
+      "Continuar projeto bot",
+      "Turno 76050b3a-5b17-4999-baec-fca597f04526",
+      "Usuária"
+    ],
+    "text_characters": 1494
+  },
+  {
     "path": "conversas/6abd8789-85ec-83e8-a3ae-86293b8bc4e0/registro.md",
     "title": "# Continuar projeto bot",
     "headings": [
@@ -3861,6 +4819,16 @@
       "Assistente"
     ],
     "text_characters": 5452
+  },
+  {
+    "path": "conversas/6ac1766a-7fbc-83e9-95c4-c63c53999d2d/complemento_visivel_2026-10-14.md",
+    "title": "# Criar título descrição multiformato",
+    "headings": [
+      "Criar título descrição multiformato",
+      "Turno 90db8245-f6bc-4ac5-9cef-02c92a2bbbbc",
+      "Usuária"
+    ],
+    "text_characters": 1508
   },
   {
     "path": "conversas/6ac1766a-7fbc-83e9-95c4-c63c53999d2d/registro.md",
@@ -3908,6 +4876,16 @@
     "text_characters": 14186
   },
   {
+    "path": "conversas/6ac80bba-8f30-83e9-9350-35170782feb5/complemento_visivel_2026-10-14.md",
+    "title": "# Roteiros De Teasers PVP PVE",
+    "headings": [
+      "Roteiros De Teasers PVP PVE",
+      "Turno 6f211a6f-343d-4bfd-9f29-95b05384448f",
+      "Usuária"
+    ],
+    "text_characters": 1500
+  },
+  {
     "path": "conversas/6ac80bba-8f30-83e9-9350-35170782feb5/registro.md",
     "title": "# Roteiros De Teasers PVP PVE",
     "headings": [
@@ -3931,6 +4909,17 @@
     "text_characters": 9988
   },
   {
+    "path": "conversas/6acea30a-b92c-83e9-ba1d-e283ba4818f2/complemento_visivel_2026-10-14.md",
+    "title": "# Editar teaser com takes",
+    "headings": [
+      "Editar teaser com takes",
+      "Turno c6b14803-a150-4920-978f-04bbd6fa0c41",
+      "Usuária",
+      "Assistente"
+    ],
+    "text_characters": 3146
+  },
+  {
     "path": "INDICE.md",
     "title": "# Índice geral do Black Bear",
     "headings": [
@@ -3949,9 +4938,10 @@
       "conhecimento/comunicacao",
       "Auditoria",
       "Ampliação recuperada em outubro",
-      "Organização por projeto | 13/10/2026"
+      "Organização por projeto | 13/10/2026",
+      "Atualização de 14/10/2026"
     ],
-    "text_characters": 16434
+    "text_characters": 17397
   },
   {
     "path": "ORGANIZACAO_POR_PROJETO.md",
@@ -3972,8 +4962,9 @@
       "Limites desta consolidação",
       "Atualização",
       "Ampliação do histórico e revisão de produção | 13/10/2026",
-      "Organização por projeto | 13/10/2026"
+      "Organização por projeto | 13/10/2026",
+      "Atualização de 14/10/2026"
     ],
-    "text_characters": 5193
+    "text_characters": 6034
   }
 ]

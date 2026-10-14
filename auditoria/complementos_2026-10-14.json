@@ -1,0 +1,114 @@
+[
+  {
+    "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+    "title": "Criar título descrição multiformato",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ac1766a-7fbc-83e9-95c4-c63c53999d2d/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
+    "title": "Roteiros De Teasers PVP PVE",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ac80bba-8f30-83e9-9350-35170782feb5/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+    "title": "Continuar projeto bot",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6abd8789-85ec-83e8-a3ae-86293b8bc4e0/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
+    "title": "Analisar dashboard do bot",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ab6ab2d-1b38-83e9-b14d-99d494537f35/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ab66484-ae00-83e9-a766-2d33e52801b2",
+    "title": "Transcrição do vídeo",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ab66484-ae00-83e9-a766-2d33e52801b2/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+    "title": "Transcrever vídeos",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ab663f9-8c1c-83e9-baef-5a6c474a0b77/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+    "title": "Briefing para eventos",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ab452d4-a1a0-83e9-83dc-e9b949ded6da/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+    "title": "Criar títulos para vídeo",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6ab08e8f-34f4-83e9-92f3-9224161ffb40/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+    "title": "Legenda AIDA e títulos",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6aae8864-7024-83e9-8e18-4b910d45491a/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d",
+    "title": "Roteiro AIDA Detect",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6acea30a-b92c-83e9-ba1d-e283ba4818f2",
+    "title": "Editar teaser com takes",
+    "kind": "chatgpt",
+    "visible_turns": 1,
+    "record": "conversas/6acea30a-b92c-83e9-ba1d-e283ba4818f2/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "01a0b6e0-3cd7-73f3-8c62-13dbf6f90618",
+    "title": "Bot Discord IA Black Bear",
+    "kind": "codex",
+    "visible_turns": 2,
+    "record": "conversas/01a0b6e0-3cd7-73f3-8c62-13dbf6f90618/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+    "title": "Tutoriais Discord Black Bear",
+    "kind": "codex",
+    "visible_turns": 4,
+    "record": "conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  },
+  {
+    "id": "6ab1a50c-99c4-83e9-b3de-196ef6c285b3",
+    "title": "Roteiros AIDA Black Bear",
+    "kind": "chatgpt",
+    "visible_turns": 3,
+    "record": "conversas/6ab1a50c-99c4-83e9-b3de-196ef6c285b3/complemento_visivel_2026-10-14.md",
+    "universal_history_recovery_proven": false
+  }
+]

@@ -1,3 +1,5 @@
+> Atualização humana posterior, incorporada em 14/10/2026: a regra de Mercenários neste mapa é histórica e foi substituída por primeiro acerto em qualquer bot, com claim de grupo quando aplicável. Eliminar todos libera a caixa. Airdrop não recebeu essa mudança. Consulte o documento de decisões recentes antes de produzir material.
+
 # Black Bear | Mapa factual para teasers PVP e PVE
 
 Consolidado em 09/10/2026. Fonte principal: reunião de 05/10/2026, gravação 5Dki2CljVot2. Este mapa foi concluído antes da redação dos roteiros desta entrega.

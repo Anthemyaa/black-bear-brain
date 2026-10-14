@@ -78,3 +78,16 @@ Foi configurada retomada automática no chat central e posteriormente cancelada 
 ## Organização por projeto | 13/10/2026
 
 Um repositório privado por projeto. Os chats do mesmo projeto compartilham sua base. Chats avulsos ficam fora do GitHub. Nesta base, somente documentação e contexto pertinentes ao Black Bear. [Regra de organização](../ORGANIZACAO_POR_PROJETO.md).
+
+
+## Complementos e continuidade | 14/10/2026
+
+O dossiê original de Roteiros AIDA Black Bear foi baixado e preservado, com as sete propostas históricas, metadados e lacunas. Os seis PDFs de referência continuam indisponíveis como bytes, conforme o próprio dossiê. Não tratar conhecimento resumido, metadados ou nomes dos arquivos como anexos integrais. Os demais documentos citados pelo dossiê não foram automaticamente copiados de outros projetos.
+
+Os sete briefings de tutoriais foram recuperados em bytes originais, incluindo o PDF de 21 páginas, textos editáveis, dados, identidade, fontes e licença e duas referências. Foram preservadas as mensagens de direção visual e capas. As 35 artes planejadas não foram produzidas por esta consolidação nem publicadas no Discord.
+
+A mudança humana de Mercenários foi incorporada aos documentos de consulta: primeiro acerto em qualquer bot, claim de grupo quando aplicável, todos eliminados para liberar a caixa. Airdrop mantém regra própria. Transcrições e versões antigas permanecem como história, com aviso no mapa factual.
+
+Foram relidos os pedidos documentais pendentes. Resposta efetiva, arquivo baixado e pedido enviado continuam registrados separadamente. A verificação humana do navegador foi concluída pela usuária; alguns chats ainda precisavam liberar a escolha de continuar no Chat para responder.
+
+Em 14/10 a usuária reautorizou a retomada automática até finalizar esta consolidação. A rotina central foi criada em estado ACTIVE, a cada 30 minutos, neste mesmo chat. Isso substitui o cancelamento anterior para esta tarefa e não reativa a rotina separada dos tutoriais. A agenda depende de uso disponível e ambiente local acessível. Não declarar execução apenas pela configuração.

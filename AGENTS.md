@@ -33,3 +33,8 @@ Não apague histórico para resolver conflitos. Acrescente versões ou correçõ
 ## Escopo do repositório
 
 Leia ORGANIZACAO_POR_PROJETO.md. Um repositório privado por projeto; os chats desse projeto compartilham a base. Chats avulsos ficam fora do GitHub. Não importar conversas avulsas nem documentação de outros projetos. Recortes de documentos mistos precisam de origem explícita e somente conteúdo pertinente ao Black Bear.
+
+
+## Decisões humanas mais recentes
+
+Consulte conhecimento/09_decisoes_e_entregas_2026-10-14.md. Em Mercenários, o primeiro jogador a acertar qualquer bot ganha o claim, sem precisar eliminá-lo. Se pertence a um grupo, o claim fica para esse grupo. Eliminar todos os bots continua necessário para liberar a caixa. Esta alteração vale somente para Mercenários; Airdrop mantém o claim individual do primeiro bot eliminado. A correção prevalece sobre a regra histórica de primeiro bot eliminado em Mercenários. A mudança de Mercenários não altera Airdrop.
