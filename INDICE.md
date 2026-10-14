@@ -196,3 +196,12 @@ Um repositório privado por projeto. Os chats do mesmo projeto compartilham sua 
 - [Origem e hashes dos novos arquivos](auditoria/arquivos_originais_recuperados_2026-10-14.json).
 
 A retomada automática central foi reautorizada pela usuária em 14/10 e está ativa até concluir esta consolidação. Não confundir retomada desta tarefa com sincronização permanente de todos os chats.
+
+
+## Dossiês e fontes adicionais de 14/10/2026
+
+- [Estado da recuperação e interpretação das fontes](conhecimento/10_recuperacao_dos_chats_e_limites.md).
+- [Dossiês originais recebidos dos chats](arquivo/dossies_recuperados_2026-10-14/LEIA_PRIMEIRO.md).
+- [29 turnos visíveis do chat de tutoriais](conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/historico_visivel_completo_exposto_2026-10-14.md).
+- [Diretrizes editoriais originais de 03/10](arquivo/comunicacao/Black_Bear_Diretrizes_Legendas_DayZ_2026-10-03.md).
+- [Origem e integridade dos novos documentos](auditoria/arquivos_e_dossies_adicionais_2026-10-14.json).

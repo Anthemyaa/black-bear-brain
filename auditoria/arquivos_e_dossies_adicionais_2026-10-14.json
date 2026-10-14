@@ -1,0 +1,262 @@
+{
+  "original_files": [
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\black_bear_dossie_teasers_chat_2026-10-14.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/black_bear_dossie_teasers_chat_2026-10-14.md",
+      "source_chat": "6ac80bba-8f30-83e9-9350-35170782feb5",
+      "status": "historical_reference",
+      "bytes": 26010,
+      "sha256": "e2990f7cd84e9dfd9ec7cfc5d08f2fc067caadcc25d6cdf2cbc79a41441a1904",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\black_bear_bot_dossier_2026-10-14.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/black_bear_bot_dossier_2026-10-14.md",
+      "source_chat": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
+      "status": "historical_reference",
+      "bytes": 55655,
+      "sha256": "34febc3391b87e9c7045c7a3773e74dae015757f36323b18006d757a0b148a85",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\dossie-black-bear-chat-video-transcricao.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/dossie-black-bear-chat-video-transcricao.md",
+      "source_chat": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+      "status": "historical_reference",
+      "bytes": 12008,
+      "sha256": "cb673beaa8a97cd69e16ad967a9950f5228c8d386bd8ceb8227cd7ccc2a239fe",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\black_bear_eventos_23-09-2026_dossie.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/black_bear_eventos_23-09-2026_dossie.md",
+      "source_chat": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+      "status": "historical_reference",
+      "bytes": 19620,
+      "sha256": "195f836fb3d129b5acd82483c733988afb49af7a6ba31216b54bf4fd69883034",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\dossie_black_bear_colera_copy_2026-09-20_21.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/dossie_black_bear_colera_copy_2026-09-20_21.md",
+      "source_chat": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "status": "historical_reference",
+      "bytes": 25388,
+      "sha256": "d0ca3768b67f0352487431d9f3e0c3331434e3f78b8a23d43e7e7ed64a70fa6e",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\DOSSIE_BLACK_BEAR_FOGUEIRA_AIDA_2026-09-19.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/DOSSIE_BLACK_BEAR_FOGUEIRA_AIDA_2026-09-19.md",
+      "source_chat": "6aae8864-7024-83e9-8e18-4b910d45491a",
+      "status": "historical_reference",
+      "bytes": 26151,
+      "sha256": "efdc5cfc3bf35a966f34ec4aa3b81d9fd37f130234b18dd4b35b1eda244018c0",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\dossie_black_bear_detect_testimonial_2026-09-16.md",
+      "repository_path": "arquivo/dossies_recuperados_2026-10-14/dossie_black_bear_detect_testimonial_2026-09-16.md",
+      "source_chat": "6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d",
+      "status": "historical_reference",
+      "bytes": 19857,
+      "sha256": "b537a19609c7c9e98d468040098853e5edd688a21813a0e4f23d699bf2ed08b1",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\Black_Bear_Diretrizes_Legendas_DayZ.md",
+      "repository_path": "arquivo/comunicacao/Black_Bear_Diretrizes_Legendas_DayZ_2026-10-03.md",
+      "source_chat": "6ac80bba-8f30-83e9-9350-35170782feb5",
+      "status": "historical_reference",
+      "bytes": 5583,
+      "sha256": "6521c6b72d3a2bcd9bf48fd8f3479ebc4c334af1c79657f22402b204f0834712",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\black_bear_evento_a_procura_de_tesouros.pdf",
+      "repository_path": "arquivo/briefings_recuperados/versoes_iniciais/black_bear_evento_a_procura_de_tesouros.pdf",
+      "source_chat": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+      "status": "initial_historical_version",
+      "bytes": 68871,
+      "sha256": "0ca4f08b47263c16aadf18778246d56b7e34e050fb272f8b5fc155ef14f836d9",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\black_bear_evento_helicrash_misterioso.pdf",
+      "repository_path": "arquivo/briefings_recuperados/versoes_iniciais/black_bear_evento_helicrash_misterioso.pdf",
+      "source_chat": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+      "status": "initial_historical_version",
+      "bytes": 68957,
+      "sha256": "80a1dbbd5f71ce92001f830c1a3f52df0476aa2be5ac36024e45b517303a551f",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\claude_reel_1.png",
+      "repository_path": "arquivo/comunicacao/referencias_Claude_colera/claude_reel_1.png",
+      "source_chat": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "status": "original_visual_reference",
+      "bytes": 356008,
+      "sha256": "25053221419386d4f6f40b131209270d5b7400e04ae8ca5904d9bcd59c512094",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\claude_reel_2.png",
+      "repository_path": "arquivo/comunicacao/referencias_Claude_colera/claude_reel_2.png",
+      "source_chat": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "status": "original_visual_reference",
+      "bytes": 393807,
+      "sha256": "b1857bac76de6e9db5328a282b0b67858d0b096160939618a255b20af28e18c5",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Downloads\\claude_reel_3.png",
+      "repository_path": "arquivo/comunicacao/referencias_Claude_colera/claude_reel_3.png",
+      "source_chat": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "status": "original_visual_reference",
+      "bytes": 367395,
+      "sha256": "313da18238c492c2bd55cee0e7275f70aa082c6c9fd3f3d4188104e9d6b10514",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Black_Bear_Mercenarios_regras_loot_v1.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Black_Bear_Mercenarios_regras_loot_v1.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 2181940,
+      "sha256": "d1813683be56f7a3734feda5698914ae5cbe8240f873c85f97d4c8df683dd1be",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Black_Bear_Mercenarios_regras_loot_v2.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Black_Bear_Mercenarios_regras_loot_v2.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1391467,
+      "sha256": "f36f028d4e77fd5d4c3e34b7fdd2d990dbad3511c83c9d8b388f86e6fcbabda5",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Black_Bear_Mercenarios_regras_loot_v3.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Black_Bear_Mercenarios_regras_loot_v3.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1359502,
+      "sha256": "726d8f11f731047b2f00a2cb41d14eb7dea5ffaf8ad030a13daa3068122ec3d3",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Black_Bear_Mercenarios_sequencia_visual_v1.zip",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Black_Bear_Mercenarios_sequencia_visual_v1.zip",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 6705478,
+      "sha256": "5ebcce113c2a12f624946ee3aa37e7de3ec6235cfbbc7e42699c5d7f8910706e",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Mercenarios_sequencia_v1\\01_evento.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Mercenarios_sequencia_v1/01_evento.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1805480,
+      "sha256": "177aac2add9f9b2343fdf365376ec122f649f10fa259d78031cf722a8ac6ee69",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Mercenarios_sequencia_v1\\02_direito_ao_loot.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Mercenarios_sequencia_v1/02_direito_ao_loot.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1814848,
+      "sha256": "847af57bc6f25ccc25e85573e8a8651051e93b5456ff6e76d995f3a1013bf58a",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Mercenarios_sequencia_v1\\03_caixa_bloqueada.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Mercenarios_sequencia_v1/03_caixa_bloqueada.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1865570,
+      "sha256": "31f9bf8c4c6cbf788fe49ebf729c17e223d6ae95a943c68cd6c2cc3aa57f8750",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Mercenarios_sequencia_v1\\03_caixa_bloqueada_rascunho.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Mercenarios_sequencia_v1/03_caixa_bloqueada_rascunho.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1748469,
+      "sha256": "eeb4c7cc92f79b01f576f7f597c7f3b9a1baca44d3117f7b07069813cd329e05",
+      "recovered_on": "2026-10-14"
+    },
+    {
+      "source_absolute_path": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\imagegen\\Mercenarios_sequencia_v1\\04_caixa_liberada.png",
+      "repository_path": "arquivo/tutoriais/historico_artes_Mercenarios/Mercenarios_sequencia_v1/04_caixa_liberada.png",
+      "source_chat": "01a10dc5-0b82-72e2-b6da-caa3e48073cb",
+      "status": "superseded_or_style_reference_only",
+      "bytes": 1810040,
+      "sha256": "aa243a6c41b6df6beb2e2df529b9f8694828663799719d401f80eff7d3b69774",
+      "recovered_on": "2026-10-14"
+    }
+  ],
+  "visible_dossiers_received": [
+    {
+      "id": "6ac80bba-8f30-83e9-9350-35170782feb5",
+      "title": "Roteiros De Teasers PVP PVE",
+      "path": "conversas/6ac80bba-8f30-83e9-9350-35170782feb5/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6ab6ab2d-1b38-83e9-b14d-99d494537f35",
+      "title": "Analisar dashboard do bot",
+      "path": "conversas/6ab6ab2d-1b38-83e9-b14d-99d494537f35/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6ab663f9-8c1c-83e9-baef-5a6c474a0b77",
+      "title": "Transcrever vídeos",
+      "path": "conversas/6ab663f9-8c1c-83e9-baef-5a6c474a0b77/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6ab452d4-a1a0-83e9-83dc-e9b949ded6da",
+      "title": "Briefing para eventos",
+      "path": "conversas/6ab452d4-a1a0-83e9-83dc-e9b949ded6da/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6ab08e8f-34f4-83e9-92f3-9224161ffb40",
+      "title": "Criar títulos para vídeo",
+      "path": "conversas/6ab08e8f-34f4-83e9-92f3-9224161ffb40/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6aae8864-7024-83e9-8e18-4b910d45491a",
+      "title": "Legenda AIDA e títulos",
+      "path": "conversas/6aae8864-7024-83e9-8e18-4b910d45491a/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d",
+      "title": "Roteiro AIDA Detect",
+      "path": "conversas/6aaae335-5aac-83e9-9ab6-f9a6bd4e0b4d/dossie_resposta_visivel_2026-10-14.md"
+    },
+    {
+      "id": "6ab66484-ae00-83e9-a766-2d33e52801b2",
+      "title": "Transcrição do vídeo",
+      "path": "conversas/6ab66484-ae00-83e9-a766-2d33e52801b2/dossie_resposta_visivel_2026-10-14.md"
+    }
+  ],
+  "pending_dossiers": [
+    {
+      "id": "6ac1766a-7fbc-83e9-95c4-c63c53999d2d",
+      "title": "Criar título descrição multiformato",
+      "reason": "No substantive final dossier exposed yet"
+    },
+    {
+      "id": "6abd8789-85ec-83e8-a3ae-86293b8bc4e0",
+      "title": "Continuar projeto bot",
+      "reason": "No substantive final dossier exposed yet"
+    }
+  ],
+  "tutorial_visible_history": {
+    "pages": 3,
+    "turns": 29,
+    "truncated": 0
+  },
+  "full_historical_project_recovery_proven": false
+}

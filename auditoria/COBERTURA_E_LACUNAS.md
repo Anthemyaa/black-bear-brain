@@ -91,3 +91,8 @@ A mudança humana de Mercenários foi incorporada aos documentos de consulta: pr
 Foram relidos os pedidos documentais pendentes. Resposta efetiva, arquivo baixado e pedido enviado continuam registrados separadamente. A verificação humana do navegador foi concluída pela usuária; alguns chats ainda precisavam liberar a escolha de continuar no Chat para responder.
 
 Em 14/10 a usuária reautorizou a retomada automática até finalizar esta consolidação. A rotina central foi criada em estado ACTIVE, a cada 30 minutos, neste mesmo chat. Isso substitui o cancelamento anterior para esta tarefa e não reativa a rotina separada dos tutoriais. A agenda depende de uso disponível e ambiente local acessível. Não declarar execução apenas pela configuração.
+
+
+## Dossiês adicionais recebidos | 14/10/2026
+
+[Registro de cobertura e interpretação](../conhecimento/10_recuperacao_dos_chats_e_limites.md). Foram recuperados sete dossiês originais adicionais, três imagens Claude de cólera, as diretrizes do Black Bear, duas versões iniciais de PDFs e os artefatos históricos de Mercenários. O histórico visível de Tutoriais Discord Black Bear foi percorrido integralmente até o fim das três páginas expostas, sem truncamento. Não publicar a exportação pessoal inteira do Claude nem documentação integral de outros projetos como se fosse do Black Bear. A leitura de um dossiê pode declarar ausência restrita ao seu ambiente; consultar a base central antes de generalizar. Respostas finais ainda não recebidas continuam pendentes.
