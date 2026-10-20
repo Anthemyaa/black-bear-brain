@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-19",
+  "authorization": "Solicitação direta da usuária nesta conversa para migrar o dossiê e a documentação e remover as cópias da base anterior.",
+  "source_repository": "Anthemyaa/black-bear-brain",
+  "source_commit": "7208474eed86f8c5921d1c1e8cfc0dd38b8fde70",
+  "destination_repository": "Anthemyaa/black-bear-support-bot",
+  "verified_destination_commit": "454e6d7bbd03ae8f228c085544ce08f8528c60c2",
+  "destination_files_verified": 16,
+  "source_changes": [
+    {
+      "source": "arquivo/bot/codigo/documentacao-black-bear-bot-para-alan.docx",
+      "target": "docs/originais/documentacao-alan.docx",
+      "source_blob_sha": "67253aefb19fd5fdce30c68d056c07280c8b9167",
+      "destination_blob_sha": "67253aefb19fd5fdce30c68d056c07280c8b9167",
+      "action": "remove_after_verification",
+      "identical_blob": true
+    },
+    {
+      "source": "arquivo/bot/codigo/documentacao-black-bear-bot-para-alan.texto.md",
+      "target": "docs/documentacao-alan.md",
+      "source_blob_sha": "ee60bde97c4a6a52fab6e5c4bd066c9c3b00571c",
+      "destination_blob_sha": "ee60bde97c4a6a52fab6e5c4bd066c9c3b00571c",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    },
+    {
+      "source": "arquivo/bot/historico_exportado.txt",
+      "target": "docs/fontes/historico-bot-work.txt",
+      "source_blob_sha": "4a4129d994c1fecf737d6aaa09367394121b1a60",
+      "destination_blob_sha": "4a4129d994c1fecf737d6aaa09367394121b1a60",
+      "action": "remove_after_verification",
+      "identical_blob": true
+    },
+    {
+      "source": "conhecimento/06_bot_estado_e_evolucao.md",
+      "target": "docs/estado-documentado.md",
+      "source_blob_sha": "5ee20fd95f906dbb48125604e0936b454b1f7765",
+      "destination_blob_sha": "763b53c538b66a7d3d0d541c141be7f13edffee9",
+      "action": "replace_with_redirect",
+      "identical_blob": false
+    },
+    {
+      "source": "conhecimento/bot/arquitetura_dashboard.md",
+      "target": "docs/arquitetura-dashboard.md",
+      "source_blob_sha": "481853d2a4de6090a947821960618ea27649ae07",
+      "destination_blob_sha": "751e14a46a01e9c8e66d58353a9cb3116f66cee2",
+      "action": "replace_with_redirect",
+      "identical_blob": false
+    },
+    {
+      "source": "arquivo/bot/codigo/README.md",
+      "target": "docs/instalacao.md",
+      "source_blob_sha": "866a0c8256bd10424212c64eaa0945f9a7a287dd",
+      "destination_blob_sha": "866a0c8256bd10424212c64eaa0945f9a7a287dd",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    },
+    {
+      "source": "arquivo/bot/codigo/design-qa.md",
+      "target": "docs/revisao-visual.md",
+      "source_blob_sha": "c1a9e302de1ef569730ea86ddb5410de0fb2658c",
+      "destination_blob_sha": "c1a9e302de1ef569730ea86ddb5410de0fb2658c",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    },
+    {
+      "source": "arquivo/dossies_recuperados_2026-10-14/black_bear_bot_dossier_2026-10-14.md",
+      "target": "docs/historico/black_bear_bot_dossier_2026-10-14.md",
+      "source_blob_sha": "932a64c5dc6f4d89315287139eb754a0e6503bbf",
+      "destination_blob_sha": "932a64c5dc6f4d89315287139eb754a0e6503bbf",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    },
+    {
+      "source": "arquivo/dossies_recuperados_2026-10-14/dossie_black_bear_bot_continuidade_2026-10-14.md",
+      "target": "docs/historico/dossie_black_bear_bot_continuidade_2026-10-14.md",
+      "source_blob_sha": "60d2e85e9c6c03fd1c86d0a899b8175e8965af90",
+      "destination_blob_sha": "60d2e85e9c6c03fd1c86d0a899b8175e8965af90",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    },
+    {
+      "source": "consulta_documental/arquivo/bot/codigo/README.md",
+      "target": "docs/historico/consulta-README.md",
+      "source_blob_sha": "55d44ffcd1075aa2030333a8ce0b3fb40af42df1",
+      "destination_blob_sha": "55d44ffcd1075aa2030333a8ce0b3fb40af42df1",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    },
+    {
+      "source": "consulta_documental/arquivo/bot/codigo/design-qa.md",
+      "target": "docs/historico/consulta-design-qa.md",
+      "source_blob_sha": "2a78c08fabe3c9dd74ecc9d5e34aa37680968dd0",
+      "destination_blob_sha": "2a78c08fabe3c9dd74ecc9d5e34aa37680968dd0",
+      "action": "replace_with_redirect",
+      "identical_blob": true
+    }
+  ],
+  "verification": {
+    "all_uploaded_blobs_matched": true,
+    "exact_original_copies": 9,
+    "adapted_documents_changed_only_links_and_line_endings": 2,
+    "history_rewritten": false
+  },
+  "scope": "Migração documental. Código histórico e conversas de outras frentes não removidos."
+}

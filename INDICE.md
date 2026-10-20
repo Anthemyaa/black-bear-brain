@@ -9,7 +9,7 @@ Atualização documental: 09/10/2026. Consulte a cobertura antes de supor que um
 - [Eventos e mecânicas: documento de consulta](conhecimento/03_eventos_e_mecanicas.md)
 - [Tutoriais e comunicação operacional no Discord](conhecimento/04_tutoriais_e_discord.md)
 - [Produção audiovisual e aprovações atuais](conhecimento/05_producao_e_aprovacoes.md)
-- [Bot de suporte: estado documentado e evolução](conhecimento/06_bot_estado_e_evolucao.md)
+- [Bot de suporte: estado documentado e evolução](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/estado-documentado.md)
 - [Comunicação: padrões, materiais e limites de vigência](conhecimento/07_comunicacao_e_historico.md)
 - [Glossário de consulta](conhecimento/GLOSSARIO.md)
 
@@ -130,12 +130,12 @@ Os títulos abaixo mantêm a redação e o estado das respectivas versões. Os d
 - [pdf/Black_Bear_revisao_completa_para_Alan.txt](arquivo/reuniao_e_tutoriais/entregas/pdf/Black_Bear_revisao_completa_para_Alan.txt)
 ### arquivo/bot
 
-- [codigo/design-qa.md](consulta_documental/arquivo/bot/codigo/design-qa.md)
-- [codigo/documentacao-black-bear-bot-para-alan.docx](arquivo/bot/codigo/documentacao-black-bear-bot-para-alan.docx)
-- [codigo/documentacao-black-bear-bot-para-alan.texto.md](arquivo/bot/codigo/documentacao-black-bear-bot-para-alan.texto.md)
-- [codigo/README.md](consulta_documental/arquivo/bot/codigo/README.md)
+- [codigo/design-qa.md](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/historico/consulta-design-qa.md)
+- [codigo/documentacao-black-bear-bot-para-alan.docx](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/originais/documentacao-alan.docx)
+- [codigo/documentacao-black-bear-bot-para-alan.texto.md](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/documentacao-alan.md)
+- [codigo/README.md](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/historico/consulta-README.md)
 - [conhecimento_exportado.json](arquivo/bot/conhecimento_exportado.json)
-- [historico_exportado.txt](arquivo/bot/historico_exportado.txt)
+- [historico_exportado.txt](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/fontes/historico-bot-work.txt)
 ### arquivo/briefings_recuperados
 
 - [black_bear_a_procura_de_tesouros_final.pdf](arquivo/briefings_recuperados/black_bear_a_procura_de_tesouros_final.pdf)
@@ -152,7 +152,7 @@ Os títulos abaixo mantêm a redação e o estado das respectivas versões. Os d
 - [Funcoes_Black_Bear.txt.origem.json](arquivo/drive/Funcoes_Black_Bear.txt.origem.json)
 ### conhecimento/bot
 
-- [arquitetura_dashboard.md](conhecimento/bot/arquitetura_dashboard.md)
+- [arquitetura_dashboard.md](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/arquitetura-dashboard.md)
 ### conhecimento/comunicacao
 
 - [briefing_VIP_Rust.md](conhecimento/comunicacao/briefing_VIP_Rust.md)
@@ -223,3 +223,8 @@ Os dossiês solicitados aos 13 chats ChatGPT foram incorporados, as transferênc
 Os anexos indisponíveis e os limites dos históricos continuam registrados; este encerramento não afirma recuperação universal de todos os originais, implantação do bot, produção de todas as artes, migração dos demais projetos ou sincronização permanente de novas conversas.
 
 [Comprovante do fechamento](auditoria/recibo_fechamento_2026-10-14.json).
+
+
+## Documentação do bot transferida em 19/10/2026
+
+Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de instalação e os documentos históricos do bot foram transferidos para [Anthemyaa/black-bear-support-bot](https://github.com/Anthemyaa/black-bear-support-bot). As cópias documentais atuais foram substituídas por links ou removidas após a verificação no destino. O código histórico continua arquivado nesta base. [Registro da migração](auditoria/migracao_documentacao_bot_2026-10-19.json).

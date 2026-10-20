@@ -12,7 +12,7 @@ Este repositório pertence a **Anthemyaa** e preserva a documentação e o conte
 | O que foi dito na reunião, com horário e participante | [Transcrição cronológica](arquivo/reuniao_e_tutoriais/documentos/Black_Bear_transcricao_cronologica.txt) |
 | O que podemos usar como tutorial | [Estado dos tutoriais](conhecimento/04_tutoriais_e_discord.md) |
 | Qual roteiro está aprovado e qual PDF entregar | [Produção e aprovações](conhecimento/05_producao_e_aprovacoes.md) |
-| Como funciona o bot e o que o dashboard ainda precisa | [Estado do bot](conhecimento/06_bot_estado_e_evolucao.md) |
+| Como funciona o bot e o que o dashboard ainda precisa | [Estado do bot](https://github.com/Anthemyaa/black-bear-support-bot/blob/main/docs/estado-documentado.md) |
 | O padrão editorial, AIDA, legendas e parcerias | [Comunicação e histórico](conhecimento/07_comunicacao_e_historico.md) |
 | Onde estão todos os arquivos e chats | [Índice geral](INDICE.md) |
 | O que não foi recuperado integralmente | [Cobertura e lacunas](auditoria/COBERTURA_E_LACUNAS.md) |
@@ -90,3 +90,8 @@ Os dossiês solicitados aos 13 chats ChatGPT foram incorporados, as transferênc
 Os anexos indisponíveis e os limites dos históricos continuam registrados; este encerramento não afirma recuperação universal de todos os originais, implantação do bot, produção de todas as artes, migração dos demais projetos ou sincronização permanente de novas conversas.
 
 [Comprovante do fechamento](auditoria/recibo_fechamento_2026-10-14.json).
+
+
+## Documentação do bot transferida em 19/10/2026
+
+Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de instalação e os documentos históricos do bot foram transferidos para [Anthemyaa/black-bear-support-bot](https://github.com/Anthemyaa/black-bear-support-bot). As cópias documentais atuais foram substituídas por links ou removidas após a verificação no destino. O código histórico continua arquivado nesta base. [Registro da migração](auditoria/migracao_documentacao_bot_2026-10-19.json).

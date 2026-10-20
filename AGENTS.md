@@ -38,3 +38,8 @@ Leia ORGANIZACAO_POR_PROJETO.md. Um repositório privado por projeto; os chats d
 ## Decisões humanas mais recentes
 
 Consulte conhecimento/09_decisoes_e_entregas_2026-10-14.md. Em Mercenários, o primeiro jogador a acertar qualquer bot ganha o claim, sem precisar eliminá-lo. Se pertence a um grupo, o claim fica para esse grupo. Eliminar todos os bots continua necessário para liberar a caixa. Esta alteração vale somente para Mercenários; Airdrop mantém o claim individual do primeiro bot eliminado. A correção prevalece sobre a regra histórica de primeiro bot eliminado em Mercenários. A mudança de Mercenários não altera Airdrop.
+
+
+## Documentação do bot de suporte
+
+Em 19/10/2026, por solicitação da usuária, a documentação do bot foi transferida para Anthemyaa/black-bear-support-bot. Consulte o README desse repositório para o dossiê, a arquitetura e as fontes. Os links e o registro de migração nesta base preservam a origem. O código arquivado aqui é histórico e não comprova implantação atual.
