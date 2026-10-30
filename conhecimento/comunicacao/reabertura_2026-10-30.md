@@ -77,3 +77,76 @@ Depois de avisar, pedimos que aguardem com paciência. Estamos trabalhando para 
 A volta do servidor não encerra esse trabalho. Vamos continuar melhorando a temporada com os testes, a experiência de vocês e os relatos da comunidade.
 
 Obrigado por esperarem e por ajudarem nessa volta. **Nos vemos hoje, às 20h, em Chernarus! 🐻**
+
+
+## Segunda revisão solicitada por Iza em 30/10/2026
+
+Iza reescreveu partes para reduzir o texto, observando que jogadores de DayZ não gostam de ler. Pediu AIDA e Ogilvy de forma enxuta, estratégica e didática, com formatação nativa do Discord que destaque o essencial e incentive a continuação da leitura. Corrigiu a falta de entrega em formato diretamente copiável para o Discord.
+
+Nova informação confirmada por Iza: “alguns locais estarão fechados (alguns eventos pelo mapa estarão fechados) pois não estão finalizados.” Esse aviso é adicional ao bloqueio dos eventos N4 e superiores.
+
+A revisão abaixo reduz repetições, preserva os avisos e usa títulos, lista e negrito. Tem 1638 caracteres, incluindo marcação, e cabe no limite usual de uma mensagem de 2.000 caracteres. O texto é uma nova proposta; não há confirmação de aprovação, envio ou reabertura efetiva.
+
+### Texto editado por Iza
+
+Transcrição do texto da mensagem, sem as barras usadas para separar linhas no envio:
+
+🐻 O Black Bear volta HOJE, às 20h!
+
+A espera está chegando ao fim.
+
+Mas, antes de entrar, precisamos conversar sobre alguns pontos:
+
+Trabalhamos por meses nessas mudanças. Só que a atualização da Bohemia fez vários mods pararem de funcionar e parte do trabalho precisou ser refeito. Foi por isso que não conseguimos voltar antes.
+
+Estamos correndo para colocar tudo em dia, mas nossa equipe é pequena e isso leva tempo. Por isso, pedimos que tenham paciência com os ajustes e leiam os avisos abaixo.
+
+⚙️ O que vocês precisam saber
+
+Eventos N4 e superiores: vão continuar bloqueados por enquanto. Ainda estamos terminando o desenvolvimento e vamos liberá-los depois.
+
+Balanceamento e dificuldade: nem tudo pôde ser testado por completo. Se algo estiver forte ou fraco demais, parecer estar faltando ou não funcionar como deveria, avisem por ticket.
+
+Bases VIP e Armaduras: os benefícios que ainda estavam dentro da validade serão devolvidos, mas não no primeiro dia. Primeiro, precisamos terminar de identificar e separar os benefícios válidos.
+
+Tutoriais: parte das novidades ainda não tem explicação disponível no Discord. Vamos publicar os tutoriais aos poucos. Enquanto isso, vocês podem explorar e descobrir as novas mecânicas por conta própria. Por enquanto, pedimos que aguardem os tutoriais em vez de procurar a equipe para perguntar como essas novidades funcionam. Ainda estamos preparando essas orientações.
+
+🛠️ Encontrou um problema? Abra um ticket.
+
+Com tantas mudanças, alguma coisa pode ter passado despercebida. Por isso, qualquer erro, problema ou situação que precise de ajuste deve ser enviada por ticket. Assim, a informação não se perde no chat geral.
+
+Depois de avisar, pedimos que aguardem com paciência. Estamos trabalhando para resolver tudo o mais rápido possível, mas uma equipe pequena precisa de tempo para cuidar de cada situação.
+
+A volta do servidor não encerra esse trabalho. Vamos continuar melhorando a temporada com os testes, a experiência de vocês e os relatos da comunidade.
+
+Obrigado por esperarem e por ajudarem nessa volta. Nos vemos hoje, às 20h, em Chernarus! 🐻
+
+### Nova versão proposta para Discord
+
+```md
+# 🐻 O Black Bear volta HOJE, às 20h!
+
+Antes da primeira run, confira **o que ainda não estará pronto** e como nos ajudar nessa volta.
+
+Trabalhamos por meses nessas mudanças, mas a atualização da Bohemia fez vários mods pararem de funcionar. Parte do trabalho precisou ser refeita. **Foi por isso que não conseguimos voltar antes.**
+
+## ⚙️ O que vocês precisam saber
+
+* **Eventos e locais fechados:** eventos N4 e superiores continuam bloqueados. Alguns locais e eventos pelo mapa também estarão fechados porque ainda não estão finalizados. Vamos liberar esses conteúdos depois.
+
+* **Balanceamento e dificuldade:** nem tudo pôde ser testado por completo. Algo pode estar forte ou fraco demais, faltando ou funcionando errado.
+
+* **Bases VIP e Armaduras:** os benefícios que ainda estavam na validade serão devolvidos, mas **não no primeiro dia**. Precisamos terminar de identificar e separar os benefícios válidos.
+
+* **Tutoriais:** parte das novidades ainda não tem explicação no Discord. Vamos publicar os tutoriais aos poucos. Até lá, explorem as novas mecânicas e **aguardem os tutoriais**. Por enquanto, não procurem a equipe para explicar como elas funcionam.
+
+## 🛠️ Encontrou um problema? Abra um ticket.
+
+**Qualquer erro, falta ou ajuste deve ser avisado por ticket**, para a informação não se perder no chat geral.
+
+Nossa equipe é pequena e está correndo para atualizar tudo. **Depois de avisar, tenham paciência:** cada correção leva tempo.
+
+Vamos continuar melhorando a temporada com os testes, a experiência de vocês e os relatos da comunidade.
+
+Obrigado por esperarem e ajudarem. **Hoje, às 20h, nos vemos em Chernarus! 🐻**
+```
