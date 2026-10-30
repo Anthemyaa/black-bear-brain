@@ -63,3 +63,7 @@ A conversa de AIDA/VIP Rust expôs mensagens anteriores sobre hierarquia do brie
 ## Novas fontes de comunicação recuperadas do Claude
 
 Foram incorporados os históricos de legendas, títulos, roteiros para narração de Kodama, bio, outdoors, template de briefing e análise de site. Há transcrições de vídeos e exemplos de texto entre os anexos recuperados. Consulte o [histórico por assunto](08_historico_Claude_e_gestao.md) e o [índice das fontes integrais visíveis do export](../arquivo/claude/LEIA_PRIMEIRO.md). Roteiros falados antigos não alteram o pedido atual de teasers sem diálogo e sem locução.
+
+## Reabertura de 30/10/2026
+
+Iza informou retorno previsto às 20h e solicitou revisão do anúncio com AIDA e a habilidade Ogilvy. O [registro da reabertura](comunicacao/reabertura_2026-10-30.md) preserva o texto original extraído, a revisão entregue, o contexto de retrabalho após atualização, a equipe pequena e as orientações sobre eventos bloqueados, benefícios válidos, tutoriais e tickets. A confirmação de Iza autoriza o registro neste repositório; não comprova aprovação editorial, publicação do anúncio ou efetiva reabertura.
