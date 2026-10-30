@@ -150,3 +150,10 @@ Vamos continuar melhorando a temporada com os testes, a experiência de vocês e
 
 Obrigado por esperarem e ajudarem. **Hoje, às 20h, nos vemos em Chernarus! 🐻**
 ```
+
+
+## Correção de linguagem solicitada por Iza
+
+Iza pediu: “Tira esse negócio de \"run\"”. Na versão atual proposta, substituir “Antes da primeira run” por “Antes de entrar”. O restante do anúncio permanece como na segunda revisão. Trecho corrigido:
+
+Antes de entrar, confira **o que ainda não estará pronto** e como nos ajudar nessa volta.
