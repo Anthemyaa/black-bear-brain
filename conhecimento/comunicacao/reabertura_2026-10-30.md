@@ -190,3 +190,38 @@ Vamos continuar melhorando a temporada com os testes, a experiência de vocês e
 
 Obrigado por esperarem e ajudarem. **Hoje, às 20h, nos vemos em Chernarus! 🐻**
 ```
+
+
+## Aprovação e ajuste para anúncio de abertura
+
+Iza aprovou a versão anterior e pediu apenas a retirada do horário, informando que já eram 20h10: “Aprovado. Vamos corrigir só uma coisa: São 20h10. Então, esse anúncio não terá horário, será o anúncio para abrir.”
+
+Versão editorial aprovada com o ajuste solicitado: título passa a “O Black Bear está ABERTO!” e encerramento fica “Nos vemos em Chernarus!”. Retiradas ambas as referências às 20h; restante preservado. A aprovação não comprova envio no Discord nem verificação técnica independente da disponibilidade do servidor.
+
+```md
+# 🐻 O Black Bear está ABERTO!
+
+Antes de entrar, confira **o que ainda não estará pronto** e como nos ajudar nessa volta.
+
+Trabalhamos por meses nessas mudanças, mas a atualização da Bohemia fez vários mods pararem de funcionar. Parte do trabalho precisou ser refeita. **Foi por isso que não conseguimos voltar antes.**
+
+## ⚙️ O que vocês precisam saber
+
+* **Eventos e locais FECHADOS:** eventos N4 e superiores continuam bloqueados. Alguns locais e eventos pelo mapa também estarão fechados porque ainda não estão finalizados. Vamos liberar esses conteúdos depois.
+
+* **Balanceamento e dificuldade:** nem tudo pôde ser testado por completo. Algo pode estar forte ou fraco demais, faltando ou funcionando errado.
+
+* **Bases VIP e Armaduras:** os benefícios que ainda estavam na validade serão devolvidos, mas **NÃO NO PRIMEIRO DIA**. Precisamos terminar de identificar e separar os benefícios válidos.
+
+* **Tutoriais:** parte das novidades ainda não tem explicação no Discord. Vamos publicar os tutoriais aos poucos. Até lá, explorem as novas mecânicas e **AGUARDEM os tutoriais**. Por enquanto, não procurem a equipe para explicar como elas funcionam.
+
+## 🛠️ Encontrou um problema? ABRA UM TICKET.
+
+Qualquer erro, falta ou ajuste deve ser avisado **por ticket**, para a informação não se perder no chat geral.
+
+Nossa equipe é pequena e está correndo para atualizar tudo. **Depois de avisar, tenham PACIÊNCIA:** cada correção leva tempo.
+
+Vamos continuar melhorando a temporada com os testes, a experiência de vocês e os relatos da comunidade.
+
+Obrigado por esperarem e ajudarem. **Nos vemos em Chernarus! 🐻**
+```
