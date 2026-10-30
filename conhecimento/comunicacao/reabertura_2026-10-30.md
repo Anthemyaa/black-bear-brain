@@ -157,3 +157,36 @@ Obrigado por esperarem e ajudarem. **Hoje, às 20h, nos vemos em Chernarus! 🐻
 Iza pediu: “Tira esse negócio de \"run\"”. Na versão atual proposta, substituir “Antes da primeira run” por “Antes de entrar”. O restante do anúncio permanece como na segunda revisão. Trecho corrigido:
 
 Antes de entrar, confira **o que ainda não estará pronto** e como nos ajudar nessa volta.
+
+
+## Revisão de ênfase visual solicitada por Iza
+
+Iza pediu: “Você precisa trabalhar também ESTRATEGICAMENTE com palavras em caixa alta.” A versão abaixo concentra caixa alta em HOJE, FECHADOS, NÃO NO PRIMEIRO DIA, AGUARDEM, ABRA UM TICKET e PACIÊNCIA. Mantém “Antes de entrar”, sem “run”. É a proposta atual, ainda sem confirmação de publicação ou aprovação. 1632 caracteres com marcação.
+
+```md
+# 🐻 O Black Bear volta HOJE, às 20h!
+
+Antes de entrar, confira **o que ainda não estará pronto** e como nos ajudar nessa volta.
+
+Trabalhamos por meses nessas mudanças, mas a atualização da Bohemia fez vários mods pararem de funcionar. Parte do trabalho precisou ser refeita. **Foi por isso que não conseguimos voltar antes.**
+
+## ⚙️ O que vocês precisam saber
+
+* **Eventos e locais FECHADOS:** eventos N4 e superiores continuam bloqueados. Alguns locais e eventos pelo mapa também estarão fechados porque ainda não estão finalizados. Vamos liberar esses conteúdos depois.
+
+* **Balanceamento e dificuldade:** nem tudo pôde ser testado por completo. Algo pode estar forte ou fraco demais, faltando ou funcionando errado.
+
+* **Bases VIP e Armaduras:** os benefícios que ainda estavam na validade serão devolvidos, mas **NÃO NO PRIMEIRO DIA**. Precisamos terminar de identificar e separar os benefícios válidos.
+
+* **Tutoriais:** parte das novidades ainda não tem explicação no Discord. Vamos publicar os tutoriais aos poucos. Até lá, explorem as novas mecânicas e **AGUARDEM os tutoriais**. Por enquanto, não procurem a equipe para explicar como elas funcionam.
+
+## 🛠️ Encontrou um problema? ABRA UM TICKET.
+
+Qualquer erro, falta ou ajuste deve ser avisado **por ticket**, para a informação não se perder no chat geral.
+
+Nossa equipe é pequena e está correndo para atualizar tudo. **Depois de avisar, tenham PACIÊNCIA:** cada correção leva tempo.
+
+Vamos continuar melhorando a temporada com os testes, a experiência de vocês e os relatos da comunidade.
+
+Obrigado por esperarem e ajudarem. **Hoje, às 20h, nos vemos em Chernarus! 🐻**
+```
