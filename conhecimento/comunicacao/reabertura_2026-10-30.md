@@ -225,3 +225,46 @@ Vamos continuar melhorando a temporada com os testes, a experiência de vocês e
 
 Obrigado por esperarem e ajudarem. **Nos vemos em Chernarus! 🐻**
 ```
+
+
+## Atualização sobre doações, compras e changelog em 30/10/2026
+
+Iza informou que o bot ainda não está configurado no Discord e as doações precisam ser feitas por ticket. As compras de VIP e armaduras estarão desativadas neste fim de semana e serão reativadas na próxima semana. Isso é distinto da devolução dos benefícios válidos. O changelog não estará disponível hoje, 30/10/2026, e será adicionado neste fim de semana. Não foi informado dia específico para as liberações.
+
+Após o bloqueio automático da tentativa anterior de gravação, Iza autorizou expressamente a atualização deste arquivo, preservando seu histórico e acrescentando os avisos e a versão revisada: “Confirmo a atualização. Não precisa ficar me perguntando, você tem autorização.” A confirmação foi dada junto ao novo aviso sobre o changelog. Publicação no Discord não confirmada.
+
+### Versão com os três novos avisos
+
+```md
+# 🐻 O Black Bear está ABERTO!
+
+Antes de entrar, confira **o que ainda não estará pronto** e como nos ajudar nessa volta.
+
+Trabalhamos por meses nessas mudanças, mas a atualização da Bohemia fez vários mods pararem de funcionar. Parte do trabalho precisou ser refeita. **Foi por isso que não conseguimos voltar antes.**
+
+## ⚙️ O que vocês precisam saber
+
+* **Eventos e locais FECHADOS:** eventos N4 e superiores continuam bloqueados. Alguns locais e eventos pelo mapa também estarão fechados porque ainda não estão finalizados. Vamos liberar esses conteúdos depois.
+
+* **Balanceamento e dificuldade:** nem tudo pôde ser testado por completo. Algo pode estar forte ou fraco demais, faltando ou funcionando errado.
+
+* **Bases VIP e Armaduras:** os benefícios que ainda estavam na validade serão devolvidos, mas **NÃO NO PRIMEIRO DIA**. Precisamos terminar de identificar e separar os benefícios válidos.
+
+* **Doações: ABRA UM TICKET.** O bot ainda não está configurado no Discord. Por enquanto, as doações precisam ser feitas por ticket.
+
+* **Compras de VIP e armaduras DESATIVADAS neste fim de semana.** As compras serão reativadas **na próxima semana**.
+
+* **Changelog: NÃO estará disponível HOJE.** A lista de mudanças será publicada **neste fim de semana**.
+
+* **Tutoriais:** parte das novidades ainda não tem explicação no Discord. Vamos publicar os tutoriais aos poucos. Até lá, explorem as novas mecânicas e **AGUARDEM os tutoriais**. Por enquanto, não procurem a equipe para explicar como elas funcionam.
+
+## 🛠️ Encontrou um problema? ABRA UM TICKET.
+
+Qualquer erro, falta ou ajuste deve ser avisado **por ticket**, para a informação não se perder no chat geral.
+
+Nossa equipe é pequena e está correndo para atualizar tudo. **Depois de avisar, tenham PACIÊNCIA:** cada correção leva tempo.
+
+Vamos continuar melhorando a temporada com os testes, a experiência de vocês e os relatos da comunidade.
+
+Obrigado por esperarem e ajudarem. **Nos vemos em Chernarus! 🐻**
+```
