@@ -1,7 +1,7 @@
 # Identidade visual Black Bear — reconstrução de branding
 
 Data: 30/10/2026
-Status: proposta estratégica em desenvolvimento; não aprovada ainda pela usuária.
+Status: proposta estratégica em desenvolvimento; símbolo ainda não aprovado.
 
 ## Direção geral confirmada
 
@@ -148,3 +148,53 @@ Animação curta e controlada. O símbolo surge por deslocamento ou entrada late
 A marca só deve avançar para mockups e peças completas quando o núcleo símbolo + wordmark funcionar sozinho em preto e claro, em avatar pequeno e em tamanhos grandes.
 
 A próxima etapa é materializar visualmente a direção PRESENÇA e avaliar se a simbologia resolve o problema de originalidade e significado sem cair nas famílias já rejeitadas.
+
+---
+
+## Atualização — 01/11/2026
+
+### Wordmark agora FINAL e APROVADO
+
+O wordmark BLACK BEAR enviado pela usuária nesta rodada passa a ser a referência tipográfica definitiva. Ele deve ser preservado exatamente como fornecido, sem qualquer regeneração, redesenho, aproximação de fonte, alteração de espaçamento, proporções, cortes, altura, largura, peso ou linha de base.
+
+A partir desta atualização, o símbolo é tratado como um elemento totalmente independente. A tipografia não deve orientar a geometria do símbolo, e o símbolo não deve conter letras, B, BB ou letras ocultas.
+
+Se uma ferramenta de geração não conseguir reproduzir o wordmark com fidelidade absoluta, a composição deve omiti-lo em vez de inventar uma substituição.
+
+### Nova exploração de símbolo — movimento deliberado
+
+Briefing solicitado em 01/11/2026:
+
+- criar um urso negro americano adulto, de corpo inteiro;
+- perspectiva de caminhada em três quartos, evitando perfil lateral clássico de parque nacional ou marca outdoor;
+- uma pata dianteira levemente levantada durante um passo deliberado;
+- massa corporal pesada e natural;
+- postura calma, proposital e resiliente;
+- movimento contido, sem corrida e sem sensação de velocidade;
+- silhueta memorável, orgânica e legível em 24 a 32 px;
+- formas largas e pouco detalhe interno;
+- espaço negativo apenas quando necessário para esclarecer anatomia;
+- funcionamento inicial apenas em preto e marfim quente, em cor plana.
+
+### Racional desta exploração
+
+O conceito representa continuidade através de diferentes mundos. Jogos, mapas e experiências podem mudar, enquanto a comunidade continua avançando. A leitura desejada é movimento, exploração, adaptação e continuidade, sem agressividade.
+
+### Restrições reforçadas nesta rodada
+
+Além das reprovações anteriores, evitar explicitamente:
+
+- perfil lateral clássico de urso de parques e marcas outdoor;
+- topografia;
+- símbolos de bússola;
+- círculos, badges e linguagem de selo;
+- patas e marcas de garra;
+- velocidade excessiva;
+- qualquer estética de eSports;
+- qualquer leitura de lobo, cachorro ou panda;
+- construção geométrica, facetada ou poligonal;
+- efeitos 3D, metal, dourado, gradiente ou sombra.
+
+### Resultado gerado nesta conversa
+
+Foi produzida uma exploração visual com urso em movimento frontal/três quartos e pata dianteira levantada, apresentada em preto e marfim quente e também em lockup demonstrativo. O resultado é apenas exploração de conceito. Não há registro de aprovação do símbolo nesta conversa.
