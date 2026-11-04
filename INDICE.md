@@ -234,3 +234,5 @@ Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de i
 
 - [Relato de Iza, análise preliminar, riscos, responsabilidades e perguntas sobre uma possível sociedade](conhecimento/gestao/2026-11-04_analise_preliminar_sociedade.md).
 - Estado: estudo inicial de Iza, sem consulta ou aceite dos demais participantes; números financeiros, composição final e regras permanecem pendentes.
+
+- Complemento de 04/11: Iza assumiria gestão de pessoas e RH; objetivo explícito de dividir poder decisório; retenção e valorização de Pedroso; substituições graduais; última tentativa e limite de um mês com critérios e alcance pendentes. Sugestão de mensagem preservada, sem envio a terceiros.
