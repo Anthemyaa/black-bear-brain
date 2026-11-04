@@ -142,3 +142,96 @@ Para montar uma proposta adequada, preciso esclarecer seis pontos:
 ## Próximo passo
 
 Aguardar respostas de Iza às seis questões. A proposta final e seus percentuais permanecem pendentes. Nenhuma recomendação desta análise deve ser tratada como decisão adotada pelos participantes.
+
+
+## Complemento de Iza em 04/11/2026: responsabilidades, retenção e limite de participação
+
+Este complemento atualiza as lacunas da análise inicial, preservada acima. A pergunta sobre reorganizar ou criar algo novo foi respondida: a intenção é reestruturar o Black Bear atual. Gestão de equipe e RH são atribuições propostas para Iza. A distribuição societária, o aceite dos candidatos, a responsabilidade financeira e os limites de disponibilidade permanecem em aberto.
+
+### Esclarecimentos e limites declarados por Iza
+
+- O objetivo explícito é retirar a concentração de 100% do poder decisório de Alan.
+- Gestão de equipe e RH ficariam com Iza, além do planejamento e estratégia de marketing.
+- Segundo Iza, Pedroso é excelente profissional e há risco de perdê-lo com a remuneração atual. A sociedade também é pensada como valorização, retenção e perspectiva de atuação além do DayZ. Não há valor salarial ou aceite de Pedroso informado.
+- Iza atribui os problemas dos administradores a compromisso e disponibilidade, com suspeita de desinteresse e percepção de baixa remuneração. Não considera falta de capacidade. São avaliações de Iza, não auditoria individual.
+- A preferência é ter menos pessoas, bem remuneradas e valorizadas. As substituições seriam estudadas e planejadas, sem desligamento simultâneo.
+- Iza caracteriza a iniciativa como sua última tentativa de ajudar. Alan pode recusar.
+- Declara que, se o servidor não voltar a funcionar em um mês, retirará seu trabalho e esforços, inclusive marketing. A referência à recusa precede o prazo na mensagem. Data inicial, critérios de funcionamento, aplicação do prazo caso a proposta seja aceita e destino dos materiais já produzidos não foram definidos.
+- Não foi autorizada nem realizada exclusão de materiais, desligamento de integrantes, interrupção de serviços ou contato com terceiros.
+
+### Mensagem de Iza preservada
+
+A parte de gestão de equipe, RH, etc, ficaria comigo. E sim, a intenção em reestruturar e reorganizar o Black Bear é justamente tirar o poder de decisão 100% das mãos do Alan. O Pedroso é um excelente profissional, porém, com o atual salário, vamos perdê-lo. Essa seria também uma tática para mantê-lo, juntamente com a valorização do trabalho dele e uma maneira também de manter ele no projeto fora do DayZ. No caso dos administradores, não é falta de capacidade. É falta de compromisso e falta de disponibilidade. Creio que falta de interesse. O que entendo, não são pagos o suficiente pra levarem a sério. Eu acho que é melhor ter menos gente ganhando bem e sendo valorizada, do que várias pessoas ganhando mal e não estando nem aí. Óbvio que não podemos tirar todo mundo de uma vez, isso seria desfalcar completamente o servidor. Mas, estudarmos substituições, planejarmos e reestruturarmos o servidor da forma como deveria ter sido feito desde o início. Preciso e quero deixar claro pra ele que, essa é minha última tentativa de ajudá-lo. Não estou aqui pra ser Jesus Cristo, mas vejo que o servidor está mal das pernas e ele também, seja por sobrecarga de demanda ou por própria gestão que não é bem feita. Ele não precisa aceitar o que estou propondo ou falando, mas, será minha última tentativa. Caso ele não aceite, tudo bem. Mas, se o servidor não voltar a funcionar em um mês, eu retiro todo meu trabalho e esforços, inclusive a parte de marketing que estou fazendo.
+
+### Análise atualizada e sugestão de posicionamento do assistente
+
+O texto abaixo é uma sugestão para discussão, não mensagem enviada a Alan nem proposta aprovada. Critérios sugeridos e interpretações sobre saída permanecem pendentes de confirmação de Iza.
+
+Entendi, Iza. **A proposta passa a ser uma reestruturação do Black Bear com divisão real de poder, retenção de profissionais importantes e um limite claro para a sua permanência.** Gestão de equipe e RH ficariam com você, junto de estratégia e planejamento de marketing.
+
+Isso resolve uma das lacunas que eu havia apontado. Finanças e a coordenação cotidiana do atendimento ainda precisam ter responsáveis definidos, sem presumir que você executará tudo por gerir as pessoas.
+
+**Com suas explicações, eu ajustaria a análise em quatro pontos.**
+
+**1. A permanência do Pedroso vira uma prioridade da proposta.**
+
+Você quer reconhecer alguém que já entrega e construir uma perspectiva para ele além do DayZ. Esse é um motivo consistente para discutir sociedade.
+
+Mas a oferta precisa responder ao problema presente: **participação societária não garante renda suficiente agora.** Se a remuneração atual é o que pode fazê-lo sair, precisamos saber o que seria necessário para ele permanecer e o que o projeto consegue sustentar. Ele deve poder avaliar remuneração, participação, autonomia e perspectiva de futuro separadamente.
+
+**2. Uma equipe menor e mais bem remunerada é uma direção razoável, desde que tenha cobertura.**
+
+Sua proposta de substituições planejadas faz sentido. Você não está propondo desligar todos de imediato.
+
+Eu organizaria a reconstrução por função: disponibilidade necessária, responsabilidades, remuneração possível, critérios de entrega e substituto para ausências. Depois avaliaria quem permanece e quais vagas precisam ser preenchidas.
+
+Salário melhor pode tornar o compromisso exigido mais viável, mas interesse e confiabilidade também precisam ser demonstrados. E uma equipe enxuta precisa conseguir cobrir folgas, imprevistos e horários de maior movimento.
+
+**3. Sua autoridade sobre a equipe precisa acompanhar sua responsabilidade.**
+
+Se você responder pela gestão de pessoas, precisa ter autonomia combinada para selecionar, organizar, cobrar e conduzir substituições dentro das regras e do orçamento aprovados.
+
+Um ponto concreto para Alan aceitar: decisões não podem ser desfeitas informalmente por ele depois que alguém procurar uma exceção. Divergências precisam seguir um procedimento conhecido pelos sócios e pela equipe.
+
+Isso também protege Alan: ele deixa de precisar resolver pessoalmente cada situação.
+
+**4. Seu prazo de um mês precisa ter um significado verificável.**
+
+Você pode estabelecer esse limite para a sua participação. Eu só evitaria deixar “voltar a funcionar” aberto a interpretações.
+
+O que demonstraria a recuperação mínima necessária para você continuar? Por exemplo:
+
+| Aspecto | Evidência a combinar |
+|---|---|
+| Operação | Servidor utilizável, com problemas críticos tratados |
+| Equipe | Responsáveis e cobertura efetiva dos horários necessários |
+| Gestão | Decisões executadas e autonomia respeitada |
+| Sustentação | Contas conhecidas e condições concretas de manter a operação |
+
+Esses são critérios sugeridos, não metas já escolhidas por você. Uma melhora pequena não deveria automaticamente renovar seu compromisso por mais um mês. A data de avaliação precisa ser definida na conversa.
+
+**Eu colocaria seu posicionamento para Alan nestes termos:**
+
+:::writing{variant="chat_message" id="76324"}
+Alan, quero te apresentar uma última proposta para tentar reorganizar o Black Bear.
+
+Vejo o quanto você está sobrecarregado, mas também vejo problemas de gestão e decisões que precisam mudar. Quero discutir uma sociedade entre você, Pedroso, Rise e eu, com responsabilidades definidas e poder de decisão realmente compartilhado. Ainda não conversei com eles, porque preciso primeiro saber se você está disposto a construir isso.
+
+Você e Pedroso ficariam no desenvolvimento. Eu assumiria estratégia, planejamento de marketing e gestão de pessoas. A ideia seria ter Rise na criação de conteúdo e reorganizar a equipe aos poucos, buscando pessoas com disponibilidade e compromisso, com uma remuneração que faça sentido para as responsabilidades.
+
+Também precisamos valorizar o Pedroso e construir condições para que ele queira permanecer e crescer com o projeto, inclusive além do DayZ.
+
+Minha participação depende de autonomia real, transparência e cumprimento do que for combinado. Não consigo assumir a responsabilidade de recuperar o servidor sozinha.
+
+Quero deixar claro que esta é minha última tentativa de ajudar dessa forma. Você tem liberdade para não aceitar. Se não aceitar e, dentro de um mês, o servidor não tiver retomado o funcionamento nas condições que definirmos, vou encerrar minha atuação e minhas entregas, inclusive o marketing.
+
+Preciso estabelecer esse limite porque não consigo continuar investindo tempo e esforço indefinidamente nas condições atuais.
+:::
+
+Na redação, usei **“encerrar minha atuação e minhas entregas”** para deixar sua saída clara. “Retirar todo meu trabalho” pode gerar dúvida sobre o destino de materiais já produzidos, que é uma questão separada.
+
+Faltam duas definições para fechar essa parte: **o que exatamente precisa estar funcionando ao fim do mês? E esse prazo também vale se Alan aceitar a proposta, mas as mudanças não acontecerem?**
+
+### Continuidade atual
+
+As perguntas antigas respondidas neste complemento não devem ser repetidas como lacunas. Prioridades: definir recuperação mínima observável em um mês e alcance do prazo caso Alan aceite sem executar mudanças. Também permanecem necessários números financeiros, disponibilidade dos candidatos e condições concretas para retenção de Pedroso. A proposta societária final ainda não foi fechada.
