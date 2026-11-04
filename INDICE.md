@@ -228,3 +228,9 @@ Os anexos indisponíveis e os limites dos históricos continuam registrados; est
 ## Documentação do bot transferida em 19/10/2026
 
 Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de instalação e os documentos históricos do bot foram transferidos para [Anthemyaa/black-bear-support-bot](https://github.com/Anthemyaa/black-bear-support-bot). As cópias documentais atuais foram substituídas por links ou removidas após a verificação no destino. O código histórico continua arquivado nesta base. [Registro da migração](auditoria/migracao_documentacao_bot_2026-10-19.json).
+
+
+## Gestão e possível sociedade | 04/11/2026
+
+- [Relato de Iza, análise preliminar, riscos, responsabilidades e perguntas sobre uma possível sociedade](conhecimento/gestao/2026-11-04_analise_preliminar_sociedade.md).
+- Estado: estudo inicial de Iza, sem consulta ou aceite dos demais participantes; números financeiros, composição final e regras permanecem pendentes.
