@@ -1,0 +1,144 @@
+# Análise preliminar de possível sociedade no Black Bear
+
+Data: 04/11/2026, America/Sao_Paulo.
+Origem: mensagem de Iza nesta conversa do projeto Black Bear e análise do assistente.
+Estado: ideia de Iza em discussão. Não é proposta final, decisão societária, acordo aceito, autorização de desligamento ou contato realizado.
+
+## Contexto e limites de evidência
+
+Iza relata crise financeira e insatisfação com centralização e compromisso da equipe. Essas avaliações são atribuídas a Iza, sem auditoria das pessoas ou das contas. Ela considera Pedroso e Kodama comprometidos e cogita sociedade entre Alan, Pedroso, Rise e ela. Nenhum potencial participante foi consultado, segundo a mensagem. Alan seria o primeiro contato. Não foram enviados convites ou mensagens a terceiros.
+
+A divisão de trabalho sugerida por Iza é desenvolvimento/programação para Alan e Pedroso; estratégia e planejamento de marketing para Iza; criação de conteúdo para Rise; edição contratada ou teste de IA; Magnific para imagens. Não há comprovação nesta tarefa de funcionamento, custo ou qualidade das integrações de edição cogitadas.
+
+Não existem nesta consulta valores atuais de receita, despesa, dívida, caixa, participação societária ou disponibilidade dos candidatos. A análise não presume viabilidade financeira nem formalização jurídica.
+
+## Mensagem de Iza preservada
+
+O Alan está quase perdendo o servidor, porque o mesmo está quase falindo. Eu já estou bem cansada de falar as coisas mais óbvias pra ele, mas não ser ouvida. Como por exemplo, a equipe, que precisa toda ser despachada e renovada. Mas, dessa vez, com seriedade. O que há hoje em dia, as pessoas que estão ali não têm compromisso, responsabilidade, porque não vêem aquilo, o servidor como algo. O máximo que temos ali e que realmente levam a sério, é o Pedroso e o Kodama. Eu vou fazer uma última proposta pra tentar ajudar, mas, não significa que estou aqui pra salvar alguém. Não sou Jesus Cristo, mas quando ele mantém o poder decisivo todo em suas mãos, não funciona, porque ele não enxerga o que precisa ser feito. E quando enxerga, reluta. Ele não está pronto pra administrar algo sozinho, precisa ter pessoas parando ele e enxergando coisas que ele enxerga e se finge de cego, não enxerga ou não sabe que existe. Por isso, quero apresentar a proposta de um servidor, porém com sócios: Alan, Pedroso, Rise e eu. Ainda não falei com ninguém, ele seria o primeiro contato. Afinal de contas, se ele não quiser, já quebra todo o projeto.
+
+A distribuição seria: Pedroso e ele no desenvolvimento e programação dos servidores, independente de quantos sejam e de quais plataformas sejam.
+
+Eu e Rise: marketing. Rise é um criador de conteúdo de DayZ famoso e ficaria nessa parte de criação de conteúdo. Eu ficaria no planejamento e estratégia. Uma terceira pessoa contratada ou a própria IA (testarei o Claude na edição de vídeo conectada a Premiere ou Capcut) para edição de vídeos. E o Magnific para geração de imagens.
+
+Eu preciso de uma proposta. Mas, queria primeiro que você analisasse e me dissesse o que acha e como pensa que deveria ser feito. Quero que me diga o que não estou vendo, quais os prós e contras. Caso tenha perguntas, faça.
+
+## Análise do assistente e perguntas para continuidade
+
+Iza, **vejo mérito na proposta, mas eu só avançaria se ela trouxer uma mudança real na forma de decidir e administrar o Black Bear.** Colocar quatro nomes como sócios, mantendo Alan com a palavra final e vocês responsáveis por fazer tudo acontecer, aumentaria seu desgaste.
+
+Seu limite precisa entrar na proposta: quanto tempo você oferece, quais responsabilidades aceita e em quais condições participa. Você já está cansada antes de começar.
+
+Consultei o repositório. O histórico registra tentativas anteriores de reorganização e o problema de quase tudo chegar a Alan. Isso reforça sua preocupação com a estrutura. Já a situação financeira atual e a avaliação dos integrantes vêm do seu relato; não encontrei nesses documentos números que permitam concluir a causa ou a dimensão da crise.
+
+**O que vejo de bom**
+
+A combinação tem lógica: Alan e Pedroso sustentariam o desenvolvimento; você organizaria estratégia e planejamento; Rise contribuiria com conteúdo e aproximação com o público. Isso pode dar continuidade ao trabalho, reduzir a dependência de Alan e conectar divulgação com o que o servidor realmente entrega.
+
+Também concordo em conversar com Alan primeiro. A primeira conversa deve verificar se ele aceita compartilhar autoridade e abrir as informações do negócio. Ainda não seria uma oferta fechada de participação para quatro pessoas que nem foram consultadas.
+
+**O que você talvez não esteja vendo**
+
+**1. Sua divisão cobre desenvolvimento e marketing, mas deixa a administração descoberta.**
+
+Quem vai selecionar e cobrar a equipe, organizar escalas, acompanhar tickets, resolver conflitos, cuidar das contas e verificar se as decisões foram cumpridas?
+
+Esse é o maior buraco da proposta hoje. Se ninguém assumir expressamente, existe um risco grande de tudo cair em você, porque é quem percebe os problemas e tenta organizar.
+
+Eu separaria assim, inicialmente:
+
+| Frente | Responsabilidade proposta | O que falta definir |
+|---|---|---|
+| Desenvolvimento | Alan e Pedroso | Um responsável final por cada entrega, prioridades, testes e manutenção |
+| Estratégia e marketing | Você | Autonomia, orçamento, metas e limite de horas |
+| Criação de conteúdo | Rise | Interesse, disponibilidade, formatos e entregas |
+| Operação e comunidade | Em aberto | Equipe, atendimento, moderação, eventos e conflitos |
+| Finanças e administração | Em aberto | Contas, pagamentos, prestação de contas e acompanhamento do caixa |
+
+Uma pessoa pode acumular funções. O acúmulo precisa ser combinado e caber na disponibilidade dela.
+
+**2. Ser bom profissional não significa que precisa ser sócio.**
+
+Pedroso ser comprometido é um bom sinal. Rise ter audiência pode ser valioso. Mas sociedade também exige disposição para discutir dinheiro, assumir compromissos, prestar contas e atravessar períodos ruins.
+
+Especialmente com Rise, eu compararia duas possibilidades: parceria de conteúdo com entregas definidas ou participação societária. A audiência dele, por si só, não comprova quantos jogadores chegarão, permanecerão ou contribuirão financeiramente. E sua atuação em DayZ não garante a mesma contribuição para outros jogos.
+
+**3. Trocar toda a equipe pode ser necessário, mas não resolve sozinho o padrão de gestão.**
+
+Eu levaria a sério sua avaliação, sem concluir que cada integrante tem o mesmo problema. Separaria falta de compromisso, falta de capacidade, falta de orientação e incompatibilidade de disponibilidade.
+
+Se houver pessoas voluntárias, também é preciso verificar o que foi efetivamente combinado com elas. Compromisso pode ser exigido dentro desse acordo, mas uma operação essencial não deveria depender de disponibilidade que ninguém assumiu.
+
+Minha recomendação seria reconstruir as funções e avaliar quem atende ao novo padrão, com substituições e passagem de responsabilidades organizadas. Tirar todos de uma vez, sem cobertura, pode deixar o servidor ainda mais vulnerável.
+
+**4. Marketing pode trazer jogadores e expor mais rapidamente os problemas da operação.**
+
+Antes de ampliar a divulgação, eu verificaria por que as pessoas saem: instabilidade, atendimento, experiência de jogo, dificuldade, regras, falta de informação ou outro motivo.
+
+O histórico recente de reabertura já registrava ajustes e conteúdos pendentes. Isso não comprova o estado atual, mas é motivo para conferir a experiência entregue antes de prometer mais.
+
+**5. Você precisa saber exatamente em que está entrando.**
+
+É diferente participar da recuperação do Black Bear atual e criar uma operação nova. Precisam ficar explícitos os ativos envolvidos, os custos, as dívidas, os benefícios já vendidos e as obrigações com jogadores.
+
+Também separaria quatro assuntos: propriedade, poder de decisão, remuneração pelo trabalho e distribuição de resultados. **Eu não definiria 25% para cada um antes de entender as contribuições, os riscos e a disponibilidade.** O trabalho já feito por Alan merece ser considerado, assim como o trabalho e os recursos que os demais passarão a oferecer.
+
+O acordo final precisa de revisão contábil e jurídica para transformar essas intenções em regras adequadas.
+
+**Como eu organizaria o poder**
+
+Decisão cotidiana precisa ter responsável e autonomia dentro de limites combinados. Reunir quatro pessoas para aprovar cada postagem ou correção criaria outro gargalo.
+
+Já orçamento, entrada de sócios, novas despesas relevantes, abertura de servidores e mudanças grandes de direção precisam de uma regra coletiva. Com quatro pessoas, também é necessário prever empate, ausência e conflito de interesse.
+
+**O teste mais importante para Alan seria aceitar uma decisão legítima da sua área ou do grupo mesmo quando ele preferiria outra opção.** Compartilhar poder exige isso dos quatro. O Sebrae também destaca a disposição de abandonar a centralização e alinhar responsabilidades como parte da escolha de sócios. [Fonte: Sebrae](https://meuatendimento.sebrae.com.br/sites/PortalSebrae/como-escolher-o-socio-ideal%2C542cc6fb66087810VgnVCM1000001b00320aRCRD)
+
+Essa autonomia precisa existir nos acessos: informações financeiras, contas e ativos essenciais devem ter continuidade e responsáveis definidos. Um cargo no Discord não basta.
+
+**Sobre IA e produção**
+
+Eu trataria a edição com Claude e o uso do Magnific como hipóteses de produção a testar. Antes de contar com economia ou dispensar alguém, faria uma peça completa e mediria tempo, custo, qualidade e retrabalho.
+
+Mesmo com automação, alguém continuará responsável por selecionar material, revisar e aprovar a entrega.
+
+Há ainda um ponto comercial específico: antes de projetar receita com VIPs ou benefícios de DayZ, é preciso conferir a autorização e as ofertas atuais. As regras da Bohemia condicionam a monetização à aprovação e restringem a venda de itens e benefícios que afetem a jogabilidade. Não estou concluindo que o Black Bear descumpra essas regras; estou indicando uma verificação necessária para sustentar o plano de receita. [Fonte: Bohemia Interactive](https://www.bohemia.net/en/monetization/dayz)
+
+**Como eu faria essa primeira proposta**
+
+Eu seguiria esta ordem:
+
+1. **Conversar com Alan sobre as condições de participação.** Divisão real de autoridade, transparência, reorganização da equipe e respeito aos seus limites.
+2. **Levantar a situação atual.** Receita, despesas, dívidas, caixa, jogadores ativos e problemas prioritários.
+3. **Ouvir Pedroso e Rise individualmente.** Interesse, disponibilidade e contribuição possível, sem apresentar a sociedade como decidida.
+4. **Definir responsabilidades e testar o funcionamento.** Um período curto, compatível com o caixa disponível, com entregas e revisão marcada. As condições desse período também precisam estar documentadas.
+5. **Fechar a estrutura definitiva.** Participações, remuneração, decisões, acessos, saída e tratamento de descumprimentos.
+
+Eu começaria pelo escopo que vocês conseguem manter bem. A ambição de atuar em vários servidores e plataformas pode permanecer, mas cada expansão deveria depender de capacidade e recursos demonstrados.
+
+Na conversa com Alan, usaria comportamentos e consequências concretos: decisões que ficaram paradas, tarefas sem responsável, retrabalho e impacto nos jogadores. Evitaria apresentar a proposta como julgamento da capacidade pessoal dele. Você precisa descobrir se existe disposição para uma relação profissional diferente.
+
+**Minha maior ressalva é esta: se você precisar assumir a tarefa permanente de vigiar, convencer e corrigir Alan para que o acordo funcione, a proposta já ultrapassou o limite que você colocou.** Ele também precisa assumir a mudança.
+
+Para montar uma proposta adequada, preciso esclarecer seis pontos:
+
+1. Você imagina reorganizar o Black Bear atual ou criar algo novo com esses quatro sócios?
+2. Quanto entra e quanto sai por mês, existem dívidas e por quanto tempo o caixa sustenta a operação? Se não souber, pode dizer.
+3. Você pretende contribuir apenas com trabalho ou também com dinheiro? Qual seria seu limite de horas por semana?
+4. Quem poderia assumir operação, equipe e finanças sem isso ficar automaticamente com você?
+5. Pedroso e Rise já demonstraram interesse em algo assim? Como você imagina a participação do Kodama?
+6. Quais condições seriam indispensáveis para você entrar e quais comportamentos fariam você sair?
+
+
+## Fontes consultadas
+
+- [Instruções documentais](../../AGENTS.md), [README](../../README.md), [índice](../../INDICE.md) e [organização por projeto](../../ORGANIZACAO_POR_PROJETO.md).
+- [Contexto do projeto](../01_contexto_do_projeto.md).
+- [Pessoas e responsabilidades](../02_pessoas_e_responsabilidades.md).
+- [Histórico de gestão](../08_historico_Claude_e_gestao.md).
+- [Histórico comercial de parcerias](../comunicacao/parcerias.md).
+- [Reabertura de 30/10](../comunicacao/reabertura_2026-10-30.md), trecho inicial consultado, sem confirmação do estado operacional atual.
+- [Sebrae, escolha de sócios](https://meuatendimento.sebrae.com.br/sites/PortalSebrae/como-escolher-o-socio-ideal%2C542cc6fb66087810VgnVCM1000001b00320aRCRD), consultado em 04/11/2026.
+- [Bohemia, monetização de DayZ](https://www.bohemia.net/en/monetization/dayz), consultado em 04/11/2026. A existência ou situação da autorização específica do Black Bear não foi verificada.
+
+## Próximo passo
+
+Aguardar respostas de Iza às seis questões. A proposta final e seus percentuais permanecem pendentes. Nenhuma recomendação desta análise deve ser tratada como decisão adotada pelos participantes.
