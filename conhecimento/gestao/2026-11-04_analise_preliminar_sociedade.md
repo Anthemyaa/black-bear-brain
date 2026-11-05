@@ -1,4 +1,6 @@
 # Análise preliminar de possível sociedade no Black Bear
+> Atualização posterior: Iza esclareceu que R$ 1.000/mês de Kodama cobrem apenas conteúdo, com edições à parte, e que relacionamento/atração de criadores não foi cumprido segundo seu relato. A discussão passou ao [plano preliminar de enfrentamento da crise](plano_preliminar_enfrentamento_crise.md). Recuperabilidade não comprovada; sociedade não é a recomendação imediata.
+
 
 > Estado mais recente da discussão: Iza reconsidera se a sociedade vale a pena diante do caixa limitado, do retorno percebido da divulgação e da relação de trabalho com Alan. Consulte a seção final de reavaliação. Não há proposta societária aprovada.
 
@@ -334,3 +336,12 @@ Para avançarmos na decisão, duas informações mudariam bastante a análise: *
 - Permanecem em aberto: números financeiros compartilhados por Alan e escopo atual dos R$ 1.000 mensais de Codama. O limite de um mês não foi reiniciado, agendado ou convertido em automação.
 - Não houve contatos com terceiros, renegociação, desligamentos, mudança societária, exclusão de materiais ou interrupção de serviços.
 - Fonte externa adicional: [Sebrae, Como fazer a gestão financeira do pequeno negócio](https://meuatendimento.sebrae.com.br/sites/PortalSebrae/artigos/como-fazer-a-gestao-financeira-do-pequeno-negocio%2Cd999a442d2e5a410VgnVCM1000003b74010aRCRD). Fundamenta apenas a orientação geral de diagnóstico e controle financeiro, não uma avaliação auditada do Black Bear.
+
+
+## Atualização: enfrentamento da crise e esclarecimento sobre Kodama
+
+Iza pediu orientação para enfrentar a maior crise financeira e estrutural que relata no Black Bear e construir fundamentos de operação. Esclareceu que os R$ 1.000/mês de Kodama são apenas para conteúdo e que edições foram pagas à parte. Relacionamento e atração de criadores foram atribuídos a ele, mas não cumpridos segundo seu relato. Isso resolve a pergunta anterior sobre serviços abrangidos pelo pagamento. A causa do descumprimento não foi informada.
+
+O assistente corrigiu a impressão de recuperabilidade garantida: ela não está demonstrada. Explicou que a citação ao Sebrae foi fonte, sem publicidade. Elaborou proposta condicional com diagnóstico financeiro inicial, operação mínima, substituições graduais, autoridade definida, recuperação da experiência e divulgação mensurável, além de critérios para redução, pausa ou encerramento.
+
+[Mensagem de Iza, análise completa, plano e limites](plano_preliminar_enfrentamento_crise.md). A sociedade não é recomendação imediata. Nenhuma mudança operacional ou contratação foi executada. O limite pessoal de um mês não foi reiniciado ou agendado.
