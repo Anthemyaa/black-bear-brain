@@ -238,3 +238,9 @@ Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de i
 - Complemento de 04/11: Iza assumiria gestão de pessoas e RH; objetivo explícito de dividir poder decisório; retenção e valorização de Pedroso; substituições graduais; última tentativa e limite de um mês com critérios e alcance pendentes. Sugestão de mensagem preservada, sem envio a terceiros.
 
 - Reavaliação posterior: Iza questiona a sociedade diante dos recursos limitados, informa custo de R$ 1.000/mês para Codama e disponibilidade incerta de Rise; aceita considerar maior participação de Alan e esclarece gestão de pessoas já exercida. Análise sugere diagnosticar recuperação antes de formalizar sociedade, sem decisão final ou validação de preços de mercado.
+
+
+## Crise financeira e estrutural: plano preliminar
+
+- [Esclarecimento sobre Kodama, mensagem de Iza e plano condicional de enfrentamento](conhecimento/gestao/plano_preliminar_enfrentamento_crise.md).
+- Estado: recomendações para avaliar viabilidade e reestruturar; sem comprovação de recuperação possível, aprovação do plano ou ações operacionais executadas. Sociedade deixa de ser recomendação imediata.
