@@ -187,3 +187,130 @@ Já tenho registrado que **Kodama custa R$ 1.000 mensais apenas pelo conteúdo, 
 | **Condições de gestão** | O que Alan já permite que você decida, onde ele interfere e quais responsabilidades você aceita manter, com qual limite de tempo. |
 
 **Pode mandar primeiro só a parte financeira.** Valores aproximados servem para começar, desde que identificados como estimativas. Onde não souber, escreva “não sei”; não precisa levantar tudo sozinha.
+
+
+## Primeiro retrato operacional e financeiro recebido de Iza
+
+### Origem e limites
+
+Dados fornecidos por Iza na continuação desta conversa. Remunerações, composição, disponibilidade e atividade são relatos dela, sem extratos ou logs consultados. “Creio que tenha zerado” é estimativa de caixa, não saldo confirmado. Não há valores de receita da reabertura ou hospedagem.
+
+### Dados atuais relatados
+
+| Item | Informação |
+|---|---|
+| Operação ativa | DayZ PVE, Elite e Ultimate |
+| Atividade atual | Aproximadamente 30 jogadores nos dois servidores somados; não definido se pico, média, simultâneos ou observação instantânea |
+| Atividade histórica | Aproximadamente 50 jogadores em um servidor; comparabilidade temporal e método não definidos |
+| Pedroso | Desenvolvedor, R$ 1.000/mês |
+| Kodama | Criador de conteúdo, R$ 1.000/mês; escopo e edições à parte já esclarecidos |
+| Subtotal conhecido | R$ 2.000/mês em remunerações relatadas; não é custo total da operação |
+| NarcoX | ADM listado, afastado e saída comunicada segundo Iza; formalização pendente conforme relato |
+| Enndl | ADM, faculdade à noite limita disponibilidade no pico |
+| I am Black | Designer; remuneração atual não relatada, pois Iza diz que só Pedroso e Kodama recebem |
+| Hellkid/Tobias/William | Identificação literal informada para editor de vídeo; não resolver equivalência desses nomes nem fundir com aliases históricos sem confirmação |
+| Gomes | Citado como pouco comprometido na avaliação de Iza; função e disponibilidade não detalhadas |
+| Pagamentos anteriores | NarcoX e Enndl recebiam R$ 600/mês cada; não somar automaticamente ao custo atual nem tratar como economia liberada, pois pendências não foram verificadas |
+| Caixa | Iza suspeita que zerou e relata arrecadação insuficiente na reabertura; saldo e valores precisam de confirmação |
+| Exemplo de sobreposição | Iza relata Alan configurando mod e atendendo jogador ao mesmo tempo por falta de alguém disponível |
+| Dependência técnica | Iza atribui atraso de lançamento a quebras do jogo e mods após atualização da Bohemia, envolvendo muitas novidades; sem auditoria técnica nesta etapa |
+
+A interpretação de que Alan está “em negação” é avaliação de Iza, não diagnóstico do assistente. A existência de um nome no quadro não comprova cobertura operacional. Como só dois recebem atualmente e os demais se afastaram, futuras exigências de cobertura precisam ser combinadas com disponibilidade e condições reais.
+
+### Mensagem de Iza preservada
+
+Pedroso - R$1000
+Kodama - R$1000
+
+
+Servidor ativo - PVE do DayZ / 2 servidores - elite e ultimate (30 jogadores contando os dois servidores)
+
+Pedroso - dev
+Kodama - criador de conteúdo
+NarcoX - adm
+Enndl - adm
+I am Black - designer
+Hellkid/Tobias/William - editor de vídeo
+
+Atualmente apenas Pedroso e Kodama estão recebendo, os outros já estão mais distantes. NarcoX vai sair, já deixou claro, mas o Alan ainda não tirou ele da equipe porque parece estar em negação.
+
+Sobre os principais problemas, não consigo citar porque a cada atualização, a Bohemia quebra o jogo e mods e por isso o lançamento do servidor na nova atualização demorou, porque tinha muita coisa nova e muitas delas quebraram.
+
+NarcoX não tem compromisso e está longe, não está mais na equipe. Enndl estuda de noite, faz faculdade, bem no horário de pico. Gomes não parece estar muito compromissado.
+
+Antes o servidor mantinha ali quase o limite de jogadores, em torno de 50 em um servidor.
+
+Por exemplo: neste instante, o Alan está configurando mod e atendendo jogador porque não há ninguém disponível.
+
+Antes, NarcoX e Enndl recebiam R$600,00 por mês.
+
+Sobre o caixa, creio que tenha zerado. Esse mês, quando reabriu, não foi o suficiente pra arrecadação.
+
+### Análise do assistente
+
+Iza, **agora já há informação suficiente para identificar um problema central: falta cobertura operacional, e Alan está absorvendo atendimento e desenvolvimento ao mesmo tempo.** Isso pode atrasar correções e prolongar os problemas dos jogadores. É uma hipótese forte a partir do exemplo que você trouxe; ainda precisamos medir sua frequência.
+
+O possível caixa zerado torna essa situação urgente, mas vou manter esse saldo como estimativa até Alan confirmar.
+
+**O retrato financeiro conhecido**
+
+| Item | Valor mensal informado |
+|---|---:|
+| Pedroso, desenvolvimento | R$ 1.000 |
+| Kodama, criação de conteúdo | R$ 1.000 |
+| **Subtotal atual de remunerações informadas** | **R$ 2.000** |
+| Hospedagem, máquinas e demais custos | Ainda não informados |
+
+Os R$ 600 de NarcoX e Enndl eram remunerações anteriores. Não vou somá-los ao custo atual nem tratá-los como economia disponível para contratar substitutos sem confirmar se há algum compromisso pendente.
+
+**Minha prioridade mudaria para manutenção técnica e atendimento no horário de pico.**
+
+Isso significa rever o compromisso mensal de conteúdo e decidir, com os números, se parte desse recurso precisa financiar a operação ou preservar caixa. Eu não manteria automaticamente a mesma distribuição enquanto Alan fica sem apoio para atender jogadores.
+
+Não dá para afirmar que R$ 1.000 contratariam a cobertura necessária. Precisamos definir horários, tarefas e propostas reais.
+
+**Como eu trataria as pessoas hoje**
+
+- **Pedroso:** conversar imediatamente sobre permanência, disponibilidade e entregas técnicas prioritárias. A sociedade continua fora dessa negociação inicial.
+- **NarcoX:** planejar sua saída e passagem de responsabilidades, sem contar com ele para cobrir a operação. A situação administrativa precisa refletir a disponibilidade real.
+- **Enndl:** verificar se consegue assumir algum período útil fora das aulas. O horário de pico precisa de outra cobertura.
+- **Gomes:** confirmar função, disponibilidade e compromisso concreto antes de incluí-lo na escala.
+- **Designer e editor:** confirmar disponibilidade para demandas pontuais. Não presumir uma rotina de entregas de pessoas que já estão afastadas e atualmente não recebem.
+
+**O número de jogadores pede uma decisão sobre os dois servidores**
+
+Registrei aproximadamente 30 jogadores somando Elite e Ultimate, contra cerca de 50 anteriormente em um servidor. Ainda não sabemos se esses números representam pico, média ou um instante específico, então não vou calcular uma queda percentual.
+
+Antes de manter ou concentrar a operação, eu verificaria:
+
+1. Como os jogadores estão distribuídos entre Elite e Ultimate nos mesmos horários.
+2. Qual custo e trabalho adicional cada servidor exige.
+3. O que diferencia as experiências e o impacto de uma eventual concentração sobre jogadores e benefícios existentes.
+
+**Dois servidores só devem permanecer no plano se houver recursos e cobertura para os dois.** Isso precisa ser avaliado antes de decidir qualquer fechamento.
+
+**Sobre as atualizações da Bohemia**
+
+Seu relato explica uma fonte importante de retrabalho. A reestruturação precisa considerar essa dependência: menos novidades simultâneas, prioridades técnicas claras e, quando possível, testes separados da operação principal.
+
+Eu pediria a Alan e Pedroso uma lista curta: o que impede jogar, o que prejudica a experiência e o que pode esperar. Você não precisa produzir esse diagnóstico técnico sozinha.
+
+**O próximo passo concreto**
+
+Alan precisa apresentar o caixa e os próximos vencimentos; vocês precisam definir a cobertura de atendimento no pico; e Alan e Pedroso precisam listar os problemas técnicos prioritários. Essas três entregas permitem dimensionar uma tentativa de recuperação.
+
+Com 30 jogadores, há atividade que merece ser compreendida e preservada. **Isso ainda não demonstra que o projeto se sustenta financeiramente.** A melhora da gestão também precisa acontecer desde o início, sem depender de você convencer Alan a cada decisão.
+
+Agora faltam principalmente três dados:
+
+1. **Quanto custam as máquinas/hospedagem e quando vencem?**
+2. **Quanto entrou desde a reabertura, separado dos aportes de Alan?**
+3. **Qual é o saldo confirmado e quais pagamentos vencem primeiro?**
+
+### Próximos dados e decisões pendentes
+
+- Custo de máquinas/hospedagem e próximo vencimento.
+- Receita recebida desde a reabertura, separada de aportes pessoais.
+- Saldo confirmado, próximos pagamentos e compromissos pendentes.
+- Distribuição e definição da métrica de jogadores por servidor antes de comparar, reduzir ou concentrar operação.
+- Nenhuma contratação, desligamento, alteração de acesso ou servidor, gasto ou contato com terceiros foi executado.
