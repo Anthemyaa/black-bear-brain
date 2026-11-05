@@ -159,3 +159,31 @@ Para dimensionar o plano, o dado que falta agora é financeiro: **você consegue
 ## Próxima informação decisiva
 
 Receita recebida, custo mensal, caixa disponível e obrigações próximas, inicialmente até por estimativas identificadas. O diagnóstico financeiro deve ter participação ativa de Alan e não pressupõe que Iza assumirá sozinha a recuperação.
+
+
+## Informações solicitadas para o diagnóstico
+
+Pedido de Iza nesta etapa: “Quais informações você precisa?” Nenhum valor novo foi fornecido. O assistente prioriza os quatro blocos financeiros; dados operacionais podem vir depois. Estimativas devem ser identificadas e lacunas preservadas.
+
+**Primeiro, preciso de quatro informações financeiras.** Elas mostram quanto tempo existe para agir e qual operação cabe no orçamento.
+
+| Informação | O que me enviar |
+|---|---|
+| **Dinheiro disponível** | Quanto há hoje para o Black Bear. Separadamente, quanto Alan ainda consegue e aceita investir, se houver. |
+| **Receitas** | Quanto entrou dos jogadores em cada um dos últimos três meses e no mês atual. Aportes do Alan devem aparecer separados. |
+| **Despesas** | Valor de cada gasto e vencimento: hospedagem/máquinas, Pedroso, demais integrantes, conteúdo, edições, ferramentas, mods, taxas e outros. |
+| **Pendências** | Contas atrasadas, dívidas e compromissos ainda não cumpridos com jogadores ou fornecedores, com valores e datas quando souber. |
+
+Já tenho registrado que **Kodama custa R$ 1.000 mensais apenas pelo conteúdo, com edições cobradas à parte**.
+
+**Para desenhar a reestruturação, também preciso deste retrato da operação:**
+
+| Informação | O que me enviar |
+|---|---|
+| **Servidores atuais** | Quais estão ativos, jogo/modalidade e quais estão funcionando ou com problemas. |
+| **Movimento dos jogadores** | Quantos costumam jogar agora, quantos jogavam antes da queda e quando começou o declínio. Use os dados disponíveis; membros no Discord não equivalem a jogadores ativos. |
+| **Pessoas disponíveis** | Nick, função, remuneração, disponibilidade real e o que cada pessoa efetivamente entrega. Inclua quanto Pedroso recebe hoje, se souber. |
+| **Problemas principais** | As três reclamações mais frequentes dos jogadores e os três maiores obstáculos internos, com exemplos concretos. |
+| **Condições de gestão** | O que Alan já permite que você decida, onde ele interfere e quais responsabilidades você aceita manter, com qual limite de tempo. |
+
+**Pode mandar primeiro só a parte financeira.** Valores aproximados servem para começar, desde que identificados como estimativas. Onde não souber, escreva “não sei”; não precisa levantar tudo sozinha.
