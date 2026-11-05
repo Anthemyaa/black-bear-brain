@@ -1,5 +1,8 @@
 # Análise preliminar de possível sociedade no Black Bear
 
+> Estado mais recente da discussão: Iza reconsidera se a sociedade vale a pena diante do caixa limitado, do retorno percebido da divulgação e da relação de trabalho com Alan. Consulte a seção final de reavaliação. Não há proposta societária aprovada.
+
+
 Data: 04/11/2026, America/Sao_Paulo.
 Origem: mensagem de Iza nesta conversa do projeto Black Bear e análise do assistente.
 Estado: ideia de Iza em discussão. Não é proposta final, decisão societária, acordo aceito, autorização de desligamento ou contato realizado.
@@ -235,3 +238,99 @@ Faltam duas definições para fechar essa parte: **o que exatamente precisa esta
 ### Continuidade atual
 
 As perguntas antigas respondidas neste complemento não devem ser repetidas como lacunas. Prioridades: definir recuperação mínima observável em um mês e alcance do prazo caso Alan aceite sem executar mudanças. Também permanecem necessários números financeiros, disponibilidade dos candidatos e condições concretas para retenção de Pedroso. A proposta societária final ainda não foi fechada.
+
+
+## Reavaliação posterior: pouca disponibilidade financeira e dúvida sobre a sociedade
+
+Registro complementar desta conversa, após os esclarecimentos anteriores. A sequência abaixo prevalece para leitura do estado da discussão. Iza reconsidera a própria proposta; ela não confirmou abandono definitivo nem aceitação de uma alternativa.
+
+### Novos dados e avaliações de Iza
+
+- Relata baixa visibilidade do servidor e esgotamento dos recursos pessoais de Alan destinados ao projeto. Não fornece valores de receita, custos totais, dívida ou caixa.
+- Informa custo de R$ 1.000 por mês para Codama, grafado Kodama no histórico. Considera que o retorno em visibilidade não compensa e que o preço supera alternativas de mercado. O custo é dado relatado por Iza; retorno e comparação de mercado são avaliações dela, sem métricas, contrato ou cotações comparáveis consultados nesta etapa.
+- Defende separar vínculo pessoal e decisão profissional. Isso não equivale a comprovar má atuação, falta de compromisso ou decisão de desligamento de Codama.
+- Confia em Rise e o conhece, mas não sabe sua disponibilidade. Reconsidera incluí-lo como sócio e considera que negociar uma parceria comercial poderia ser mais simples.
+- Aceita a possibilidade de Alan ter participação maior, considerando a origem do projeto com ele. A mensagem usa literalmente “o aluno” e “divisão qualitativa”; pelo contexto de fundador e resistência à divisão, o assistente interpreta como Alan e distribuição de participação. Não são termos jurídicos ou percentuais confirmados.
+- Esclarece que já atua em gestão de pessoas e vem reduzindo essa atuação por dificuldade de lidar com Alan. Atualiza a apresentação anterior de gestão de pessoas apenas como função futura.
+- Questiona se a proposta ainda vale a pena. A concordância geral com a análise anterior não confirma percentuais, convidados ou formalização.
+
+### Mensagem de Iza preservada
+
+Concordo com tudo que você disse. Algumas coisas eu estava repensando; sinceramente, não sei se esta é a melhor forma. O servidor tem pouca visibilidade, e a parte financeira do Alan também está se esgotando para o investimento no servidor, sem muito recurso, sinceramente.  
+
+Codama, por exemplo, já não é um bom investimento para o servidor. Ele custa R$ 1.000 por mês, mas não traz a visibilidade que um streamer que paga esse valor poderia gerar. O preço está acima do praticado no mercado. Comparado a lançamentos de criadores maiores, o custo é semelhante ou até maior. Portanto, ele não compensa mais para nós.  
+
+Não digo isso por maldade, mas o servidor precisa separar o pessoal do profissional. Gostei dos pontos mencionados anteriormente. Incluí o Rise, embora não tenha certeza se faz sentido, pois seria mais fácil negociar com o criador de conteúdo. Confio no Rise e o conheço, porém não sei se ele teria disponibilidade. Assim, sua inclusão gera uma interrogação.  
+
+Além disso, o aluno não precisa ter a mesma divisão qualitativa. Ele pode receber uma porcentagem maior, já que o processo começou com ele e ele tem relutância em dividir. O que mencionei sobre ser um bom profissional não implica que ele deva ser perfeito ou sábio. Atualmente, também cuido da gestão de pessoas, mas tenho reduzido essa atividade porque lidar com Alan tem sido muito difícil.  
+
+Por enquanto, é isso. Sinceramente, não sei se a proposta ainda vale a pena.
+
+### Análise atualizada do assistente
+
+Iza, **com o que você acrescentou, eu pausaria a proposta de sociedade.** Ainda pode existir um caminho para o Black Bear, mas hoje faltam evidências de que entrar como sócia seria uma boa decisão para você.
+
+Minha avaliação anterior era condicional. Agora você trouxe três agravantes: pouco recurso para sustentar a recuperação, dúvida sobre o retorno de despesas atuais e dificuldade de trabalhar com Alan mesmo na gestão que você já exerce.
+
+**A sociedade, sozinha, não resolve esses três problemas.**
+
+**Sobre Codama**
+
+Você pode reconhecer o compromisso dele e concluir que a contratação deixou de fazer sentido para o orçamento. Essas duas avaliações são compatíveis.
+
+Mas eu faria uma distinção antes de decidir: no histórico, Kodama aparecia também como responsável pelo relacionamento com criadores. Precisamos conferir o que os **R$ 1.000 mensais** remuneram atualmente. Se incluem gestão, produção ou outras tarefas, a comparação com uma divulgação pontual de streamer precisa considerar esse escopo.
+
+Eu também não trataria “acima do mercado” como conclusão comprovada sem propostas equivalentes. O argumento mais sólido para Alan seria: **“Com o nosso caixa e as entregas que recebemos, essa despesa precisa justificar sua continuidade.”**
+
+Se a finalidade é trazer visibilidade, eu avaliaria entregas realizadas, público alcançado, entradas identificáveis no Discord e jogadores que chegaram e permaneceram. A decisão poderia ser renegociar, mudar o formato ou encerrar a contratação, conforme os dados e as condições combinadas. Não dá para escolher a melhor alternativa apenas pelo nome ou tamanho do criador.
+
+**Sobre Rise**
+
+Eu o retiraria da composição societária inicial enquanto interesse e disponibilidade estiverem incertos. Ele pode continuar como possibilidade de parceria comercial, com escopo, prazo e custo definidos.
+
+Confiança é valiosa, mas precisamos saber se ele quer assumir as responsabilidades de sócio. Por enquanto, sua inclusão acrescenta uma dependência que vocês ainda não conseguem avaliar.
+
+**Sobre Alan ter uma participação maior**
+
+Isso pode fazer sentido pelo que ele construiu e investiu. A divisão não precisa ser igual.
+
+Mas os percentuais e as regras de decisão precisam ser discutidos juntos. **A proposta só cumpre seu objetivo se você e Pedroso tiverem autoridade efetiva nas responsabilidades assumidas.** Precisam ficar claros os limites dessa autonomia e como os conflitos serão resolvidos.
+
+A relutância dele em dividir é uma dificuldade de negociação. Ela não deveria, sozinha, determinar a distribuição.
+
+E entendi seu ponto sobre competência: ninguém precisa ser perfeito ou saber tudo. O requisito é conseguir reconhecer limites, ouvir, delegar e cumprir acordos.
+
+**O ponto que mais pesa para mim é você já estar reduzindo sua atuação por ser difícil lidar com Alan.**
+
+Isso é experiência concreta sua com a relação de trabalho. Antes de assumir um vínculo maior, você precisaria observar uma mudança nessa relação. Uma participação no projeto não garante essa mudança.
+
+**O que eu faria agora**
+
+Eu substituiria a proposta societária por uma conversa para decidir se existem condições de recuperação:
+
+| Condição | Evidência necessária |
+|---|---|
+| Sustentação financeira | Receita recebida, despesas, obrigações e recursos disponíveis |
+| Operação possível | Custo mínimo para manter um serviço adequado, incluindo a equipe essencial |
+| Mudança de gestão | Responsabilidades e autonomia aceitas e praticadas por Alan |
+| Sua permanência | Escopo, disponibilidade e limite de participação que você aceita |
+
+A orientação do Sebrae para crises também começa por identificar a origem do problema e acompanhar entradas e saídas, reduzindo despesas sem comprometer a operação mínima. Isso ajuda a avaliar a recuperação antes de assumir novos compromissos. [Fonte: Sebrae](https://meuatendimento.sebrae.com.br/sites/PortalSebrae/artigos/como-fazer-a-gestao-financeira-do-pequeno-negocio%2Cd999a442d2e5a410VgnVCM1000003b74010aRCRD)
+
+**Esse levantamento precisa ter participação ativa de Alan.** Não deveria virar mais um projeto inteiro colocado nas suas mãos para que você prove que consegue recuperar o servidor.
+
+Se houver condições financeiras e mudança real de gestão, a sociedade pode voltar à discussão. Se faltar disposição para compartilhar informações e autoridade, eu não recomendaria que você assumisse esse compromisso. Se o caixa não sustentar a operação, será preciso considerar redução de escopo, pausa ou encerramento organizado.
+
+Seu limite de um mês continua sendo uma questão separada. Discutir sociedade não deve reiniciar esse prazo automaticamente.
+
+**Você pode concluir que uma proposta bem estruturada ainda não é uma proposta que deseja assumir.** Sua disponibilidade também faz parte da viabilidade do plano.
+
+Para avançarmos na decisão, duas informações mudariam bastante a análise: **Alan já compartilha os números do servidor com você? E o que exatamente está incluído nos R$ 1.000 do Codama hoje?**
+
+### Distinções e estado atual
+
+- Pausar a proposta societária, avaliar primeiro recuperação e considerar Rise como parceiro comercial são recomendações do assistente, ainda sem decisão final de Iza.
+- Não há comprovação de preço de mercado, retorno insuficiente, solvência ou inviabilidade financeira. A consulta histórica mostra Kodama na relação com criadores em agosto; não comprova seu escopo atual.
+- Permanecem em aberto: números financeiros compartilhados por Alan e escopo atual dos R$ 1.000 mensais de Codama. O limite de um mês não foi reiniciado, agendado ou convertido em automação.
+- Não houve contatos com terceiros, renegociação, desligamentos, mudança societária, exclusão de materiais ou interrupção de serviços.
+- Fonte externa adicional: [Sebrae, Como fazer a gestão financeira do pequeno negócio](https://meuatendimento.sebrae.com.br/sites/PortalSebrae/artigos/como-fazer-a-gestao-financeira-do-pequeno-negocio%2Cd999a442d2e5a410VgnVCM1000003b74010aRCRD). Fundamenta apenas a orientação geral de diagnóstico e controle financeiro, não uma avaliação auditada do Black Bear.
