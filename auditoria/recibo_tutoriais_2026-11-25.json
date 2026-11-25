@@ -1,0 +1,39 @@
+{
+  "data": "2026-11-25",
+  "repositorio": "Anthemyaa/black-bear-brain",
+  "branch": "main",
+  "publicacao_verificada": true,
+  "commit_dos_dados": "35a1d7712938d7ad7817ea404fd7f2ec775f1361",
+  "tree_dos_dados": "9e7a895a3d016c068e9d31840f65d78d7d0d41a3",
+  "commit_anterior": "c36ce2cba3df054cb0dd93bfc13e0a763c55a811",
+  "arquivos_desta_consolidacao": 688,
+  "arquivos_anteriores_preservados_sem_alteracao": 583,
+  "total_arquivos_no_commit_dos_dados": 1271,
+  "mensagens_recuperadas": 212,
+  "terjemedicine": {
+    "modulos": 17,
+    "pngs": 91,
+    "capas": 17,
+    "paginas_internas": 74
+  },
+  "verificacoes": {
+    "hashes_git_comparados_com_origem": 688,
+    "links_portateis_conferidos": 106,
+    "pacotes_zip_com_crc_valido": 24,
+    "pdfs_conferidos": 10,
+    "arvore_git_calculada_localmente_e_identica_a_remota": true,
+    "branch_main_conferida_apos_publicacao": true
+  },
+  "anexos_originais_nao_localizados": 12,
+  "arquivos_com_omissao_de_credencial_conhecida": 4,
+  "dependencias_ou_controles_tecnicos_excluidos": 6,
+  "manifesto": "arquivo/tutoriais/projeto_01a10dc5_2026-11-25/MANIFESTO.json",
+  "projeto": "arquivo/tutoriais/projeto_01a10dc5_2026-11-25/README.md",
+  "limites": [
+    "Somente conteúdo recuperável e arquivos encontrados foram publicados; os 12 anexos originais ausentes não foram inventados.",
+    "O histórico anterior foi preservado. README e INDICE receberam uma seção nova.",
+    "Os 91 PNGs foram produzidos anteriormente e não foram publicados no Discord por esta operação.",
+    "A configuração de produção do servidor não foi testada e não houve alteração de automações.",
+    "Este recibo é acrescentado em commit posterior ao commit de dados, para registrar a conferência já realizada."
+  ]
+}
