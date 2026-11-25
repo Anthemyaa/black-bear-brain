@@ -1,0 +1,2776 @@
+[
+  {
+    "id": 1,
+    "seek": 0,
+    "start": 4.02,
+    "end": 5.76,
+    "text": " Que porra foi essa viagem?",
+    "tokens": [
+      50364,
+      4493,
+      1515,
+      424,
+      6901,
+      7208,
+      1932,
+      14767,
+      30,
+      50464
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 4.02,
+        "end": 4.42,
+        "word": " Que",
+        "probability": 0.12291578948497772
+      },
+      {
+        "start": 4.42,
+        "end": 4.8,
+        "word": " porra",
+        "probability": 0.6925883591175079
+      },
+      {
+        "start": 4.8,
+        "end": 5.0,
+        "word": " foi",
+        "probability": 0.9289001226425171
+      },
+      {
+        "start": 5.0,
+        "end": 5.32,
+        "word": " essa",
+        "probability": 0.9579654932022095
+      },
+      {
+        "start": 5.32,
+        "end": 5.76,
+        "word": " viagem?",
+        "probability": 0.5841231346130371
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 2,
+    "seek": 0,
+    "start": 7.44,
+    "end": 9.4,
+    "text": " Ahhh, peguei ela a vision!",
+    "tokens": [
+      50464,
+      27185,
+      11,
+      520,
+      11929,
+      72,
+      7175,
+      257,
+      5201,
+      0,
+      50614
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 7.44,
+        "end": 7.94,
+        "word": " Ahhh,",
+        "probability": 0.0592227429151535
+      },
+      {
+        "start": 8.36,
+        "end": 8.72,
+        "word": " peguei",
+        "probability": 0.7471094032128652
+      },
+      {
+        "start": 8.72,
+        "end": 8.9,
+        "word": " ela",
+        "probability": 0.6685193181037903
+      },
+      {
+        "start": 8.9,
+        "end": 9.0,
+        "word": " a",
+        "probability": 0.4075360894203186
+      },
+      {
+        "start": 9.0,
+        "end": 9.4,
+        "word": " vision!",
+        "probability": 0.685005247592926
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 3,
+    "seek": 0,
+    "start": 25.45,
+    "end": 25.69,
+    "text": " Oh!",
+    "tokens": [
+      50614,
+      876,
+      0,
+      50664
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 25.45,
+        "end": 25.69,
+        "word": " Oh!",
+        "probability": 0.07624532282352448
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 4,
+    "seek": 0,
+    "start": 48.15,
+    "end": 49.03,
+    "text": " Já era?",
+    "tokens": [
+      50714,
+      21237,
+      4249,
+      30,
+      50764
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 48.15,
+        "end": 48.75,
+        "word": " Já",
+        "probability": 0.4124128520488739
+      },
+      {
+        "start": 48.75,
+        "end": 49.03,
+        "word": " era?",
+        "probability": 0.9848771095275879
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 5,
+    "seek": 0,
+    "start": 97.5,
+    "end": 98.7,
+    "text": " Caralho, viado!",
+    "tokens": [
+      50764,
+      2741,
+      304,
+      1289,
+      11,
+      1932,
+      1573,
+      0,
+      50864
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 97.5,
+        "end": 98.1,
+        "word": " Caralho,",
+        "probability": 0.6797400712966919
+      },
+      {
+        "start": 98.1,
+        "end": 98.7,
+        "word": " viado!",
+        "probability": 0.522850751876831
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 6,
+    "seek": 0,
+    "start": 99.0,
+    "end": 100.7,
+    "text": " Já começou na mancada que acalga!",
+    "tokens": [
+      50864,
+      21237,
+      37393,
+      1667,
+      587,
+      66,
+      1538,
+      631,
+      696,
+      304,
+      3680,
+      0,
+      50964
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 99.0,
+        "end": 99.08,
+        "word": " Já",
+        "probability": 0.9730914831161499
+      },
+      {
+        "start": 99.08,
+        "end": 99.48,
+        "word": " começou",
+        "probability": 0.9751885533332825
+      },
+      {
+        "start": 99.48,
+        "end": 99.64,
+        "word": " na",
+        "probability": 0.8984944820404053
+      },
+      {
+        "start": 99.64,
+        "end": 100.04,
+        "word": " mancada",
+        "probability": 0.7297735015551249
+      },
+      {
+        "start": 100.04,
+        "end": 100.22,
+        "word": " que",
+        "probability": 0.6616853475570679
+      },
+      {
+        "start": 100.22,
+        "end": 100.7,
+        "word": " acalga!",
+        "probability": 0.7816754182179769
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 7,
+    "seek": 0,
+    "start": 106.09,
+    "end": 107.87,
+    "text": " Tá aqui no end agora eu entro...",
+    "tokens": [
+      50964,
+      20907,
+      3871,
+      572,
+      917,
+      9851,
+      2228,
+      948,
+      340,
+      485,
+      51064
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 106.09,
+        "end": 106.47,
+        "word": " Tá",
+        "probability": 0.3784071207046509
+      },
+      {
+        "start": 106.47,
+        "end": 106.65,
+        "word": " aqui",
+        "probability": 0.7796329855918884
+      },
+      {
+        "start": 106.65,
+        "end": 106.81,
+        "word": " no",
+        "probability": 0.3277941942214966
+      },
+      {
+        "start": 106.81,
+        "end": 107.11,
+        "word": " end",
+        "probability": 0.4875771701335907
+      },
+      {
+        "start": 107.11,
+        "end": 107.41,
+        "word": " agora",
+        "probability": 0.5785149335861206
+      },
+      {
+        "start": 107.41,
+        "end": 107.57,
+        "word": " eu",
+        "probability": 0.3533996343612671
+      },
+      {
+        "start": 107.57,
+        "end": 107.87,
+        "word": " entro...",
+        "probability": 0.6132476528485616
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 8,
+    "seek": 0,
+    "start": 109.66,
+    "end": 110.38,
+    "text": " Quem é aquela?",
+    "tokens": [
+      51064,
+      32342,
+      1136,
+      25996,
+      30,
+      51164
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 109.66,
+        "end": 109.98,
+        "word": " Quem",
+        "probability": 0.09998716413974762
+      },
+      {
+        "start": 109.98,
+        "end": 110.16,
+        "word": " é",
+        "probability": 0.38916778564453125
+      },
+      {
+        "start": 110.16,
+        "end": 110.38,
+        "word": " aquela?",
+        "probability": 0.3351500630378723
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 9,
+    "seek": 0,
+    "start": 157.59,
+    "end": 161.35,
+    "text": " Meu voto é do lobão, meu voto é do lobão",
+    "tokens": [
+      51164,
+      34398,
+      3478,
+      78,
+      1136,
+      360,
+      14366,
+      1076,
+      11,
+      9230,
+      3478,
+      78,
+      1136,
+      360,
+      14366,
+      1076,
+      51364
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 157.59,
+        "end": 157.83,
+        "word": " Meu",
+        "probability": 0.8650545477867126
+      },
+      {
+        "start": 157.83,
+        "end": 158.17,
+        "word": " voto",
+        "probability": 0.7256953567266464
+      },
+      {
+        "start": 158.17,
+        "end": 158.29,
+        "word": " é",
+        "probability": 0.9843838214874268
+      },
+      {
+        "start": 158.29,
+        "end": 158.51,
+        "word": " do",
+        "probability": 0.6599932909011841
+      },
+      {
+        "start": 158.51,
+        "end": 159.13,
+        "word": " lobão,",
+        "probability": 0.6284851431846619
+      },
+      {
+        "start": 159.37,
+        "end": 159.65,
+        "word": " meu",
+        "probability": 0.9674842357635498
+      },
+      {
+        "start": 159.65,
+        "end": 160.13,
+        "word": " voto",
+        "probability": 0.9981977641582489
+      },
+      {
+        "start": 160.13,
+        "end": 160.23,
+        "word": " é",
+        "probability": 0.9971169233322144
+      },
+      {
+        "start": 160.23,
+        "end": 160.45,
+        "word": " do",
+        "probability": 0.9959889054298401
+      },
+      {
+        "start": 160.45,
+        "end": 161.35,
+        "word": " lobão",
+        "probability": 0.996876060962677
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 10,
+    "seek": 0,
+    "start": 162.91,
+    "end": 166.65,
+    "text": " Quarenta meia meia meia, meu voto é do lobão",
+    "tokens": [
+      51364,
+      2326,
+      1898,
+      64,
+      385,
+      654,
+      385,
+      654,
+      385,
+      654,
+      11,
+      9230,
+      3478,
+      78,
+      1136,
+      360,
+      14366,
+      1076,
+      51564
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 162.91,
+        "end": 163.51,
+        "word": " Quarenta",
+        "probability": 0.7808481951554617
+      },
+      {
+        "start": 163.51,
+        "end": 164.03,
+        "word": " meia",
+        "probability": 0.9211428761482239
+      },
+      {
+        "start": 164.03,
+        "end": 164.55,
+        "word": " meia",
+        "probability": 0.8983912169933319
+      },
+      {
+        "start": 164.55,
+        "end": 165.05,
+        "word": " meia,",
+        "probability": 0.9868459403514862
+      },
+      {
+        "start": 165.13,
+        "end": 165.29,
+        "word": " meu",
+        "probability": 0.981007993221283
+      },
+      {
+        "start": 165.29,
+        "end": 165.69,
+        "word": " voto",
+        "probability": 0.9992638826370239
+      },
+      {
+        "start": 165.69,
+        "end": 165.85,
+        "word": " é",
+        "probability": 0.995516836643219
+      },
+      {
+        "start": 165.85,
+        "end": 166.03,
+        "word": " do",
+        "probability": 0.991540253162384
+      },
+      {
+        "start": 166.03,
+        "end": 166.65,
+        "word": " lobão",
+        "probability": 0.9974991083145142
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 11,
+    "seek": 0,
+    "start": 171.33,
+    "end": 171.93,
+    "text": " Caralho!",
+    "tokens": [
+      51564,
+      2741,
+      304,
+      1289,
+      0,
+      51614
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 171.33,
+        "end": 171.93,
+        "word": " Caralho!",
+        "probability": 0.5543005267779032
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 12,
+    "seek": 0,
+    "start": 176.53,
+    "end": 178.15,
+    "text": " Como é que você expulsou o que andei? Eu to aqui ainda!",
+    "tokens": [
+      51614,
+      11913,
+      1136,
+      631,
+      2723,
+      1278,
+      9468,
+      263,
+      277,
+      631,
+      293,
+      17067,
+      30,
+      2186,
+      281,
+      3871,
+      11804,
+      0,
+      51764
+    ],
+    "avg_logprob": -0.42042703994295816,
+    "compression_ratio": 1.5424528301886793,
+    "no_speech_prob": 0.7373953461647034,
+    "words": [
+      {
+        "start": 176.53,
+        "end": 176.67,
+        "word": " Como",
+        "probability": 0.9770415425300598
+      },
+      {
+        "start": 176.67,
+        "end": 176.75,
+        "word": " é",
+        "probability": 0.9763979911804199
+      },
+      {
+        "start": 176.75,
+        "end": 176.77,
+        "word": " que",
+        "probability": 0.9940789937973022
+      },
+      {
+        "start": 176.77,
+        "end": 176.85,
+        "word": " você",
+        "probability": 0.6319853663444519
+      },
+      {
+        "start": 176.85,
+        "end": 177.15,
+        "word": " expulsou",
+        "probability": 0.8057209650675455
+      },
+      {
+        "start": 177.15,
+        "end": 177.25,
+        "word": " o",
+        "probability": 0.6676702499389648
+      },
+      {
+        "start": 177.25,
+        "end": 177.29,
+        "word": " que",
+        "probability": 0.3189808130264282
+      },
+      {
+        "start": 177.29,
+        "end": 177.57,
+        "word": " andei?",
+        "probability": 0.562395840883255
+      },
+      {
+        "start": 177.69,
+        "end": 177.69,
+        "word": " Eu",
+        "probability": 0.8626902103424072
+      },
+      {
+        "start": 177.69,
+        "end": 177.79,
+        "word": " to",
+        "probability": 0.664427638053894
+      },
+      {
+        "start": 177.79,
+        "end": 177.97,
+        "word": " aqui",
+        "probability": 0.9463658928871155
+      },
+      {
+        "start": 177.97,
+        "end": 178.15,
+        "word": " ainda!",
+        "probability": 0.7874408960342407
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 13,
+    "seek": 2700,
+    "start": 178.15,
+    "end": 191.78,
+    "text": " é meu bilao",
+    "tokens": [
+      50364,
+      1136,
+      9230,
+      272,
+      7371,
+      78,
+      50464
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 178.15,
+        "end": 179.05,
+        "word": " é",
+        "probability": 0.07472304254770279
+      },
+      {
+        "start": 190.9,
+        "end": 191.08,
+        "word": " meu",
+        "probability": 0.7721219062805176
+      },
+      {
+        "start": 191.08,
+        "end": 191.78,
+        "word": " bilao",
+        "probability": 0.4279079834620158
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 14,
+    "seek": 2700,
+    "start": 191.78,
+    "end": 192.24,
+    "text": " asi",
+    "tokens": [
+      50464,
+      28644,
+      50564
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 191.78,
+        "end": 192.24,
+        "word": " asi",
+        "probability": 0.045098476111888885
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 15,
+    "seek": 2700,
+    "start": 192.24,
+    "end": 195.36,
+    "text": " é um brokerage",
+    "tokens": [
+      50564,
+      1136,
+      1105,
+      26502,
+      609,
+      50664
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 192.24,
+        "end": 192.64,
+        "word": " é",
+        "probability": 0.10924984514713287
+      },
+      {
+        "start": 192.64,
+        "end": 192.84,
+        "word": " um",
+        "probability": 0.2514360249042511
+      },
+      {
+        "start": 193.9,
+        "end": 195.36,
+        "word": " brokerage",
+        "probability": 0.03583001717925072
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 16,
+    "seek": 2700,
+    "start": 195.36,
+    "end": 208.2,
+    "text": " eu confio em um cara que se chama brokerage niga",
+    "tokens": [
+      50664,
+      2228,
+      1497,
+      1004,
+      846,
+      1105,
+      10962,
+      631,
+      369,
+      40954,
+      26502,
+      609,
+      297,
+      9900,
+      50764
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 195.36,
+        "end": 196.0,
+        "word": " eu",
+        "probability": 0.022097550332546234
+      },
+      {
+        "start": 205.0,
+        "end": 206.46,
+        "word": " confio",
+        "probability": 0.5361943393945694
+      },
+      {
+        "start": 206.46,
+        "end": 206.56,
+        "word": " em",
+        "probability": 0.20615233480930328
+      },
+      {
+        "start": 206.56,
+        "end": 206.7,
+        "word": " um",
+        "probability": 0.9543972611427307
+      },
+      {
+        "start": 206.7,
+        "end": 206.84,
+        "word": " cara",
+        "probability": 0.877657949924469
+      },
+      {
+        "start": 206.84,
+        "end": 207.08,
+        "word": " que",
+        "probability": 0.5123048424720764
+      },
+      {
+        "start": 207.08,
+        "end": 207.22,
+        "word": " se",
+        "probability": 0.9573573470115662
+      },
+      {
+        "start": 207.22,
+        "end": 207.42,
+        "word": " chama",
+        "probability": 0.9695875644683838
+      },
+      {
+        "start": 207.42,
+        "end": 207.94,
+        "word": " brokerage",
+        "probability": 0.9267930090427399
+      },
+      {
+        "start": 207.94,
+        "end": 208.2,
+        "word": " niga",
+        "probability": 0.5349878072738647
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 17,
+    "seek": 2700,
+    "start": 208.2,
+    "end": 208.66,
+    "text": " do que eu",
+    "tokens": [
+      50764,
+      360,
+      631,
+      2228,
+      50864
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 208.2,
+        "end": 208.36,
+        "word": " do",
+        "probability": 0.8942861557006836
+      },
+      {
+        "start": 208.36,
+        "end": 208.52,
+        "word": " que",
+        "probability": 0.9636237621307373
+      },
+      {
+        "start": 208.52,
+        "end": 208.66,
+        "word": " eu",
+        "probability": 0.5651657581329346
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 18,
+    "seek": 2700,
+    "start": 210.32,
+    "end": 211.26,
+    "text": " fijo a onda",
+    "tokens": [
+      50864,
+      283,
+      24510,
+      257,
+      45671,
+      50964
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 210.32,
+        "end": 210.8,
+        "word": " fijo",
+        "probability": 0.020149918156675994
+      },
+      {
+        "start": 210.8,
+        "end": 211.04,
+        "word": " a",
+        "probability": 0.4333994388580322
+      },
+      {
+        "start": 211.04,
+        "end": 211.26,
+        "word": " onda",
+        "probability": 0.6488986611366272
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 19,
+    "seek": 2700,
+    "start": 217.36,
+    "end": 218.32,
+    "text": " brokerage niga",
+    "tokens": [
+      50964,
+      26502,
+      609,
+      297,
+      9900,
+      51064
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 217.36,
+        "end": 217.84,
+        "word": " brokerage",
+        "probability": 0.5372653156518936
+      },
+      {
+        "start": 217.84,
+        "end": 218.32,
+        "word": " niga",
+        "probability": 0.5479682087898254
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 20,
+    "seek": 2700,
+    "start": 218.32,
+    "end": 228.25,
+    "text": " é isso ai",
+    "tokens": [
+      51064,
+      1136,
+      4616,
+      9783,
+      51164
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 218.32,
+        "end": 218.86,
+        "word": " é",
+        "probability": 0.09497937560081482
+      },
+      {
+        "start": 227.77,
+        "end": 228.07,
+        "word": " isso",
+        "probability": 0.8219255805015564
+      },
+      {
+        "start": 228.07,
+        "end": 228.25,
+        "word": " ai",
+        "probability": 0.6974460482597351
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 21,
+    "seek": 2700,
+    "start": 236.0,
+    "end": 337.46,
+    "text": " só tropa, vamos dar uma reunião ai",
+    "tokens": [
+      51164,
+      6238,
+      9006,
+      64,
+      11,
+      5295,
+      4072,
+      2772,
+      14480,
+      24660,
+      9783,
+      51264
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 236.0,
+        "end": 236.72,
+        "word": " só",
+        "probability": 0.003999460022896528
+      },
+      {
+        "start": 333.43,
+        "end": 335.37,
+        "word": " tropa,",
+        "probability": 0.5340658649802208
+      },
+      {
+        "start": 336.42,
+        "end": 336.52,
+        "word": " vamos",
+        "probability": 0.4458068907260895
+      },
+      {
+        "start": 336.52,
+        "end": 336.68,
+        "word": " dar",
+        "probability": 0.19163531064987183
+      },
+      {
+        "start": 336.68,
+        "end": 336.96,
+        "word": " uma",
+        "probability": 0.5215936303138733
+      },
+      {
+        "start": 336.96,
+        "end": 337.22,
+        "word": " reunião",
+        "probability": 0.9684920012950897
+      },
+      {
+        "start": 337.22,
+        "end": 337.46,
+        "word": " ai",
+        "probability": 0.5524300336837769
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 22,
+    "seek": 2700,
+    "start": 337.46,
+    "end": 339.64,
+    "text": " que você vai fazer um vídeo que tem que fazer agora",
+    "tokens": [
+      51264,
+      631,
+      2723,
+      4405,
+      6736,
+      1105,
+      8071,
+      631,
+      1383,
+      631,
+      6736,
+      9851,
+      51364
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 337.46,
+        "end": 337.58,
+        "word": " que",
+        "probability": 0.7623010277748108
+      },
+      {
+        "start": 337.58,
+        "end": 337.7,
+        "word": " você",
+        "probability": 0.36782628297805786
+      },
+      {
+        "start": 337.7,
+        "end": 337.9,
+        "word": " vai",
+        "probability": 0.7419819235801697
+      },
+      {
+        "start": 337.9,
+        "end": 338.24,
+        "word": " fazer",
+        "probability": 0.8389302492141724
+      },
+      {
+        "start": 338.24,
+        "end": 338.42,
+        "word": " um",
+        "probability": 0.7365669012069702
+      },
+      {
+        "start": 338.42,
+        "end": 338.56,
+        "word": " vídeo",
+        "probability": 0.8721292018890381
+      },
+      {
+        "start": 338.56,
+        "end": 338.66,
+        "word": " que",
+        "probability": 0.6207019686698914
+      },
+      {
+        "start": 338.66,
+        "end": 338.74,
+        "word": " tem",
+        "probability": 0.7868096232414246
+      },
+      {
+        "start": 338.74,
+        "end": 338.8,
+        "word": " que",
+        "probability": 0.9622710943222046
+      },
+      {
+        "start": 338.8,
+        "end": 339.06,
+        "word": " fazer",
+        "probability": 0.986616849899292
+      },
+      {
+        "start": 339.06,
+        "end": 339.64,
+        "word": " agora",
+        "probability": 0.9764508008956909
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 23,
+    "seek": 2700,
+    "start": 344.48,
+    "end": 345.16,
+    "text": " caralho mano",
+    "tokens": [
+      51464,
+      1032,
+      304,
+      1289,
+      18384,
+      51564
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 344.48,
+        "end": 344.96,
+        "word": " caralho",
+        "probability": 0.7681298355261484
+      },
+      {
+        "start": 344.96,
+        "end": 345.16,
+        "word": " mano",
+        "probability": 0.9012044072151184
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 24,
+    "seek": 2700,
+    "start": 345.16,
+    "end": 348.34,
+    "text": " não quei alguma porra aqui",
+    "tokens": [
+      51564,
+      2431,
+      631,
+      72,
+      20259,
+      1515,
+      424,
+      3871,
+      51664
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 345.16,
+        "end": 345.68,
+        "word": " não",
+        "probability": 0.1750711351633072
+      },
+      {
+        "start": 347.36,
+        "end": 347.56,
+        "word": " quei",
+        "probability": 0.4543100595474243
+      },
+      {
+        "start": 347.56,
+        "end": 347.74,
+        "word": " alguma",
+        "probability": 0.9224942326545715
+      },
+      {
+        "start": 347.74,
+        "end": 348.22,
+        "word": " porra",
+        "probability": 0.9474373459815979
+      },
+      {
+        "start": 348.22,
+        "end": 348.34,
+        "word": " aqui",
+        "probability": 0.5007513165473938
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 25,
+    "seek": 2700,
+    "start": 356.23,
+    "end": 357.19,
+    "text": " ai caralho",
+    "tokens": [
+      51664,
+      9783,
+      1032,
+      304,
+      1289,
+      51764
+    ],
+    "avg_logprob": -0.5602735694092099,
+    "compression_ratio": 1.5813953488372092,
+    "no_speech_prob": 0.8194273710250854,
+    "words": [
+      {
+        "start": 356.23,
+        "end": 356.71,
+        "word": " ai",
+        "probability": 0.028234362602233887
+      },
+      {
+        "start": 356.71,
+        "end": 357.19,
+        "word": " caralho",
+        "probability": 0.6310931344827017
+      }
+    ],
+    "temperature": 0.0
+  },
+  {
+    "id": 26,
+    "seek": 5698,
+    "start": 357.19,
+    "end": 358.45,
+    "text": " Até é do Lobão.",
+    "tokens": [
+      50364,
+      31793,
+      1136,
+      360,
+      30719,
+      1076,
+      13,
+      50436
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 357.19,
+        "end": 357.47,
+        "word": " Até",
+        "probability": 0.002247248776257038
+      },
+      {
+        "start": 357.47,
+        "end": 357.65,
+        "word": " é",
+        "probability": 0.16864833235740662
+      },
+      {
+        "start": 357.65,
+        "end": 357.77,
+        "word": " do",
+        "probability": 0.7575355768203735
+      },
+      {
+        "start": 357.77,
+        "end": 358.45,
+        "word": " Lobão.",
+        "probability": 0.7544102072715759
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 27,
+    "seek": 5698,
+    "start": 365.68,
+    "end": 367.3,
+    "text": " Quem que esse cara que tá aqui no meu time?",
+    "tokens": [
+      50436,
+      32342,
+      631,
+      6755,
+      10962,
+      631,
+      7737,
+      3871,
+      572,
+      9230,
+      565,
+      30,
+      50560
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 365.68,
+        "end": 365.98,
+        "word": " Quem",
+        "probability": 0.02837918885052204
+      },
+      {
+        "start": 365.98,
+        "end": 366.14,
+        "word": " que",
+        "probability": 0.20487526059150696
+      },
+      {
+        "start": 366.14,
+        "end": 366.32,
+        "word": " esse",
+        "probability": 0.7405191659927368
+      },
+      {
+        "start": 366.32,
+        "end": 366.48,
+        "word": " cara",
+        "probability": 0.9864602088928223
+      },
+      {
+        "start": 366.48,
+        "end": 366.62,
+        "word": " que",
+        "probability": 0.5039302706718445
+      },
+      {
+        "start": 366.62,
+        "end": 366.72,
+        "word": " tá",
+        "probability": 0.2961011230945587
+      },
+      {
+        "start": 366.72,
+        "end": 366.82,
+        "word": " aqui",
+        "probability": 0.034521229565143585
+      },
+      {
+        "start": 366.82,
+        "end": 366.94,
+        "word": " no",
+        "probability": 0.11317000538110733
+      },
+      {
+        "start": 366.94,
+        "end": 367.1,
+        "word": " meu",
+        "probability": 0.6026827692985535
+      },
+      {
+        "start": 367.1,
+        "end": 367.3,
+        "word": " time?",
+        "probability": 0.08129429817199707
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 28,
+    "seek": 5698,
+    "start": 373.42,
+    "end": 374.84,
+    "text": " Esse fone do caraca.",
+    "tokens": [
+      50560,
+      18814,
+      283,
+      546,
+      360,
+      1032,
+      6628,
+      13,
+      50646
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 373.42,
+        "end": 373.9,
+        "word": " Esse",
+        "probability": 0.17930276691913605
+      },
+      {
+        "start": 373.9,
+        "end": 374.12,
+        "word": " fone",
+        "probability": 0.6618070900440216
+      },
+      {
+        "start": 374.12,
+        "end": 374.3,
+        "word": " do",
+        "probability": 0.8653939366340637
+      },
+      {
+        "start": 374.3,
+        "end": 374.84,
+        "word": " caraca.",
+        "probability": 0.3209436982870102
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 29,
+    "seek": 5698,
+    "start": 375.12,
+    "end": 376.46,
+    "text": " Mas eu sei que esse fone aqui.",
+    "tokens": [
+      50646,
+      5224,
+      2228,
+      10842,
+      631,
+      6755,
+      283,
+      546,
+      3871,
+      13,
+      50740
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 375.12,
+        "end": 375.2,
+        "word": " Mas",
+        "probability": 0.23931612074375153
+      },
+      {
+        "start": 375.2,
+        "end": 375.46,
+        "word": " eu",
+        "probability": 0.7695773243904114
+      },
+      {
+        "start": 375.46,
+        "end": 375.62,
+        "word": " sei",
+        "probability": 0.2470540851354599
+      },
+      {
+        "start": 375.62,
+        "end": 375.9,
+        "word": " que",
+        "probability": 0.097477488219738
+      },
+      {
+        "start": 375.9,
+        "end": 375.9,
+        "word": " esse",
+        "probability": 0.2297152429819107
+      },
+      {
+        "start": 375.9,
+        "end": 376.16,
+        "word": " fone",
+        "probability": 0.9821162521839142
+      },
+      {
+        "start": 376.16,
+        "end": 376.46,
+        "word": " aqui.",
+        "probability": 0.8796284794807434
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 30,
+    "seek": 5698,
+    "start": 396.58,
+    "end": 397.06,
+    "text": " Nice.",
+    "tokens": [
+      50740,
+      5490,
+      13,
+      50790
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 396.58,
+        "end": 397.06,
+        "word": " Nice.",
+        "probability": 0.256393700838089
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 31,
+    "seek": 5698,
+    "start": 398.2,
+    "end": 399.84,
+    "text": " Fone na voz de um incórdio.",
+    "tokens": [
+      50790,
+      479,
+      546,
+      1667,
+      30005,
+      368,
+      1105,
+      834,
+      812,
+      7800,
+      1004,
+      13,
+      50900
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 398.2,
+        "end": 398.6,
+        "word": " Fone",
+        "probability": 0.11255711689591408
+      },
+      {
+        "start": 398.6,
+        "end": 398.84,
+        "word": " na",
+        "probability": 0.8864179849624634
+      },
+      {
+        "start": 398.84,
+        "end": 399.06,
+        "word": " voz",
+        "probability": 0.3171256184577942
+      },
+      {
+        "start": 399.06,
+        "end": 399.22,
+        "word": " de",
+        "probability": 0.6332687139511108
+      },
+      {
+        "start": 399.22,
+        "end": 399.3,
+        "word": " um",
+        "probability": 0.19723111391067505
+      },
+      {
+        "start": 399.3,
+        "end": 399.84,
+        "word": " incórdio.",
+        "probability": 0.35243566520512104
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 32,
+    "seek": 5698,
+    "start": 416.8,
+    "end": 417.08,
+    "text": " Caralho.",
+    "tokens": [
+      50900,
+      2741,
+      304,
+      1289,
+      13,
+      50950
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 416.8,
+        "end": 417.08,
+        "word": " Caralho.",
+        "probability": 0.6509922742843628
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 33,
+    "seek": 5698,
+    "start": 427.52,
+    "end": 428.06,
+    "text": " Não, não.",
+    "tokens": [
+      50950,
+      8010,
+      11,
+      2431,
+      13,
+      51000
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 427.52,
+        "end": 427.78,
+        "word": " Não,",
+        "probability": 0.6151970624923706
+      },
+      {
+        "start": 428.06,
+        "end": 428.06,
+        "word": " não.",
+        "probability": 0.8144057393074036
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 34,
+    "seek": 5698,
+    "start": 428.24,
+    "end": 429.84,
+    "text": " Tira, tira, tira.",
+    "tokens": [
+      51000,
+      314,
+      4271,
+      11,
+      256,
+      4271,
+      11,
+      256,
+      4271,
+      13,
+      51050
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 428.24,
+        "end": 428.44,
+        "word": " Tira,",
+        "probability": 0.9112766981124878
+      },
+      {
+        "start": 428.54,
+        "end": 428.96,
+        "word": " tira,",
+        "probability": 0.9875813722610474
+      },
+      {
+        "start": 429.18,
+        "end": 429.84,
+        "word": " tira.",
+        "probability": 0.9887436628341675
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 35,
+    "seek": 5698,
+    "start": 430.64,
+    "end": 431.46,
+    "text": " Tira, tira.",
+    "tokens": [
+      51050,
+      314,
+      4271,
+      11,
+      256,
+      4271,
+      13,
+      51100
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 430.64,
+        "end": 431.02,
+        "word": " Tira,",
+        "probability": 0.5889360010623932
+      },
+      {
+        "start": 431.18,
+        "end": 431.46,
+        "word": " tira.",
+        "probability": 0.9584640860557556
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 36,
+    "seek": 5698,
+    "start": 432.56,
+    "end": 448.92,
+    "text": " Um, dois, três, mamando.",
+    "tokens": [
+      51100,
+      3301,
+      11,
+      11854,
+      11,
+      20779,
+      11,
+      13524,
+      1806,
+      13,
+      51200
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 432.56,
+        "end": 433.04,
+        "word": " Um,",
+        "probability": 0.6083199381828308
+      },
+      {
+        "start": 447.86,
+        "end": 447.96,
+        "word": " dois,",
+        "probability": 0.9970076680183411
+      },
+      {
+        "start": 448.16,
+        "end": 448.3,
+        "word": " três,",
+        "probability": 0.9970159530639648
+      },
+      {
+        "start": 448.42,
+        "end": 448.92,
+        "word": " mamando.",
+        "probability": 0.9661020636558533
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 37,
+    "seek": 5698,
+    "start": 449.22,
+    "end": 451.08,
+    "text": " Um, dois, três, mamando.",
+    "tokens": [
+      51200,
+      3301,
+      11,
+      11854,
+      11,
+      20779,
+      11,
+      13524,
+      1806,
+      13,
+      51300
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 449.22,
+        "end": 449.46,
+        "word": " Um,",
+        "probability": 0.9553914070129395
+      },
+      {
+        "start": 449.6,
+        "end": 449.74,
+        "word": " dois,",
+        "probability": 0.9931489825248718
+      },
+      {
+        "start": 449.98,
+        "end": 450.16,
+        "word": " três,",
+        "probability": 0.9949862957000732
+      },
+      {
+        "start": 450.42,
+        "end": 451.08,
+        "word": " mamando.",
+        "probability": 0.9931313991546631
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 38,
+    "seek": 5698,
+    "start": 452.69,
+    "end": 454.19,
+    "text": " Aqui joga bola na mavi.",
+    "tokens": [
+      51350,
+      23089,
+      9464,
+      64,
+      41110,
+      1667,
+      463,
+      4917,
+      13,
+      51450
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 452.69,
+        "end": 453.13,
+        "word": " Aqui",
+        "probability": 0.6207327842712402
+      },
+      {
+        "start": 453.13,
+        "end": 453.47,
+        "word": " joga",
+        "probability": 0.6665416657924652
+      },
+      {
+        "start": 453.47,
+        "end": 453.69,
+        "word": " bola",
+        "probability": 0.882217288017273
+      },
+      {
+        "start": 453.69,
+        "end": 453.91,
+        "word": " na",
+        "probability": 0.9798732995986938
+      },
+      {
+        "start": 453.91,
+        "end": 454.19,
+        "word": " mavi.",
+        "probability": 0.6136650294065475
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 39,
+    "seek": 5698,
+    "start": 454.43,
+    "end": 455.47,
+    "text": " Porra, arrulgante.",
+    "tokens": [
+      51450,
+      5269,
+      424,
+      11,
+      5539,
+      425,
+      70,
+      2879,
+      13,
+      51550
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 454.43,
+        "end": 454.63,
+        "word": " Porra,",
+        "probability": 0.5134406350553036
+      },
+      {
+        "start": 454.77,
+        "end": 455.47,
+        "word": " arrulgante.",
+        "probability": 0.6250371597707272
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 40,
+    "seek": 5698,
+    "start": 457.88,
+    "end": 458.36,
+    "text": " Arrulgante.",
+    "tokens": [
+      51550,
+      1587,
+      81,
+      425,
+      70,
+      2879,
+      13,
+      51600
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 457.88,
+        "end": 458.36,
+        "word": " Arrulgante.",
+        "probability": 0.8279797255992889
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 41,
+    "seek": 5698,
+    "start": 472.99,
+    "end": 475.43,
+    "text": " Colocar esse cara é para ser designer mais da def médico.",
+    "tokens": [
+      51600,
+      4004,
+      47993,
+      6755,
+      10962,
+      1136,
+      1690,
+      816,
+      11795,
+      2420,
+      1120,
+      1060,
+      44853,
+      13,
+      51750
+    ],
+    "avg_logprob": -0.7306165382266044,
+    "compression_ratio": 1.5982905982905984,
+    "no_speech_prob": 0.7367671728134155,
+    "words": [
+      {
+        "start": 472.99,
+        "end": 473.35,
+        "word": " Colocar",
+        "probability": 0.5172406435012817
+      },
+      {
+        "start": 473.35,
+        "end": 473.57,
+        "word": " esse",
+        "probability": 0.9799389839172363
+      },
+      {
+        "start": 473.57,
+        "end": 473.77,
+        "word": " cara",
+        "probability": 0.9757357239723206
+      },
+      {
+        "start": 473.77,
+        "end": 473.89,
+        "word": " é",
+        "probability": 0.45005467534065247
+      },
+      {
+        "start": 473.89,
+        "end": 473.99,
+        "word": " para",
+        "probability": 0.381676584482193
+      },
+      {
+        "start": 473.99,
+        "end": 474.17,
+        "word": " ser",
+        "probability": 0.9101252555847168
+      },
+      {
+        "start": 474.17,
+        "end": 474.51,
+        "word": " designer",
+        "probability": 0.5611166954040527
+      },
+      {
+        "start": 474.51,
+        "end": 474.77,
+        "word": " mais",
+        "probability": 0.5009853839874268
+      },
+      {
+        "start": 474.77,
+        "end": 474.87,
+        "word": " da",
+        "probability": 0.2751690745353699
+      },
+      {
+        "start": 474.87,
+        "end": 475.09,
+        "word": " def",
+        "probability": 0.0693662017583847
+      },
+      {
+        "start": 475.09,
+        "end": 475.43,
+        "word": " médico.",
+        "probability": 0.11738558858633041
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 42,
+    "seek": 8456,
+    "start": 485.88,
+    "end": 487.5,
+    "text": " Ah, rapaz, seu que o que?",
+    "tokens": [
+      50364,
+      2438,
+      11,
+      5099,
+      921,
+      11,
+      7986,
+      631,
+      277,
+      631,
+      30,
+      50514
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 485.88,
+        "end": 486.2,
+        "word": " Ah,",
+        "probability": 0.05355970188975334
+      },
+      {
+        "start": 486.2,
+        "end": 486.52,
+        "word": " rapaz,",
+        "probability": 0.5182463228702545
+      },
+      {
+        "start": 486.66,
+        "end": 486.94,
+        "word": " seu",
+        "probability": 0.15928387641906738
+      },
+      {
+        "start": 486.94,
+        "end": 487.18,
+        "word": " que",
+        "probability": 0.603814423084259
+      },
+      {
+        "start": 487.18,
+        "end": 487.28,
+        "word": " o",
+        "probability": 0.37123802304267883
+      },
+      {
+        "start": 487.28,
+        "end": 487.5,
+        "word": " que?",
+        "probability": 0.9102216362953186
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 43,
+    "seek": 8456,
+    "start": 494.43,
+    "end": 496.19,
+    "text": " Ah, parabéns, pelo amor de Deus, mano.",
+    "tokens": [
+      50514,
+      2438,
+      11,
+      971,
+      455,
+      3516,
+      82,
+      11,
+      12167,
+      15543,
+      368,
+      15057,
+      11,
+      18384,
+      13,
+      50664
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 494.43,
+        "end": 494.75,
+        "word": " Ah,",
+        "probability": 0.2518407106399536
+      },
+      {
+        "start": 494.75,
+        "end": 495.07,
+        "word": " parabéns,",
+        "probability": 0.48316953890025616
+      },
+      {
+        "start": 495.07,
+        "end": 495.19,
+        "word": " pelo",
+        "probability": 0.9164966940879822
+      },
+      {
+        "start": 495.19,
+        "end": 495.39,
+        "word": " amor",
+        "probability": 0.9961077570915222
+      },
+      {
+        "start": 495.39,
+        "end": 495.57,
+        "word": " de",
+        "probability": 0.9954147338867188
+      },
+      {
+        "start": 495.57,
+        "end": 495.87,
+        "word": " Deus,",
+        "probability": 0.7124845385551453
+      },
+      {
+        "start": 495.99,
+        "end": 496.19,
+        "word": " mano.",
+        "probability": 0.7589721083641052
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 44,
+    "seek": 8456,
+    "start": 498.66,
+    "end": 499.48,
+    "text": " Ah, tá, pô.",
+    "tokens": [
+      50664,
+      2438,
+      11,
+      7737,
+      11,
+      280,
+      2851,
+      13,
+      50764
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 498.66,
+        "end": 498.98,
+        "word": " Ah,",
+        "probability": 0.8626205325126648
+      },
+      {
+        "start": 499.04,
+        "end": 499.16,
+        "word": " tá,",
+        "probability": 0.8119195103645325
+      },
+      {
+        "start": 499.3,
+        "end": 499.48,
+        "word": " pô.",
+        "probability": 0.7028704583644867
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 45,
+    "seek": 8456,
+    "start": 500.42,
+    "end": 501.86,
+    "text": " Ah, tem uma pergunta que eu estou ouro,",
+    "tokens": [
+      50764,
+      2438,
+      11,
+      1383,
+      2772,
+      34908,
+      631,
+      2228,
+      17660,
+      2820,
+      340,
+      11,
+      50864
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 500.42,
+        "end": 500.68,
+        "word": " Ah,",
+        "probability": 0.4451477527618408
+      },
+      {
+        "start": 500.88,
+        "end": 501.0,
+        "word": " tem",
+        "probability": 0.8335244059562683
+      },
+      {
+        "start": 501.0,
+        "end": 501.08,
+        "word": " uma",
+        "probability": 0.7496938705444336
+      },
+      {
+        "start": 501.08,
+        "end": 501.18,
+        "word": " pergunta",
+        "probability": 0.9834081530570984
+      },
+      {
+        "start": 501.18,
+        "end": 501.32,
+        "word": " que",
+        "probability": 0.5771214962005615
+      },
+      {
+        "start": 501.32,
+        "end": 501.34,
+        "word": " eu",
+        "probability": 0.3136865198612213
+      },
+      {
+        "start": 501.34,
+        "end": 501.52,
+        "word": " estou",
+        "probability": 0.733110249042511
+      },
+      {
+        "start": 501.52,
+        "end": 501.86,
+        "word": " ouro,",
+        "probability": 0.7639626264572144
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 46,
+    "seek": 8456,
+    "start": 501.96,
+    "end": 503.88,
+    "text": " o Paz tem um monocu no olho, na orelha,",
+    "tokens": [
+      50864,
+      277,
+      430,
+      921,
+      1383,
+      1105,
+      1108,
+      905,
+      84,
+      572,
+      50147,
+      11,
+      1667,
+      277,
+      4419,
+      1641,
+      11,
+      50964
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 501.96,
+        "end": 502.02,
+        "word": " o",
+        "probability": 0.22089098393917084
+      },
+      {
+        "start": 502.02,
+        "end": 502.26,
+        "word": " Paz",
+        "probability": 0.23217914253473282
+      },
+      {
+        "start": 502.26,
+        "end": 502.44,
+        "word": " tem",
+        "probability": 0.5539268851280212
+      },
+      {
+        "start": 502.44,
+        "end": 502.58,
+        "word": " um",
+        "probability": 0.2998790144920349
+      },
+      {
+        "start": 502.58,
+        "end": 503.0,
+        "word": " monocu",
+        "probability": 0.286676749587059
+      },
+      {
+        "start": 503.0,
+        "end": 503.16,
+        "word": " no",
+        "probability": 0.9360918402671814
+      },
+      {
+        "start": 503.16,
+        "end": 503.4,
+        "word": " olho,",
+        "probability": 0.7218142151832581
+      },
+      {
+        "start": 503.46,
+        "end": 503.52,
+        "word": " na",
+        "probability": 0.6466303467750549
+      },
+      {
+        "start": 503.52,
+        "end": 503.88,
+        "word": " orelha,",
+        "probability": 0.7899579008420309
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 47,
+    "seek": 8456,
+    "start": 503.98,
+    "end": 505.82,
+    "text": " que as cantas que te passaram a ver, será comigo?",
+    "tokens": [
+      50964,
+      631,
+      382,
+      11223,
+      296,
+      631,
+      535,
+      1320,
+      12835,
+      257,
+      1306,
+      11,
+      16502,
+      35696,
+      30,
+      51064
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 503.98,
+        "end": 504.02,
+        "word": " que",
+        "probability": 0.4738457500934601
+      },
+      {
+        "start": 504.02,
+        "end": 504.2,
+        "word": " as",
+        "probability": 0.020766237750649452
+      },
+      {
+        "start": 504.2,
+        "end": 504.72,
+        "word": " cantas",
+        "probability": 0.6534894406795502
+      },
+      {
+        "start": 504.72,
+        "end": 504.88,
+        "word": " que",
+        "probability": 0.3100806474685669
+      },
+      {
+        "start": 504.88,
+        "end": 504.88,
+        "word": " te",
+        "probability": 0.14910179376602173
+      },
+      {
+        "start": 504.88,
+        "end": 505.1,
+        "word": " passaram",
+        "probability": 0.40281689167022705
+      },
+      {
+        "start": 505.1,
+        "end": 505.24,
+        "word": " a",
+        "probability": 0.643473207950592
+      },
+      {
+        "start": 505.24,
+        "end": 505.3,
+        "word": " ver,",
+        "probability": 0.5480068325996399
+      },
+      {
+        "start": 505.36,
+        "end": 505.46,
+        "word": " será",
+        "probability": 0.7530432939529419
+      },
+      {
+        "start": 505.46,
+        "end": 505.82,
+        "word": " comigo?",
+        "probability": 0.7575778961181641
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 48,
+    "seek": 8456,
+    "start": 537.12,
+    "end": 538.02,
+    "text": " Ah, rapaz, me estou aqui,",
+    "tokens": [
+      51064,
+      2438,
+      11,
+      5099,
+      921,
+      11,
+      385,
+      17660,
+      3871,
+      11,
+      51164
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 537.12,
+        "end": 537.44,
+        "word": " Ah,",
+        "probability": 0.2531462013721466
+      },
+      {
+        "start": 537.52,
+        "end": 537.64,
+        "word": " rapaz,",
+        "probability": 0.522462947294116
+      },
+      {
+        "start": 537.68,
+        "end": 537.74,
+        "word": " me",
+        "probability": 0.09495481103658676
+      },
+      {
+        "start": 537.74,
+        "end": 537.84,
+        "word": " estou",
+        "probability": 0.06887403875589371
+      },
+      {
+        "start": 537.84,
+        "end": 538.02,
+        "word": " aqui,",
+        "probability": 0.9233696460723877
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 49,
+    "seek": 8456,
+    "start": 538.1,
+    "end": 539.24,
+    "text": " qual canteiro eu não vai falar em Cousin?",
+    "tokens": [
+      51164,
+      4101,
+      393,
+      975,
+      5182,
+      2228,
+      2431,
+      4405,
+      13536,
+      846,
+      383,
+      563,
+      259,
+      30,
+      51264
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 538.1,
+        "end": 538.18,
+        "word": " qual",
+        "probability": 0.5060771107673645
+      },
+      {
+        "start": 538.18,
+        "end": 538.48,
+        "word": " canteiro",
+        "probability": 0.7509197990099589
+      },
+      {
+        "start": 538.48,
+        "end": 538.56,
+        "word": " eu",
+        "probability": 0.11227831244468689
+      },
+      {
+        "start": 538.56,
+        "end": 538.58,
+        "word": " não",
+        "probability": 0.8061643838882446
+      },
+      {
+        "start": 538.58,
+        "end": 538.64,
+        "word": " vai",
+        "probability": 0.6426436901092529
+      },
+      {
+        "start": 538.64,
+        "end": 538.78,
+        "word": " falar",
+        "probability": 0.9437281489372253
+      },
+      {
+        "start": 538.78,
+        "end": 538.9,
+        "word": " em",
+        "probability": 0.960127055644989
+      },
+      {
+        "start": 538.9,
+        "end": 539.24,
+        "word": " Cousin?",
+        "probability": 0.4159698635339737
+      }
+    ],
+    "temperature": 0.2
+  },
+  {
+    "id": 50,
+    "seek": 8456,
+    "start": 574.25,
+    "end": 576.65,
+    "text": " Pô, diga que você não me deu no chat aí, véi.",
+    "tokens": [
+      51264,
+      430,
+      2851,
+      11,
+      2528,
+      64,
+      631,
+      2723,
+      2431,
+      385,
+      25661,
+      572,
+      5081,
+      7461,
+      11,
+      19050,
+      72,
+      13,
+      51414
+    ],
+    "avg_logprob": -0.7014736643204322,
+    "compression_ratio": 1.5,
+    "no_speech_prob": 0.6290969848632812,
+    "words": [
+      {
+        "start": 574.25,
+        "end": 574.57,
+        "word": " Pô,",
+        "probability": 0.5109668150544167
+      },
+      {
+        "start": 574.63,
+        "end": 574.77,
+        "word": " diga",
+        "probability": 0.5216067992150784
+      },
+      {
+        "start": 574.77,
+        "end": 574.95,
+        "word": " que",
+        "probability": 0.23968914151191711
+      },
+      {
+        "start": 574.95,
+        "end": 575.11,
+        "word": " você",
+        "probability": 0.19319115579128265
+      },
+      {
+        "start": 575.11,
+        "end": 575.25,
+        "word": " não",
+        "probability": 0.4006783664226532
+      },
+      {
+        "start": 575.25,
+        "end": 575.31,
+        "word": " me",
+        "probability": 0.05472780764102936
+      },
+      {
+        "start": 575.31,
+        "end": 575.37,
+        "word": " deu",
+        "probability": 0.22516384720802307
+      },
+      {
+        "start": 575.37,
+        "end": 575.45,
+        "word": " no",
+        "probability": 0.15880036354064941
+      },
+      {
+        "start": 575.45,
+        "end": 575.67,
+        "word": " chat",
+        "probability": 0.9689862728118896
+      },
+      {
+        "start": 575.67,
+        "end": 575.93,
+        "word": " aí,",
+        "probability": 0.4829094111919403
+      },
+      {
+        "start": 576.11,
+        "end": 576.65,
+        "word": " véi.",
+        "probability": 0.5938251465559006
+      }
+    ],
+    "temperature": 0.2
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "data": "2026-11-05",
+  "source_sha256": "ea3d35fb2156fd3a0123c34a30d2fb8fb37bb98f90254cafb8462b7bd7042242",
+  "source_pages": 7,
+  "pages": 23,
+  "planned_pages": 23,
+  "table_rows": {
+    "vacinas": 3,
+    "desinfeccao": 2,
+    "hematomas": 3,
+    "concussao": 3,
+    "cirurgia": 5,
+    "hemostasia": 2,
+    "sangue": 5,
+    "resfriado": 13,
+    "alimentar": 8,
+    "quimica": 3,
+    "virus": 3,
+    "sepse": 4,
+    "raiva": 4,
+    "dor": 15,
+    "overdose": 1,
+    "sono": 5,
+    "mental": 7,
+    "psi": 1,
+    "ids1": 14,
+    "ids2": 12
+  },
+  "font": "Inter",
+  "source_ids": 26
+}

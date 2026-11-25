@@ -1,0 +1,14 @@
+Refine the attached editorial Black Bear Mercenários instructional artwork. This is a focused typography/hierarchy edit, not a new concept. Preserve the palette, both schematic illustrations with their arrows, the two-row reading order, all exact factual Portuguese wording and the absence of decorative footer/card frames.
+Make the whole typography more refined, editorial and calmer. Current title and numerals are much too large and ultra-condensed. Reduce "Mercenários" to approximately half its present height, using a confident clean medium-width grotesk sans-serif with proper accent, not a squeezed military display typeface. Keep it left aligned and on one line occupying about three quarters of the page width; leave ample right-side negative space. Place it naturally below the BLACK BEAR / Regra do loot masthead. Main title should be a restrained heading, not fill the page.
+Reduce the orange "01" and "02" by about 65%; these are discreet editorial sequence markers, not headline graphics. Use the same clean type family throughout, semibold for the two action sentences, regular for the two outcomes. Make both action sentences the same font size and optically align their left edges exactly; likewise both outcome sentences. Keep action text comfortably phone-readable and not tightly condensed. The key content is the two actions and visual arrows.
+Rebalance the vertical spacing after shrinking the title so the page has generous but purposeful breathing room, not a huge empty gap. Maintain roomy outer margins. Keep diagrams crisp and flat with sharp contours. Remove visible artificial grain/texture/gradient; use a uniform warm off-white backdrop. Preserve all the exact text without adding anything:
+"BLACK BEAR"
+"Regra do loot"
+"Mercenários"
+"01"
+"Mate o primeiro bot."
+"O loot fica com você."
+"02"
+"Elimine todos os bots."
+"A caixa é liberada."
+No other text. No giant numerals, no military distressed lettering, no additional badge, no exact enemy-count label, no timer, no new mechanic, no photo realism, no 3D. This is a polished, composed field-guide page with intentional hierarchy.

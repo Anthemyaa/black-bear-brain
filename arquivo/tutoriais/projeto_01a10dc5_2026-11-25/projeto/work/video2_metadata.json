@@ -1,0 +1,25 @@
+{
+  "file": "2.mp4",
+  "size_bytes": 10445131877,
+  "duration_seconds": 2085.809656,
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264",
+      "duration_seconds": 2085.8096555555558,
+      "start_seconds": 0.0,
+      "sample_rate": null,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "duration_seconds": 2085.670958333333,
+      "start_seconds": 0.0,
+      "sample_rate": 48000,
+      "width": null,
+      "height": null
+    }
+  ]
+}

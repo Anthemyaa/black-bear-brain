@@ -1,0 +1,15 @@
+{
+  "module": "Overdose",
+  "count": 5,
+  "cover": [
+    1080,
+    1080
+  ],
+  "pages": [
+    1080,
+    1350
+  ],
+  "font": "Inter",
+  "percent_formula": "int(value * 100)",
+  "native_total_can_exceed_100": true
+}

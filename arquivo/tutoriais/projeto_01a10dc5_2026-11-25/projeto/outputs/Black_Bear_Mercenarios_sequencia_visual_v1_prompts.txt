@@ -1,0 +1,64 @@
+IMAGEM 1
+Use case: infographic-diagram.
+Create ONE finished portrait 4:5 instructional image, one page of a four-page visual explanation of the Mercenários event on Black Bear DayZ, for Portuguese-speaking beginner players.
+Image 1 is a STYLE REFERENCE ONLY: retain warm off-white, near-black, restrained burnt-orange palette and original flat printmaking illustration. Do NOT copy its old wording, content, giant typography or two-row layout. This must be a new explanatory scene with more useful information. Crisp flat editorial composition, generous margins, restrained title, clean normal-width sans-serif. No photorealism, 3D, distressed text, gradients, fake screenshot, HUD, unnecessary decoration or rounded-card clutter. Keep large drawings and short readable text. Header small "BLACK BEAR" at left and page counter at right. Title below, at restrained scale, two to three lines maximum. Center has one large carefully diagrammed explanatory scene; bottom one concise explanatory statement. Illustration must explain the step, not merely decorate the title. Consistent recurring player: backpacked survivor with a simple orange sleeve, distinct from gray helmeted NPC mercenaries. Same supply crate in all pages. This is schematic illustration, not exact game UI/equipment/locations/enemy count. No invented map marker, key, timer, player controls, loot models, respawn rule, group rule or ownership-transfer rule. Every visible text must come from the exact list for this page, accents correct, no extra text.
+Page 1 of 4. Purpose: make a new player understand what this activity is and what they encounter. Show a large schematic military compound, a simple fence and observation tower in background, helmeted armed NPC mercenaries standing near a closed supply crate. Clearly visually separate NPC enemies from the closed reward crate with two short callout labels. No attacking survivor or slain enemy yet. The military setting is illustrative, not a named real location. Enemies are symbolic, not a specified quantity.
+Only exact visible text:
+"BLACK BEAR"
+"1/4"
+"Mercenários"
+"Um evento de combate"
+"Bots"
+"Caixa de loot militar"
+"Bots são inimigos controlados pelo jogo."
+"Elimine-os para liberar a recompensa."
+Read order: name and activity → enemies and crate → explanation. Do not imply killing one bot unlocks the crate.
+
+IMAGEM 2
+Use case: infographic-diagram.
+Create ONE finished portrait 4:5 instructional image, one page of a four-page visual explanation of the Mercenários event on Black Bear DayZ, for Portuguese-speaking beginner players.
+Image 1 is a STYLE REFERENCE ONLY: retain warm off-white, near-black, restrained burnt-orange palette and original flat printmaking illustration. Do NOT copy its old wording, content, giant typography or two-row layout. This must be a new explanatory scene with more useful information. Crisp flat editorial composition, generous margins, restrained title, clean normal-width sans-serif. No photorealism, 3D, distressed text, gradients, fake screenshot, HUD, unnecessary decoration or rounded-card clutter. Keep large drawings and short readable text. Header small "BLACK BEAR" at left and page counter at right. Title below, at restrained scale, two to three lines maximum. Center has one large carefully diagrammed explanatory scene; bottom one concise explanatory statement. Illustration must explain the step, not merely decorate the title. Consistent recurring player: backpacked survivor with a simple orange sleeve, distinct from gray helmeted NPC mercenaries. Same supply crate in all pages. This is schematic illustration, not exact game UI/equipment/locations/enemy count. No invented map marker, key, timer, player controls, loot models, respawn rule, group rule or ownership-transfer rule. Every visible text must come from the exact list for this page, accents correct, no extra text.
+Page 2 of 4. Purpose: explain precisely who gets ownership, and prevent mistaking arrival/first shot for first kill.
+One large schematic scene showing the orange-sleeved survivor who has just ELIMINATED the first gray helmeted bot, indicated with an X on the bot silhouette, and a clear directed relationship from this survivor to the reward crate marked with a simple orange ownership badge/callout reading "Direito ao loot". Keep the crate visibly CLOSED. In the same scene a gray standing bot remains alive, making it unambiguous that the reward is not yet available. The orange badge and X are diagrammatic annotations, not physical game items or UI. A smaller second survivor can appear far off in gray, with no badge, to show that ownership follows who eliminated the first enemy. Avoid ambiguous depiction of a mere bullet hit. Do not show a crown, flag item, key or exact shooting animation.
+Only exact visible text:
+"BLACK BEAR"
+"2/4"
+"O primeiro bot define o dono"
+"Primeiro bot eliminado"
+"Direito ao loot"
+"Caixa ainda bloqueada"
+"Quem elimina o primeiro bot tem direito ao loot."
+"Dar o primeiro tiro não basta."
+Use the last statement as a small but readable secondary caption. This clarifies kill versus first shot, without inventing rules.
+
+IMAGEM 3
+Use case: infographic-diagram.
+Create ONE finished portrait 4:5 instructional image, one page of a four-page visual explanation of the Mercenários event on Black Bear DayZ, for Portuguese-speaking beginner players.
+Image 1 is a STYLE REFERENCE ONLY: retain warm off-white, near-black, restrained burnt-orange palette and original flat printmaking illustration. Do NOT copy its old wording, content, giant typography or two-row layout. This must be a new explanatory scene with more useful information. Crisp flat editorial composition, generous margins, restrained title, clean normal-width sans-serif. No photorealism, 3D, distressed text, gradients, fake screenshot, HUD, unnecessary decoration or rounded-card clutter. Keep large drawings and short readable text. Header small "BLACK BEAR" at left and page counter at right. Title below, at restrained scale, two to three lines maximum. Center has one large carefully diagrammed explanatory scene; bottom one concise explanatory statement. Illustration must explain the step, not merely decorate the title. Consistent recurring player: backpacked survivor with a simple orange sleeve, distinct from gray helmeted NPC mercenaries. Same supply crate in all pages. This is schematic illustration, not exact game UI/equipment/locations/enemy count. No invented map marker, key, timer, player controls, loot models, respawn rule, group rule or ownership-transfer rule. Every visible text must come from the exact list for this page, accents correct, no extra text.
+Page 3 of 4. Purpose: show why owning loot does not mean the crate is ready.
+One large focused schematic scene: two defeated gray helmeted bot pictograms with X marks are smaller background silhouettes, ONE still-standing helmeted bot visually prominent, and the supply crate clearly CLOSED. Prominent surviving bot points via a thin labeled connector to closed crate, communicating that remaining enemies prevent availability. An orange-sleeved survivor stands nearby as recurring owner but does not touch or open the crate. Symbolic number of NPCs, never indicate this as the total enemy count. No physical lock/key prop necessary; schematic blocked symbol may be used as annotation only.
+Only exact visible text:
+"BLACK BEAR"
+"3/4"
+"Ainda há bots?"
+"A caixa continua bloqueada"
+"Bot ainda vivo"
+"Elimine todos os bots do evento."
+"Ter direito ao loot não libera a caixa."
+Clear before/after understanding, no repeated giant slogan. Title restrained, illustration dominant, clean optical alignment.
+
+IMAGEM 4
+Use case: infographic-diagram.
+Create ONE finished portrait 4:5 instructional image, one page of a four-page visual explanation of the Mercenários event on Black Bear DayZ, for Portuguese-speaking beginner players.
+Image 1 is a STYLE REFERENCE ONLY: retain warm off-white, near-black, restrained burnt-orange palette and original flat printmaking illustration. Do NOT copy its old wording, content, giant typography or two-row layout. This must be a new explanatory scene with more useful information. Crisp flat editorial composition, generous margins, restrained title, clean normal-width sans-serif. No photorealism, 3D, distressed text, gradients, fake screenshot, HUD, unnecessary decoration or rounded-card clutter. Keep large drawings and short readable text. Header small "BLACK BEAR" at left and page counter at right. Title below, at restrained scale, two to three lines maximum. Center has one large carefully diagrammed explanatory scene; bottom one concise explanatory statement. Illustration must explain the step, not merely decorate the title. Consistent recurring player: backpacked survivor with a simple orange sleeve, distinct from gray helmeted NPC mercenaries. Same supply crate in all pages. This is schematic illustration, not exact game UI/equipment/locations/enemy count. No invented map marker, key, timer, player controls, loot models, respawn rule, group rule or ownership-transfer rule. Every visible text must come from the exact list for this page, accents correct, no extra text.
+Page 4 of 4. Purpose: explain the conclusion and tie together access and ownership.
+One large schematic scene: gray bot helmet marks all crossed out with a collective check annotation, followed by a clear arrow to the OPEN supply crate, then the recurring orange-sleeved survivor beside the reward with the same orange ownership annotation as page 2. Show crate lid raised and generic unidentifiable supply shapes inside, no guaranteed specific weapons/equipment. Enemy count symbolic, no numerical bot counter or HUD. Ownership remains connected to the first-kill survivor, not to whoever opened the crate. No other survivor transferring ownership; no opening key or button prompts.
+Only exact visible text:
+"BLACK BEAR"
+"4/4"
+"Todos eliminados. Caixa liberada."
+"Todos os bots eliminados"
+"Loot militar liberado"
+"Quem matou o primeiro bot tem direito ao loot."
+"Primeiro: dono. Todos: liberação."
+Use the last line as a modest recap, not a giant slogan. Main title normal-width clean sans-serif and comfortably sized. Drawings must clearly show the final state without inventing the exact opening interaction.

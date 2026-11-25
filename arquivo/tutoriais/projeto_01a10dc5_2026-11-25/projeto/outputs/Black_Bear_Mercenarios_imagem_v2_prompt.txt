@@ -1,0 +1,25 @@
+Use case: infographic-diagram, radical graphic redesign of the attached edit target.
+Asset: polished editorial instructional graphic for the Black Bear DayZ community, portrait 4:5, designed to read well on a phone.
+Input image 1 is the rejected edit target. Keep only the factual meaning and the server/event names. Completely replace its visual composition. It is not a style reference.
+
+Art direction: a carefully art-directed contemporary survival field guide, combining disciplined Swiss editorial typography with restrained original two-color screenprinted illustrations. Flat, sharp, intentional, beautiful, composed like an experienced graphic designer's finished work. Warm off-white background (#F1EFE6), near-black ink (#202522), muted burnt orange (#AF5232) accent sparingly. No faux paper distress. Consistent crisp shapes, excellent optical alignment, generous negative space and ample margins. Not a generic gamer poster or a military promotional ad.
+
+Layout: small understated BLACK BEAR identifier at upper left, small "Regra do loot" at upper right aligned on one baseline. Main title "Mercenários" in large but not oversized clean grotesk sans-serif, mixed case with correct accent. Heading occupies only the upper fifth; enough calm space.
+Below, two horizontal editorial sections stacked, separated by a thin single rule; no rounded cards, no colored bordered boxes. Each section has a small 01 or 02 marker, an original strong flat illustration occupying its left half and exactly two short text lines in its right half. Text aligned to the same left edge across both sections, ample gap from art. Entire design balanced; illustrations and type carry equal weight.
+
+Section 01 visual: abstract helmeted BOT bust silhouette, a small elimination cross indicating the first enemy eliminated, linked by a simple arrow to a distinct human/player pictogram carrying a small loot-ownership flag. Show that a player obtains the right to the loot, not an open crate or a key. The soldier should be an iconic cut-paper silhouette, not a face or photoreal tactical render. Limited angular contours, no weapon fetish details. No exact game UI.
+Section 02 visual: a restrained schematic group of enemy helmet marks crossed out, arrow pointing to a supply crate with clearly raised open lid. This is symbolic, not a specified enemy count. Same flat screenprint style, consistent visual weight and ink colors. Meaning: clearing all enemies enables the crate.
+
+Only the following exact Portuguese text is allowed, no other invented wording:
+"BLACK BEAR"
+"Regra do loot"
+"Mercenários"
+"01"
+"Mate o primeiro bot."
+"O loot fica com você."
+"02"
+"Elimine todos os bots."
+"A caixa é liberada."
+
+Use three purposeful typographic scales: title, actions, supporting outcomes. Action sentences semibold dark; outcome sentences normal weight, dark charcoal, comfortably readable, not tiny. Avoid ALL CAPS for anything other than BLACK BEAR. No decorative slogan, no footer summary, no repeating the rules. No crown as a supposed game reward, no key, no location, no timers, no extra mechanics. Important invariants: first enemy elimination determines ownership; eliminating ALL enemies unlocks the crate. First kill alone must not imply the crate unlocks.
+Avoid: glossy or photoreal AI soldiers, dramatic smoke, lighting effects, 3D, gradients, grunge, scratch textures, neon outlines, giant numbers, fake logos, excessive text, ornamental frames, stock infographic aesthetic, corporate clipart. Finished artwork, no mockup scene.

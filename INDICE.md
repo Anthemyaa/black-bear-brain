@@ -244,3 +244,14 @@ Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de i
 
 - [Esclarecimento sobre Kodama, mensagem de Iza e plano condicional de enfrentamento](conhecimento/gestao/plano_preliminar_enfrentamento_crise.md).
 - Estado: recomendações para avaliar viabilidade e reestruturar; sem comprovação de recuperação possível, aprovação do plano ou ações operacionais executadas. Sociedade deixa de ser recomendação imediata.
+
+
+## Tutoriais e TerjeMedicine | 25/11/2026
+
+- [Contexto, decisões e estado dos tutoriais](conhecimento/tutoriais_discord_consolidacao_2026-11-25.md).
+- [Projeto completo recuperável, documentos e arquivos de produção](arquivo/tutoriais/projeto_01a10dc5_2026-11-25/README.md).
+- [91 imagens finais de TerjeMedicine, em 17 módulos](arquivo/tutoriais/projeto_01a10dc5_2026-11-25/IMAGENS_FINAIS.md).
+- [Conversa recuperada deste chat](conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/conversa_recuperada_2026-11-25.md).
+- [Origem, integridade, omissões e arquivos não localizados](arquivo/tutoriais/projeto_01a10dc5_2026-11-25/MANIFESTO.json).
+
+Esta incorporação preserva o histórico anterior. Não comprova publicação no Discord ou validação da configuração de produção, não recupera os anexos originais ausentes e não reativa automações.

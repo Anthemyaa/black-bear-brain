@@ -1,0 +1,2392 @@
+{
+  "edition": "2026-11-05",
+  "modules": [
+    {
+      "slug": "01_Como_usar_os_medicamentos",
+      "title": "Medicamentos",
+      "label": "PREPARO",
+      "subtitle": "Uso e higiene dos itens",
+      "asset": "sepse_higiene",
+      "count": 5,
+      "cover_size": 47,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 0,
+          "pdf_page": 1
+        },
+        {
+          "file": "01_Como_ler_as_fichas.png",
+          "type": "card",
+          "new_page": 1,
+          "pdf_page": 2
+        },
+        {
+          "file": "02_Formas_dos_itens.png",
+          "type": "card",
+          "new_page": 2,
+          "pdf_page": 3
+        },
+        {
+          "file": "03_Ampola_prepare_e_aplique.png",
+          "type": "card",
+          "new_page": 3,
+          "pdf_page": 4
+        },
+        {
+          "file": "04_Reutilize_com_higiene.png",
+          "type": "card",
+          "new_page": 4,
+          "pdf_page": 5
+        },
+        {
+          "file": "05_Higiene.png",
+          "type": "disinfection",
+          "new_page": 5,
+          "pdf_page": 6
+        }
+      ],
+      "pdf_start_page": 1
+    },
+    {
+      "slug": "02_Vacinas_e_prevencao",
+      "title": "Vacinas",
+      "label": "PREVENÇÃO",
+      "subtitle": "Proteção antes da exposição",
+      "asset": "sepse_higiene",
+      "count": 3,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 6,
+          "pdf_page": 7
+        },
+        {
+          "file": "01_Previna_antes_de_se_expor.png",
+          "type": "card",
+          "new_page": 7,
+          "pdf_page": 8
+        },
+        {
+          "file": "02_vacinas_Itens_01.png",
+          "type": "medicines",
+          "new_page": 8,
+          "data": [
+            {
+              "name": "Vaxicam",
+              "tag": "PREVENÇÃO",
+              "form": "Ampola",
+              "duration": "14.400 s (4 h)",
+              "raw": "0,8",
+              "detail": "Resfriado / gripe"
+            },
+            {
+              "name": "Zerivax",
+              "tag": "PREVENÇÃO",
+              "form": "Ampola",
+              "duration": "7.200 s (2 h)",
+              "raw": "1,5",
+              "detail": "Vírus zumbi"
+            },
+            {
+              "name": "Rabivax",
+              "tag": "PREVENÇÃO",
+              "form": "Ampola",
+              "duration": "14.400 s (4 h)",
+              "raw": "1,3",
+              "detail": "Raiva"
+            }
+          ],
+          "pdf_page": 9
+        },
+        {
+          "file": "03_A_prevenção_continua.png",
+          "type": "card",
+          "new_page": 9,
+          "pdf_page": 10
+        }
+      ],
+      "pdf_start_page": 7
+    },
+    {
+      "slug": "03_Hematomas",
+      "title": "Hematomas",
+      "label": "HEMATOMAS",
+      "subtitle": "Pancadas e recuperação",
+      "asset": "hematomas",
+      "count": 3,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 10,
+          "pdf_page": 11
+        },
+        {
+          "file": "01_Pancada_também_machuca.png",
+          "type": "card",
+          "new_page": 11,
+          "pdf_page": 12
+        },
+        {
+          "file": "02_Ajude_a_recuperação.png",
+          "type": "card",
+          "new_page": 12,
+          "pdf_page": 13
+        },
+        {
+          "file": "03_hematomas_Itens_01.png",
+          "type": "medicines",
+          "new_page": 13,
+          "data": [
+            {
+              "name": "Viprosal",
+              "tag": "",
+              "form": "Pomada",
+              "duration": "300 s",
+              "raw": "0,0"
+            },
+            {
+              "name": "Capsicum",
+              "tag": "",
+              "form": "Pomada",
+              "duration": "400 s",
+              "raw": "0,0"
+            },
+            {
+              "name": "Finalgon",
+              "tag": "",
+              "form": "Pomada",
+              "duration": "600 s",
+              "raw": "0,0"
+            }
+          ],
+          "pdf_page": 14
+        }
+      ],
+      "pdf_start_page": 11
+    },
+    {
+      "slug": "04_Concussao",
+      "title": "Concussão",
+      "label": "CONCUSSÃO",
+      "subtitle": "Depois de um impacto na cabeça",
+      "asset": "concussao",
+      "count": 3,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 14,
+          "pdf_page": 15
+        },
+        {
+          "file": "01_Impacto_na_cabeça.png",
+          "type": "card",
+          "new_page": 15,
+          "pdf_page": 16
+        },
+        {
+          "file": "02_Observe_e_trate.png",
+          "type": "card",
+          "new_page": 16,
+          "pdf_page": 17
+        },
+        {
+          "file": "03_concussao_Itens_01.png",
+          "type": "medicines",
+          "new_page": 17,
+          "data": [
+            {
+              "name": "Noopept",
+              "tag": "",
+              "form": "Comprimido",
+              "duration": "380 s",
+              "raw": "0,35"
+            },
+            {
+              "name": "Neirox",
+              "tag": "",
+              "form": "Ampola",
+              "duration": "600 s",
+              "raw": "0,6"
+            },
+            {
+              "name": "Neirox",
+              "tag": "",
+              "form": "Injetor",
+              "duration": "500 s",
+              "raw": "0,3"
+            }
+          ],
+          "pdf_page": 18
+        }
+      ],
+      "pdf_start_page": 15
+    },
+    {
+      "slug": "05_Ferimentos_e_cirurgia",
+      "title": "Ferimentos e cirurgia",
+      "label": "FERIMENTOS",
+      "subtitle": "Curativo, procedimento e suturas",
+      "asset": "sangue",
+      "count": 6,
+      "cover_size": 43,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 18,
+          "pdf_page": 19
+        },
+        {
+          "file": "01_Faça_o_curativo_primeiro.png",
+          "type": "card",
+          "new_page": 19,
+          "pdf_page": 20
+        },
+        {
+          "file": "02_O_sangue_continua_saindo.png",
+          "type": "card",
+          "new_page": 20,
+          "pdf_page": 21
+        },
+        {
+          "file": "03_Cirurgia_0_1.png",
+          "type": "surgery",
+          "new_page": 21,
+          "data": [
+            [
+              "Instrumento cirúrgico cerâmico",
+              "1",
+              "5% / 90 s",
+              "20% / 40 s",
+              "40% / 30 s"
+            ],
+            [
+              "Instrumento cirúrgico branco",
+              "1",
+              "5% / 90 s",
+              "20% / 40 s",
+              "40% / 30 s"
+            ]
+          ],
+          "pdf_page": 22
+        },
+        {
+          "file": "04_Cirurgia_2.png",
+          "type": "surgery",
+          "new_page": 22,
+          "data": [
+            [
+              "Kit cirúrgico de campo",
+              "5",
+              "20% / 40 s",
+              "50% / 25 s",
+              "70% / 20 s"
+            ]
+          ],
+          "pdf_page": 23
+        },
+        {
+          "file": "05_Cirurgia_3_4.png",
+          "type": "surgery",
+          "new_page": 23,
+          "data": [
+            [
+              "IFAK",
+              "10",
+              "30% / 40 s",
+              "60% / 30 s",
+              "80% / 20 s"
+            ],
+            [
+              "AFAK",
+              "20",
+              "30% / 40 s",
+              "60% / 30 s",
+              "80% / 20 s"
+            ]
+          ],
+          "pdf_page": 24
+        },
+        {
+          "file": "06_Depois_da_cirurgia.png",
+          "type": "card",
+          "new_page": 24,
+          "pdf_page": 25
+        }
+      ],
+      "pdf_start_page": 19
+    },
+    {
+      "slug": "06_Perda_e_recuperacao_de_sangue",
+      "title": "Sangue",
+      "label": "SANGUE",
+      "subtitle": "Reduzir a perda e recuperar",
+      "asset": "sangue",
+      "count": 5,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 25,
+          "pdf_page": 26
+        },
+        {
+          "file": "01_São_dois_efeitos_diferentes.png",
+          "type": "card",
+          "new_page": 26,
+          "pdf_page": 27
+        },
+        {
+          "file": "02_hemostasia_Itens_01.png",
+          "type": "medicines",
+          "new_page": 27,
+          "data": [
+            {
+              "name": "Vikasol",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,15"
+            },
+            {
+              "name": "Erytromixelin",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "300 s",
+              "raw": "0,32"
+            }
+          ],
+          "pdf_page": 28
+        },
+        {
+          "file": "03_sangue_Itens_01.png",
+          "type": "medicines",
+          "new_page": 28,
+          "data": [
+            {
+              "name": "Irovit",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "120 s",
+              "raw": "0,3"
+            },
+            {
+              "name": "Sulfato de magnésio",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "120 s",
+              "raw": "0,3"
+            },
+            {
+              "name": "Eritropoetina",
+              "tag": "NÍVEL 1",
+              "form": "Ampola",
+              "duration": "600 s",
+              "raw": "0,4"
+            },
+            {
+              "name": "Eritropoetina",
+              "tag": "NÍVEL 1",
+              "form": "Injetor",
+              "duration": "900 s",
+              "raw": "0,4"
+            }
+          ],
+          "pdf_page": 29
+        },
+        {
+          "file": "04_sangue_Itens_02.png",
+          "type": "medicines",
+          "new_page": 29,
+          "data": [
+            {
+              "name": "Erytromixelin",
+              "tag": "NÍVEL 2",
+              "form": "Injetor",
+              "duration": "300 s",
+              "raw": "0,32"
+            }
+          ],
+          "pdf_page": 30
+        },
+        {
+          "file": "05_Acompanhe_a_recuperação.png",
+          "type": "card",
+          "new_page": 30,
+          "pdf_page": 31
+        }
+      ],
+      "pdf_start_page": 26
+    },
+    {
+      "slug": "07_Resfriado_gripe_e_pneumonia",
+      "title": "Resfriado e pneumonia",
+      "label": "RESFRIADO / GRIPE",
+      "subtitle": "Frio, evolução e tratamento",
+      "asset": "resfriado",
+      "count": 7,
+      "cover_size": 44,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 31,
+          "pdf_page": 32
+        },
+        {
+          "file": "01_Frio_prolongado_adoece.png",
+          "type": "card",
+          "new_page": 32,
+          "pdf_page": 33
+        },
+        {
+          "file": "02_Aqueça_e_acompanhe.png",
+          "type": "card",
+          "new_page": 33,
+          "pdf_page": 34
+        },
+        {
+          "file": "03_resfriado_Itens_01.png",
+          "type": "medicines",
+          "new_page": 34,
+          "data": [
+            {
+              "name": "Tetraciclina",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,45"
+            },
+            {
+              "name": "Paracetamol",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "200 s",
+              "raw": "0,45"
+            },
+            {
+              "name": "Amibaktam",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "60 s",
+              "raw": "0,05"
+            },
+            {
+              "name": "Ibuprofeno",
+              "tag": "NÍVEL 2",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,35"
+            }
+          ],
+          "pdf_page": 35
+        },
+        {
+          "file": "04_resfriado_Itens_02.png",
+          "type": "medicines",
+          "new_page": 35,
+          "data": [
+            {
+              "name": "Nurofen",
+              "tag": "NÍVEL 2",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,52"
+            },
+            {
+              "name": "Amoxiclav",
+              "tag": "NÍVEL 2",
+              "form": "Comprimido",
+              "duration": "1.200 s",
+              "raw": "0,75"
+            },
+            {
+              "name": "Piperacilina",
+              "tag": "NÍVEL 2",
+              "form": "Comprimido",
+              "duration": "1.100 s",
+              "raw": "0,45"
+            },
+            {
+              "name": "Ketarol",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "1.200 s",
+              "raw": "0,5"
+            }
+          ],
+          "pdf_page": 36
+        },
+        {
+          "file": "05_resfriado_Itens_03.png",
+          "type": "medicines",
+          "new_page": 36,
+          "data": [
+            {
+              "name": "Amoxivan",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "900 s",
+              "raw": "0,3"
+            },
+            {
+              "name": "Topoisomerase",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "900 s",
+              "raw": "0,65"
+            },
+            {
+              "name": "Imipenem",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "900 s",
+              "raw": "0,7"
+            },
+            {
+              "name": "Flemoclav",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "1.200 s",
+              "raw": "0,8"
+            }
+          ],
+          "pdf_page": 37
+        },
+        {
+          "file": "06_resfriado_Itens_04.png",
+          "type": "medicines",
+          "new_page": 37,
+          "data": [
+            {
+              "name": "Amoxiclav",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "1.800 s",
+              "raw": "0,6"
+            }
+          ],
+          "pdf_page": 38
+        },
+        {
+          "file": "07_Previna_a_exposição.png",
+          "type": "card",
+          "new_page": 38,
+          "pdf_page": 39
+        }
+      ],
+      "pdf_start_page": 32
+    },
+    {
+      "slug": "08_Intoxicacao_alimentar",
+      "title": "Intoxicação alimentar",
+      "label": "INTOXICAÇÃO ALIMENTAR",
+      "subtitle": "Alimentos, água e ingestão",
+      "asset": "alimentar",
+      "count": 4,
+      "cover_size": 44,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 39,
+          "pdf_page": 40
+        },
+        {
+          "file": "01_O_que_você_ingeriu.png",
+          "type": "card",
+          "new_page": 40,
+          "pdf_page": 41
+        },
+        {
+          "file": "02_Pare_a_fonte_e_cuide.png",
+          "type": "card",
+          "new_page": 41,
+          "pdf_page": 42
+        },
+        {
+          "file": "03_alimentar_Itens_01.png",
+          "type": "medicines",
+          "new_page": 42,
+          "data": [
+            {
+              "name": "Carvão",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,01"
+            },
+            {
+              "name": "Polysorb",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,05"
+            },
+            {
+              "name": "Phthalazole",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "1.200 s",
+              "raw": "0,25"
+            },
+            {
+              "name": "Mesalazine",
+              "tag": "NÍVEL 2",
+              "form": "Comprimido",
+              "duration": "600 s",
+              "raw": "0,35"
+            }
+          ],
+          "pdf_page": 43
+        },
+        {
+          "file": "04_alimentar_Itens_02.png",
+          "type": "medicines",
+          "new_page": 43,
+          "data": [
+            {
+              "name": "Comprimidos quelantes",
+              "tag": "NÍVEL 2",
+              "form": "Comprimido",
+              "duration": "600 s",
+              "raw": "0,6"
+            },
+            {
+              "name": "Metoclopramid",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "1.200 s",
+              "raw": "0,4"
+            },
+            {
+              "name": "Heptral",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "600 s",
+              "raw": "0,6"
+            },
+            {
+              "name": "Stomaproxidal",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "900 s",
+              "raw": "0,68"
+            }
+          ],
+          "pdf_page": 44
+        }
+      ],
+      "pdf_start_page": 40
+    },
+    {
+      "slug": "09_Intoxicacao_quimica",
+      "title": "Intoxicação química",
+      "label": "INTOXICAÇÃO QUÍMICA",
+      "subtitle": "Depois da inalação de gás",
+      "asset": "quimica",
+      "count": 3,
+      "cover_size": 44,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 44,
+          "pdf_page": 45
+        },
+        {
+          "file": "01_Saiu_de_uma_área_com_gás.png",
+          "type": "card",
+          "new_page": 45,
+          "pdf_page": 46
+        },
+        {
+          "file": "02_Saia_da_exposição.png",
+          "type": "card",
+          "new_page": 46,
+          "pdf_page": 47
+        },
+        {
+          "file": "03_quimica_Itens_01.png",
+          "type": "medicines",
+          "new_page": 47,
+          "data": [
+            {
+              "name": "Rombiopental",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "30 s",
+              "raw": "0,15"
+            },
+            {
+              "name": "Neirocetal",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "500 s",
+              "raw": "1,25"
+            },
+            {
+              "name": "AntiChem",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "180 s",
+              "raw": "1,1"
+            }
+          ],
+          "pdf_page": 48
+        }
+      ],
+      "pdf_start_page": 45
+    },
+    {
+      "slug": "10_Virus_zumbi",
+      "title": "Vírus zumbi",
+      "label": "VÍRUS ZUMBI",
+      "subtitle": "Contato, prevenção e tratamento",
+      "asset": "virus",
+      "count": 4,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 48,
+          "pdf_page": 49
+        },
+        {
+          "file": "01_Contato_próximo_tem_risco.png",
+          "type": "card",
+          "new_page": 49,
+          "pdf_page": 50
+        },
+        {
+          "file": "02_Procure_o_item_específico.png",
+          "type": "card",
+          "new_page": 50,
+          "pdf_page": 51
+        },
+        {
+          "file": "03_virus_Itens_01.png",
+          "type": "medicines",
+          "new_page": 51,
+          "data": [
+            {
+              "name": "Zivirol",
+              "tag": "TRATAMENTO",
+              "form": "Ampola",
+              "duration": "1.000 s",
+              "raw": "2,35"
+            },
+            {
+              "name": "Zivirol",
+              "tag": "TRATAMENTO",
+              "form": "Injetor",
+              "duration": "1.200 s",
+              "raw": "2,5"
+            },
+            {
+              "name": "Zerivax",
+              "tag": "PREVENÇÃO",
+              "form": "Ampola",
+              "duration": "7.200 s",
+              "raw": "1,5"
+            }
+          ],
+          "pdf_page": 52
+        },
+        {
+          "file": "04_Ferida_e_vírus_são_diferentes.png",
+          "type": "card",
+          "new_page": 52,
+          "pdf_page": 53
+        }
+      ],
+      "pdf_start_page": 49
+    },
+    {
+      "slug": "11_Sepse",
+      "title": "Sepse",
+      "count": 4,
+      "pages": [
+        {
+          "file": "00_Sepse_CAPA.png",
+          "type": "cover",
+          "existing_page": 0,
+          "pdf_page": 54
+        },
+        {
+          "file": "01_Sepse_Contaminacao.png",
+          "type": "card",
+          "existing_page": 1,
+          "pdf_page": 55
+        },
+        {
+          "file": "02_Sepse_Preparo.png",
+          "type": "card",
+          "existing_page": 2,
+          "pdf_page": 56
+        },
+        {
+          "file": "03_Sepse_Medicamentos.png",
+          "type": "card",
+          "existing_page": 3,
+          "pdf_page": 57
+        },
+        {
+          "file": "04_Sepse_Acompanhamento.png",
+          "type": "card",
+          "existing_page": 4,
+          "pdf_page": 58
+        }
+      ],
+      "existing_pdf": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\terjemedicine\\sepse_visual\\artes_finais\\Black_Bear_TerjeMedicine_Sepse_visual.pdf",
+      "pdf_start_page": 54
+    },
+    {
+      "slug": "12_Raiva",
+      "title": "Raiva",
+      "label": "RAIVA",
+      "subtitle": "Mordida, evolução e tratamento",
+      "asset": "raiva",
+      "count": 4,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 53,
+          "pdf_page": 59
+        },
+        {
+          "file": "01_Foi_mordido_por_um_animal.png",
+          "type": "card",
+          "new_page": 54,
+          "pdf_page": 60
+        },
+        {
+          "file": "02_Progressao_da_raiva.png",
+          "type": "card",
+          "new_page": 55,
+          "pdf_page": 61
+        },
+        {
+          "file": "03_raiva_Itens_01.png",
+          "type": "medicines",
+          "new_page": 56,
+          "data": [
+            {
+              "name": "Rifampicin",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "300 s",
+              "raw": "1,35"
+            },
+            {
+              "name": "Rabinoline",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "600 s",
+              "raw": "0,8"
+            },
+            {
+              "name": "Rabinucoline",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "900 s",
+              "raw": "1,46"
+            },
+            {
+              "name": "Rabivax",
+              "tag": "PREVENÇÃO",
+              "form": "Ampola",
+              "duration": "14.400 s",
+              "raw": "1,3"
+            }
+          ],
+          "pdf_page": 62
+        },
+        {
+          "file": "04_Trate_cedo_e_previna.png",
+          "type": "card",
+          "new_page": 57,
+          "pdf_page": 63
+        }
+      ],
+      "pdf_start_page": 59
+    },
+    {
+      "slug": "13_Dor",
+      "title": "Dor",
+      "label": "DOR",
+      "subtitle": "Alívio dos sintomas e causa",
+      "asset": "dor",
+      "count": 6,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 58,
+          "pdf_page": 64
+        },
+        {
+          "file": "01_Aliviar_não_resolve_a_causa.png",
+          "type": "card",
+          "new_page": 59,
+          "pdf_page": 65
+        },
+        {
+          "file": "02_Escolha_pelo_efeito_de_dor.png",
+          "type": "card",
+          "new_page": 60,
+          "pdf_page": 66
+        },
+        {
+          "file": "03_dor_Itens_01.png",
+          "type": "medicines",
+          "new_page": 61,
+          "data": [
+            {
+              "name": "Codeína",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "300 s",
+              "raw": "0,2"
+            },
+            {
+              "name": "Analgin",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "500 s",
+              "raw": "0,15"
+            },
+            {
+              "name": "Nimesulide",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "600 s",
+              "raw": "0,25"
+            },
+            {
+              "name": "Paracetamol",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "200 s",
+              "raw": "0,45"
+            }
+          ],
+          "pdf_page": 67
+        },
+        {
+          "file": "04_dor_Itens_02.png",
+          "type": "medicines",
+          "new_page": 62,
+          "data": [
+            {
+              "name": "Ibuprofeno",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "600 s",
+              "raw": "0,35"
+            },
+            {
+              "name": "Nurofen",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "350 s",
+              "raw": "0,52"
+            },
+            {
+              "name": "Noopept",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "380 s",
+              "raw": "0,35"
+            },
+            {
+              "name": "Ketarol",
+              "tag": "NÍVEL 1",
+              "form": "Ampola",
+              "duration": "1.200 s",
+              "raw": "0,5"
+            }
+          ],
+          "pdf_page": 68
+        },
+        {
+          "file": "05_dor_Itens_03.png",
+          "type": "medicines",
+          "new_page": 63,
+          "data": [
+            {
+              "name": "Novacaine",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "1.200 s",
+              "raw": "0,4"
+            },
+            {
+              "name": "Morphinocin",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "850 s",
+              "raw": "0,52"
+            },
+            {
+              "name": "Hexobarbital",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "900 s",
+              "raw": "0,65"
+            },
+            {
+              "name": "Reanimatal",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "240 s",
+              "raw": "1,85"
+            }
+          ],
+          "pdf_page": 69
+        },
+        {
+          "file": "06_dor_Itens_04.png",
+          "type": "medicines",
+          "new_page": 64,
+          "data": [
+            {
+              "name": "Propital",
+              "tag": "NÍVEL 2",
+              "form": "Injetor",
+              "duration": "180 s",
+              "raw": "0,75"
+            },
+            {
+              "name": "Morfina",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "300 s",
+              "raw": "0,75"
+            },
+            {
+              "name": "Promidol",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "600 s",
+              "raw": "0,45"
+            }
+          ],
+          "pdf_page": 70
+        }
+      ],
+      "pdf_start_page": 64
+    },
+    {
+      "slug": "14_Overdose",
+      "title": "Overdose",
+      "count": 4,
+      "pages": [
+        {
+          "file": "00_Overdose_CAPA.png",
+          "type": "cover",
+          "existing_page": 0,
+          "pdf_page": 71
+        },
+        {
+          "file": "01_Overdose_Carga.png",
+          "type": "card",
+          "existing_page": 1,
+          "pdf_page": 72
+        },
+        {
+          "file": "02_Overdose_Estagios.png",
+          "type": "card",
+          "existing_page": 2,
+          "pdf_page": 73
+        },
+        {
+          "file": "03_Overdose_Cuidados.png",
+          "type": "card",
+          "existing_page": 3,
+          "pdf_page": 74
+        },
+        {
+          "file": "04_Overdose_Prevencao.png",
+          "type": "card",
+          "existing_page": 4,
+          "pdf_page": 75
+        }
+      ],
+      "existing_pdf": "C:\\Users\\Izabella Villar\\Documents\\Codex\\2026-10-05\\files-mentioned-by-the-user-1\\output\\terjemedicine\\overdose_visual\\artes_finais\\Black_Bear_TerjeMedicine_Overdose_visual.pdf",
+      "pdf_start_page": 71
+    },
+    {
+      "slug": "15_Sono_e_energeticos",
+      "title": "Sono e energéticos",
+      "label": "SONO",
+      "subtitle": "Descanso e recuperação",
+      "asset": "sono",
+      "count": 6,
+      "cover_size": 45,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 65,
+          "pdf_page": 76
+        },
+        {
+          "file": "01_Sinais_do_sono.png",
+          "type": "card",
+          "new_page": 66,
+          "pdf_page": 77
+        },
+        {
+          "file": "02_Prepare_o_descanso.png",
+          "type": "card",
+          "new_page": 67,
+          "pdf_page": 78
+        },
+        {
+          "file": "03_No_saco_de_dormir.png",
+          "type": "card",
+          "new_page": 68,
+          "pdf_page": 79
+        },
+        {
+          "file": "04_Energeticos_01.png",
+          "type": "energy",
+          "new_page": 69,
+          "data": [
+            [
+              "MadBull",
+              "8",
+              "1,0 s"
+            ],
+            [
+              "Gang",
+              "6",
+              "1,0 s"
+            ],
+            [
+              "Yaguar",
+              "10",
+              "1,0 s"
+            ]
+          ],
+          "pdf_page": 80
+        },
+        {
+          "file": "05_Energeticos_02.png",
+          "type": "energy",
+          "new_page": 70,
+          "data": [
+            [
+              "PrayBoy",
+              "4",
+              "1,0 s"
+            ],
+            [
+              "6Energy",
+              "8",
+              "0,8 s"
+            ]
+          ],
+          "pdf_page": 81
+        },
+        {
+          "file": "06_Energético_tem_outra_função.png",
+          "type": "card",
+          "new_page": 71,
+          "pdf_page": 82
+        }
+      ],
+      "pdf_start_page": 76
+    },
+    {
+      "slug": "16_Saude_mental",
+      "title": "Saúde mental",
+      "label": "SAÚDE MENTAL",
+      "subtitle": "Estresse, contexto e cuidados",
+      "asset": "mental",
+      "count": 4,
+      "cover_size": 47,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 72,
+          "pdf_page": 83
+        },
+        {
+          "file": "01_Pânico_e_desorientação.png",
+          "type": "card",
+          "new_page": 73,
+          "pdf_page": 84
+        },
+        {
+          "file": "02_Considere_o_contexto.png",
+          "type": "card",
+          "new_page": 74,
+          "pdf_page": 85
+        },
+        {
+          "file": "03_mental_Itens_01.png",
+          "type": "medicines",
+          "new_page": 75,
+          "data": [
+            {
+              "name": "Adepress",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "150 s",
+              "raw": "0,2"
+            },
+            {
+              "name": "Agteminol",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "120 s",
+              "raw": "0,2"
+            },
+            {
+              "name": "Venlafaxine",
+              "tag": "NÍVEL 1",
+              "form": "Comprimido",
+              "duration": "250 s",
+              "raw": "0,3"
+            },
+            {
+              "name": "Actaparoxetine",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "400 s",
+              "raw": "0,4"
+            }
+          ],
+          "pdf_page": 86
+        },
+        {
+          "file": "04_mental_Itens_02.png",
+          "type": "medicines",
+          "new_page": 76,
+          "data": [
+            {
+              "name": "Amitriptyline",
+              "tag": "NÍVEL 3",
+              "form": "Ampola",
+              "duration": "600 s",
+              "raw": "0,4"
+            },
+            {
+              "name": "Metralindole",
+              "tag": "NÍVEL 2",
+              "form": "Ampola",
+              "duration": "300 s",
+              "raw": "0,1"
+            },
+            {
+              "name": "Amfitalicyne",
+              "tag": "NÍVEL 3",
+              "form": "Injetor",
+              "duration": "520 s",
+              "raw": "0,6"
+            }
+          ],
+          "pdf_page": 87
+        }
+      ],
+      "pdf_start_page": 83
+    },
+    {
+      "slug": "17_Zona_PSI",
+      "title": "Zona PSI",
+      "label": "ZONA PSI",
+      "subtitle": "Proteção e exposição psíquica",
+      "asset": "psi",
+      "count": 3,
+      "cover_size": 50,
+      "pages": [
+        {
+          "file": "00_CAPA.png",
+          "type": "cover",
+          "new_page": 77,
+          "pdf_page": 88
+        },
+        {
+          "file": "01_Mais_perto,_mais_intenso.png",
+          "type": "card",
+          "new_page": 78,
+          "pdf_page": 89
+        },
+        {
+          "file": "02_Protecao_PSI.png",
+          "type": "equipment",
+          "new_page": 79,
+          "pdf_page": 90
+        },
+        {
+          "file": "03_Prepare,_observe_e_recue.png",
+          "type": "card",
+          "new_page": 80,
+          "pdf_page": 91
+        }
+      ],
+      "pdf_start_page": 88
+    }
+  ],
+  "total_pngs": 91,
+  "tables_covered": {
+    "vacinas": 3,
+    "desinfeccao": 2,
+    "hematomas": 3,
+    "concussao": 3,
+    "cirurgia": 5,
+    "hemostasia": 2,
+    "sangue": 5,
+    "resfriado": 13,
+    "alimentar": 8,
+    "quimica": 3,
+    "virus": 3,
+    "sepse": 4,
+    "raiva": 4,
+    "dor": 15,
+    "overdose": 1,
+    "sono": 5,
+    "mental": 7,
+    "psi": 1
+  },
+  "coverage": [
+    {
+      "table": "desinfeccao",
+      "row": [
+        "Tintura alcoólica",
+        "DisinfectantAlcohol",
+        "Desinfecção"
+      ],
+      "page": 5
+    },
+    {
+      "table": "desinfeccao",
+      "row": [
+        "Spray desinfetante",
+        "DisinfectantSpray",
+        "Desinfecção"
+      ],
+      "page": 5
+    },
+    {
+      "table": "vacinas",
+      "row": [
+        "Vaxicam",
+        "Resfriado / gripe",
+        "14.400 s (4 h)",
+        "0,8"
+      ],
+      "percentage": "+80%",
+      "page": 8
+    },
+    {
+      "table": "vacinas",
+      "row": [
+        "Zerivax",
+        "Vírus zumbi",
+        "7.200 s (2 h)",
+        "1,5"
+      ],
+      "percentage": "+150%",
+      "page": 8
+    },
+    {
+      "table": "vacinas",
+      "row": [
+        "Rabivax",
+        "Raiva",
+        "14.400 s (4 h)",
+        "1,3"
+      ],
+      "percentage": "+130%",
+      "page": 8
+    },
+    {
+      "table": "hematomas",
+      "row": [
+        "Viprosal",
+        "300 s",
+        "0,0"
+      ],
+      "percentage": "+0%",
+      "page": 13
+    },
+    {
+      "table": "hematomas",
+      "row": [
+        "Capsicum",
+        "400 s",
+        "0,0"
+      ],
+      "percentage": "+0%",
+      "page": 13
+    },
+    {
+      "table": "hematomas",
+      "row": [
+        "Finalgon",
+        "600 s",
+        "0,0"
+      ],
+      "percentage": "+0%",
+      "page": 13
+    },
+    {
+      "table": "concussao",
+      "row": [
+        "Noopept",
+        "Comprimido",
+        "380 s",
+        "0,35"
+      ],
+      "percentage": "+35%",
+      "page": 17
+    },
+    {
+      "table": "concussao",
+      "row": [
+        "Neirox",
+        "Ampola",
+        "600 s",
+        "0,6"
+      ],
+      "percentage": "+60%",
+      "page": 17
+    },
+    {
+      "table": "concussao",
+      "row": [
+        "Neirox",
+        "Injetor",
+        "500 s",
+        "0,3"
+      ],
+      "percentage": "+30%",
+      "page": 17
+    },
+    {
+      "table": "cirurgia",
+      "row": [
+        "Instrumento cirúrgico cerâmico",
+        "1",
+        "5% / 90 s",
+        "20% / 40 s",
+        "40% / 30 s"
+      ],
+      "page": 21
+    },
+    {
+      "table": "cirurgia",
+      "row": [
+        "Instrumento cirúrgico branco",
+        "1",
+        "5% / 90 s",
+        "20% / 40 s",
+        "40% / 30 s"
+      ],
+      "page": 21
+    },
+    {
+      "table": "cirurgia",
+      "row": [
+        "Kit cirúrgico de campo",
+        "5",
+        "20% / 40 s",
+        "50% / 25 s",
+        "70% / 20 s"
+      ],
+      "page": 22
+    },
+    {
+      "table": "cirurgia",
+      "row": [
+        "IFAK",
+        "10",
+        "30% / 40 s",
+        "60% / 30 s",
+        "80% / 20 s"
+      ],
+      "page": 23
+    },
+    {
+      "table": "cirurgia",
+      "row": [
+        "AFAK",
+        "20",
+        "30% / 40 s",
+        "60% / 30 s",
+        "80% / 20 s"
+      ],
+      "page": 23
+    },
+    {
+      "table": "hemostasia",
+      "row": [
+        "Vikasol",
+        "1",
+        "Comprimido",
+        "300 s",
+        "0,15"
+      ],
+      "percentage": "+15%",
+      "page": 27
+    },
+    {
+      "table": "hemostasia",
+      "row": [
+        "Erytromixelin",
+        "3",
+        "Injetor",
+        "300 s",
+        "0,32"
+      ],
+      "percentage": "+32%",
+      "page": 27
+    },
+    {
+      "table": "sangue",
+      "row": [
+        "Irovit",
+        "1",
+        "Comprimido",
+        "120 s",
+        "0,3"
+      ],
+      "percentage": "+30%",
+      "page": 28
+    },
+    {
+      "table": "sangue",
+      "row": [
+        "Sulfato de magnésio",
+        "1",
+        "Comprimido",
+        "120 s",
+        "0,3"
+      ],
+      "percentage": "+30%",
+      "page": 28
+    },
+    {
+      "table": "sangue",
+      "row": [
+        "Eritropoetina",
+        "1",
+        "Ampola",
+        "600 s",
+        "0,4"
+      ],
+      "percentage": "+40%",
+      "page": 28
+    },
+    {
+      "table": "sangue",
+      "row": [
+        "Eritropoetina",
+        "1",
+        "Injetor",
+        "900 s",
+        "0,4"
+      ],
+      "percentage": "+40%",
+      "page": 28
+    },
+    {
+      "table": "sangue",
+      "row": [
+        "Erytromixelin",
+        "2",
+        "Injetor",
+        "300 s",
+        "0,32"
+      ],
+      "percentage": "+32%",
+      "page": 29
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Tetraciclina",
+        "1",
+        "Comprimido",
+        "300 s",
+        "0,45"
+      ],
+      "percentage": "+45%",
+      "page": 34
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Paracetamol",
+        "1",
+        "Comprimido",
+        "200 s",
+        "0,45"
+      ],
+      "percentage": "+45%",
+      "page": 34
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Amibaktam",
+        "1",
+        "Comprimido",
+        "60 s",
+        "0,05"
+      ],
+      "percentage": "+5%",
+      "page": 34
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Ibuprofeno",
+        "2",
+        "Comprimido",
+        "300 s",
+        "0,35"
+      ],
+      "percentage": "+35%",
+      "page": 34
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Nurofen",
+        "2",
+        "Comprimido",
+        "300 s",
+        "0,52"
+      ],
+      "percentage": "+52%",
+      "page": 35
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Amoxiclav",
+        "2",
+        "Comprimido",
+        "1.200 s",
+        "0,75"
+      ],
+      "percentage": "+75%",
+      "page": 35
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Piperacilina",
+        "2",
+        "Comprimido",
+        "1.100 s",
+        "0,45"
+      ],
+      "percentage": "+45%",
+      "page": 35
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Ketarol",
+        "2",
+        "Ampola",
+        "1.200 s",
+        "0,5"
+      ],
+      "percentage": "+50%",
+      "page": 35
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Amoxivan",
+        "2",
+        "Ampola",
+        "900 s",
+        "0,3"
+      ],
+      "percentage": "+30%",
+      "page": 36
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Topoisomerase",
+        "3",
+        "Injetor",
+        "900 s",
+        "0,65"
+      ],
+      "percentage": "+65%",
+      "page": 36
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Imipenem",
+        "3",
+        "Ampola",
+        "900 s",
+        "0,7"
+      ],
+      "percentage": "+70%",
+      "page": 36
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Flemoclav",
+        "3",
+        "Ampola",
+        "1.200 s",
+        "0,8"
+      ],
+      "percentage": "+80%",
+      "page": 36
+    },
+    {
+      "table": "resfriado",
+      "row": [
+        "Amoxiclav",
+        "3",
+        "Injetor",
+        "1.800 s",
+        "0,6"
+      ],
+      "percentage": "+60%",
+      "page": 37
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Carvão",
+        "1",
+        "Comprimido",
+        "300 s",
+        "0,01"
+      ],
+      "percentage": "+1%",
+      "page": 42
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Polysorb",
+        "1",
+        "Comprimido",
+        "300 s",
+        "0,05"
+      ],
+      "percentage": "+5%",
+      "page": 42
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Phthalazole",
+        "1",
+        "Comprimido",
+        "1.200 s",
+        "0,25"
+      ],
+      "percentage": "+25%",
+      "page": 42
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Mesalazine",
+        "2",
+        "Comprimido",
+        "600 s",
+        "0,35"
+      ],
+      "percentage": "+35%",
+      "page": 42
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Comprimidos quelantes",
+        "2",
+        "Comprimido",
+        "600 s",
+        "0,6"
+      ],
+      "percentage": "+60%",
+      "page": 43
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Metoclopramid",
+        "2",
+        "Ampola",
+        "1.200 s",
+        "0,4"
+      ],
+      "percentage": "+40%",
+      "page": 43
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Heptral",
+        "3",
+        "Ampola",
+        "600 s",
+        "0,6"
+      ],
+      "percentage": "+60%",
+      "page": 43
+    },
+    {
+      "table": "alimentar",
+      "row": [
+        "Stomaproxidal",
+        "3",
+        "Injetor",
+        "900 s",
+        "0,68"
+      ],
+      "percentage": "+68%",
+      "page": 43
+    },
+    {
+      "table": "quimica",
+      "row": [
+        "Rombiopental",
+        "1",
+        "Comprimido",
+        "30 s",
+        "0,15"
+      ],
+      "percentage": "+15%",
+      "page": 47
+    },
+    {
+      "table": "quimica",
+      "row": [
+        "Neirocetal",
+        "2",
+        "Ampola",
+        "500 s",
+        "1,25"
+      ],
+      "percentage": "+125%",
+      "page": 47
+    },
+    {
+      "table": "quimica",
+      "row": [
+        "AntiChem",
+        "3",
+        "Injetor",
+        "180 s",
+        "1,1"
+      ],
+      "percentage": "+110%",
+      "page": 47
+    },
+    {
+      "table": "virus",
+      "row": [
+        "Zivirol",
+        "Tratamento",
+        "Ampola",
+        "1.000 s",
+        "2,35"
+      ],
+      "percentage": "+235%",
+      "page": 51
+    },
+    {
+      "table": "virus",
+      "row": [
+        "Zivirol",
+        "Tratamento",
+        "Injetor",
+        "1.200 s",
+        "2,5"
+      ],
+      "percentage": "+250%",
+      "page": 51
+    },
+    {
+      "table": "virus",
+      "row": [
+        "Zerivax",
+        "Prevenção",
+        "Ampola",
+        "7.200 s",
+        "1,5"
+      ],
+      "percentage": "+150%",
+      "page": 51
+    },
+    {
+      "table": "sepse",
+      "row": [
+        "Flemoclav",
+        "3",
+        "Ampola",
+        "1.200 s",
+        "0,8"
+      ],
+      "module": "11_Sepse",
+      "existing": true
+    },
+    {
+      "table": "sepse",
+      "row": [
+        "Imipenem",
+        "3",
+        "Ampola",
+        "900 s",
+        "0,7"
+      ],
+      "module": "11_Sepse",
+      "existing": true
+    },
+    {
+      "table": "sepse",
+      "row": [
+        "Amoxiclav",
+        "3",
+        "Injetor",
+        "300 s",
+        "0,6"
+      ],
+      "module": "11_Sepse",
+      "existing": true
+    },
+    {
+      "table": "sepse",
+      "row": [
+        "Topoisomerase",
+        "3",
+        "Injetor",
+        "600 s",
+        "0,65"
+      ],
+      "module": "11_Sepse",
+      "existing": true
+    },
+    {
+      "table": "raiva",
+      "row": [
+        "Rifampicin",
+        "3",
+        "Ampola",
+        "300 s",
+        "1,35"
+      ],
+      "percentage": "+135%",
+      "page": 56
+    },
+    {
+      "table": "raiva",
+      "row": [
+        "Rabinoline",
+        "2",
+        "Ampola",
+        "600 s",
+        "0,8"
+      ],
+      "percentage": "+80%",
+      "page": 56
+    },
+    {
+      "table": "raiva",
+      "row": [
+        "Rabinucoline",
+        "3",
+        "Injetor",
+        "900 s",
+        "1,46"
+      ],
+      "percentage": "+146%",
+      "page": 56
+    },
+    {
+      "table": "raiva",
+      "row": [
+        "Rabivax",
+        "Não se aplica",
+        "Ampola / vacina",
+        "14.400 s",
+        "1,3"
+      ],
+      "percentage": "+130%",
+      "page": 56
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Codeína",
+        "1",
+        "Comprimido",
+        "300 s",
+        "0,2"
+      ],
+      "percentage": "+20%",
+      "page": 61
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Analgin",
+        "1",
+        "Comprimido",
+        "500 s",
+        "0,15"
+      ],
+      "percentage": "+15%",
+      "page": 61
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Nimesulide",
+        "1",
+        "Comprimido",
+        "600 s",
+        "0,25"
+      ],
+      "percentage": "+25%",
+      "page": 61
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Paracetamol",
+        "1",
+        "Comprimido",
+        "200 s",
+        "0,45"
+      ],
+      "percentage": "+45%",
+      "page": 61
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Ibuprofeno",
+        "1",
+        "Comprimido",
+        "600 s",
+        "0,35"
+      ],
+      "percentage": "+35%",
+      "page": 62
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Nurofen",
+        "1",
+        "Comprimido",
+        "350 s",
+        "0,52"
+      ],
+      "percentage": "+52%",
+      "page": 62
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Noopept",
+        "1",
+        "Comprimido",
+        "380 s",
+        "0,35"
+      ],
+      "percentage": "+35%",
+      "page": 62
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Ketarol",
+        "1",
+        "Ampola",
+        "1.200 s",
+        "0,5"
+      ],
+      "percentage": "+50%",
+      "page": 62
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Novacaine",
+        "2",
+        "Ampola",
+        "1.200 s",
+        "0,4"
+      ],
+      "percentage": "+40%",
+      "page": 63
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Morphinocin",
+        "3",
+        "Ampola",
+        "850 s",
+        "0,52"
+      ],
+      "percentage": "+52%",
+      "page": 63
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Hexobarbital",
+        "3",
+        "Ampola",
+        "900 s",
+        "0,65"
+      ],
+      "percentage": "+65%",
+      "page": 63
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Reanimatal",
+        "3",
+        "Injetor",
+        "240 s",
+        "1,85"
+      ],
+      "percentage": "+185%",
+      "page": 63
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Propital",
+        "2",
+        "Injetor",
+        "180 s",
+        "0,75"
+      ],
+      "percentage": "+75%",
+      "page": 64
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Morfina",
+        "3",
+        "Injetor",
+        "300 s",
+        "0,75"
+      ],
+      "percentage": "+75%",
+      "page": 64
+    },
+    {
+      "table": "dor",
+      "row": [
+        "Promidol",
+        "3",
+        "Injetor",
+        "600 s",
+        "0,45"
+      ],
+      "percentage": "+45%",
+      "page": 64
+    },
+    {
+      "table": "overdose",
+      "row": [
+        "Água",
+        "WaterBottle",
+        "300 s",
+        "0,0"
+      ],
+      "module": "14_Overdose",
+      "existing": true
+    },
+    {
+      "table": "sono",
+      "row": [
+        "MadBull",
+        "8",
+        "1,0 s"
+      ],
+      "page": 69
+    },
+    {
+      "table": "sono",
+      "row": [
+        "Gang",
+        "6",
+        "1,0 s"
+      ],
+      "page": 69
+    },
+    {
+      "table": "sono",
+      "row": [
+        "Yaguar",
+        "10",
+        "1,0 s"
+      ],
+      "page": 69
+    },
+    {
+      "table": "sono",
+      "row": [
+        "PrayBoy",
+        "4",
+        "1,0 s"
+      ],
+      "page": 70
+    },
+    {
+      "table": "sono",
+      "row": [
+        "6Energy",
+        "8",
+        "0,8 s"
+      ],
+      "page": 70
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Adepress",
+        "1",
+        "Comprimido",
+        "150 s",
+        "0,2"
+      ],
+      "percentage": "+20%",
+      "page": 75
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Agteminol",
+        "1",
+        "Comprimido",
+        "120 s",
+        "0,2"
+      ],
+      "percentage": "+20%",
+      "page": 75
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Venlafaxine",
+        "1",
+        "Comprimido",
+        "250 s",
+        "0,3"
+      ],
+      "percentage": "+30%",
+      "page": 75
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Actaparoxetine",
+        "2",
+        "Ampola",
+        "400 s",
+        "0,4"
+      ],
+      "percentage": "+40%",
+      "page": 75
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Amitriptyline",
+        "3",
+        "Ampola",
+        "600 s",
+        "0,4"
+      ],
+      "percentage": "+40%",
+      "page": 76
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Metralindole",
+        "2",
+        "Ampola",
+        "300 s",
+        "0,1"
+      ],
+      "percentage": "+10%",
+      "page": 76
+    },
+    {
+      "table": "mental",
+      "row": [
+        "Amfitalicyne",
+        "3",
+        "Injetor",
+        "520 s",
+        "0,6"
+      ],
+      "percentage": "+60%",
+      "page": 76
+    },
+    {
+      "table": "psi",
+      "row": [
+        "Capacete PSI",
+        "TerjeHeadgearPsiHelm",
+        "95%"
+      ],
+      "page": 79
+    }
+  ],
+  "fonts": [
+    "Inter",
+    "Inter600",
+    "Inter800"
+  ],
+  "palette": [
+    "#F1EFE6",
+    "#202522",
+    "#D95527",
+    "#74786F"
+  ],
+  "percent_rule": "incremento bruto x 100; não normalizar pelo máximo interno; não é probabilidade",
+  "checks": [
+    "17 módulos",
+    "todas as linhas das tabelas funcionais",
+    "dimensões de todos os PNGs",
+    "números e percentuais extraídos do PDF",
+    "nenhum caractere de substituição",
+    "Sepse e Overdose preservados por hash na cópia"
+  ]
+}

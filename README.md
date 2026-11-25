@@ -95,3 +95,14 @@ Os anexos indisponíveis e os limites dos históricos continuam registrados; est
 ## Documentação do bot transferida em 19/10/2026
 
 Por solicitação da usuária, o dossiê, as arquiteturas, a documentação de instalação e os documentos históricos do bot foram transferidos para [Anthemyaa/black-bear-support-bot](https://github.com/Anthemyaa/black-bear-support-bot). As cópias documentais atuais foram substituídas por links ou removidas após a verificação no destino. O código histórico continua arquivado nesta base. [Registro da migração](auditoria/migracao_documentacao_bot_2026-10-19.json).
+
+
+## Tutoriais e TerjeMedicine | 25/11/2026
+
+- [Contexto, decisões e estado dos tutoriais](conhecimento/tutoriais_discord_consolidacao_2026-11-25.md).
+- [Projeto completo recuperável, documentos e arquivos de produção](arquivo/tutoriais/projeto_01a10dc5_2026-11-25/README.md).
+- [91 imagens finais de TerjeMedicine, em 17 módulos](arquivo/tutoriais/projeto_01a10dc5_2026-11-25/IMAGENS_FINAIS.md).
+- [Conversa recuperada deste chat](conversas/01a10dc5-0b82-72e2-b6da-caa3e48073cb/conversa_recuperada_2026-11-25.md).
+- [Origem, integridade, omissões e arquivos não localizados](arquivo/tutoriais/projeto_01a10dc5_2026-11-25/MANIFESTO.json).
+
+Esta incorporação preserva o histórico anterior. Não comprova publicação no Discord ou validação da configuração de produção, não recupera os anexos originais ausentes e não reativa automações.

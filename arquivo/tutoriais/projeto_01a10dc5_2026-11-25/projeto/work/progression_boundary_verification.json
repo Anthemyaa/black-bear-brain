@@ -1,0 +1,766 @@
+{
+  "source": "5Dki2CljVot2.wav",
+  "start": 7190,
+  "end": 7233,
+  "model": "faster-whisper small",
+  "method": "Independent short ASR with another local model, avoiding original 10-minute boundary at 7200 seconds. Not human listening verification.",
+  "segments": [
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 7190.0,
+      "end": 7195.88,
+      "text": " Hoje existe o quartel general, que ele já começa a nível 2,",
+      "tokens": [
+        50364,
+        34104,
+        16304,
+        277,
+        20837,
+        338,
+        2674,
+        11,
+        631,
+        1118,
+        6242,
+        32568,
+        257,
+        41747,
+        568,
+        11,
+        50764
+      ],
+      "avg_logprob": -0.23858962532801506,
+      "compression_ratio": 1.6201117318435754,
+      "no_speech_prob": 0.36466559767723083,
+      "words": [
+        {
+          "start": 7190.0,
+          "end": 7190.6,
+          "word": " Hoje",
+          "probability": 0.36697912216186523
+        },
+        {
+          "start": 7190.6,
+          "end": 7191.42,
+          "word": " existe",
+          "probability": 0.8871449828147888
+        },
+        {
+          "start": 7191.42,
+          "end": 7193.14,
+          "word": " o",
+          "probability": 0.8603370785713196
+        },
+        {
+          "start": 7193.14,
+          "end": 7193.54,
+          "word": " quartel",
+          "probability": 0.8990581333637238
+        },
+        {
+          "start": 7193.54,
+          "end": 7194.06,
+          "word": " general,",
+          "probability": 0.4899749457836151
+        },
+        {
+          "start": 7194.34,
+          "end": 7194.56,
+          "word": " que",
+          "probability": 0.8481140732765198
+        },
+        {
+          "start": 7194.56,
+          "end": 7194.66,
+          "word": " ele",
+          "probability": 0.377907931804657
+        },
+        {
+          "start": 7194.66,
+          "end": 7194.78,
+          "word": " já",
+          "probability": 0.9457406401634216
+        },
+        {
+          "start": 7194.78,
+          "end": 7195.1,
+          "word": " começa",
+          "probability": 0.987532913684845
+        },
+        {
+          "start": 7195.1,
+          "end": 7195.32,
+          "word": " a",
+          "probability": 0.5966693758964539
+        },
+        {
+          "start": 7195.32,
+          "end": 7195.44,
+          "word": " nível",
+          "probability": 0.7961369752883911
+        },
+        {
+          "start": 7195.44,
+          "end": 7195.88,
+          "word": " 2,",
+          "probability": 0.9684735536575317
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 7198.18,
+      "end": 7202.06,
+      "text": " e aqui ele consegue a chave para o evento nível 4.",
+      "tokens": [
+        50764,
+        308,
+        3871,
+        1118,
+        27179,
+        257,
+        417,
+        946,
+        1690,
+        277,
+        40655,
+        41747,
+        1017,
+        13,
+        50964
+      ],
+      "avg_logprob": -0.23858962532801506,
+      "compression_ratio": 1.6201117318435754,
+      "no_speech_prob": 0.36466559767723083,
+      "words": [
+        {
+          "start": 7198.18,
+          "end": 7198.7,
+          "word": " e",
+          "probability": 0.9029146432876587
+        },
+        {
+          "start": 7198.7,
+          "end": 7199.22,
+          "word": " aqui",
+          "probability": 0.9516298770904541
+        },
+        {
+          "start": 7199.22,
+          "end": 7199.36,
+          "word": " ele",
+          "probability": 0.9904533624649048
+        },
+        {
+          "start": 7199.36,
+          "end": 7199.68,
+          "word": " consegue",
+          "probability": 0.9759849309921265
+        },
+        {
+          "start": 7199.68,
+          "end": 7200.02,
+          "word": " a",
+          "probability": 0.9860810041427612
+        },
+        {
+          "start": 7200.02,
+          "end": 7200.42,
+          "word": " chave",
+          "probability": 0.992086261510849
+        },
+        {
+          "start": 7200.42,
+          "end": 7200.82,
+          "word": " para",
+          "probability": 0.7876502275466919
+        },
+        {
+          "start": 7200.82,
+          "end": 7200.92,
+          "word": " o",
+          "probability": 0.9836260676383972
+        },
+        {
+          "start": 7200.92,
+          "end": 7201.22,
+          "word": " evento",
+          "probability": 0.9903020262718201
+        },
+        {
+          "start": 7201.22,
+          "end": 7201.5,
+          "word": " nível",
+          "probability": 0.5938224196434021
+        },
+        {
+          "start": 7201.5,
+          "end": 7202.06,
+          "word": " 4.",
+          "probability": 0.9793060421943665
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7202.46,
+      "end": 7206.1,
+      "text": " Mas para fazer o evento nível 4, precisa do evento nível 3",
+      "tokens": [
+        50964,
+        5224,
+        1690,
+        6736,
+        277,
+        40655,
+        41747,
+        1017,
+        11,
+        18861,
+        360,
+        40655,
+        41747,
+        805,
+        51264
+      ],
+      "avg_logprob": -0.23858962532801506,
+      "compression_ratio": 1.6201117318435754,
+      "no_speech_prob": 0.36466559767723083,
+      "words": [
+        {
+          "start": 7202.46,
+          "end": 7202.7,
+          "word": " Mas",
+          "probability": 0.9152410626411438
+        },
+        {
+          "start": 7202.7,
+          "end": 7202.86,
+          "word": " para",
+          "probability": 0.8182236552238464
+        },
+        {
+          "start": 7202.86,
+          "end": 7203.12,
+          "word": " fazer",
+          "probability": 0.980762779712677
+        },
+        {
+          "start": 7203.12,
+          "end": 7203.2,
+          "word": " o",
+          "probability": 0.9610136151313782
+        },
+        {
+          "start": 7203.2,
+          "end": 7203.4,
+          "word": " evento",
+          "probability": 0.9886195659637451
+        },
+        {
+          "start": 7203.4,
+          "end": 7203.66,
+          "word": " nível",
+          "probability": 0.7515735030174255
+        },
+        {
+          "start": 7203.66,
+          "end": 7204.14,
+          "word": " 4,",
+          "probability": 0.978152334690094
+        },
+        {
+          "start": 7204.3,
+          "end": 7204.76,
+          "word": " precisa",
+          "probability": 0.7794303297996521
+        },
+        {
+          "start": 7204.76,
+          "end": 7205.02,
+          "word": " do",
+          "probability": 0.9112948775291443
+        },
+        {
+          "start": 7205.02,
+          "end": 7205.28,
+          "word": " evento",
+          "probability": 0.9878813028335571
+        },
+        {
+          "start": 7205.28,
+          "end": 7205.62,
+          "word": " nível",
+          "probability": 0.8286396265029907
+        },
+        {
+          "start": 7205.62,
+          "end": 7206.1,
+          "word": " 3",
+          "probability": 0.9944959282875061
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 7207.46,
+      "end": 7210.24,
+      "text": " para abrir uma outra coisa no nível 4.",
+      "tokens": [
+        51264,
+        1690,
+        27446,
+        2772,
+        12301,
+        9614,
+        572,
+        41747,
+        1017,
+        13,
+        51364
+      ],
+      "avg_logprob": -0.23858962532801506,
+      "compression_ratio": 1.6201117318435754,
+      "no_speech_prob": 0.36466559767723083,
+      "words": [
+        {
+          "start": 7207.46,
+          "end": 7207.98,
+          "word": " para",
+          "probability": 0.5054016709327698
+        },
+        {
+          "start": 7207.98,
+          "end": 7208.5,
+          "word": " abrir",
+          "probability": 0.9933162331581116
+        },
+        {
+          "start": 7208.5,
+          "end": 7208.66,
+          "word": " uma",
+          "probability": 0.9360736608505249
+        },
+        {
+          "start": 7208.66,
+          "end": 7208.92,
+          "word": " outra",
+          "probability": 0.997370719909668
+        },
+        {
+          "start": 7208.92,
+          "end": 7209.3,
+          "word": " coisa",
+          "probability": 0.9967098236083984
+        },
+        {
+          "start": 7209.3,
+          "end": 7209.5,
+          "word": " no",
+          "probability": 0.9264734983444214
+        },
+        {
+          "start": 7209.5,
+          "end": 7209.74,
+          "word": " nível",
+          "probability": 0.8840123414993286
+        },
+        {
+          "start": 7209.74,
+          "end": 7210.24,
+          "word": " 4.",
+          "probability": 0.9889294505119324
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 7210.62,
+      "end": 7213.06,
+      "text": " Então, tipo assim, você precisa fazer dois eventos para fazer o último.",
+      "tokens": [
+        51364,
+        6469,
+        11,
+        9746,
+        8249,
+        11,
+        2723,
+        18861,
+        6736,
+        11854,
+        2280,
+        329,
+        1690,
+        6736,
+        277,
+        21013,
+        13,
+        51564
+      ],
+      "avg_logprob": -0.23858962532801506,
+      "compression_ratio": 1.6201117318435754,
+      "no_speech_prob": 0.36466559767723083,
+      "words": [
+        {
+          "start": 7210.62,
+          "end": 7210.76,
+          "word": " Então,",
+          "probability": 0.9147180914878845
+        },
+        {
+          "start": 7210.82,
+          "end": 7210.9,
+          "word": " tipo",
+          "probability": 0.6564143300056458
+        },
+        {
+          "start": 7210.9,
+          "end": 7211.12,
+          "word": " assim,",
+          "probability": 0.9463100433349609
+        },
+        {
+          "start": 7211.2,
+          "end": 7211.26,
+          "word": " você",
+          "probability": 0.9717530608177185
+        },
+        {
+          "start": 7211.26,
+          "end": 7211.38,
+          "word": " precisa",
+          "probability": 0.9714464545249939
+        },
+        {
+          "start": 7211.38,
+          "end": 7211.62,
+          "word": " fazer",
+          "probability": 0.9841738939285278
+        },
+        {
+          "start": 7211.62,
+          "end": 7211.8,
+          "word": " dois",
+          "probability": 0.6735904216766357
+        },
+        {
+          "start": 7211.8,
+          "end": 7212.24,
+          "word": " eventos",
+          "probability": 0.9963598549365997
+        },
+        {
+          "start": 7212.24,
+          "end": 7212.38,
+          "word": " para",
+          "probability": 0.9411919116973877
+        },
+        {
+          "start": 7212.38,
+          "end": 7212.6,
+          "word": " fazer",
+          "probability": 0.9663092494010925
+        },
+        {
+          "start": 7212.6,
+          "end": 7212.74,
+          "word": " o",
+          "probability": 0.9921785593032837
+        },
+        {
+          "start": 7212.74,
+          "end": 7213.06,
+          "word": " último.",
+          "probability": 0.9945414662361145
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 6,
+      "seek": 2306,
+      "start": 7214.3,
+      "end": 7220.88,
+      "text": " Nessa temporada, a gente vai continuar com essa mesma lógica.",
+      "tokens": [
+        50414,
+        426,
+        8391,
+        41983,
+        11,
+        257,
+        3788,
+        4405,
+        29980,
+        395,
+        7208,
+        21921,
+        48475,
+        2262,
+        13,
+        50764
+      ],
+      "avg_logprob": -0.13863577161516463,
+      "compression_ratio": 1.3070866141732282,
+      "no_speech_prob": 0.12888796627521515,
+      "words": [
+        {
+          "start": 7214.3,
+          "end": 7215.08,
+          "word": " Nessa",
+          "probability": 0.4744236469268799
+        },
+        {
+          "start": 7215.08,
+          "end": 7215.58,
+          "word": " temporada,",
+          "probability": 0.9863221645355225
+        },
+        {
+          "start": 7216.9,
+          "end": 7217.12,
+          "word": " a",
+          "probability": 0.7097893953323364
+        },
+        {
+          "start": 7217.12,
+          "end": 7217.88,
+          "word": " gente",
+          "probability": 0.997681736946106
+        },
+        {
+          "start": 7217.88,
+          "end": 7218.22,
+          "word": " vai",
+          "probability": 0.9893385171890259
+        },
+        {
+          "start": 7218.22,
+          "end": 7219.48,
+          "word": " continuar",
+          "probability": 0.9971075654029846
+        },
+        {
+          "start": 7219.48,
+          "end": 7219.8,
+          "word": " com",
+          "probability": 0.9883560538291931
+        },
+        {
+          "start": 7219.8,
+          "end": 7219.94,
+          "word": " essa",
+          "probability": 0.9719089269638062
+        },
+        {
+          "start": 7219.94,
+          "end": 7220.18,
+          "word": " mesma",
+          "probability": 0.9903151392936707
+        },
+        {
+          "start": 7220.18,
+          "end": 7220.88,
+          "word": " lógica.",
+          "probability": 0.9957997500896454
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 7,
+      "seek": 2306,
+      "start": 7221.56,
+      "end": 7224.7,
+      "text": " Eu vou mudar um pouquinho a ordem dos eventos,",
+      "tokens": [
+        50764,
+        2186,
+        6008,
+        42281,
+        1105,
+        31114,
+        257,
+        4792,
+        443,
+        4491,
+        2280,
+        329,
+        11,
+        50964
+      ],
+      "avg_logprob": -0.13863577161516463,
+      "compression_ratio": 1.3070866141732282,
+      "no_speech_prob": 0.12888796627521515,
+      "words": [
+        {
+          "start": 7221.56,
+          "end": 7221.66,
+          "word": " Eu",
+          "probability": 0.9375187158584595
+        },
+        {
+          "start": 7221.66,
+          "end": 7221.76,
+          "word": " vou",
+          "probability": 0.9986853003501892
+        },
+        {
+          "start": 7221.76,
+          "end": 7222.02,
+          "word": " mudar",
+          "probability": 0.9943174719810486
+        },
+        {
+          "start": 7222.02,
+          "end": 7222.18,
+          "word": " um",
+          "probability": 0.9901040196418762
+        },
+        {
+          "start": 7222.18,
+          "end": 7222.54,
+          "word": " pouquinho",
+          "probability": 0.9651259183883667
+        },
+        {
+          "start": 7222.54,
+          "end": 7223.08,
+          "word": " a",
+          "probability": 0.9909790754318237
+        },
+        {
+          "start": 7223.08,
+          "end": 7223.6,
+          "word": " ordem",
+          "probability": 0.977562665939331
+        },
+        {
+          "start": 7223.6,
+          "end": 7223.82,
+          "word": " dos",
+          "probability": 0.9933552742004395
+        },
+        {
+          "start": 7223.82,
+          "end": 7224.7,
+          "word": " eventos,",
+          "probability": 0.9973596334457397
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 8,
+      "seek": 2306,
+      "start": 7224.92,
+      "end": 7229.54,
+      "text": " e eu vou adicionar mais eventos nesse sentido.",
+      "tokens": [
+        50964,
+        308,
+        2228,
+        6008,
+        614,
+        18899,
+        289,
+        2420,
+        2280,
+        329,
+        18270,
+        19850,
+        13,
+        51214
+      ],
+      "avg_logprob": -0.13863577161516463,
+      "compression_ratio": 1.3070866141732282,
+      "no_speech_prob": 0.12888796627521515,
+      "words": [
+        {
+          "start": 7224.92,
+          "end": 7226.12,
+          "word": " e",
+          "probability": 0.9778261184692383
+        },
+        {
+          "start": 7226.12,
+          "end": 7226.26,
+          "word": " eu",
+          "probability": 0.8481029272079468
+        },
+        {
+          "start": 7226.26,
+          "end": 7226.34,
+          "word": " vou",
+          "probability": 0.9972579479217529
+        },
+        {
+          "start": 7226.34,
+          "end": 7226.7,
+          "word": " adicionar",
+          "probability": 0.9925455451011658
+        },
+        {
+          "start": 7226.7,
+          "end": 7227.12,
+          "word": " mais",
+          "probability": 0.9950119256973267
+        },
+        {
+          "start": 7227.12,
+          "end": 7228.64,
+          "word": " eventos",
+          "probability": 0.9970890581607819
+        },
+        {
+          "start": 7228.64,
+          "end": 7228.84,
+          "word": " nesse",
+          "probability": 0.976396381855011
+        },
+        {
+          "start": 7228.84,
+          "end": 7229.54,
+          "word": " sentido.",
+          "probability": 0.9978305697441101
+        }
+      ],
+      "temperature": 0.0
+    },
+    {
+      "id": 9,
+      "seek": 2306,
+      "start": 7231.48,
+      "end": 7232.26,
+      "text": " Então...",
+      "tokens": [
+        51214,
+        6469,
+        485,
+        51314
+      ],
+      "avg_logprob": -0.13863577161516463,
+      "compression_ratio": 1.3070866141732282,
+      "no_speech_prob": 0.12888796627521515,
+      "words": [
+        {
+          "start": 7231.48,
+          "end": 7232.26,
+          "word": " Então...",
+          "probability": 0.7079677581787109
+        }
+      ],
+      "temperature": 0.0
+    }
+  ]
+}

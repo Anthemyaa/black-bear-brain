@@ -1,0 +1,385 @@
+BLACK BEAR — FALAS ALINHADAS AO VÍDEO 1
+Fonte textual: transcrição automática das seis faixas individuais, já exportada.
+Vídeo: 1.mp4 | duração 00:45:41 | trecho da reunião 00:50:49 a 01:36:30.
+Conversão aproximada: horário do vídeo + 00:50:49 = horário da reunião.
+Os horários não são uma nova medição manual de cada fala. Silêncios não são listados.
+qmxhy2tczwfy: apresentação principal associada contextualmente a Alan Leite, nome exibido na tela.
+Os demais nicks vêm dos arquivos FLAC; nomes do Meet não foram usados para adivinhar identidades.
+Nomes próprios/termos podem estar incorretos no reconhecimento automático.
+Esclarecimentos visuais: Bear Coin Trader/Bear Coin, Bear Cash e marcador Black Bar.
+Esses esclarecimentos estão no relatório; as falas reconhecidas abaixo foram preservadas.
+[REVISAR]: reconhecimento com baixa confiança; [INAUDÍVEL]: texto não confiável.
+Nas bordas do recorte, palavras com horário fora do vídeo foram retiradas quando havia alinhamento de palavras.
+Este arquivo cobre somente a primeira parte. A segunda foi recebida posteriormente e tem transcrição sincronizada própria.
+
+[Vídeo 00:00:00–00:00:01 | Reunião 00:50:49] Alan / qmxhy2tczwfy: eu vou mostrar...
+[Vídeo 00:00:01–00:00:12 | Reunião 00:50:50] Alan / qmxhy2tczwfy: Tudo o que existe de principal no servidor, de tipo assim, o principal que eu digo é o jogador vai ver aquilo e vai ter que interagir diretamente com aquilo.
+[Vídeo 00:00:12–00:00:20 | Reunião 00:51:01] Alan / qmxhy2tczwfy: Não é tipo assim, ah, um item aleatório. Não, são locais, funções, mecânicas, tudo que é essencial para o cara jogar.
+[Vídeo 00:00:20–00:00:21 | Reunião 00:51:09] inocuo__ [REVISAR]: Tá.
+[Vídeo 00:00:22–00:00:23 | Reunião 00:51:11] Alan / qmxhy2tczwfy: Vocês, por favor.
+[Vídeo 00:00:24–00:00:36 | Reunião 00:51:13] Alan / qmxhy2tczwfy: Vocês anotem o que são cada coisa que eu explicar, porque é o que eu falei antes. Não adianta eu fazer um textão aqui e falar assim, ah, o caçador é assim, esse evento aqui é assado.
+[Vídeo 00:00:36–00:00:47 | Reunião 00:51:25] Alan / qmxhy2tczwfy: E aí, tipo assim, vocês não entenderem como é o negócio. Então, por isso que eu prefiro explicar e vocês anotam com as palavras de vocês para quando for precisar fazer alguma coisa, entendeu?
+[Vídeo 00:00:50–00:00:53 | Reunião 00:51:39] Alan / qmxhy2tczwfy: Eu vou começar com o básico, que são os traders.
+[Vídeo 00:00:55–00:01:04 | Reunião 00:51:44] Alan / qmxhy2tczwfy: Pode ser que mude alguma coisa depois, mas eu ajusto, eu atualizo vocês se for o caso, tá? Mas vamos lá então.
+[Vídeo 00:01:04–00:01:13 | Reunião 00:51:53] Alan / qmxhy2tczwfy: O primeiro trader vai ser a área segura. A área segura que fica em Comirna, certo?
+[Vídeo 00:01:16–00:01:29 | Reunião 00:52:05] Alan / qmxhy2tczwfy: Aqui vai ser o ponto de partida do jogador. Ele vai nascer na praia e ele principalmente vai vir pra cá primeiro, porque a primeira quest traz o cara aqui.
+[Vídeo 00:01:31–00:01:44 | Reunião 00:52:20] Alan / qmxhy2tczwfy: Em relação a trader da área segura, é trader básico. Trader de arma vanilla, trader de ferramenta vanilla, roupa vanilla,
+[Vídeo 00:01:47–00:01:49 | Reunião 00:52:36] Alan / qmxhy2tczwfy: medicamento vanilla,
+[Vídeo 00:01:53–00:02:05 | Reunião 00:52:42] Alan / qmxhy2tczwfy: comida vanilla e tem a comida do mod, só que tanto faz, isso aqui não é importante. Esse mod aqui é só para adicionar mais comida, ele não adiciona mecânica diferente.
+[Vídeo 00:02:06–00:02:07 | Reunião 00:52:55] Alan / qmxhy2tczwfy: Então, comida.
+[Vídeo 00:02:11–00:02:17 | Reunião 00:53:00] Alan / qmxhy2tczwfy: Vai ter o trader da quest principal, que entrega as quests principais para ele aqui.
+[Vídeo 00:02:22–00:02:28 | Reunião 00:53:11] Alan / qmxhy2tczwfy: Tem o P2P, que é a troca entre jogadores, que é a lojinha entre os jogadores.
+[Vídeo 00:02:31–00:02:39 | Reunião 00:53:21] Alan / qmxhy2tczwfy: Aqui tem um dos únicos bancos que você consegue depositar e sacar dinheiro.
+[Vídeo 00:02:41–00:02:42 | Reunião 00:53:30] inocuo__: Remastered, ô louco.
+[Vídeo 00:02:45–00:02:47 | Reunião 00:53:34] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:02:46–00:02:51 | Reunião 00:53:35] Alan / qmxhy2tczwfy: Tem um trader que você consegue comprar coisas não com o cash.
+[Vídeo 00:02:52–00:02:58 | Reunião 00:53:41] Alan / qmxhy2tczwfy: Mas com o Tolkien. Isso aqui eu vou dar mais detalhes depois, mas ele fica aqui na área segura também.
+[Vídeo 00:03:00–00:03:01 | Reunião 00:53:49] Alan / qmxhy2tczwfy: Só pra vocês saberem.
+[Vídeo 00:03:05–00:03:08 | Reunião 00:53:54] Alan / qmxhy2tczwfy: Ah, um detalhe aqui. Ô Andy,
+[Vídeo 00:03:11–00:03:17 | Reunião 00:54:00] Alan / qmxhy2tczwfy: pode ser que o Narco não participe da próxima temporada.
+[Vídeo 00:03:17–00:03:19 | Reunião 00:54:06] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:03:19–00:03:24 | Reunião 00:54:09] Alan / qmxhy2tczwfy: Então, você falou pra mim que ia continuar, né?
+[Vídeo 00:03:25–00:03:26 | Reunião 00:54:14] .lyingfromyou [REVISAR]: vó,
+[Vídeo 00:03:27–00:03:29 | Reunião 00:54:16] Alan / qmxhy2tczwfy: Então, isso aqui...
+[Vídeo 00:03:30–00:03:42 | Reunião 00:54:19] Alan / qmxhy2tczwfy: Tudo que eu estou mostrando, como a maioria das coisas vai ser nova, é mais para você saber também como vai funcionar as coisas. Tem que explicar alguma coisa para alguém, tem que ajudar alguma coisa, aí você já sabe o que é.
+[Vídeo 00:03:46–00:03:51 | Reunião 00:54:35] Alan / qmxhy2tczwfy: Depois, se você quiser me passar o que você anotou, eu posso fazer um...
+[Vídeo 00:04:13–00:04:15 | Reunião 00:55:02] blacksvks: ele te chamou de incompetente, basicamente, o ant.
+[Vídeo 00:04:16–00:04:23 | Reunião 00:55:05] Alan / qmxhy2tczwfy [REVISAR]: Na safe tem aqui...
+[Vídeo 00:04:17–00:04:20 | Reunião 00:55:06] .lyingfromyou [REVISAR]: vó.
+[Vídeo 00:04:24–00:04:33 | Reunião 00:55:13] Alan / qmxhy2tczwfy: Os traders para fazer o upgrade das armaduras que o cara consegue nos eventos. A armadura é só roupa VIP, tá?
+[Vídeo 00:04:34–00:04:41 | Reunião 00:55:23] Alan / qmxhy2tczwfy: É as armaduras VIP. Aí como tem o sistema de progressão de armadura, o cara faz o upgrade aqui.
+[Vídeo 00:04:43–00:04:47 | Reunião 00:55:32] Alan / qmxhy2tczwfy: Esse aqui eu não vou explicar agora não. Meu jogo travou. Puta que pariu.
+[Vídeo 00:04:51–00:04:53 | Reunião 00:55:40] Alan / qmxhy2tczwfy: Peraí que meu jogo travou.
+[Vídeo 00:05:05–00:05:10 | Reunião 00:55:54] Alan / qmxhy2tczwfy: Da safe, por enquanto... Ah, e aqui tem...
+[Vídeo 00:05:15–00:05:22 | Reunião 00:56:04] Alan / qmxhy2tczwfy: Então eu acho que a gente poderia fazer uma placa futuramente para isso. Depois a gente pode fazer uma placa para isso aqui.
+[Vídeo 00:05:24–00:05:29 | Reunião 00:56:13] Alan / qmxhy2tczwfy: Eu vou tirar esse urso porque o urso você só consegue interagir com a bunda dele.
+[Vídeo 00:05:30–00:05:32 | Reunião 00:56:19] blacksvks: Cara, isso aí seria engraçado, interagir com a bunda do urso.
+[Vídeo 00:05:32–00:05:42 | Reunião 00:56:21] Alan / qmxhy2tczwfy: Então poderia ter uma placa aqui para falar toque na bunda do urso. Isso, alguma coisa assim. Então já fica uma sugestãozinha de placa e futura.
+[Vídeo 00:05:35–00:05:37 | Reunião 00:56:24] blacksvks: Tipo, interage com o cu do urso.
+[Vídeo 00:05:43–00:05:49 | Reunião 00:56:32] Alan / qmxhy2tczwfy: Ali é para o cara conhecer as bases VIP que fica aqui para baixo aqui no mar.
+[Vídeo 00:05:49–00:05:51 | Reunião 00:56:38] blacksvks: Se o cara consegue buildar essas duas VIPs, não, né?
+[Vídeo 00:05:52–00:05:55 | Reunião 00:56:41] Alan / qmxhy2tczwfy: Não, não. Lá é proibido. Lá é só para ele ver a base mesmo.
+[Vídeo 00:05:57–00:05:57 | Reunião 00:56:46] blacksvks: Pode crer.
+[Vídeo 00:05:57–00:06:04 | Reunião 00:56:46] Alan / qmxhy2tczwfy: E na safe tem algumas garagens para o cara conseguir usar, mas isso aqui tem em qualquer lugar.
+[Vídeo 00:06:07–00:06:10 | Reunião 00:56:56] Alan / qmxhy2tczwfy: E tem também o cara conseguir comprar carro aqui.
+[Vídeo 00:06:11–00:06:13 | Reunião 00:57:01] Alan / qmxhy2tczwfy: Então ele compra carro.
+[Vídeo 00:06:14–00:06:21 | Reunião 00:57:03] Alan / qmxhy2tczwfy: Aqui tem a loja de carro também, peça de carro e acabou. Não tem mais nada na safe por enquanto.
+[Vídeo 00:06:25–00:06:28 | Reunião 00:57:14] Alan / qmxhy2tczwfy: Se vocês têm alguma dúvida, eu posso partir para outro trader.
+[Vídeo 00:06:29–00:06:30 | Reunião 00:57:18] blacksvks: Vai embora.
+[Vídeo 00:06:31–00:06:41 | Reunião 00:57:20] Alan / qmxhy2tczwfy: Vamos lá, o próximo trader... Bom, esse aqui é básico, eu não vou nem lá. O trader de helicóptero tem helicóptero e peça de helicóptero.
+[Vídeo 00:06:43–00:06:44 | Reunião 00:57:32] Alan / qmxhy2tczwfy: Não tem mais nada lá.
+[Vídeo 00:06:46–00:06:48 | Reunião 00:57:35] Alan / qmxhy2tczwfy: Helicóptero e peça de helicóptero.
+[Vídeo 00:06:50–00:06:52 | Reunião 00:57:39] Alan / qmxhy2tczwfy: O trader do
+[Vídeo 00:06:55–00:06:56 | Reunião 00:57:44] Alan / qmxhy2tczwfy: caçador.
+[Vídeo 00:06:57–00:06:59 | Reunião 00:57:46] Alan / qmxhy2tczwfy: Ele está diferente nessa temporada.
+[Vídeo 00:07:01–00:07:02 | Reunião 00:57:50] Alan / qmxhy2tczwfy: Cadê o diabo do trailer?
+[Vídeo 00:07:06–00:07:12 | Reunião 00:57:55] Alan / qmxhy2tczwfy: Ele está diferente porque foram adicionadas coisas novas nele.
+[Vídeo 00:07:14–00:07:25 | Reunião 00:58:03] Alan / qmxhy2tczwfy: Então, aqui, além das peles dos bichos e os peixes, agora dá para vender o peixe inteiro se o cara quiser, ou o filé que paga mais.
+[Vídeo 00:07:26–00:07:31 | Reunião 00:58:15] Alan / qmxhy2tczwfy: Tem carne para o cara poder vender também, eu habilitei, antes não tinha.
+[Vídeo 00:07:32–00:07:36 | Reunião 00:58:21] Alan / qmxhy2tczwfy: Tem peça de bicho, né? Gordura, essas porqueiras, o que antes não tinha também.
+[Vídeo 00:07:38–00:07:46 | Reunião 00:58:27] Alan / qmxhy2tczwfy: Tem a pele dos ursos especial, depois eu vou explicar dos ursos. Mas esse aqui precisa de tutorial, talvez um videozinho também.
+[Vídeo 00:07:49–00:07:58 | Reunião 00:58:38] Alan / qmxhy2tczwfy: E a pele do Black Bear, depois eu vou explicar dele também. Então o caçador tá um pouquinho mais completo em relação ao que o cara pode vender, farmar,
+[Vídeo 00:08:00–00:08:00 | Reunião 00:58:49] Alan / qmxhy2tczwfy: né?
+[Vídeo 00:08:02–00:08:05 | Reunião 00:58:51] Alan / qmxhy2tczwfy: Agora tem um trader novo, que é o Lenhador.
+[Vídeo 00:08:09–00:08:12 | Reunião 00:58:58] Alan / qmxhy2tczwfy: Acho que não precisa fazer placa pra... Nossa, tem que tirar esse comboio daqui.
+[Vídeo 00:08:14–00:08:24 | Reunião 00:59:03] Alan / qmxhy2tczwfy: O lenhador, o cara consegue farmar madeira. É um farm de madeira. Então ele consegue vender tora, vender graveto, casca de árvore.
+[Vídeo 00:08:24–00:08:35 | Reunião 00:59:13] Alan / qmxhy2tczwfy: É um farm pro cara que quer farmar isso. É um farm inicial. Então, tipo assim, tudo que eu consegui encher linguiça no servidor de coisa pro cara fazer, eu fiz.
+[Vídeo 00:08:36–00:08:45 | Reunião 00:59:25] Alan / qmxhy2tczwfy: Então, é pro cara tipo assim, porra, ele não gosta de matar bot. Ah, vai catar madeira, vai pescar, vai caçar bicho.
+[Vídeo 00:08:45–00:08:52 | Reunião 00:59:34] Alan / qmxhy2tczwfy: Então, tudo que eu vou conseguir pensar, eu coloquei. Então, o lenhador é um trader novo da nova temporada aí.
+[Vídeo 00:08:56–00:08:59 | Reunião 00:59:45] Alan / qmxhy2tczwfy: Vamos pro bar. Cadê?
+[Vídeo 00:09:01–00:09:02 | Reunião 00:59:50] Alan / qmxhy2tczwfy: Aqui, ó. O bar,
+[Vídeo 00:09:05–00:09:09 | Reunião 00:59:54] Alan / qmxhy2tczwfy: o que é que chama? Black Bear, né? Black Bear.
+[Vídeo 00:09:10–00:09:23 | Reunião 01:00:00] Alan / qmxhy2tczwfy: Mudou de posição e ele vai ter as bebidas mod. É que eu não coloquei o mod aqui ainda. Mas aqui você consegue vender bebida para o farm de bebida.
+[Vídeo 00:09:19–00:09:20 | Reunião 01:00:08] inocuo__ [REVISAR]: Obrigado.
+[Vídeo 00:09:23–00:09:25 | Reunião 01:00:12] Alan / qmxhy2tczwfy: Que vai ter também de destilaria.
+[Vídeo 00:09:26–00:09:30 | Reunião 01:00:15] Alan / qmxhy2tczwfy: Então esse é o Black Bear. Se estiver muito rápido, vocês me avisam.
+[Vídeo 00:09:31–00:09:33 | Reunião 01:00:20] .lyingfromyou: Eu tô filmando a tela aqui.
+[Vídeo 00:09:40–00:09:48 | Reunião 01:00:29] Alan / qmxhy2tczwfy: Dos traders não vai precisar de vídeo. Talvez imagem para tutorial. Então o Black...
+[Vídeo 00:09:49–00:09:58 | Reunião 01:00:38] Alan / qmxhy2tczwfy: Não sei se você está anotando, mas vai precisar de imagem para o tutorial ou talvez uma imagem para o NPC, mas aí a gente vai pedir para você. Mas só precisa saber o que é.
+[Vídeo 00:09:59–00:10:00 | Reunião 01:00:48] blacksvks: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:09:59–00:10:00 | Reunião 01:00:48] Alan / qmxhy2tczwfy: Aqui,
+[Vídeo 00:10:01–00:10:10 | Reunião 01:00:50] Alan / qmxhy2tczwfy: antigamente, tinha o minerador. Eu troquei para pedreira, porque fica mais realístico. E tem duas.
+[Vídeo 00:10:10–00:10:15 | Reunião 01:00:59] Alan / qmxhy2tczwfy: Tem aqui em Severo e tem em Sonecne.
+[Vídeo 00:10:15–00:10:29 | Reunião 01:01:04] Alan / qmxhy2tczwfy: Tem duas. É a mesma coisa de uma pra outra. Então as duas vão ter o mineiro, que é o cara que compra os minérios de coisa valiosa, que vai ter o farm também.
+[Vídeo 00:10:31–00:10:40 | Reunião 01:01:20] Alan / qmxhy2tczwfy: Então depois vai ter que ter tutorial pra esse farm. E o cara, se ele quiser vender pedra, pedrinha pequena, pedra grande, que é a coisa que tem no jogo, o cara consegue vender também.
+[Vídeo 00:10:41–00:10:46 | Reunião 01:01:30] Alan / qmxhy2tczwfy: Dá pra farmar, dá uma graninha e tal. E tem o cara que compra caminhões aqui.
+[Vídeo 00:10:47–00:10:58 | Reunião 01:01:36] Alan / qmxhy2tczwfy: Ele compra o damper, ele não está aqui ainda, mas faz parte de uma missão que eu vou explicar daqui a pouco. Então é isso que tem na pedreira.
+[Vídeo 00:11:03–00:11:16 | Reunião 01:01:52] Alan / qmxhy2tczwfy: Antigamente os caras vendiam as plantações deles na área segura. Eu troquei, eu coloquei separado agora aqui, ficando o agricultor.
+[Vídeo 00:11:17–00:11:21 | Reunião 01:02:06] Alan / qmxhy2tczwfy: Então o cara consegue vender os cogumelos do mapa que ele acha.
+[Vídeo 00:11:22–00:11:31 | Reunião 01:02:11] Alan / qmxhy2tczwfy: Consegue vender fruta que ele acha no mapa também, pera, maçã e as plantações. Pimenta, tomate, está tudo aqui nesse trader agora.
+[Vídeo 00:11:33–00:11:43 | Reunião 01:02:22] Alan / qmxhy2tczwfy: Eu coloquei separado porque antes os caras ficavam tipo, plantavam, guardavam no carro, iam lá para a safe, puxavam o carro e vendiam.
+[Vídeo 00:11:43–00:11:46 | Reunião 01:02:32] Alan / qmxhy2tczwfy: Então aqui não, o cara vai ter que vir com o carro agora.
+[Vídeo 00:11:48–00:11:50 | Reunião 01:02:37] Alan / qmxhy2tczwfy: Então por isso que aqui é um trader novo.
+[Vídeo 00:11:55–00:11:59 | Reunião 01:02:44] Alan / qmxhy2tczwfy: Apicultor não mudou nada, só mudou a posição.
+[Vídeo 00:12:00–00:12:05 | Reunião 01:02:49] Alan / qmxhy2tczwfy: Antes ele estava aqui para baixo. Eu joguei ele aqui para o topo do mapa.
+[Vídeo 00:12:07–00:12:14 | Reunião 01:02:56] Alan / qmxhy2tczwfy: Ele é para o farm de mel. Então ele compra o mel que o cara produz e as roupas para farmar o mel.
+[Vídeo 00:12:17–00:12:23 | Reunião 01:03:06] Alan / qmxhy2tczwfy: Ah, por enquanto todos os equipamentos para o cara
+[Vídeo 00:12:24–00:12:30 | Reunião 01:03:13] Alan / qmxhy2tczwfy: fazer as farms estão na safe aqui. Esqueci de mostrar.
+[Vídeo 00:12:34–00:12:35 | Reunião 01:03:23] Alan / qmxhy2tczwfy: Por enquanto está aqui na safe.
+[Vídeo 00:12:39–00:12:50 | Reunião 01:03:28] Alan / qmxhy2tczwfy: Material para máquina, farm de apicultura, para impressão, farm de mineração, farm de produção de álcool.
+[Vídeo 00:12:50–00:12:50 | Reunião 01:03:39] Alan / qmxhy2tczwfy: Vai estar tudo aqui.
+[Vídeo 00:12:53–00:12:58 | Reunião 01:03:42] Alan / qmxhy2tczwfy: Deixa eu ver outro trader. O trader novo que tem aqui é o Desmanche.
+[Vídeo 00:13:02–00:13:12 | Reunião 01:03:51] Alan / qmxhy2tczwfy: Aqui no Desmanche, o cara vende os carros das missões, que eu vou mostrar depois.
+[Vídeo 00:13:13–00:13:17 | Reunião 01:04:02] Alan / qmxhy2tczwfy: E as peças das missões, as peças de carros e de missões também.
+[Vídeo 00:13:19–00:13:25 | Reunião 01:04:08] Alan / qmxhy2tczwfy: É só para isso que ele serve, por enquanto. Vou mostrar a missão depois. Ele fica aqui no Airfield.
+[Vídeo 00:13:31–00:13:33 | Reunião 01:04:20] Alan / qmxhy2tczwfy: Agora aqui em atividades ilegais,
+[Vídeo 00:13:35–00:13:48 | Reunião 01:04:24] Alan / qmxhy2tczwfy: eu mudei alguns traders de posição, mas os que ainda estão aqui é o traficante que compra as drogas que o cara produz e
+[Vídeo 00:13:50–00:13:55 | Reunião 01:04:39] Alan / qmxhy2tczwfy: o cientista que já estava aqui.
+[Vídeo 00:13:57–00:14:08 | Reunião 01:04:46] Alan / qmxhy2tczwfy: Que tem as roupas NBQ e compra carne humana, que dropa do Pseudo, que eu vou explicar depois.
+[Vídeo 00:14:09–00:14:15 | Reunião 01:04:58] Alan / qmxhy2tczwfy: Os mutantes que tinha antes, se eu conseguir vender as peças, eu vou remover. Então isso aqui não vai ter na próxima temporada.
+[Vídeo 00:14:20–00:14:31 | Reunião 01:05:09] Alan / qmxhy2tczwfy: Antigamente, aqui ficava o contrabandista que comprava arma de bote. Não vai ter mais também. Então eu coloquei pra cá o colecionador.
+[Vídeo 00:14:34–00:14:35 | Reunião 01:05:23] Alan / qmxhy2tczwfy: Então o colecionador tá aqui agora.
+[Vídeo 00:14:36–00:14:41 | Reunião 01:05:25] Alan / qmxhy2tczwfy: E ele estava em Novo Dimitrovski. Então agora ele está aqui com essa galera aqui.
+[Vídeo 00:14:45–00:14:48 | Reunião 01:05:34] Alan / qmxhy2tczwfy: E o último trader... Ah, tem mais dois.
+[Vídeo 00:14:50–00:15:05 | Reunião 01:05:39] Alan / qmxhy2tczwfy: Na temporada passada tinha o mercenário que ele comprava... Aliás, ele comprava a arma que o cara conseguia vender na Black aqui, só que ele pagava menos.
+[Vídeo 00:15:05–00:15:07 | Reunião 01:05:54] Alan / qmxhy2tczwfy: Então ele ficava numa área mais fácil.
+[Vídeo 00:15:08–00:15:11 | Reunião 01:05:57] Alan / qmxhy2tczwfy: Ele ficava aqui em eletro, aqui no meio da água.
+[Vídeo 00:15:12–00:15:17 | Reunião 01:06:01] Alan / qmxhy2tczwfy: E agora eu coloquei ele perto da Black. O que aconteceu?
+[Vídeo 00:15:18–00:15:20 | Reunião 01:06:07] .lyingfromyou: Sua chamada termina 15 minutos.
+[Vídeo 00:15:18–00:15:20 | Reunião 01:06:07] blacksvks: chamada termina em 15 minutos.
+[Vídeo 00:15:21–00:15:23 | Reunião 01:06:10] Alan / qmxhy2tczwfy: Ah, tá. Se cair a tela, vocês me avisem.
+[Vídeo 00:15:25–00:15:38 | Reunião 01:06:14] Alan / qmxhy2tczwfy: Então, agora o mercenário chama receptador, que faz mais jus à função dele. E ele fica justamente fora da Black, do mercado negro aqui, pra...
+[Vídeo 00:15:38–00:15:46 | Reunião 01:06:27] Alan / qmxhy2tczwfy: Tipo assim, lá é o local certo, aqui é o local errado da coisa. Só que ele paga menos ainda. Mesma ideia.
+[Vídeo 00:15:48–00:15:56 | Reunião 01:06:37] Alan / qmxhy2tczwfy: Ele paga menos nas armas que vendem lá na Black. E a Black aqui mudou bastante coisa. Não tem mais aquela torre gigante que tinha.
+[Vídeo 00:15:58–00:16:07 | Reunião 01:06:47] Alan / qmxhy2tczwfy: Mudou o contorno aqui da ilha. A gente fez um negócio diferente. As paredes estão quase que invisíveis.
+[Vídeo 00:16:07–00:16:17 | Reunião 01:06:57] Alan / qmxhy2tczwfy: Estão enterradas aqui praticamente. Dá para ver muito pouco delas. Então o cara não consegue ir nadando. Ele é obrigado a passar na ponte.
+[Vídeo 00:16:19–00:16:33 | Reunião 01:07:08] Alan / qmxhy2tczwfy: Inclusive, essa ponte aqui é nova, daria para fazer um videozinho dela também, um teaser dela mostrando a nova Black e tal.
+[Vídeo 00:16:35–00:16:37 | Reunião 01:07:24] Alan / qmxhy2tczwfy: A área de trade é aqui,
+[Vídeo 00:16:41–00:16:48 | Reunião 01:07:30] Alan / qmxhy2tczwfy: é aqui embaixo. Os mesmos traders por enquanto, não mexi nisso ainda, mas são os mesmos traders.
+[Vídeo 00:16:49–00:16:58 | Reunião 01:07:38] Alan / qmxhy2tczwfy: Mas vai ter dois traders, dois ou três traders novos espalhados pela ilha, tá? Então não é tipo, cara, só sair da ponte e vir aqui e voltar.
+[Vídeo 00:16:58–00:17:12 | Reunião 01:07:47] Alan / qmxhy2tczwfy: Ele vai ter que ir em outros lugares da ilha. Aqui tem o contrabandista, que antes ficava lá no Atividades Delegais comprando arma de bote, mas agora ele tá aqui.
+[Vídeo 00:17:13–00:17:20 | Reunião 01:08:02] Alan / qmxhy2tczwfy: Ele não compra arma de bote ainda, mas agora ficou assim, ó.
+[Vídeo 00:17:21–00:17:29 | Reunião 01:08:10] Alan / qmxhy2tczwfy: Aqui o player vende a arma para juntar o dinheiro. Aqui ele compra a arma.
+[Vídeo 00:17:30–00:17:35 | Reunião 01:08:19] Alan / qmxhy2tczwfy: Eu deixei separado, entendeu? Para forçar o cara a andar na ilha.
+[Vídeo 00:17:33–00:17:34 | Reunião 01:08:22] .lyingfromyou: Entendi.
+[Vídeo 00:17:37–00:17:44 | Reunião 01:08:26] Alan / qmxhy2tczwfy: E vai ter mais trader por aqui, por aqui e por aqui, só que eu não coloquei ainda. Não decidi qual vai ser.
+[Vídeo 00:17:49–00:17:56 | Reunião 01:08:38] Alan / qmxhy2tczwfy: Trader, trader. Em relação a trader, é isso. Não tem mais nada de novo por enquanto.
+[Vídeo 00:17:58–00:18:14 | Reunião 01:08:47] Alan / qmxhy2tczwfy: Pode ser que eu faça um novo trader ainda de tipo um cozinheiro, um restaurante, alguma coisa assim que é para um farm de comida que eu estou planejando colocar.
+[Vídeo 00:18:17–00:18:30 | Reunião 01:09:06] Alan / qmxhy2tczwfy: Esse aqui, que o cara consegue cozinhar, fazer receita, sei lá o que. É bem legalzinho, o cara cozinha, faz a receita. Pode ser que eu faça um trader específico para isso daqui, mas não está pronto ainda.
+[Vídeo 00:18:33–00:18:37 | Reunião 01:09:22] Alan / qmxhy2tczwfy: Trader. Beleza? Vocês tem dúvida? Quer perguntar alguma coisa?
+[Vídeo 00:18:42–00:18:42 | Reunião 01:09:31] Alan / qmxhy2tczwfy: Tranquilo?
+[Vídeo 00:18:43–00:18:44 | Reunião 01:09:32] .lyingfromyou [REVISAR]: Tá boa.
+[Vídeo 00:18:45–00:18:48 | Reunião 01:09:34] Alan / qmxhy2tczwfy: Tá. Então... Então fechou. Ó.
+[Vídeo 00:18:48–00:18:50 | Reunião 01:09:37] blacksvks: Nossa, eu tive uma quebra no pescoço.
+[Vídeo 00:18:51–00:18:51 | Reunião 01:09:40] Alan / qmxhy2tczwfy: Oi?
+[Vídeo 00:18:52–00:18:52 | Reunião 01:09:41] blacksvks [REVISAR]: Nada.
+[Vídeo 00:18:54–00:19:03 | Reunião 01:09:43] Alan / qmxhy2tczwfy: Porque assim, ó. Tem muito traderzinho novo. Às vezes dá pra gente fazer um teaserzinho lá do farm. Ou da missão. Ou...
+[Vídeo 00:19:03–00:19:10 | Reunião 01:09:52] Alan / qmxhy2tczwfy: Enfim. Dá pra fazer o teaserzinho. E... E eu vou precisar de algumas placas pra algum deles. Então como...
+[Vídeo 00:19:19–00:19:21 | Reunião 01:10:08] blacksvks [REVISAR]: É. Aham.
+[Vídeo 00:19:21–00:19:28 | Reunião 01:10:10] Alan / qmxhy2tczwfy: Agora eu vou mostrar as missões novas. Isso é novo, nunca existiu no servidor.
+[Vídeo 00:19:29–00:19:30 | Reunião 01:10:18] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:19:31–00:19:40 | Reunião 01:10:20] Alan / qmxhy2tczwfy: Isso aqui precisa de teaser pra todos, tá? Então, já pode anotar pra produzir. E eu acho que precisa de placa também.
+[Vídeo 00:19:41–00:19:53 | Reunião 01:10:30] Alan / qmxhy2tczwfy: Ah, sim, vai precisar de placa pra algumas delas. Faltou. Então, essa primeira missão é uma missão estática. Missão estática é a missão que sempre tá no mapa, o cara só tem que achar o item pra fazer.
+[Vídeo 00:19:54–00:19:59 | Reunião 01:10:43] Alan / qmxhy2tczwfy: Essa é a do... Como é que tá o nome? Do galpão.
+[Vídeo 00:20:00–00:20:02 | Reunião 01:10:49] Alan / qmxhy2tczwfy: O cara tem que achar um pé de cabra no mapa.
+[Vídeo 00:20:07–00:20:09 | Reunião 01:10:56] Alan / qmxhy2tczwfy: O cara vai achar o pé de cabra no mapa.
+[Vídeo 00:20:10–00:20:16 | Reunião 01:10:59] Alan / qmxhy2tczwfy: Ele vai chegar aqui. Ele vai abrir a porta. Vai ter um tempo. Não é instantâneo igual eu estou fazendo agora.
+[Vídeo 00:20:20–00:20:27 | Reunião 01:11:09] Alan / qmxhy2tczwfy: Aí vai liberar um carro para ele. E ele tem que pegar o carro e levar até no desmanche.
+[Vídeo 00:20:28–00:20:28 | Reunião 01:11:17] .lyingfromyou [REVISAR]: no PVP lá.
+[Vídeo 00:20:29–00:20:32 | Reunião 01:11:18] Alan / qmxhy2tczwfy: É igual do PVP. Só que...
+[Vídeo 00:20:32–00:20:42 | Reunião 01:11:21] Alan / qmxhy2tczwfy: O PVP tem um tempo maior. Aqui no PV vai ser um tempo menor, sei lá, tipo 10 minutos. O cálculo que a gente fez do cara dirigir de um ponto ao outro.
+[Vídeo 00:20:43–00:20:55 | Reunião 01:11:32] Alan / qmxhy2tczwfy: Então ele tem 10 minutos pra pegar esse carro e vender lá. Se passar dos 10 minutos, o carro some. Se ele estiver dirigindo 10 minutos, o carro some com ele dentro, tá ligado?
+[Vídeo 00:20:57–00:21:00 | Reunião 01:11:46] Alan / qmxhy2tczwfy: Então esse evento precisa de um teaser.
+[Vídeo 00:21:01–00:21:03 | Reunião 01:11:50] Alan / qmxhy2tczwfy: Aí vocês montam o roteiro aí depois.
+[Vídeo 00:21:05–00:21:16 | Reunião 01:11:54] Alan / qmxhy2tczwfy: O Hellkid, a Anteme, não sei, monta o roteiro, uma historinha, só para apresentar essa mecânica aqui, do cara roubando o carro e vendendo lá no desmanche.
+[Vídeo 00:21:18–00:21:23 | Reunião 01:12:07] Alan / qmxhy2tczwfy: Vai ter vários carros, cada carro é um valor, é aleatório, então é isso.
+[Vídeo 00:21:26–00:21:28 | Reunião 01:12:15] Alan / qmxhy2tczwfy: Tem a nova missão, que é a do Porto.
+[Vídeo 00:21:30–00:21:36 | Reunião 01:12:19] Alan / qmxhy2tczwfy: Então, em várias cidades costeiras vão ter um Porto, está marcado, acho que são quatro.
+[Vídeo 00:21:39–00:21:42 | Reunião 01:12:28] Alan / qmxhy2tczwfy: Todo Porto tem um trader.
+[Vídeo 00:21:42–00:21:49 | Reunião 01:12:31] Alan / qmxhy2tczwfy: E cada trader compra uma cor de barco. Então são quatro cores, quatro portos.
+[Vídeo 00:21:52–00:21:54 | Reunião 01:12:41] Alan / qmxhy2tczwfy: Você precisa da habilitação.
+[Vídeo 00:21:57–00:21:58 | Reunião 01:12:46] Alan / qmxhy2tczwfy: Acho que ele não está aqui.
+[Vídeo 00:22:03–00:22:11 | Reunião 01:12:52] Alan / qmxhy2tczwfy: O item não está aqui porque eu não atualizei esse servidor de teste aqui. Mas o cara usa um keycard para abrir aqui
+[Vídeo 00:22:13–00:22:21 | Reunião 01:13:02] Alan / qmxhy2tczwfy: e spawna o barco aqui. Ele tem um tempo também, mesma coisa do carro. Ele tem um tempo para levar até outro porto.
+[Vídeo 00:22:23–00:22:32 | Reunião 01:13:12] Alan / qmxhy2tczwfy: E vender. Aí aqui precisa da plaquinha. Não, o Black já fez. Já fez a placa, né Black? Estamos do porto.
+[Vídeo 00:22:30–00:22:31 | Reunião 01:13:19] blacksvks: Do qual? Ah,
+[Vídeo 00:22:32–00:22:36 | Reunião 01:13:21] Alan / qmxhy2tczwfy: Estamos contratando motorista de barco. Já fez, né? Essa aí já fez.
+[Vídeo 00:22:35–00:22:36 | Reunião 01:13:24] blacksvks: já fiz, já.
+[Vídeo 00:22:38–00:22:44 | Reunião 01:13:27] Alan / qmxhy2tczwfy: Então essa é outra missão. Também precisa de um teaser separado pra ela. Apresentando essa missão.
+[Vídeo 00:22:48–00:22:56 | Reunião 01:13:37] Alan / qmxhy2tczwfy: Não tem muito segredo. E pra conseguir esses keycards do porto, eu vou mostrar...
+[Vídeo 00:22:56–00:23:01 | Reunião 01:13:45] Alan / qmxhy2tczwfy: Em seguida. Depois que eu mostrar essa outra missão que é a da madeireira.
+[Vídeo 00:23:03–00:23:06 | Reunião 01:13:52] Alan / qmxhy2tczwfy: Cadê? Aqui ó. A madeireira aqui de mesquino. Aqui
+[Vídeo 00:23:09–00:23:09 | Reunião 01:13:58] Alan / qmxhy2tczwfy: na madeireira.
+[Vídeo 00:23:11–00:23:23 | Reunião 01:14:00] Alan / qmxhy2tczwfy: É tipo a missão do cara do carro ali. Que tu pega o carro. Só que você também usa o habilitação. E aí você vai pegar o caminhão caçamba.
+[Vídeo 00:23:24–00:23:32 | Reunião 01:14:13] Alan / qmxhy2tczwfy: E tem que levar ele até uma das duas pedreiras. Então tem duas opções de local pra ele ir vender.
+[Vídeo 00:23:35–00:23:46 | Reunião 01:14:24] Alan / qmxhy2tczwfy: Então ele ativa a missão e ele tem o tempo também definido ali pra vender na pedreira. Ele para aqui, ó, o caminhão, e ele vai lá no trader vender.
+[Vídeo 00:23:47–00:23:51 | Reunião 01:14:36] Alan / qmxhy2tczwfy: Então é outra missão que precisaria de um teaser pra
+[Vídeo 00:23:53–00:23:53 | Reunião 01:14:42] Alan / qmxhy2tczwfy: apresentar.
+[Vídeo 00:23:55–00:24:01 | Reunião 01:14:44] Alan / qmxhy2tczwfy: Agora, essas habilitações o cara consegue num outro evento.
+[Vídeo 00:24:03–00:24:10 | Reunião 01:14:52] Alan / qmxhy2tczwfy: Só que esse evento não tá marcado no mapa e ele também não vai ser marcado no mapa. Que são...
+[Vídeo 00:24:17–00:24:25 | Reunião 01:15:06] Alan / qmxhy2tczwfy: Pelo mapa vão ter vários olgas destruídos. Vanilla, tá? E ele tem que abrir o porta-mala com lockpick.
+[Vídeo 00:24:28–00:24:42 | Reunião 01:15:18] Alan / qmxhy2tczwfy: Ele tem que achar o lockpick e abrir o porta-mala. Também não vai ser insta, vai ter um tempo. E aí ele tem a chance de encontrar a habilitação pro barco ou pro caminhão.
+[Vídeo 00:24:44–00:24:51 | Reunião 01:15:33] Alan / qmxhy2tczwfy: Consegue uns pacotinhos de droga, uma arminha besta, né? Umas porcariazinhas na mala do Olga.
+[Vídeo 00:24:52–00:24:58 | Reunião 01:15:41] Alan / qmxhy2tczwfy: Esse é um outro evento tático que vai ter no mapa. Tem Olga pra tudo quanto é lado.
+[Vídeo 00:25:00–00:25:18 | Reunião 01:15:49] Alan / qmxhy2tczwfy: E o cara vai ter que achar, tá ligado? Não vai ter marcação, o cara vai ter que explorar o mapa, descobrir onde tá. E toda vez que ele abrir um, o tempo pra voltar o porta-mala não vai aparecer, tá ligado?
+[Vídeo 00:25:20–00:25:24 | Reunião 01:16:09] Alan / qmxhy2tczwfy: Pro cara nunca gravar o tempo pra ficar voltando, tá ligado?
+[Vídeo 00:25:25–00:25:37 | Reunião 01:16:14] Alan / qmxhy2tczwfy: E como tem muito alga no mapa, vai ter mais de 60 algas. O cooldown vai ser muito alto, vai ser umas 12 horas mais ou menos.
+[Vídeo 00:25:40–00:25:42 | Reunião 01:16:29] Alan / qmxhy2tczwfy: Para o cara rodar o mapa mesmo.
+[Vídeo 00:25:45–00:25:45 | Reunião 01:16:34] Alan / qmxhy2tczwfy: Então,
+[Vídeo 00:25:47–00:25:55 | Reunião 01:16:36] Alan / qmxhy2tczwfy: três missões novas. Missão estática, a madeireira, o galpão e o porto.
+[Vídeo 00:25:57–00:25:59 | Reunião 01:16:46] Alan / qmxhy2tczwfy: Para conseguir a chave do galpão.
+[Vídeo 00:26:00–00:26:13 | Reunião 01:16:49] Alan / qmxhy2tczwfy: É o pé de cabra que tem pelo mapa. E para conseguir as habilitações da madeireira e do porto é no Olga, que é um outro eventinho que é com lockpick e tem no mapa.
+[Vídeo 00:26:16–00:26:17 | Reunião 01:17:05] Alan / qmxhy2tczwfy: Certo?
+[Vídeo 00:26:19–00:26:19 | Reunião 01:17:08] .lyingfromyou [REVISAR]: Entendido.
+[Vídeo 00:26:23–00:26:31 | Reunião 01:17:12] Alan / qmxhy2tczwfy: Só para reforçar de novo. Eu estou explicando. Espero que vocês estejam anotando.
+[Vídeo 00:26:31–00:26:41 | Reunião 01:17:20] Alan / qmxhy2tczwfy: Porque com todas essas informações dá para fazer vídeo, tutorial, imagem e quem for administrar saber como é que funcionam as coisas.
+[Vídeo 00:26:45–00:26:46 | Reunião 01:17:34] Alan / qmxhy2tczwfy: Bom,
+[Vídeo 00:26:48–00:26:51 | Reunião 01:17:37] Alan / qmxhy2tczwfy: agora eu vou falar de evento
+[Vídeo 00:26:53–00:26:58 | Reunião 01:17:42] Alan / qmxhy2tczwfy: dinâmico que tem no servidor.
+[Vídeo 00:27:06–00:27:12 | Reunião 01:17:55] Alan / qmxhy2tczwfy: Evento estático. Evento estático é aquele evento que não tem progressão.
+[Vídeo 00:27:13–00:27:26 | Reunião 01:18:02] Alan / qmxhy2tczwfy: É um evento que vai estar no mapa lá, o cara vai lá, faz quando ele quiser, dependendo da força dele. E é isso, ele não precisa, por exemplo, fazer o castelo 1 para depois fazer o 2, tá ligado?
+[Vídeo 00:27:26–00:27:30 | Reunião 01:18:15] Alan / qmxhy2tczwfy: Se ele for forte o suficiente, ele faz o 2, faz o 3, sem fazer os outros de trás.
+[Vídeo 00:27:32–00:27:40 | Reunião 01:18:21] Alan / qmxhy2tczwfy: Um evento novo, tá? Isso aqui é novo, então precisa de um teaser também. São esses postos militares, tem 4 pelo mapa.
+[Vídeo 00:27:42–00:27:42 | Reunião 01:18:31] .lyingfromyou [REVISAR]: É tudo anew.
+[Vídeo 00:27:43–00:27:45 | Reunião 01:18:32] Alan / qmxhy2tczwfy: Tudo nível 1, não é difícil.
+[Vídeo 00:27:47–00:28:02 | Reunião 01:18:36] Alan / qmxhy2tczwfy: O loot vai ser tudo igual também. Aqui, o cara vai chegar aqui nessa área, vai ter uns bots para defender, vai ter uns zumbis e daí ele precisa do cartão do posto militar.
+[Vídeo 00:28:03–00:28:08 | Reunião 01:18:52] Alan / qmxhy2tczwfy: Que aí ele vai abrir essa porta e vai pegar o loot lá dentro. Esse cartão
+[Vídeo 00:28:09–00:28:17 | Reunião 01:18:58] Alan / qmxhy2tczwfy: é, por enquanto, tá? Por enquanto, eu coloquei ele para dropar nos bots que aparecem pelo mapa.
+[Vídeo 00:28:18–00:28:24 | Reunião 01:19:07] Alan / qmxhy2tczwfy: Então o cara vai ser obrigado a andar pelo mapa para procurar os bots e
+[Vídeo 00:28:27–00:28:34 | Reunião 01:19:16] Alan / qmxhy2tczwfy: esses bots andando pelo mapa vai ter uma chance dele dropar esse cartão para abrir esses lugares.
+[Vídeo 00:28:37–00:28:39 | Reunião 01:19:26] Alan / qmxhy2tczwfy [REVISAR]: Mas enfim,
+[Vídeo 00:28:45–00:28:54 | Reunião 01:19:34] Alan / qmxhy2tczwfy: tem uma porcentagem também, não vai ser toda hora também não. Então esse é um evento novo que tem no servidor.
+[Vídeo 00:28:55–00:29:00 | Reunião 01:19:44] Alan / qmxhy2tczwfy: Em relação aos castelos, que tem o nome de chefão,
+[Vídeo 00:29:02–00:29:10 | Reunião 01:19:51] Alan / qmxhy2tczwfy: é um evento que todo mundo já conhece, mas não tem explicação no Discord. Então precisa fazer explicação.
+[Vídeo 00:29:12–00:29:17 | Reunião 01:20:01] Alan / qmxhy2tczwfy: Algumas coisas vão mudar em relação ao layout do terreno.
+[Vídeo 00:29:19–00:29:30 | Reunião 01:20:08] Alan / qmxhy2tczwfy [REVISAR]: Então vai mudar um pouquinho o layout, mas o evento é a mesma coisa. Vão ser os castelos espalhados pelo mapa.
+[Vídeo 00:29:32–00:29:41 | Reunião 01:20:21] Alan / qmxhy2tczwfy: Vão ser cinco níveis. Hoje tem quatro configurados, mas vai ter mais um nível acima. Vai ter o nível cinco.
+[Vídeo 00:29:38–00:29:39 | Reunião 01:20:27] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:29:42–00:29:45 | Reunião 01:20:31] Alan / qmxhy2tczwfy: A partir do momento que o cara entra aqui, vai começar a spawnar bot.
+[Vídeo 00:29:47–00:29:52 | Reunião 01:20:36] Alan / qmxhy2tczwfy: Tá vendo como é spawnar bot? O objetivo dele é matar o boss, que
+[Vídeo 00:29:54–00:29:59 | Reunião 01:20:43] Alan / qmxhy2tczwfy: tá de braçadeira vermelha. Não sei, cadê ele?
+[Vídeo 00:30:01–00:30:04 | Reunião 01:20:50] Alan / qmxhy2tczwfy: Ah, tá aqui, ó. O boss sempre tá de braçadeira vermelha,
+[Vídeo 00:30:05–00:30:09 | Reunião 01:20:54] Alan / qmxhy2tczwfy: certo? Matando o boss, vai ter o cartão nele.
+[Vídeo 00:30:13–00:30:18 | Reunião 01:21:02] Alan / qmxhy2tczwfy: Vai ter o cartão nele. E esse cartão o cara usa... Caiu, né?
+[Vídeo 00:30:20–00:30:22 | Reunião 01:21:09] Alan / qmxhy2tczwfy: Deixa eu iniciar de novo lá. Vou
+[Vídeo 00:30:31–00:30:32 | Reunião 01:21:20] Alan / qmxhy2tczwfy: mandar o link aqui.
+[Vídeo 00:30:53–00:30:54 | Reunião 01:21:42] Alan / qmxhy2tczwfy: Faltou o Hellkid e o Black.
+[Vídeo 00:30:59–00:31:00 | Reunião 01:21:48] inocuo__: E eu sou aqui. Por quê?
+[Vídeo 00:31:01–00:31:01 | Reunião 01:21:50] blacksvks: O que foi?
+[Vídeo 00:31:02–00:31:03 | Reunião 01:21:51] Alan / qmxhy2tczwfy: Caiu a reunião?
+[Vídeo 00:31:03–00:31:04 | Reunião 01:21:52] blacksvks: Caio.
+[Vídeo 00:31:06–00:31:08 | Reunião 01:21:55] blacksvks: Mandou de novo antes no chat?
+[Vídeo 00:31:08–00:31:08 | Reunião 01:21:57] Alan / qmxhy2tczwfy: Aham.
+[Vídeo 00:31:09–00:31:12 | Reunião 01:21:58] inocuo__: Por isso que tá paralisada essa porra. Eu falei, cara, ele pode postar.
+[Vídeo 00:31:14–00:31:15 | Reunião 01:22:03] inocuo__: Entra no mesmo link e você vai mandar outro link.
+[Vídeo 00:31:15–00:31:16 | Reunião 01:22:04] Alan / qmxhy2tczwfy: Não, já mandei.
+[Vídeo 00:31:23–00:31:24 | Reunião 01:22:12] Alan / qmxhy2tczwfy: O teu é G-Studio, moleque?
+[Vídeo 00:31:25–00:31:26 | Reunião 01:22:14] blacksvks [REVISAR]: Aham. Eu tô com a conta.
+[Vídeo 00:31:27–00:31:30 | Reunião 01:22:16] Alan / qmxhy2tczwfy: Ah, tá. Eu falei, ué, entraram num bagulho aqui nem...
+[Vídeo 00:31:31–00:31:33 | Reunião 01:22:20] Alan / qmxhy2tczwfy: Quando a gente tiver vendo a tela, vocês avisam, hein?
+[Vídeo 00:31:34–00:31:34 | Reunião 01:22:23] blacksvks: Tô vendo.
+[Vídeo 00:31:39–00:31:39 | Reunião 01:22:28] Alan / qmxhy2tczwfy: Tá vendo aí, Hellkid?
+[Vídeo 00:31:40–00:31:41 | Reunião 01:22:29] inocuo__: Tô vendo? Tô vendo sim.
+[Vídeo 00:31:41–00:31:41 | Reunião 01:22:30] Alan / qmxhy2tczwfy: Tá.
+[Vídeo 00:31:43–00:31:48 | Reunião 01:22:32] Alan / qmxhy2tczwfy: Então o cara vai matar o boss, vai liberar a chave, cartão, né, sei lá, acho que eu vou trocar pra chave.
+[Vídeo 00:31:49–00:31:54 | Reunião 01:22:38] inocuo__: De qualquer forma eu não preciso estar notando que é tudo transcript na minha pasta, né? Os vídeos.
+[Vídeo 00:31:55–00:31:56 | Reunião 01:22:44] inocuo__: Tudo roteirizado.
+[Vídeo 00:31:55–00:31:58 | Reunião 01:22:44] Alan / qmxhy2tczwfy: Sim. É, só que assim...
+[Vídeo 00:31:58–00:32:04 | Reunião 01:22:47] Alan / qmxhy2tczwfy: Eu tô, é o que eu falei, eu tô explicando porque eu não vou, porque eu não vou escrever,
+[Vídeo 00:32:01–00:32:03 | Reunião 01:22:50] inocuo__: Aham. Mas pra...
+[Vídeo 00:32:04–00:32:06 | Reunião 01:22:53] inocuo__: Tá, tá. Não, tô esperando. Tô preenchendo atenção.
+[Vídeo 00:32:07–00:32:27 | Reunião 01:22:56] Alan / qmxhy2tczwfy: porque é o que eu falei pra Antemia, pô, eu escrevo lá, o evento é assim, assim, assim, assim, aí ela manda, ela entre aspas, não tô falando que o problema é, mas eu tô dizendo assim, manda pra uma IA, pra, tipo assim, ó IA, o evento é assim, aí a IA monta um roteiro que não é exatamente o negócio, tá ligado?
+[Vídeo 00:32:27–00:32:28 | Reunião 01:23:16] inocuo__: Aham.
+[Vídeo 00:32:28–00:32:37 | Reunião 01:23:17] Alan / qmxhy2tczwfy: Então eu tô explicando pra vocês, pra vocês entenderem e vocês saberem o que pedir pra IA quando for montar roteiro, quando for fazer o vídeo, quando for fazer a história, tá?
+[Vídeo 00:32:37–00:32:39 | Reunião 01:23:26] inocuo__: Eu não usei. Ah, mas é isso aí mesmo.
+[Vídeo 00:32:40–00:32:42 | Reunião 01:23:29] inocuo__: Faz sentido do que você tá falando.
+[Vídeo 00:32:44–00:32:55 | Reunião 01:23:33] Alan / qmxhy2tczwfy: Antigamente o cara abria a portinha do negócio assim, era esse bagulho aqui. Agora vai ser isso aqui, o cara vai abrir aqui, com a chave lá.
+[Vídeo 00:32:58–00:33:08 | Reunião 01:23:47] Alan / qmxhy2tczwfy: Mas o evento é o mesmo. Então todo castelo vai ter um boss que o cara tem que matar, pegar a chave, abrir aqui e pegar o loot. Todos os castelos.
+[Vídeo 00:33:08–00:33:13 | Reunião 01:23:57] Alan / qmxhy2tczwfy: Cada castelo de um jeito, cada castelo é uma dificuldade. Enfim, não vou mostrar todos aqui.
+[Vídeo 00:33:24–00:33:30 | Reunião 01:24:13] Alan / qmxhy2tczwfy: E tem também o roubo ao banco, que não é novo.
+[Vídeo 00:33:32–00:33:37 | Reunião 01:24:21] Alan / qmxhy2tczwfy: Não é novo, mas é um evento também tático.
+[Vídeo 00:33:38–00:33:46 | Reunião 01:24:27] Alan / qmxhy2tczwfy: Aqui não precisa de nada pra fazer, é só chegar e fazer. Aliás, precisa da... Antes o cara usava marreta.
+[Vídeo 00:33:50–00:33:53 | Reunião 01:24:39] Alan / qmxhy2tczwfy: Antes o cara usava marreta. Agora eu troquei o item pra esse aqui, ó.
+[Vídeo 00:33:54–00:34:00 | Reunião 01:24:43] Alan / qmxhy2tczwfy: Então quando for fazer o tutorial, ele vai precisar. O cara usa isso aqui pra... Hã?
+[Vídeo 00:34:03–00:34:06 | Reunião 01:24:52] Alan / qmxhy2tczwfy: Pipe Ranch. A chave de cano.
+[Vídeo 00:34:10–00:34:15 | Reunião 01:24:59] Alan / qmxhy2tczwfy: Chave de cano. É grifo, né? Chave de...
+[Vídeo 00:34:15–00:34:20 | Reunião 01:25:04] Alan / qmxhy2tczwfy: É grifo ou grifo? Chave de grifo.
+[Vídeo 00:34:22–00:34:32 | Reunião 01:25:11] Alan / qmxhy2tczwfy: Essa aqui, chave de grifo. Antes era marreta. Eu troquei porque estou tentando dar utilidade para todos os itens, entendeu? É o que eu falei, cara.
+[Vídeo 00:34:32–00:34:41 | Reunião 01:25:21] Alan / qmxhy2tczwfy: Quanto mais encher linguiça de coisa e opção, mais atividade o cara tem para fazer. Então agora o banco se rouba com essa chave.
+[Vídeo 00:34:41–00:34:48 | Reunião 01:25:31] Alan / qmxhy2tczwfy: Mas o evento, para quem não sabe, é simples. O cara tem que entrar aqui, vai ter os bots defendendo.
+[Vídeo 00:34:50–00:34:52 | Reunião 01:25:39] Alan / qmxhy2tczwfy: Ele vai iniciar o roubo aqui.
+[Vídeo 00:34:54–00:34:56 | Reunião 01:25:43] Alan / qmxhy2tczwfy: Então o roubo começou, a chave destruiu.
+[Vídeo 00:34:59–00:35:08 | Reunião 01:25:48] Alan / qmxhy2tczwfy: O tempo de roubo é 5 minutos. E ele tem uma distância, tá vendo? Que ele pode se afastar. Ele só pode se afastar 10 metros.
+[Vídeo 00:35:08–00:35:18 | Reunião 01:25:57] Alan / qmxhy2tczwfy: Se ele passar de 10 metros, o evento cancela, tá? O evento cancela. E aí ele tem que ficar nessa região. E enquanto ele tá aqui, vai spawnando bot.
+[Vídeo 00:35:18–00:35:21 | Reunião 01:26:07] Alan / qmxhy2tczwfy: Vai spawnando ondas de bot. E ele tem que ficar defendendo.
+[Vídeo 00:35:23–00:35:28 | Reunião 01:26:12] Alan / qmxhy2tczwfy: Agora uma informação importante, se ele estiver com mais pessoas aqui,
+[Vídeo 00:35:30–00:35:39 | Reunião 01:26:19] Alan / qmxhy2tczwfy [REVISAR]: pelo menos uma pessoa tem que estar no raio, as outras podem sair do raio.
+[Vídeo 00:35:39–00:35:51 | Reunião 01:26:29] Alan / qmxhy2tczwfy: E o raio só aparece para quem entrou primeiro no raio. Se por exemplo, eu iniciei, tem mais gente comigo, então eu estou vendo as pessoas não.
+[Vídeo 00:35:51–00:35:55 | Reunião 01:26:40] Alan / qmxhy2tczwfy: Mas aí ficou uma pessoa aqui e eu saí.
+[Vídeo 00:35:56–00:36:12 | Reunião 01:26:45] Alan / qmxhy2tczwfy: Então eu paro de ver e a pessoa que ficou que segura o roubo, entendeu? Então sempre quem tá segurando o roubo na área é quem vê o negócio e sempre tem que ter alguém na área.
+[Vídeo 00:36:12–00:36:14 | Reunião 01:27:01] Alan / qmxhy2tczwfy: Se sair todo mundo da área, perdeu.
+[Vídeo 00:36:15–00:36:20 | Reunião 01:27:04] Alan / qmxhy2tczwfy: Então esse é um negócio que acontece no jogo, que os caras reclamam. Ah, eu tava roubando.
+[Vídeo 00:36:22–00:36:25 | Reunião 01:27:11] Alan / qmxhy2tczwfy: Tava roubando, parou. Ah, tava aí o meu amigo.
+[Vídeo 00:36:26–00:36:31 | Reunião 01:27:15] Alan / qmxhy2tczwfy: Eu saí e não estou vendo mais, mas o amigo dele está. Então isso aí é o que acontece.
+[Vídeo 00:36:33–00:36:44 | Reunião 01:27:22] Alan / qmxhy2tczwfy: Aí vai ter os timers de roubo, depois isso aí eu vou ter que escrever, eu passo para vocês. Mas tem o timer individual, o player só pode roubar aqui a cada tantas horas.
+[Vídeo 00:36:45–00:36:49 | Reunião 01:27:34] Alan / qmxhy2tczwfy: E tem o timer global, o banco só pode ser roubado a tantas horas.
+[Vídeo 00:36:51–00:36:53 | Reunião 01:27:40] Alan / qmxhy2tczwfy: Então outra pessoa pode roubar mais cedo que você.
+[Vídeo 00:36:55–00:37:06 | Reunião 01:27:44] Alan / qmxhy2tczwfy: Bom, então só isso. São três eventos estáticos que não requer continuidade um do outro. Banco, posto militar e os chefões.
+[Vídeo 00:37:10–00:37:23 | Reunião 01:27:59] Alan / qmxhy2tczwfy: Agora missão dinâmica. Missão dinâmica são missões que aparecem no mapa em tempos aleatórios.
+[Vídeo 00:37:25–00:37:31 | Reunião 01:28:14] Alan / qmxhy2tczwfy: E qualquer um pode fazer. Elas vão ter o marcadorzinho amarelo.
+[Vídeo 00:37:32–00:37:38 | Reunião 01:28:21] Alan / qmxhy2tczwfy: Eu não tô com mod aqui por enquanto, mas eu vou explicar. Vai ter o airdrop.
+[Vídeo 00:37:39–00:37:50 | Reunião 01:28:28] Alan / qmxhy2tczwfy: Vai ter o airdrop. Igual vocês conhecem o airdrop padrão aí. A única diferença é vai ter bot no airdrop, além do zumbi.
+[Vídeo 00:37:52–00:38:01 | Reunião 01:28:41] Alan / qmxhy2tczwfy: A chave pra abrir o container do airdrop vai tá no zumbi. Então o cara vai ter que matar o zumbi, procurar a chave.
+[Vídeo 00:38:02–00:38:04 | Reunião 01:28:51] Alan / qmxhy2tczwfy: Os bot vão tá lá só pra encher o saco.
+[Vídeo 00:38:07–00:38:16 | Reunião 01:28:56] Alan / qmxhy2tczwfy [REVISAR]: O airdrop tem um sistema de claim que funciona da seguinte maneira.
+[Vídeo 00:38:17–00:38:22 | Reunião 01:29:06] Alan / qmxhy2tczwfy: Somente a pessoa que abrir a porta do container que vê o loot.
+[Vídeo 00:38:23–00:38:25 | Reunião 01:29:13] Alan / qmxhy2tczwfy: Os outros não vão ver o loot.
+[Vídeo 00:38:27–00:38:36 | Reunião 01:29:16] Alan / qmxhy2tczwfy: Então o claim é basicamente assim. Se chegar um monte de player aleatório, que ninguém está jogando junto, todo mundo mata ali o bagulho.
+[Vídeo 00:38:36–00:38:46 | Reunião 01:29:25] Alan / qmxhy2tczwfy: Mas alguém pega a chave e abre a porta, pronto, o evento é dele. Foda-se se ele chegou depois, foda-se se não foi ele que matou.
+[Vídeo 00:38:46–00:38:56 | Reunião 01:29:35] Alan / qmxhy2tczwfy: Quem pegar a chave e abrir o bagulho é dele. Isso aí eu vou escrever na regra depois e você tenha isso em mente pra galera não ficar enchendo o saco.
+[Vídeo 00:39:01–00:39:02 | Reunião 01:29:50] Alan / qmxhy2tczwfy: Deixa eu ver.
+[Vídeo 00:39:04–00:39:10 | Reunião 01:29:53] Alan / qmxhy2tczwfy: Vai ter umas missõezinhas de bot que aparecem aleatoriamente.
+[Vídeo 00:39:10–00:39:11 | Reunião 01:30:00] Alan / qmxhy2tczwfy: Então, por exemplo,
+[Vídeo 00:39:13–00:39:16 | Reunião 01:30:02] Alan / qmxhy2tczwfy: antigamente, atualmente no servidor,
+[Vídeo 00:39:18–00:39:21 | Reunião 01:30:07] Alan / qmxhy2tczwfy: está escrito missão.
+[Vídeo 00:39:23–00:39:31 | Reunião 01:30:12] Alan / qmxhy2tczwfy: Agora que eu dei um nome para essas missões. Então, vão ser dois tipos. O primeiro tipo é a missão dos mercenários,
+[Vídeo 00:39:33–00:39:41 | Reunião 01:30:22] Alan / qmxhy2tczwfy: que é praticamente a mesma coisa que tinha antes. Vai aparecer um grupo de bot em área militar com uma caixa.
+[Vídeo 00:39:43–00:39:47 | Reunião 01:30:32] Alan / qmxhy2tczwfy: E o loot só é liberado depois que todos os bots morrem.
+[Vídeo 00:39:49–00:40:02 | Reunião 01:30:38] Alan / qmxhy2tczwfy: E, ô Andy, eu fiz um sistema de claim nela também, tá? Antes, a caixa liberava o loot depois que todos os bots morriam.
+[Vídeo 00:40:02–00:40:12 | Reunião 01:30:51] Alan / qmxhy2tczwfy: E aí qualquer um podia acessar o loot. Agora eu fiz diferente. O loot só mostra pra pessoa que matou o último bot.
+[Vídeo 00:40:13–00:40:14 | Reunião 01:31:02] Alan / qmxhy2tczwfy: Entendeu?
+[Vídeo 00:40:15–00:40:24 | Reunião 01:31:04] Alan / qmxhy2tczwfy: Então se, tipo assim, tem três bots, eu cheguei aqui e matei dois. Eu comecei o evento e matei dois. Mas aí chegou um cara lá e matou o último bot.
+[Vídeo 00:40:25–00:40:26 | Reunião 01:31:14] Alan / qmxhy2tczwfy: Pronto, o evento é dele.
+[Vídeo 00:40:28–00:40:28 | Reunião 01:31:17] Alan / qmxhy2tczwfy: Entendeu?
+[Vídeo 00:40:32–00:40:37 | Reunião 01:31:21] Alan / qmxhy2tczwfy: Eu poderia mudar para o primeiro bot? O que você acha, Angel?
+[Vídeo 00:40:39–00:40:41 | Reunião 01:31:28] Alan / qmxhy2tczwfy: Tipo assim, o cara que matou o primeiro bot,
+[Vídeo 00:40:49–00:40:51 | Reunião 01:31:38] Alan / qmxhy2tczwfy: então você acha que vale pôr no primeiro, né?
+[Vídeo 00:40:53–00:40:54 | Reunião 01:31:42] Alan / qmxhy2tczwfy: Tá, eu vou mudar aqui.
+[Vídeo 00:40:56–00:40:58 | Reunião 01:31:45] Alan / qmxhy2tczwfy: E o do airdrop, você achou legal?
+[Vídeo 00:41:03–00:41:09 | Reunião 01:31:52] Alan / qmxhy2tczwfy: É, quem abrir primeiro, não importa quem matou. Você acha que vale também? Ou você acha que, tipo, o primeiro que matar alguma coisa?
+[Vídeo 00:41:09–00:41:14 | Reunião 01:31:58] .lyingfromyou: O cara não vai passar na frente dos bosses só para abrir o...
+[Vídeo 00:41:15–00:41:20 | Reunião 01:32:05] .lyingfromyou: E aí, eu acho que o cara vai matar os bots e depois abrir o container. Só que os caras falam muito pra dar puta.
+[Vídeo 00:41:21–00:41:25 | Reunião 01:32:10] Alan / qmxhy2tczwfy: Ah, os caras são meio filha da puta. Você acha que vale a pena botar, tipo assim...
+[Vídeo 00:41:23–00:41:31 | Reunião 01:32:12] .lyingfromyou: Aí ele vai tomar tiro, né, Nikon? Acho que ele vai ter que matar os bots depois pra abrir o container, né?
+[Vídeo 00:41:35–00:41:40 | Reunião 01:32:24] Alan / qmxhy2tczwfy: Bom, peraí, mudar a claim do evento de missões. É... Primeira...
+[Vídeo 00:41:53–00:41:55 | Reunião 01:32:42] Alan / qmxhy2tczwfy: Primeira bot... Bot ia morrer.
+[Vídeo 00:41:57–00:41:59 | Reunião 01:32:46] Alan / qmxhy2tczwfy: Não, primeira...
+[Vídeo 00:42:08–00:42:15 | Reunião 01:32:57] Alan / qmxhy2tczwfy: Então, do airdrop, eu coloquei... Tipo assim, vai tá toda desgraceira acontecendo ali.
+[Vídeo 00:42:16–00:42:21 | Reunião 01:33:06] Alan / qmxhy2tczwfy: A chave sempre dropa no zumbi, né? Então, tipo assim,
+[Vídeo 00:42:22–00:42:37 | Reunião 01:33:11] Alan / qmxhy2tczwfy: o cara que pegar a chave no zumbi e abrir a porta garante o loot. Mas se você acha legal eu fazer igual na missão, tipo o cara que matar o primeiro bot, você acha que vale mais a pena?
+[Vídeo 00:42:41–00:42:42 | Reunião 01:33:30] .lyingfromyou: Consegue pegar o air drop?
+[Vídeo 00:42:43–00:42:43 | Reunião 01:33:32] Alan / qmxhy2tczwfy: É.
+[Vídeo 00:42:47–00:42:49 | Reunião 01:33:36] Alan / qmxhy2tczwfy: É que, tipo assim, pensa, o AirDot tá caindo aqui.
+[Vídeo 00:42:50–00:43:01 | Reunião 01:33:39] Alan / qmxhy2tczwfy: Aí eu tô matando os botes, tô lutando com os botes, tô matando os zumbis, não sei o quê. Aí, tipo assim, depois eu tenho que procurar a chave no zumbi, tá ligado? Aí se tiver outro player procurando junto e ele achar primeiro, é ele que ganha, tá ligado?
+[Vídeo 00:42:57–00:42:58 | Reunião 01:33:46] .lyingfromyou [REVISAR]: Uhum.
+[Vídeo 00:43:02–00:43:05 | Reunião 01:33:51] .lyingfromyou: Tem um bot pra ser o primeiro bot. É.
+[Vídeo 00:43:03–00:43:05 | Reunião 01:33:52] Alan / qmxhy2tczwfy: No primeiro bot, né?
+[Vídeo 00:43:07–00:43:09 | Reunião 01:33:56] Alan / qmxhy2tczwfy: Missões e...
+[Vídeo 00:43:16–00:43:19 | Reunião 01:34:05] Alan / qmxhy2tczwfy: Então vou mudar depois, né? Faz até mais sentido.
+[Vídeo 00:43:21–00:43:25 | Reunião 01:34:10] Alan / qmxhy2tczwfy: Tá vendo que é bom conversar? Porque na hora que eu pensei, pra mim a minha cabeça fazia sentido.
+[Vídeo 00:43:29–00:43:35 | Reunião 01:34:18] Alan / qmxhy2tczwfy: Então vai ter essa missão dos mercenários, são os bots nas áreas militar.
+[Vídeo 00:43:37–00:43:46 | Reunião 01:34:26] Alan / qmxhy2tczwfy: O loot depois eu posso escrever, o loot não é importante. E vai ter uma segunda variação da mesma missão.
+[Vídeo 00:43:46–00:43:56 | Reunião 01:34:35] Alan / qmxhy2tczwfy: Tipo assim, a ideia é a mesma, tem que matar os bots para liberar a caixa. Mas a segunda variação dessa missão vai ser tipo assim,
+[Vídeo 00:43:58–00:44:01 | Reunião 01:34:47] Alan / qmxhy2tczwfy: tem que matar pedreiro. Sabe pedreiro de obra?
+[Vídeo 00:44:07–00:44:16 | Reunião 01:34:56] Alan / qmxhy2tczwfy: Só que eles não vão tomar dano de arma. O cara não consegue matar eles dando tiro. É só dando porrada.
+[Vídeo 00:44:19–00:44:35 | Reunião 01:35:08] Alan / qmxhy2tczwfy: É só na porrada. Então essa vai ser uma segunda variação dessa missão. Que fica legalzinho para o que eu quero fazer. Então essa segunda variação só vai aparecer nessas construções.
+[Vídeo 00:44:37–00:44:43 | Reunião 01:35:26] Alan / qmxhy2tczwfy: E é o mesmo esquema, o cara tem que matar todos os pedreiros da construção pra pegar o loot.
+[Vídeo 00:44:45–00:45:00 | Reunião 01:35:34] Alan / qmxhy2tczwfy: Aí, claro, o loot aqui vai ser loot relacionado à construção e o loot militar vai ser loot relacionado à arma, essas coisas. Então, tipo assim, quando eu estiver pronto, a gente vai ter que fazer um teaser desse evento aqui novo, tá?
+[Vídeo 00:45:01–00:45:05 | Reunião 01:35:50] Alan / qmxhy2tczwfy: De alguém, da galera chegando e matando os pedreiros aqui, coitado.
+[Vídeo 00:45:13–00:45:13 | Reunião 01:36:02] Alan / qmxhy2tczwfy: Então...
+[Vídeo 00:45:15–00:45:28 | Reunião 01:36:04] Alan / qmxhy2tczwfy: Eu acho, não sei ainda, acho que eu vou colocar o King of the Hill. Acho. É, com bot, contra bot. Então, se eu for colocar, então tenha em mente que terá um King of the Hill também.
+[Vídeo 00:45:29–00:45:34 | Reunião 01:36:18] Alan / qmxhy2tczwfy: Ô, rapaziada, eu preciso muito ir no banheiro. Juro pra vocês. Vocês aguentam aí dez minutinhos?
+[Vídeo 00:45:34–00:45:35 | Reunião 01:36:23] .lyingfromyou: Não, não.
+[Vídeo 00:45:34–00:45:36 | Reunião 01:36:24] blacksvks: Cara, eu vou aproveitar e ver o KH também.
+[Vídeo 00:45:37–00:45:39 | Reunião 01:36:26] Alan / qmxhy2tczwfy: Ô, então tá. É isso que eu vou fazer. Pera aí que eu já volto.
+[Vídeo 00:45:39–00:45:40 | Reunião 01:36:28] .lyingfromyou [REVISAR]: Ai, não vou falar.

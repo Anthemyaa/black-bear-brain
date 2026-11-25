@@ -1,0 +1,215 @@
+
+===== PAGINA 1 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 1 
+TerjeMedicine — Guia de Medicina 
+Guia resumido em português (PT-BR) baseado na documentação fornecida do mod TerjeMedicine para DayZ. 
+Importante: os nomes, níveis, tempos e efeitos abaixo correspondem ao conteúdo fornecido e podem variar conforme a configuração/versão do 
+servidor. 
+1. Visão geral 
+O TerjeMedicine adiciona um sistema médico avançado ao DayZ. Doenças e ferimentos possuem estágios, sintomas e tratamentos 
+específicos. O mod inclui profilaxia, medicamentos, vacinas, desinfecção, ferimentos internos, cirurgia, sangramento, regeneração de 
+sangue, doenças infecciosas, dor, overdose, sono, saúde mental e zonas psíquicas. 
+2. Vacinas  
+ 
+Vacina Item Duração Overdose 
+Vaxicam TerjeAmpouleVaxicam 14.400 s (4 h) 0,8 
+Zerivax TerjeAmpouleZerivax 7.200 s (2 h) 1,5 
+Rabivax TerjeAmpouleRabivax 14.400 s (4 h) 1,3 
+3. Desinfecção  
+Produto Item Uso 
+Tintura Alcoólica DisinfectantAlcohol Desinfecção 
+Spray desinfetante DisinfectantSpray Desinfecção 
+Itens médicos contaminados devem ser desinfetados antes de procedimentos. As mãos também devem ser desinfetadas antes de cirurgias. 
+4. Hematomas  
+Hematomas podem surgir após golpes de zumbis ou armas contundentes. Muitos hematomas podem reduzir a saúde. Eles desaparecem 
+naturalmente, mas pomadas aceleram a recuperação. 
+Produto Item Duração Overdose 
+Viprosal TerjeSalveViprosal 300 s 0,0 
+Capsicum TerjeSalveCapsicum 400 s 0,0 
+Finalgon TerjeSalveFinalgon 600 s 0,0 
+5. Ferimentos de tiro, facada e órgãos internos  
+Ferimentos perfurantes ou de arma de fogo podem causar sangramento. Após o curativo, pode continuar existindo sangramento leve até a 
+remoção do objeto por cirurgia. Ferimentos internos são mais difíceis de tratar. 
+Kit/ferramenta Volume Órgão interno Bala Perfuração 
+Instrumento cirúrgico cerâmico 1 0,05 / 90 s 0,2 / 40 s 0,4 / 30 s 
+Instrumento cirúrgico branco 1 0,05 / 90 s 0,2 / 40 s 0,4 / 30 s 
+Kit cirúrgico de campo 5 0,2 / 40 s 0,5 / 25 s 0,7 / 20 s 
+IFAK 10 0,3 / 40 s 0,6 / 30 s 0,8 / 20 s 
+AFAK 20 0,3 / 40 s 0,6 / 30 s 0,8 / 20 s 
+
+
+===== PAGINA 2 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 2 
+Os valores de eficácia indicam a chance de sucesso da cirurgia; o tempo indica a duração do procedimento conforme a documentação. 
+6. Concussão  
+Pode ocorrer após pancada forte na cabeça, explosão próxima ou impacto de munição de baixo calibre em capacete balístico. Sintomas: dor 
+de cabeça, tontura, coordenação instável e visão borrada. 
+Medicamento Item Forma Duração Overdose 
+Noopept TerjePillsNoopept Comprimido 380 s 0,35 
+Neirox TerjeAmpouleNeirox Ampola 600 s 0,6 
+Neirox TerjeInjectorNeirox Injetor 500 s 0,3 
+7. Hemostasia — controle do sangramento  
+Reduz a velocidade de perda de sangue, dando tempo para tratar o ferimento. 
+Medicamento Item Nível Duração Overdose 
+Vikasol TerjePillsVikasol 1 300 s 0,15 
+Erytromixelin TerjeInjectorErytromixelin 3 300 s 0,32 
+8. Hematopoiese — regeneração de sangue  
+Medicamento Item Nível Duração Overdose 
+Irovit TerjePillsIrovit 1 120 s 0,3 
+Sulfato de magnésio TerjePillsMagnesiumSulfate 1 120 s 0,3 
+Eritropoetina TerjeAmpouleErythropoetin 1 600 s 0,4 
+Eritropoetina TerjeInjectorErythropoietin 1 900 s 0,4 
+Erytromixelin TerjeInjectorErytromixelin 2 300 s 0,32 
+  
+
+
+===== PAGINA 3 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 3 
+9. Doenças e infecções 
+Resfriado / pneumonia  
+O frio prolongado pode causar resfriado/gripe, que pode evoluir para pneumonia. Pneumonia reduz a saúde lentamente. O tratamento 
+deve usar antibiótico de nível igual ou superior ao necessário; múltiplas doses podem ser necessárias. 
+Medicamento Nível Forma Duração Overdose 
+Tetraciclina 1 Comprimido 300 s 0,45 
+Paracetamol 1 Comprimido 200 s 0,45 
+Amibaktam 1 Comprimido 60 s 0,05 
+Ibuprofeno 2 Comprimido 300 s 0,35 
+Nurofen 2 Comprimido 300 s 0,52 
+Amoxiclav 2 Comprimido 1.200 s 0,75 
+Piperacilina 2 Comprimido 1.100 s 0,45 
+Ketarol 2 Ampola 1.200 s 0,5 
+Amoxivan 2 Ampola 900 s 0,3 
+Topoisomerase 3 Injetor 900 s 0,65 
+Imipenem 3 Ampola 900 s 0,7 
+Flemoclav 3 Ampola 1.200 s 0,8 
+Amoxiclav 3 Injetor 1.800 s 0,6 
+Intoxicação alimentar  
+Produto Item Tipo Duração Overdose 
+Zivirol TerjeAmpouleZivirol Ampola 1.000 s 2,35 
+
+===== PAGINA 4 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 4 
+Pode ocorrer por comida estragada ou mal cozida, frutas podres, cogumelos venenosos, água suja ou ingestão acidental de substâncias 
+como gasolina. Causa náusea e vômito e pode levar à desidratação e perda de saúde. 
+Medicamento Nível Forma Duração Overdose 
+Carvão 1 Comprimido 300 s 0,01 
+Polysorb 1 Comprimido 300 s 0,05 
+Phthalazole 1 Comprimido 1.200 s 0,25 
+Mesalazine 2 Comprimido 600 s 0,35 
+Chelating Tablets 2 Comprimido 600 s 0,6 
+Metoclopramid 2 Ampola 1.200 s 0,4 
+Heptral 3 Ampola 600 s 0,6 
+Stomaproxidal 3 Injetor 900 s 0,68 
+Intoxicação química  
+Ocorre pela inalação de gases tóxicos. Pode começar com tosse, evoluir para náusea/vômito e causar perda severa de saúde. 
+Medicamento Nível Forma Duração Overdose 
+Rombiopental 1 Comprimido 30 s 0,15 
+Neirocetal 2 Ampola 500 s 1,25 
+AntiChem Injector 3 Injetor 180 s 1,1 
+Vírus zumbi  
+É transmitido por gotículas e fluidos corporais, com pequena chance de infecção durante combate próximo com zumbis. A chance aumenta 
+quando o zumbi causa ferimentos. Máscaras e armaduras podem reduzir o risco. A incubação é longa, dando mais de uma hora para 
+encontrar o antídoto. 
+Nome Item Estágio Nível Forma e 
+Embalagem Duração (s) Overdose 
+Zivirol Terje Ampoule Zivirol Tratamento - Ampola 1000 2,35 
+Zivirol TerjeInjectorZivirol Tratamento - Injetor 1200 2,5 
+Zerivax TerjeAmpouleZerivax Vacina - Ampola 7200 1,5 
+ 
+ 
+Sepse  
+Pode surgir quando uma infecção entra em uma ferida aberta, especialmente após arranhões de zumbis, facadas ou tiros. O risco aumenta 
+quando a ferida é manipulada com mãos sujas. 
+Medicamento Nível Forma Duração Overdose 
+Flemoclav 3 Ampola 1.200 s 0,8 
+Imipenem 3 Ampola 900 s 0,7 
+Amoxiclav 3 Injetor 300 s 0,6 
+Zivirol TerjeInjectorZivirol Injetor 1.200 s 2,5 
+Zerivax TerjeAmpouleZerivax Vacina 7.200 s 1,5 
+
+===== PAGINA 5 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 5 
+Topoisomerase 3 Injetor 600 s 0,65 
+Raiva  
+Transmitida por mordidas de animais infectados, como lobos. A doença progride gradualmente. No estágio inicial há fraqueza e alterações 
+leves; no segundo estágio aparecem náusea e vômito; no terceiro ocorre perda rápida de saúde e exaustão. 
+Medicamento Nível Forma Duração Overdose 
+Rifampicin 3 Ampola 300 s 1,35 
+Rabinoline 2 Ampola 600 s 0,8 
+Rabinucoline 3 Injetor 900 s 1,46 
+Rabivax — Vacina 14.400 s 1,3 
+  
+
+
+===== PAGINA 6 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 6 
+10. Dor  
+A intensidade da dor depende da gravidade do trauma. Analgésicos de nível correspondente ou superior reduzem os sintomas. 
+Medicamento Nível Forma Duração Overdose 
+Codeine 1 Comprimido 300 s 0,2 
+Analgin 1 Comprimido 500 s 0,15 
+Nimesulide 1 Comprimido 600 s 0,25 
+Paracetamol 1 Comprimido 200 s 0,45 
+Ibuprofen 1 Comprimido 600 s 0,35 
+Nurofen 1 Comprimido 350 s 0,52 
+Noopept 1 Comprimido 380 s 0,35 
+Ketarol 1 Ampola 1.200 s 0,5 
+Novacaine 2 Ampola 1.200 s 0,4 
+Morphinocin 3 Ampola 850 s 0,52 
+Hexobarbital 3 Ampola 900 s 0,65 
+Reanimatal 3 Injetor 240 s 1,85 
+Propital 2 Injetor 180 s 0,75 
+Morphine 3 Injetor 300 s 0,75 
+Promidol 3 Injetor 600 s 0,45 
+11. Overdose  
+A overdose ocorre quando há excesso de medicamentos ou substâncias tóxicas. Possui três estágios: primeiro náusea e alucinações; 
+segundo perda de consciência; terceiro deterioração crítica da saúde, podendo levar à morte. A água é indicada na documentação como 
+tratamento da overdose. 
+Tratamento Item Duração Overdose 
+Água WaterBottle 300 s 0,0 
+12. Sono  
+O personagem precisa dormir. Quando o indicador fica amarelo, surgem bocejos e a visão piora. No vermelho, pode ocorrer perda de 
+consciência por exaustão. O sono é melhor em locais quentes, como perto de fogueira, dentro de uma casa, barraca ou saco de dormir. Não 
+é possível dormir congelando, com fome ou com doenças graves (estágio 2 ou superior). Durante o sono, saúde e sangue são recuperados 
+rapidamente. 
+Observação: as bebidas energéticas listadas na documentação funcionam como itens de recuperação do sono/estado, e não como medicamentos 
+tradicionais. 
+Item ID Nível Duração 
+MadBull Energy Drink TerjeDrinkMadBull 8 1,0 s 
+Gang Energy Drink TerjeDrinkGang 6 1,0 s 
+Yaguar Energy Drink TerjeDrinkYaguar 10 1,0 s 
+PrayBoy Energy Drink TerjeDrinkPrayboy 4 1,0 s 
+6Energy Energy Drink TerjeDrink6Energy 8 0,8 s 
+
+
+===== PAGINA 7 =====
+TerjeMedicine — Guia baseado na documentação fornecida Página 7 
+13. Saúde mental  
+A saúde mental pode piorar por estresse extremo, ataques de zumbis, exposição prolongada a zonas PSI ou consumo de carne humana. 
+Pode provocar pânico, desorientação e alucinações. Antidepressivos ajudam a estabilizar a mente. 
+Medicamento Nível Forma Duração Overdose 
+Adepress 1 Comprimido 150 s 0,2 
+Agteminol 1 Comprimido 120 s 0,2 
+Venlafaxine 1 Comprimido 250 s 0,3 
+Actaparoxetine 2 Ampola 400 s 0,4 
+Amitriptyline 3 Ampola 600 s 0,4 
+Metralindole 2 Ampola 300 s 0,1 
+Amfitalicyne 3 Injetor 520 s 0,6 
+14. Zona Psíquica (PSI) 
+A Psionic Zone causa efeitos psicoativos. Quanto mais perto do centro, maior a intensidade. A saúde mental diminui e podem ocorrer 
+pânico, alucinações e perda de controle. Quando a saúde mental chega a zero, o personagem pode realizar ações imprevisíveis que podem 
+resultar em morte. 
+Proteção: antidepressivos estabilizam a saúde mental. O capacete PSI (TerjeHeadgearPsiHelm) possui proteção padrão de 95%, conforme a 
+documentação fornecida. 
+15. Regras rápidas para sobreviver 
+• Ferimento aberto: desinfete as mãos e materiais antes de tratar. 
+• Sangramento: faça curativo e, quando necessário, use tratamento hemostático. 
+• Tiro/facada: procure tratamento cirúrgico se o ferimento continuar causando sangramento. 
+• Doença: identifique o tipo e use medicamento de nível adequado ou superior. 
+• Antibióticos e outros medicamentos podem causar overdose: não misture doses sem necessidade. 
+• Vírus zumbi e raiva: prevenção com vacina é importante quando disponível. 
+• Zona PSI: use proteção mental/PSI antes de entrar. 
+16. Nota sobre o sistema de níveis 
+Em várias doenças, o nível do medicamento determina sua capacidade de tratar a condição. A documentação informa que, para 
+resfriado/pneumonia, deve-se utilizar antibiótico do mesmo nível ou superior. Para outros sistemas, os valores de nível e overdose devem 
+ser interpretados conforme as regras específicas do mod e da configuração do servidor. 

@@ -1,0 +1,1905 @@
+{
+  "pages": [
+    {
+      "title": "TerjeMedicine",
+      "kicker": "BLACK BEAR / GUIA DO JOGADOR",
+      "blocks": [
+        [
+          "p",
+          "Reconheça o problema. Escolha o tratamento. Acompanhe a recuperação."
+        ],
+        [
+          "note",
+          "Tutorial em português para as mecânicas médicas do DayZ. Inclui prevenção, ferimentos, cirurgia, doenças, medicamentos, overdose, sono e proteção psíquica."
+        ],
+        [
+          "h",
+          "Como o guia foi organizado"
+        ],
+        [
+          "p",
+          "Cada assunto apresenta o que causa o problema, como ele afeta o personagem e o que fazer. As tabelas mantêm nomes, formas de uso, níveis, durações e valores de overdose disponíveis na documentação."
+        ],
+        [
+          "h",
+          "Leia antes de usar"
+        ],
+        [
+          "p",
+          "A base é o PDF fornecido, conferido com a documentação do TerjeMods. Os números são referências dessa documentação e podem mudar conforme a versão e a configuração do servidor. O guia não representa um teste da configuração atual do Black Bear."
+        ],
+        [
+          "p",
+          "Os nomes comerciais e identificadores dos itens foram preservados para facilitar a identificação no jogo. Todo o texto explicativo está em português."
+        ],
+        [
+          "h",
+          "Como consultar"
+        ],
+        [
+          "p",
+          "Comece pelo assunto relacionado ao problema do personagem. Use as tabelas para conferir o item exato, a forma e seus parâmetros. Os identificadores técnicos ficam no final para consulta, sem interromper as instruções de tratamento."
+        ],
+        [
+          "p",
+          "Edição: 05/11/2026. Mod original: TerjeMedicine, de Terje Bruoygard / TerjeMods."
+        ]
+      ]
+    },
+    {
+      "title": "Por onde começar",
+      "kicker": "CONSULTA / ENCONTRE O ASSUNTO",
+      "blocks": [
+        [
+          "h",
+          "Se o personagem está em dificuldade agora"
+        ],
+        [
+          "steps",
+          [
+            "Se há ferimento com sangramento, faça o curativo e consulte ferimentos e controle da perda de sangue. Se o sangramento continua após tiro ou facada, confira a necessidade de cirurgia.",
+            "Se há doença, identifique o contexto: frio, alimento ou água suspeitos, gás tóxico, contato com zumbis, ferida contaminada ou mordida de animal. Um sintoma isolado não identifica a doença com segurança.",
+            "Se o problema é exaustão ou alteração mental, consulte sono, saúde mental e zona PSI. Verifique também a possibilidade de overdose ao avaliar náusea ou alucinações."
+          ]
+        ],
+        [
+          "toc",
+          null
+        ],
+        [
+          "note",
+          "A consulta rápida aponta o capítulo. O tratamento completo e suas limitações estão no respectivo assunto."
+        ]
+      ]
+    },
+    {
+      "title": "Como ler os tratamentos",
+      "kicker": "FUNDAMENTOS / NÍVEL, TEMPO E OVERDOSE",
+      "blocks": [
+        [
+          "h",
+          "Estágio da doença e nível do medicamento são coisas diferentes"
+        ],
+        [
+          "p",
+          "Estágio descreve a evolução da condição. Nível descreve a potência do medicamento para determinado efeito. Para resfriado/pneumonia e dor, a documentação orienta usar medicamento de nível correspondente ou superior. Não transforme isso numa regra automática para todo efeito do mod."
+        ],
+        [
+          "p",
+          "Um mesmo item pode ter níveis e tempos diferentes conforme o efeito. Erytromixelin aparece no nível 3 para hemostasia e no nível 2 para regeneração de sangue. Consulte a tabela do problema que está tratando."
+        ],
+        [
+          "h",
+          "O que significa duração"
+        ],
+        [
+          "p",
+          "É o tempo de ação listado para aquele efeito. Não significa cura instantânea, tempo de incubação nem intervalo obrigatório entre doses. O tempo necessário para se recuperar depende da condição e da configuração."
+        ],
+        [
+          "p",
+          "Conversões úteis: 120 s = 2 min; 300 s = 5 min; 600 s = 10 min; 900 s = 15 min; 1.200 s = 20 min; 1.800 s = 30 min; 7.200 s = 2 h; 14.400 s = 4 h."
+        ],
+        [
+          "h",
+          "O que significa overdose"
+        ],
+        [
+          "p",
+          "É o valor de sobrecarga indicado pelo mod para o item. Não é uma porcentagem de risco, uma quantidade em miligramas ou uma autorização para calcular um número seguro de doses. A documentação fornecida não fixa um limite universal de combinações."
+        ],
+        [
+          "h",
+          "Forma do item importa"
+        ],
+        [
+          "p",
+          "Comprimido, ampola e injetor podem ter parâmetros diferentes mesmo com o mesmo nome. Exemplo: Neirox em ampola dura 600 s; em injetor, 500 s. A eritropoetina também difere entre as duas formas."
+        ],
+        [
+          "note",
+          "Escolha pelo problema, nível e forma. Não use apenas o nome do medicamento como referência."
+        ]
+      ]
+    },
+    {
+      "title": "Como administrar os itens",
+      "kicker": "PREPARO / MEDICAMENTOS E HIGIENE",
+      "blocks": [
+        [
+          "h",
+          "Comprimidos"
+        ],
+        [
+          "p",
+          "São os medicamentos em forma de pílula ou comprimido. A wiki descreve embalagens com dez comprimidos e permite combinar embalagens do mesmo tipo. Confira o nome e o efeito na tabela correspondente antes de usar. A forma em comprimido não garante que o item seja suficiente para uma condição avançada."
+        ],
+        [
+          "h",
+          "Ampolas: precisam de seringa"
+        ],
+        [
+          "steps",
+          [
+            "Tenha a ampola correta e uma seringa vazia, em condições de uso e desinfetada.",
+            "Combine a seringa vazia com a ampola e conclua a ação de encher.",
+            "Use a seringa carregada para administrar o medicamento ao personagem. A ação de injetar em si próprio está prevista no mod; os atalhos dependem dos controles do jogo.",
+            "Após a aplicação, a seringa fica vazia e contaminada. Desinfete antes de reutilizar. A documentação descreve álcool ou fervura em uma panela com água sobre o fogo."
+          ]
+        ],
+        [
+          "h",
+          "Injetores"
+        ],
+        [
+          "p",
+          "O medicamento já vem no aplicador. Não é necessária uma seringa separada. Os injetores são de uso único."
+        ],
+        [
+          "h",
+          "Desinfecção antes de tratar"
+        ],
+        [
+          "p",
+          "Desinfete os materiais médicos contaminados e as mãos antes de procedimentos, especialmente cirurgias. Mexer em feridas com as mãos sujas aumenta o risco de sepse."
+        ],
+        [
+          "table",
+          "desinfeccao"
+        ],
+        [
+          "note",
+          "A seringa usada fica contaminada. Desinfete-a antes de preparar outra aplicação."
+        ]
+      ]
+    },
+    {
+      "title": "Vacinas e prevenção",
+      "kicker": "PREVENÇÃO / PROTEJA ANTES DA EXPOSIÇÃO",
+      "blocks": [
+        [
+          "p",
+          "As vacinas são prevenção: reduzem o risco de infecção durante o período de proteção. A vacina indicada para uma doença não deve ser confundida com o medicamento usado para tratar uma infecção já instalada."
+        ],
+        [
+          "table",
+          "vacinas"
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Identifique o risco da atividade: frio prolongado, contato com zumbis ou animais que possam transmitir raiva.",
+            "Confira a vacina adequada. As três vacinas listadas são ampolas; prepare a seringa e siga a higiene descrita no capítulo anterior.",
+            "Acompanhe o tempo de proteção e a necessidade de revacinação. Considere também o valor de overdose do item."
+          ]
+        ],
+        [
+          "h",
+          "Prevenção continua necessária"
+        ],
+        [
+          "bullets",
+          [
+            "Evite frio prolongado.",
+            "Evite comida estragada ou mal cozida, frutas podres, cogumelos venenosos e água suja.",
+            "Reduza o contato próximo com zumbis e proteja os ferimentos de contaminação.",
+            "Use a proteção adequada para áreas PSI."
+          ]
+        ],
+        [
+          "note",
+          "Vaxicam: resfriado/gripe. Zerivax: vírus zumbi. Rabivax: raiva. A proteção documentada não é uma promessa de imunidade absoluta em toda configuração."
+        ]
+      ]
+    },
+    {
+      "title": "Hematomas e concussão",
+      "kicker": "FERIMENTOS / PANCADAS E IMPACTOS",
+      "blocks": [
+        [
+          "h",
+          "Hematomas"
+        ],
+        [
+          "p",
+          "Podem surgir após golpes de zumbis ou armas contundentes. Muitos hematomas podem reduzir a saúde. Eles desaparecem naturalmente; as pomadas aceleram a recuperação. A proteção balística pode impedir uma perfuração e ainda assim deixar um hematoma."
+        ],
+        [
+          "table",
+          "hematomas"
+        ],
+        [
+          "h",
+          "Concussão"
+        ],
+        [
+          "p",
+          "Pode ocorrer após pancada forte na cabeça, explosão próxima ou impacto de munição de baixo calibre em capacete balístico. Os sintomas descritos são dor de cabeça, tontura, coordenação instável e visão borrada."
+        ],
+        [
+          "p",
+          "Reconheça o contexto do impacto e consulte a forma correta do medicamento. A documentação do mod também descreve recuperação gradual com o tempo."
+        ],
+        [
+          "table",
+          "concussao"
+        ],
+        [
+          "note",
+          "Pomada para hematoma e tratamento da concussão têm funções diferentes. Não atribua automaticamente visão borrada a uma única causa: o guia também a relaciona à falta de sono."
+        ]
+      ]
+    },
+    {
+      "title": "Tiro, facada e cirurgia",
+      "kicker": "FERIMENTOS / CURATIVO E TRATAMENTO INTERNO",
+      "blocks": [
+        [
+          "p",
+          "Tiros e ferimentos perfurantes podem causar sangramento. O curativo é a primeira medida. A documentação descreve bandagens hemostáticas como mais eficazes que bandagens comuns ou pano. Mesmo depois do curativo, pode continuar existindo sangramento leve até a retirada do objeto por cirurgia. Lesões em órgãos internos são mais difíceis de tratar."
+        ],
+        [
+          "h",
+          "Sequência de atendimento"
+        ],
+        [
+          "steps",
+          [
+            "Faça o curativo no ferimento.",
+            "Se a perda de sangue continua após tiro ou facada, avalie a necessidade de cirurgia e use a ferramenta ou kit correspondente.",
+            "Antes do procedimento, desinfete as mãos e os materiais contaminados.",
+            "Após a cirurgia, acompanhe o resultado e cuide da higiene das suturas. A documentação orienta desinfetá-las regularmente para reduzir o risco de sepse."
+          ]
+        ],
+        [
+          "h",
+          "Chance de sucesso / tempo do procedimento"
+        ],
+        [
+          "table",
+          "cirurgia"
+        ],
+        [
+          "p",
+          "A fonte apresenta eficácia como coeficiente: 0,05 = 5%; 0,2 = 20%; 0,3 = 30%; 0,4 = 40%; 0,5 = 50%; 0,6 = 60%; 0,7 = 70%; 0,8 = 80%. A tabela acima mantém esses valores em porcentagem."
+        ],
+        [
+          "p",
+          "“Volume” é o parâmetro listado para cada ferramenta ou kit. A documentação fornecida não define ali uma unidade; não leia esse número como mililitros nem como garantia de uma quantidade de curas."
+        ],
+        [
+          "note",
+          "Tempo curto não garante sucesso. Por exemplo, o IFAK tem 60% / 30 s para bala e 30% / 40 s para órgão interno. A coluna depende do tipo de lesão."
+        ]
+      ]
+    },
+    {
+      "title": "Perda e recuperação de sangue",
+      "kicker": "SANGUE / DOIS EFEITOS DIFERENTES",
+      "blocks": [
+        [
+          "h",
+          "Hemostasia: reduzir a perda"
+        ],
+        [
+          "p",
+          "O tratamento hemostático diminui a velocidade da perda de sangue e dá tempo para tratar a lesão. Ele não substitui o curativo nem a cirurgia quando ela é necessária."
+        ],
+        [
+          "table",
+          "hemostasia"
+        ],
+        [
+          "h",
+          "Hematopoiese: acelerar a regeneração"
+        ],
+        [
+          "p",
+          "A regeneração repõe sangue ao longo do tempo. Os itens abaixo aceleram esse processo; sua função é diferente da redução do sangramento."
+        ],
+        [
+          "table",
+          "sangue"
+        ],
+        [
+          "h",
+          "Como usar essa diferença"
+        ],
+        [
+          "steps",
+          [
+            "Trate a origem do sangramento.",
+            "Use a tabela de hemostasia para o efeito de reduzir a perda de sangue.",
+            "Use a tabela de regeneração para apoiar a recuperação do sangue perdido e acompanhe o estado do personagem."
+          ]
+        ],
+        [
+          "note",
+          "Erytromixelin aparece nas duas tabelas porque possui dois efeitos documentados. Isso não é uma orientação para aplicar duas doses em sequência."
+        ]
+      ]
+    },
+    {
+      "title": "Resfriado, gripe e pneumonia",
+      "kicker": "DOENÇAS / EXPOSIÇÃO AO FRIO",
+      "blocks": [
+        [
+          "p",
+          "Frio prolongado pode causar resfriado ou gripe. Sem tratamento, o quadro pode evoluir para pneumonia, que reduz a saúde lentamente."
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Reduza a exposição ao frio e procure um local aquecido.",
+            "Confira a evolução da doença. Para o tratamento descrito, use medicamento de nível correspondente ou superior.",
+            "Acompanhe a recuperação. A documentação admite mais de uma dose ao longo do tratamento, mas não determina aqui um intervalo universal para repetir ou combinar itens."
+          ]
+        ],
+        [
+          "table",
+          "resfriado"
+        ],
+        [
+          "p",
+          "A prevenção disponível nesta documentação é a vacina Vaxicam: 14.400 s, ou 4 h. Vacina e tratamento são funções distintas."
+        ],
+        [
+          "note",
+          "Esta é a tabela de efeitos do mod. Os nomes e níveis são dados do jogo; não substitua seus valores por uma classificação de medicamentos do mundo real."
+        ]
+      ]
+    },
+    {
+      "title": "Intoxicação alimentar",
+      "kicker": "DOENÇAS / ALIMENTOS, ÁGUA E INGESTÃO",
+      "blocks": [
+        [
+          "h",
+          "Causas e consequências"
+        ],
+        [
+          "p",
+          "Pode ocorrer após comida estragada ou mal cozida, frutas podres, cogumelos venenosos, água suja ou ingestão de substâncias como gasolina. Náusea e vômito podem levar à desidratação e à perda de saúde."
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Interrompa o consumo da fonte suspeita.",
+            "Acompanhe a hidratação e os sintomas. A documentação do mod também orienta beber água no tratamento; água suja aparece entre as causas do problema.",
+            "Consulte o tratamento específico abaixo, observando nível, forma e valor de overdose."
+          ]
+        ],
+        [
+          "table",
+          "alimentar"
+        ],
+        [
+          "note",
+          "Zivirol é o tratamento listado para o vírus zumbi. Para intoxicação alimentar, consulte os itens específicos desta tabela."
+        ]
+      ]
+    },
+    {
+      "title": "Intoxicação química",
+      "kicker": "DOENÇAS / GASES TÓXICOS",
+      "blocks": [
+        [
+          "h",
+          "Como reconhecer o contexto"
+        ],
+        [
+          "p",
+          "É associada à inalação de gases tóxicos. Pode começar com tosse, evoluir para náusea e vômito e provocar perda severa de saúde."
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Saia da exposição ao gás e procure uma área segura.",
+            "Não trate o caso como intoxicação alimentar apenas porque há vômito: a origem por inalação de gás é diferente.",
+            "Consulte os medicamentos próprios para intoxicação química e acompanhe a evolução do personagem."
+          ]
+        ],
+        [
+          "table",
+          "quimica"
+        ],
+        [
+          "h",
+          "O que conferir no item"
+        ],
+        [
+          "p",
+          "Neirocetal é apresentado como ampola; precisa de seringa. AntiChem é injetor. O nome e o formato são parte da escolha, além do nível e da duração."
+        ],
+        [
+          "note",
+          "Vômito pode ocorrer tanto na intoxicação alimentar quanto na química. A exposição a gás e a ingestão de alimento suspeito são contextos diferentes para reconhecer o problema."
+        ]
+      ]
+    },
+    {
+      "title": "Vírus zumbi",
+      "kicker": "INFECÇÕES / CONTATO COM ZUMBIS",
+      "blocks": [
+        [
+          "p",
+          "A transmissão descrita ocorre por gotículas e fluidos corporais. Existe pequena chance durante combate próximo, com risco maior quando o zumbi causa ferimentos. Máscaras e armaduras podem reduzir esse risco."
+        ],
+        [
+          "h",
+          "Tempo para agir"
+        ],
+        [
+          "p",
+          "A documentação descreve incubação longa, com mais de uma hora para procurar o antídoto. Esse intervalo é referência do material, não uma garantia para ignorar os sintomas ou uma contagem testada no servidor. No estágio terminal, a saúde passa a cair rapidamente."
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Após uma exposição suspeita, acompanhe o personagem e procure o tratamento específico.",
+            "Use a forma de Zivirol disponível conforme a tabela; ampola e injetor têm tempos e valores de overdose diferentes.",
+            "Para prevenção antes da exposição, consulte a vacina Zerivax."
+          ]
+        ],
+        [
+          "table",
+          "virus"
+        ],
+        [
+          "h",
+          "Prevenção e tratamento"
+        ],
+        [
+          "p",
+          "Zivirol é o tratamento listado. Zerivax é a vacina. Não troque as funções apenas porque os nomes começam de forma parecida."
+        ],
+        [
+          "note",
+          "Após ferimentos causados por zumbis, também há risco de contaminação da ferida. O tratamento do vírus zumbi e o de sepse estão em capítulos diferentes."
+        ]
+      ]
+    },
+    {
+      "title": "Sepse",
+      "kicker": "INFECÇÕES / CONTAMINAÇÃO DA FERIDA",
+      "blocks": [
+        [
+          "p",
+          "Pode surgir quando uma infecção entra numa ferida aberta, como após arranhões de zumbis, facadas ou tiros. O risco aumenta ao manipular o ferimento com mãos sujas. Sem tratamento, a saúde pode piorar com o tempo."
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Cuide da higiene das mãos e dos materiais usados na ferida.",
+            "Se houver cirurgia, mantenha o cuidado posterior com as suturas.",
+            "Consulte os tratamentos de sepse abaixo. Não use automaticamente a tabela de pneumonia ou do vírus zumbi."
+          ]
+        ],
+        [
+          "table",
+          "sepse"
+        ],
+        [
+          "h",
+          "O tempo depende do efeito"
+        ],
+        [
+          "p",
+          "Amoxiclav em injetor aparece com 300 s para sepse e 1.800 s para resfriado/pneumonia. Topoisomerase em injetor aparece com 600 s para sepse e 900 s para resfriado/pneumonia. Os valores diferentes foram preservados."
+        ],
+        [
+          "note",
+          "Higiene da ferida, tratamento da infecção e controle da perda de sangue são cuidados diferentes. Confira o que continua afetando o personagem após cada procedimento."
+        ]
+      ]
+    },
+    {
+      "title": "Raiva",
+      "kicker": "INFECÇÕES / MORDIDA DE ANIMAL",
+      "blocks": [
+        [
+          "p",
+          "É transmitida por mordidas de animais infectados, como lobos. A progressão é gradual, e os primeiros sinais podem ser leves."
+        ],
+        [
+          "h",
+          "Progressão descrita"
+        ],
+        [
+          "bullets",
+          [
+            "Estágio inicial: fraqueza e alterações leves.",
+            "Segundo estágio: náusea e vômito, que podem impedir comer ou beber.",
+            "Terceiro estágio: febre intensa, perda rápida de saúde e exaustão."
+          ]
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Considere a mordida e a evolução dos sinais ao avaliar o problema.",
+            "Procure o tratamento específico sem esperar o quadro se tornar crítico.",
+            "Para prevenção, consulte Rabivax antes da exposição."
+          ]
+        ],
+        [
+          "table",
+          "raiva"
+        ],
+        [
+          "note",
+          "Rabivax é vacina, não um dos medicamentos de tratamento da tabela. O traço de nível na fonte foi apresentado como “Não se aplica”, sem inventar um nível para a vacina."
+        ]
+      ]
+    },
+    {
+      "title": "Dor",
+      "kicker": "SINTOMAS / ALÍVIO E CAUSA DO TRAUMA",
+      "blocks": [
+        [
+          "p",
+          "A intensidade da dor depende da gravidade do trauma. Analgésicos de nível correspondente ou superior reduzem os sintomas. Aliviar a dor não elimina, por si só, um sangramento, uma lesão interna ou uma infecção."
+        ],
+        [
+          "table",
+          "dor"
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Identifique o trauma ou condição que acompanha a dor e trate sua causa.",
+            "Escolha o analgésico pela forma e pelo nível do efeito de dor.",
+            "Observe a resposta e o risco de overdose ao usar outros medicamentos."
+          ]
+        ],
+        [
+          "note",
+          "Ibuprofeno: nível 1 e 600 s para dor, mas nível 2 e 300 s na tabela de resfriado. Nurofen: nível 1 e 350 s para dor; nível 2 e 300 s para resfriado. Não unifique esses valores em uma tabela genérica."
+        ]
+      ]
+    },
+    {
+      "title": "Overdose",
+      "kicker": "SINTOMAS / EXCESSO DE MEDICAMENTOS",
+      "blocks": [
+        [
+          "p",
+          "A overdose ocorre por excesso de medicamentos ou substâncias tóxicas. A sobrecarga diminui gradualmente conforme as toxinas são eliminadas, mas o quadro pode progredir e comprometer a sobrevivência do personagem."
+        ],
+        [
+          "h",
+          "Os três estágios"
+        ],
+        [
+          "bullets",
+          [
+            "Primeiro: náusea e alucinações.",
+            "Segundo: perda de consciência.",
+            "Terceiro: deterioração crítica da saúde, com risco de morte."
+          ]
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Considere o que o personagem tomou ao avaliar náusea, alucinação ou perda de consciência.",
+            "Evite acrescentar novas doses ou combinações sem necessidade.",
+            "Consulte o tratamento documentado com água e acompanhe a evolução."
+          ]
+        ],
+        [
+          "table",
+          "overdose"
+        ],
+        [
+          "h",
+          "Como prevenir"
+        ],
+        [
+          "p",
+          "Confira o valor de overdose de cada item antes de combiná-lo com outros. O número é um parâmetro do mod, não um número permitido de doses. Os valores de água e pomadas listadas como 0,0 não autorizam extrapolar esse comportamento para outros itens."
+        ],
+        [
+          "note",
+          "Os 300 s listados para água não são uma promessa de recuperação total em cinco minutos. As fontes não fornecem aqui uma fórmula universal de dose, limite ou intervalo seguro."
+        ]
+      ]
+    },
+    {
+      "title": "Sono e energéticos",
+      "kicker": "RECUPERAÇÃO / EVITE A EXAUSTÃO",
+      "blocks": [
+        [
+          "h",
+          "Sinais de sono"
+        ],
+        [
+          "p",
+          "Com o indicador amarelo, surgem bocejos e piora da visão. No vermelho, o personagem pode perder a consciência por exaustão."
+        ],
+        [
+          "h",
+          "Como descansar"
+        ],
+        [
+          "steps",
+          [
+            "Procure um lugar quente: perto de uma fogueira, dentro de casa, barraca ou saco de dormir.",
+            "Verifique frio, fome e doenças. Não é possível dormir congelando, com fome ou com doença grave de estágio 2 ou superior.",
+            "Use o gesto de deitar para iniciar o sono. Ficar apenas de bruços para se movimentar não é o mesmo gesto. No saco de dormir, a ação de uso inicia a postura deitada. Consulte o menu de gestos ou as ações do item; o atalho depende dos seus controles.",
+            "Acompanhe a recuperação. A documentação descreve recuperação rápida de saúde e sangue durante o sono, além de chance de recuperação de doença leve, como gripe de estágio 1."
+          ]
+        ],
+        [
+          "h",
+          "Energéticos"
+        ],
+        [
+          "p",
+          "São itens de recuperação do estado de sono, não medicamentos tradicionais para uma infecção. A potência abaixo corresponde ao efeito de recuperação, e não ao nível de uma doença."
+        ],
+        [
+          "table",
+          "sono"
+        ],
+        [
+          "p",
+          "O código oficial identifica o tempo como valor por 1 ml consumido. Por isso, 1,0 s não significa que uma lata inteira tenha somente um segundo de efeito. O efeito total depende do volume consumido e das regras da versão em uso."
+        ],
+        [
+          "note",
+          "O energético não resolve automaticamente os motivos que impedem o sono, como frio, fome ou doença grave."
+        ]
+      ]
+    },
+    {
+      "title": "Saúde mental",
+      "kicker": "ESTADO DO PERSONAGEM / ESTRESSE E ALUCINAÇÕES",
+      "blocks": [
+        [
+          "p",
+          "Estresse extremo, ataques de zumbis, exposição prolongada a zonas PSI e consumo de carne humana podem prejudicar a saúde mental. Os efeitos incluem pânico, desorientação e alucinações."
+        ],
+        [
+          "h",
+          "O que fazer"
+        ],
+        [
+          "steps",
+          [
+            "Identifique e reduza a exposição ao fator de estresse, quando possível.",
+            "Consulte os antidepressivos listados para estabilizar o estado mental.",
+            "Acompanhe a melhora sem esquecer o risco de overdose e outros problemas que possam causar sintomas parecidos."
+          ]
+        ],
+        [
+          "table",
+          "mental"
+        ],
+        [
+          "h",
+          "Atenção ao contexto"
+        ],
+        [
+          "p",
+          "Alucinações também aparecem no primeiro estágio de overdose. Por isso, o sintoma isolado não determina automaticamente que um antidepressivo seja a solução. Considere a exposição à zona PSI e os medicamentos usados."
+        ],
+        [
+          "note",
+          "Saúde mental e sono são sistemas diferentes. Um energético não deve ser apresentado como tratamento da saúde mental."
+        ]
+      ]
+    },
+    {
+      "title": "Zona psíquica: PSI",
+      "kicker": "PROTEÇÃO / SAÚDE MENTAL E EXPOSIÇÃO",
+      "blocks": [
+        [
+          "p",
+          "A zona PSI causa efeitos psicoativos. Quanto mais perto do centro, maior a intensidade. A saúde mental diminui, e podem surgir pânico, alucinações e perda de controle do personagem."
+        ],
+        [
+          "h",
+          "O que acontece no limite"
+        ],
+        [
+          "p",
+          "Quando a saúde mental chega a zero, o personagem pode realizar ações imprevisíveis que resultam em morte. Acompanhar esse estado faz parte da sobrevivência na zona."
+        ],
+        [
+          "h",
+          "Como se preparar e agir"
+        ],
+        [
+          "steps",
+          [
+            "Prepare a proteção antes de entrar.",
+            "Use o capacete PSI, quando disponível, e consulte os antidepressivos para estabilizar a saúde mental.",
+            "Acompanhe os efeitos durante a exposição. Se o estado piorar, reduza a exposição; aproximar-se do centro aumenta o efeito.",
+            "Cuide da recuperação do estado mental ao sair."
+          ]
+        ],
+        [
+          "table",
+          "psi"
+        ],
+        [
+          "p",
+          "A proteção padrão documentada é de 95%. Não é proteção total. Os valores e a intensidade da zona podem variar com a configuração do servidor."
+        ],
+        [
+          "note",
+          "O capacete reduz a exposição psíquica; os antidepressivos ajudam a estabilizar a mente. Nenhum deles deve ser interpretado como garantia de poder permanecer indefinidamente na zona."
+        ]
+      ]
+    },
+    {
+      "title": "Aplique o que aprendeu",
+      "kicker": "PRÁTICA / SITUAÇÕES COMUNS",
+      "blocks": [
+        [
+          "h",
+          "“Fiz curativo, mas continuo sangrando após um tiro.”"
+        ],
+        [
+          "p",
+          "O curativo pode não ter resolvido o objeto ou a lesão interna. Consulte cirurgia. O hemostático reduz a perda, enquanto o tratamento da ferida cuida da causa."
+        ],
+        [
+          "h",
+          "“A caixa do remédio tem o mesmo nome; posso usar qualquer forma?”"
+        ],
+        [
+          "p",
+          "Confira a forma. Neirox em ampola e injetor têm durações e valores de overdose diferentes. Não transfira o valor de uma forma para a outra."
+        ],
+        [
+          "h",
+          "“Estou vomitando. É sempre comida estragada?”"
+        ],
+        [
+          "p",
+          "Não. Vômito aparece na intoxicação alimentar, na química e na raiva. Considere o que comeu, a exposição a gases e mordidas de animais. Náusea também pode ocorrer por overdose."
+        ],
+        [
+          "h",
+          "“A visão piorou e comecei a bocejar.”"
+        ],
+        [
+          "p",
+          "Consulte sono. Procure um local aquecido e confira se fome, frio ou doença grave estão impedindo o descanso."
+        ],
+        [
+          "h",
+          "“Estou alucinando dentro de uma área PSI.”"
+        ],
+        [
+          "p",
+          "Consulte proteção PSI e saúde mental. Verifique também o uso recente de medicamentos, porque overdose pode causar alucinações."
+        ],
+        [
+          "h",
+          "“Usei analgésico. O problema acabou?”"
+        ],
+        [
+          "p",
+          "Aliviar a dor não garante que a lesão ou doença foi tratada. Continue acompanhando feridas, sangue, infecção, sono e saúde mental."
+        ],
+        [
+          "note",
+          "Estas situações ensinam a consultar a condição correta. Não substituem os tratamentos e parâmetros apresentados em cada capítulo."
+        ]
+      ]
+    },
+    {
+      "title": "Identificadores dos itens",
+      "kicker": "CONSULTA / NOMES PRESERVADOS",
+      "blocks": [
+        [
+          "p",
+          "Os identificadores abaixo são nomes técnicos dos itens. Eles ajudam a evitar confusão entre formas ou nomes parecidos. Não são comandos nem instruções para usar o console."
+        ],
+        [
+          "table",
+          "ids1"
+        ],
+        [
+          "p",
+          "Os nomes comuns foram traduzidos no texto: Codeine aparece como codeína; Ibuprofen, como ibuprofeno; Morphine, como morfina; Chelating Tablets, como comprimidos quelantes. Nomes de marca continuam reconhecíveis."
+        ],
+        [
+          "note",
+          "Esta relação preserva os identificadores que o PDF fornecia. Os medicamentos cujos identificadores não estavam no PDF continuam integralmente nas tabelas de tratamento, sem nomes técnicos inventados."
+        ]
+      ]
+    },
+    {
+      "title": "Identificadores: continuação",
+      "kicker": "CONSULTA / NOMES PRESERVADOS",
+      "blocks": [
+        [
+          "table",
+          "ids2"
+        ],
+        [
+          "p",
+          "As duas grafias de eritropoetina nos identificadores são diferentes na própria referência: a ampola usa TerjeAmpouleErythropoetin; o injetor usa TerjeInjectorErythropoietin. Elas foram preservadas."
+        ],
+        [
+          "p",
+          "O espaçamento indevido de “Terje Ampoule Zivirol” no PDF foi normalizado para TerjeAmpouleZivirol, conforme a identificação do item na referência oficial."
+        ]
+      ]
+    },
+    {
+      "title": "Fontes e notas de edição",
+      "kicker": "REFERÊNCIAS / EDIÇÃO DE 05.11.2026",
+      "blocks": [
+        [
+          "h",
+          "Base principal"
+        ],
+        [
+          "p",
+          "PDF fornecido pela usuária: TerjeMedicine_Guia_PTBR.docx (1).pdf, sete páginas. Todos os temas, medicamentos e parâmetros úteis foram contemplados, com reorganização das linhas deslocadas."
+        ],
+        [
+          "h",
+          "Conferência com a fonte do mod"
+        ],
+        [
+          "p",
+          "TerjeMedicine, projeto TerjeMods, de Terje Bruoygard. Documentação consultada em 05/11/2026. As correções e os acréscimos foram identificados no registro de revisão que acompanha o material editável."
+        ],
+        [
+          "link",
+          [
+            "Documentação de medicina do projeto",
+            "https://github.com/TerjeBruoygard/TerjeMods/blob/master/WIKI/en/Medicine/README.md"
+          ]
+        ],
+        [
+          "link",
+          [
+            "Parâmetros dos energéticos",
+            "https://github.com/TerjeBruoygard/TerjeMods/blob/master/TerjeMedicine/Drinks/config.cpp"
+          ]
+        ],
+        [
+          "link",
+          [
+            "Receita de enchimento da seringa",
+            "https://github.com/TerjeBruoygard/TerjeMods/blob/master/TerjeMedicine/Scripts/4_World/Classes/Recipes/TerjeSyringeFill.c"
+          ]
+        ],
+        [
+          "link",
+          [
+            "Ação de uso do saco de dormir",
+            "https://github.com/TerjeBruoygard/TerjeMods/blob/master/TerjeMedicine/Scripts/4_World/Classes/UserActionsComponent/Actions/ActionUseTerjeSleepingBag.c"
+          ]
+        ],
+        [
+          "h",
+          "O que foi corrigido ou esclarecido"
+        ],
+        [
+          "bullets",
+          [
+            "Zivirol e Zerivax reunidos em vírus zumbi; não apresentados como tratamento de sepse ou intoxicação alimentar.",
+            "Topoisomerase mantida em sepse, com os 600 s que continuavam na página seguinte do original.",
+            "Tempos diferentes por efeito preservados, como Amoxiclav, Topoisomerase, ibuprofeno e Nurofen.",
+            "Tempos dos energéticos identificados por mililitro consumido.",
+            "Incluídos o uso de seringa e os cuidados com suturas; as fontes consultadas não são uma validação do servidor."
+          ]
+        ],
+        [
+          "h",
+          "Créditos"
+        ],
+        [
+          "p",
+          "Mod original e documentação: Terje Bruoygard / TerjeMods. Adaptação didática em português e organização visual para a comunidade Black Bear. O projeto informa licença Creative Commons Atribuição-NãoComercial 4.0 Internacional; esta é uma adaptação, sem vínculo de aprovação pelo autor do mod."
+        ],
+        [
+          "link",
+          [
+            "Licença indicada pelo projeto",
+            "https://github.com/TerjeBruoygard/TerjeMods/blob/master/LICENSE.md"
+          ]
+        ]
+      ]
+    }
+  ],
+  "tables": {
+    "vacinas": {
+      "headers": [
+        "Vacina",
+        "Proteção",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Vaxicam",
+          "Resfriado / gripe",
+          "14.400 s (4 h)",
+          "0,8"
+        ],
+        [
+          "Zerivax",
+          "Vírus zumbi",
+          "7.200 s (2 h)",
+          "1,5"
+        ],
+        [
+          "Rabivax",
+          "Raiva",
+          "14.400 s (4 h)",
+          "1,3"
+        ]
+      ],
+      "source": "PDF p. 1; wiki oficial: vacinas e doenças"
+    },
+    "desinfeccao": {
+      "headers": [
+        "Produto",
+        "Identificador do item",
+        "Uso"
+      ],
+      "rows": [
+        [
+          "Tintura alcoólica",
+          "DisinfectantAlcohol",
+          "Desinfecção"
+        ],
+        [
+          "Spray desinfetante",
+          "DisinfectantSpray",
+          "Desinfecção"
+        ]
+      ],
+      "source": "PDF p. 1"
+    },
+    "hematomas": {
+      "headers": [
+        "Pomada",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Viprosal",
+          "300 s",
+          "0,0"
+        ],
+        [
+          "Capsicum",
+          "400 s",
+          "0,0"
+        ],
+        [
+          "Finalgon",
+          "600 s",
+          "0,0"
+        ]
+      ],
+      "source": "PDF p. 1"
+    },
+    "concussao": {
+      "headers": [
+        "Medicamento",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Noopept",
+          "Comprimido",
+          "380 s",
+          "0,35"
+        ],
+        [
+          "Neirox",
+          "Ampola",
+          "600 s",
+          "0,6"
+        ],
+        [
+          "Neirox",
+          "Injetor",
+          "500 s",
+          "0,3"
+        ]
+      ],
+      "source": "PDF p. 2"
+    },
+    "cirurgia": {
+      "headers": [
+        "Ferramenta ou kit",
+        "Volume",
+        "Órgão interno",
+        "Bala",
+        "Perfuração"
+      ],
+      "rows": [
+        [
+          "Instrumento cirúrgico cerâmico",
+          "1",
+          "5% / 90 s",
+          "20% / 40 s",
+          "40% / 30 s"
+        ],
+        [
+          "Instrumento cirúrgico branco",
+          "1",
+          "5% / 90 s",
+          "20% / 40 s",
+          "40% / 30 s"
+        ],
+        [
+          "Kit cirúrgico de campo",
+          "5",
+          "20% / 40 s",
+          "50% / 25 s",
+          "70% / 20 s"
+        ],
+        [
+          "IFAK",
+          "10",
+          "30% / 40 s",
+          "60% / 30 s",
+          "80% / 20 s"
+        ],
+        [
+          "AFAK",
+          "20",
+          "30% / 40 s",
+          "60% / 30 s",
+          "80% / 20 s"
+        ]
+      ],
+      "source": "PDF pp. 1-2; coeficientes de eficácia convertidos em porcentagens"
+    },
+    "hemostasia": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Vikasol",
+          "1",
+          "Comprimido",
+          "300 s",
+          "0,15"
+        ],
+        [
+          "Erytromixelin",
+          "3",
+          "Injetor",
+          "300 s",
+          "0,32"
+        ]
+      ],
+      "source": "PDF p. 2"
+    },
+    "sangue": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Irovit",
+          "1",
+          "Comprimido",
+          "120 s",
+          "0,3"
+        ],
+        [
+          "Sulfato de magnésio",
+          "1",
+          "Comprimido",
+          "120 s",
+          "0,3"
+        ],
+        [
+          "Eritropoetina",
+          "1",
+          "Ampola",
+          "600 s",
+          "0,4"
+        ],
+        [
+          "Eritropoetina",
+          "1",
+          "Injetor",
+          "900 s",
+          "0,4"
+        ],
+        [
+          "Erytromixelin",
+          "2",
+          "Injetor",
+          "300 s",
+          "0,32"
+        ]
+      ],
+      "source": "PDF p. 2"
+    },
+    "resfriado": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Tetraciclina",
+          "1",
+          "Comprimido",
+          "300 s",
+          "0,45"
+        ],
+        [
+          "Paracetamol",
+          "1",
+          "Comprimido",
+          "200 s",
+          "0,45"
+        ],
+        [
+          "Amibaktam",
+          "1",
+          "Comprimido",
+          "60 s",
+          "0,05"
+        ],
+        [
+          "Ibuprofeno",
+          "2",
+          "Comprimido",
+          "300 s",
+          "0,35"
+        ],
+        [
+          "Nurofen",
+          "2",
+          "Comprimido",
+          "300 s",
+          "0,52"
+        ],
+        [
+          "Amoxiclav",
+          "2",
+          "Comprimido",
+          "1.200 s",
+          "0,75"
+        ],
+        [
+          "Piperacilina",
+          "2",
+          "Comprimido",
+          "1.100 s",
+          "0,45"
+        ],
+        [
+          "Ketarol",
+          "2",
+          "Ampola",
+          "1.200 s",
+          "0,5"
+        ],
+        [
+          "Amoxivan",
+          "2",
+          "Ampola",
+          "900 s",
+          "0,3"
+        ],
+        [
+          "Topoisomerase",
+          "3",
+          "Injetor",
+          "900 s",
+          "0,65"
+        ],
+        [
+          "Imipenem",
+          "3",
+          "Ampola",
+          "900 s",
+          "0,7"
+        ],
+        [
+          "Flemoclav",
+          "3",
+          "Ampola",
+          "1.200 s",
+          "0,8"
+        ],
+        [
+          "Amoxiclav",
+          "3",
+          "Injetor",
+          "1.800 s",
+          "0,6"
+        ]
+      ],
+      "source": "PDF p. 3"
+    },
+    "alimentar": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Carvão",
+          "1",
+          "Comprimido",
+          "300 s",
+          "0,01"
+        ],
+        [
+          "Polysorb",
+          "1",
+          "Comprimido",
+          "300 s",
+          "0,05"
+        ],
+        [
+          "Phthalazole",
+          "1",
+          "Comprimido",
+          "1.200 s",
+          "0,25"
+        ],
+        [
+          "Mesalazine",
+          "2",
+          "Comprimido",
+          "600 s",
+          "0,35"
+        ],
+        [
+          "Comprimidos quelantes",
+          "2",
+          "Comprimido",
+          "600 s",
+          "0,6"
+        ],
+        [
+          "Metoclopramid",
+          "2",
+          "Ampola",
+          "1.200 s",
+          "0,4"
+        ],
+        [
+          "Heptral",
+          "3",
+          "Ampola",
+          "600 s",
+          "0,6"
+        ],
+        [
+          "Stomaproxidal",
+          "3",
+          "Injetor",
+          "900 s",
+          "0,68"
+        ]
+      ],
+      "source": "PDF p. 4; linha de Zivirol deslocada no original foi classificada em vírus zumbi"
+    },
+    "quimica": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Rombiopental",
+          "1",
+          "Comprimido",
+          "30 s",
+          "0,15"
+        ],
+        [
+          "Neirocetal",
+          "2",
+          "Ampola",
+          "500 s",
+          "1,25"
+        ],
+        [
+          "AntiChem",
+          "3",
+          "Injetor",
+          "180 s",
+          "1,1"
+        ]
+      ],
+      "source": "PDF p. 4"
+    },
+    "virus": {
+      "headers": [
+        "Item",
+        "Função",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Zivirol",
+          "Tratamento",
+          "Ampola",
+          "1.000 s",
+          "2,35"
+        ],
+        [
+          "Zivirol",
+          "Tratamento",
+          "Injetor",
+          "1.200 s",
+          "2,5"
+        ],
+        [
+          "Zerivax",
+          "Prevenção",
+          "Ampola",
+          "7.200 s",
+          "1,5"
+        ]
+      ],
+      "source": "PDF pp. 3-4; agrupamento conferido na wiki oficial"
+    },
+    "sepse": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Flemoclav",
+          "3",
+          "Ampola",
+          "1.200 s",
+          "0,8"
+        ],
+        [
+          "Imipenem",
+          "3",
+          "Ampola",
+          "900 s",
+          "0,7"
+        ],
+        [
+          "Amoxiclav",
+          "3",
+          "Injetor",
+          "300 s",
+          "0,6"
+        ],
+        [
+          "Topoisomerase",
+          "3",
+          "Injetor",
+          "600 s",
+          "0,65"
+        ]
+      ],
+      "source": "PDF pp. 4-5; excluída associação indevida de Zivirol/Zerivax, preservados em vírus zumbi"
+    },
+    "raiva": {
+      "headers": [
+        "Item",
+        "Nível",
+        "Forma / função",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Rifampicin",
+          "3",
+          "Ampola",
+          "300 s",
+          "1,35"
+        ],
+        [
+          "Rabinoline",
+          "2",
+          "Ampola",
+          "600 s",
+          "0,8"
+        ],
+        [
+          "Rabinucoline",
+          "3",
+          "Injetor",
+          "900 s",
+          "1,46"
+        ],
+        [
+          "Rabivax",
+          "Não se aplica",
+          "Ampola / vacina",
+          "14.400 s",
+          "1,3"
+        ]
+      ],
+      "source": "PDF p. 5"
+    },
+    "dor": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Codeína",
+          "1",
+          "Comprimido",
+          "300 s",
+          "0,2"
+        ],
+        [
+          "Analgin",
+          "1",
+          "Comprimido",
+          "500 s",
+          "0,15"
+        ],
+        [
+          "Nimesulide",
+          "1",
+          "Comprimido",
+          "600 s",
+          "0,25"
+        ],
+        [
+          "Paracetamol",
+          "1",
+          "Comprimido",
+          "200 s",
+          "0,45"
+        ],
+        [
+          "Ibuprofeno",
+          "1",
+          "Comprimido",
+          "600 s",
+          "0,35"
+        ],
+        [
+          "Nurofen",
+          "1",
+          "Comprimido",
+          "350 s",
+          "0,52"
+        ],
+        [
+          "Noopept",
+          "1",
+          "Comprimido",
+          "380 s",
+          "0,35"
+        ],
+        [
+          "Ketarol",
+          "1",
+          "Ampola",
+          "1.200 s",
+          "0,5"
+        ],
+        [
+          "Novacaine",
+          "2",
+          "Ampola",
+          "1.200 s",
+          "0,4"
+        ],
+        [
+          "Morphinocin",
+          "3",
+          "Ampola",
+          "850 s",
+          "0,52"
+        ],
+        [
+          "Hexobarbital",
+          "3",
+          "Ampola",
+          "900 s",
+          "0,65"
+        ],
+        [
+          "Reanimatal",
+          "3",
+          "Injetor",
+          "240 s",
+          "1,85"
+        ],
+        [
+          "Propital",
+          "2",
+          "Injetor",
+          "180 s",
+          "0,75"
+        ],
+        [
+          "Morfina",
+          "3",
+          "Injetor",
+          "300 s",
+          "0,75"
+        ],
+        [
+          "Promidol",
+          "3",
+          "Injetor",
+          "600 s",
+          "0,45"
+        ]
+      ],
+      "source": "PDF p. 6; nomes próprios preservados, nomes comuns traduzidos"
+    },
+    "overdose": {
+      "headers": [
+        "Tratamento",
+        "Item",
+        "Duração indicada",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Água",
+          "WaterBottle",
+          "300 s",
+          "0,0"
+        ]
+      ],
+      "source": "PDF p. 6"
+    },
+    "sono": {
+      "headers": [
+        "Energético",
+        "Potência indicada",
+        "Tempo por 1 ml"
+      ],
+      "rows": [
+        [
+          "MadBull",
+          "8",
+          "1,0 s"
+        ],
+        [
+          "Gang",
+          "6",
+          "1,0 s"
+        ],
+        [
+          "Yaguar",
+          "10",
+          "1,0 s"
+        ],
+        [
+          "PrayBoy",
+          "4",
+          "1,0 s"
+        ],
+        [
+          "6Energy",
+          "8",
+          "0,8 s"
+        ]
+      ],
+      "source": "PDF p. 6; unidade por ml conferida em TerjeMedicine/Drinks/config.cpp"
+    },
+    "mental": {
+      "headers": [
+        "Medicamento",
+        "Nível",
+        "Forma",
+        "Duração",
+        "Overdose"
+      ],
+      "rows": [
+        [
+          "Adepress",
+          "1",
+          "Comprimido",
+          "150 s",
+          "0,2"
+        ],
+        [
+          "Agteminol",
+          "1",
+          "Comprimido",
+          "120 s",
+          "0,2"
+        ],
+        [
+          "Venlafaxine",
+          "1",
+          "Comprimido",
+          "250 s",
+          "0,3"
+        ],
+        [
+          "Actaparoxetine",
+          "2",
+          "Ampola",
+          "400 s",
+          "0,4"
+        ],
+        [
+          "Amitriptyline",
+          "3",
+          "Ampola",
+          "600 s",
+          "0,4"
+        ],
+        [
+          "Metralindole",
+          "2",
+          "Ampola",
+          "300 s",
+          "0,1"
+        ],
+        [
+          "Amfitalicyne",
+          "3",
+          "Injetor",
+          "520 s",
+          "0,6"
+        ]
+      ],
+      "source": "PDF p. 7"
+    },
+    "psi": {
+      "headers": [
+        "Proteção",
+        "Identificador",
+        "Proteção padrão"
+      ],
+      "rows": [
+        [
+          "Capacete PSI",
+          "TerjeHeadgearPsiHelm",
+          "95%"
+        ]
+      ],
+      "source": "PDF p. 7"
+    },
+    "ids1": {
+      "headers": [
+        "Nome usado no guia",
+        "Forma",
+        "Identificador"
+      ],
+      "rows": [
+        [
+          "Vaxicam",
+          "Ampola",
+          "TerjeAmpouleVaxicam"
+        ],
+        [
+          "Zerivax",
+          "Ampola",
+          "TerjeAmpouleZerivax"
+        ],
+        [
+          "Rabivax",
+          "Ampola",
+          "TerjeAmpouleRabivax"
+        ],
+        [
+          "Tintura alcoólica",
+          "Desinfetante",
+          "DisinfectantAlcohol"
+        ],
+        [
+          "Spray desinfetante",
+          "Desinfetante",
+          "DisinfectantSpray"
+        ],
+        [
+          "Viprosal",
+          "Pomada",
+          "TerjeSalveViprosal"
+        ],
+        [
+          "Capsicum",
+          "Pomada",
+          "TerjeSalveCapsicum"
+        ],
+        [
+          "Finalgon",
+          "Pomada",
+          "TerjeSalveFinalgon"
+        ],
+        [
+          "Noopept",
+          "Comprimido",
+          "TerjePillsNoopept"
+        ],
+        [
+          "Neirox",
+          "Ampola",
+          "TerjeAmpouleNeirox"
+        ],
+        [
+          "Neirox",
+          "Injetor",
+          "TerjeInjectorNeirox"
+        ],
+        [
+          "Vikasol",
+          "Comprimido",
+          "TerjePillsVikasol"
+        ],
+        [
+          "Erytromixelin",
+          "Injetor",
+          "TerjeInjectorErytromixelin"
+        ],
+        [
+          "Irovit",
+          "Comprimido",
+          "TerjePillsIrovit"
+        ]
+      ],
+      "source": "Identificadores presentes no PDF fornecido; grafia técnica preservada"
+    },
+    "ids2": {
+      "headers": [
+        "Nome usado no guia",
+        "Forma",
+        "Identificador"
+      ],
+      "rows": [
+        [
+          "Sulfato de magnésio",
+          "Comprimido",
+          "TerjePillsMagnesiumSulfate"
+        ],
+        [
+          "Eritropoetina",
+          "Ampola",
+          "TerjeAmpouleErythropoetin"
+        ],
+        [
+          "Eritropoetina",
+          "Injetor",
+          "TerjeInjectorErythropoietin"
+        ],
+        [
+          "Zivirol",
+          "Ampola",
+          "TerjeAmpouleZivirol"
+        ],
+        [
+          "Zivirol",
+          "Injetor",
+          "TerjeInjectorZivirol"
+        ],
+        [
+          "Água",
+          "Garrafa",
+          "WaterBottle"
+        ],
+        [
+          "MadBull",
+          "Energético",
+          "TerjeDrinkMadBull"
+        ],
+        [
+          "Gang",
+          "Energético",
+          "TerjeDrinkGang"
+        ],
+        [
+          "Yaguar",
+          "Energético",
+          "TerjeDrinkYaguar"
+        ],
+        [
+          "PrayBoy",
+          "Energético",
+          "TerjeDrinkPrayboy"
+        ],
+        [
+          "6Energy",
+          "Energético",
+          "TerjeDrink6Energy"
+        ],
+        [
+          "Capacete PSI",
+          "Equipamento",
+          "TerjeHeadgearPsiHelm"
+        ]
+      ],
+      "source": "Identificadores presentes no PDF fornecido; grafia técnica preservada"
+    }
+  }
+}

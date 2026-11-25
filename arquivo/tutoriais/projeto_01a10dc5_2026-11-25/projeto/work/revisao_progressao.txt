@@ -1,0 +1,57 @@
+[01:58:57] qmxhy2tczwfy: E eles só morrem com porrada, não morrem com tiro.
+[01:59:05] qmxhy2tczwfy: Agora eu vou mostrar os
+[01:59:12] qmxhy2tczwfy: eventos progressivos. E esses são, vamos dizer assim, os mais importantes para os jogadores, entendeu? Como é que funciona?
+[01:59:21] qmxhy2tczwfy: Evento progressivo...
+[01:59:23] qmxhy2tczwfy: É aquele evento que o jogador precisa fazer um para fazer o outro.
+[01:59:33] qmxhy2tczwfy: Atualmente no servidor existem só três.
+[01:59:39] qmxhy2tczwfy: Não, desculpa. Só existe uma linha de raciocínio. Era para existir duas, mas eu não terminei e ficou incompleta.
+[01:59:49] qmxhy2tczwfy: Então hoje existe o quartel general, que ele já começa nível 2.
+[01:59:57] qmxhy2tczwfy: E aqui ele consegue achar...
+[02:00:00] qmxhy2tczwfy [REVISAR]: Então,
+[02:00:17] qmxhy2tczwfy: eu vou mudar um pouquinho a ordem dos eventos e eu vou adicionar mais eventos nesse sentido.
+[02:00:30] qmxhy2tczwfy: Então...
+[02:00:32] qmxhy2tczwfy: Basicamente, como funcionam esses eventos. Para o primeiro evento, no caso aqui o nível 2, eu vou tentar fazer um nível 1 para o cara reconhecer uma lógica de fato.
+[02:00:50] qmxhy2tczwfy: Mas inicialmente o cara precisa de uma chave para abrir uma porta. É um keycard basicamente, não tem muito segredo.
+[02:00:59] qmxhy2tczwfy: E nessa porta ele consegue a chave para a próxima.
+[02:01:04] qmxhy2tczwfy: E é basicamente isso o evento. Ele vai vir aqui, vai ter bot, vai ter as defesas, não sei o que. Entrar, pegar o loot, sair e ir para o próximo, certo?
+[02:01:16] qmxhy2tczwfy: O
+[02:01:18] qmxhy2tczwfy: quartel-general já é antigo, todo mundo já conhece.
+[02:01:25] qmxhy2tczwfy: Essa facção antes se chamava saqueadores, eu só troquei o nome, mas já existia.
+[02:01:34] qmxhy2tczwfy: A petroleira...
+[02:01:37] qmxhy2tczwfy: Ou petrolífera, eu não sei. Depois eu vou pesquisar. Mas fica no meio do mar. É o último evento dessa cadeia.
+[02:01:45] qmxhy2tczwfy: Então o cara faz o quartel, faz a facção. Aí nos itens que o cara consegue tem as explicaçõezinhas. Então ele vem no submarino e dá TP pra cá.
+[02:02:01] qmxhy2tczwfy: Pronto. Fechou a cadeia. Se ele quiser ele faz do zero de novo. Quartel, facção, aqui.
+[02:02:08] qmxhy2tczwfy: Eu estou adicionando mais algumas cadeias de eventos dinâmicos.
+[02:02:19] qmxhy2tczwfy: Então vai ter o patrol, o helicóptero de patrulha vai ser, provavelmente vai ser o nível 1 dessas missões. Então o que eu estou pensando em fazer?
+[02:02:29] qmxhy2tczwfy: O helicóptero de patrulha pode dropar uma chave.
+[02:02:33] qmxhy2tczwfy: Pra cadeia de eventos do quartel, ou pra cadeia de eventos militares, ou pra cadeia de eventos do bunker. Então, o start eu vou manter em um evento.
+[02:02:46] qmxhy2tczwfy: E a partir do que o cara conseguir ali, ele vai ser direcionado pra algum lugar. Beleza?
+[02:02:53] qmxhy2tczwfy: E o patrol é um evento novo. Então, poderia fazer um teaserzinho dele.
+[02:03:03] qmxhy2tczwfy: É...
+[02:03:05] qmxhy2tczwfy: Eu tô...
+[02:03:05] blacksvks: Voltei, viada. Nossa, tinha me cagado, velho. Tive que me limpar.
+[02:03:09] qmxhy2tczwfy: Ô Black, pelo menos você não fez o que eu fiz.
+[02:03:12] qmxhy2tczwfy: Eu peguei pouco papel, fui limpar a bunda, o papel rasgou e enfiei dentro do meu cu.
+[02:03:16] blacksvks: Nossa senhora. Tive que tomar um banho ali geladão, velho.
+[02:03:24] blacksvks: Ué, cara, tu não caga não, velho.
+[02:03:24] qmxhy2tczwfy: Ó, ó. Tá até com cheirinho de merda ainda.
+[02:03:28] blacksvks: Nossa senhora, nem fala isso, velho.
+[02:03:31] qmxhy2tczwfy: Bom, então o patrol vai ser tipo nível 1 e o cartão que ele conseguir, ele vai pros outros. Aí eu vou fazer uma linha militar, que aí eu adicionei um novo keycard aqui, ó, segredos militares.
+[02:03:32] .lyingfromyou [REVISAR]: Vai
+[02:03:47] qmxhy2tczwfy: O laboratório já existia, só que agora eu vou dar uma aprimorada nele, porque ninguém gostava de fazer.
+[02:03:55] qmxhy2tczwfy: Vai ter, dessa vez realmente vai ter o porta-aviões, que vai ser um dos eventos da cadeia.
+[02:04:07] qmxhy2tczwfy: Então o porta-aviões vai ser outro. E eu vou adicionar também as duas eras tóxicas, pavilovos e o navio.
+[02:04:20] qmxhy2tczwfy: Então eu vou colocar esse evento de progressão lá dentro também, que eu não fiz ainda. Então vai ter os marcadores.
+[02:04:27] qmxhy2tczwfy: O cara vai ter objetivo para fazer aqui também, para seguir para o próximo e ir em paviluvo. Porque aí eu aproveito todas as áreas do mapa.
+[02:04:39] qmxhy2tczwfy: Todas as áreas do mapa eu consigo aproveitar.
+[02:04:43] qmxhy2tczwfy: Aqui é o submarino com a cara da TP lá.
+[02:04:52] qmxhy2tczwfy: Então essas outras aqui, se eu conseguir terminar a tempo, dá para gravar.
+[02:04:57] qmxhy2tczwfy: Se eu não terminar, há tempo da abertura, tudo bem, mas a gente faz o tutorial de qualquer forma. Eu não tenho a ordem ainda, mas quando eu tiver, vocês vão ter mais informações.
+[02:05:15] qmxhy2tczwfy: Então, de evento progressivo, é isso.
+[02:05:21] qmxhy2tczwfy: Em relação a Bunker, hoje a gente tem dois. Nossa, dá uma coisa tão boa quando caga.
+[02:05:29] qmxhy2tczwfy: Bunker tem dois.
+[02:05:35] qmxhy2tczwfy: Eu pretendo encaixar eles nessa lógica de evento progressivo, tá? Não só ser um bunker, mas vai encaixar na lógica de evento progressivo.
+[02:05:50] qmxhy2tczwfy: Mas antigamente o cara tinha que pegar o cartão na zona tóxica, igual Vanilla, pra abrir o bunker.
+[02:06:02] qmxhy2tczwfy: Agora eu vou fazer diferente. Algum evento...
+[02:06:05] qmxhy2tczwfy: Dinâmico, de área tóxica, o cara ganha o cartão pra abrir o bunker e seguir a progressão. Então eu vou tentar criar pelo menos uma, duas, três ou quatro linhas de raciocínio aqui, tá?
+[02:06:21] qmxhy2tczwfy: Que aí o cara vai ter bastante coisa pra fazer.

@@ -1,0 +1,48 @@
+{
+  "module": "Sepse",
+  "date": "2026-11-05",
+  "cover": [
+    1080,
+    1080
+  ],
+  "pages": [
+    1080,
+    1350
+  ],
+  "count": 5,
+  "fonts": [
+    "Inter",
+    "Inter600",
+    "Inter800"
+  ],
+  "source_treatment_rows": [
+    [
+      "Flemoclav",
+      "3",
+      "Ampola",
+      "1.200 s",
+      "0,8"
+    ],
+    [
+      "Imipenem",
+      "3",
+      "Ampola",
+      "900 s",
+      "0,7"
+    ],
+    [
+      "Amoxiclav",
+      "3",
+      "Injetor",
+      "300 s",
+      "0,6"
+    ],
+    [
+      "Topoisomerase",
+      "3",
+      "Injetor",
+      "600 s",
+      "0,65"
+    ]
+  ]
+}

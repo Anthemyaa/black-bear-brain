@@ -1,0 +1,318 @@
+BLACK BEAR — FALAS ALINHADAS AO VÍDEO 2
+Fonte: seleção da transcrição automática existente das seis faixas individuais; não é uma nova transcrição manual.
+Vídeo: 2.mp4 | duração aproximada 00:34:46 | trecho da reunião 01:58:59 a 02:33:45.
+Conversão: horário do vídeo + 01:58:59,74 = horário aproximado da reunião.
+Os horários reconhecidos de cada fala continuam sendo referências aproximadas. Silêncios não são listados.
+qmxhy2tczwfy: apresentação principal associada contextualmente a Alan Leite, nome exibido na tela.
+Os demais nicks vêm dos FLACs. Nomes do Meet não foram usados para adivinhar todas as identidades.
+[REVISAR]: baixa confiança do reconhecimento. [INAUDÍVEL]: texto automático não confiável.
+Nomes próprios e termos podem conter erros mesmo sem marca de revisão.
+Esclarecimentos visuais: PseudoGiant; Habilitação de Caminhão; área tóxica do navio; airdrop e plataforma no mar.
+As falas reconhecidas foram preservadas; os esclarecimentos estão no relatório e no guia.
+Nas bordas do recorte, palavras com horário fora do vídeo foram retiradas quando havia alinhamento de palavras.
+
+[Vídeo 00:00:00–00:00:01 | Reunião 01:58:59] Alan / qmxhy2tczwfy: porrada, não morrem com tiro.
+[Vídeo 00:00:05–00:00:08 | Reunião 01:59:05] Alan / qmxhy2tczwfy: Agora eu vou mostrar os
+[Vídeo 00:00:12–00:00:21 | Reunião 01:59:12] Alan / qmxhy2tczwfy: eventos progressivos. E esses são, vamos dizer assim, os mais importantes para os jogadores, entendeu? Como é que funciona?
+[Vídeo 00:00:21–00:00:23 | Reunião 01:59:21] Alan / qmxhy2tczwfy: Evento progressivo...
+[Vídeo 00:00:23–00:00:28 | Reunião 01:59:23] Alan / qmxhy2tczwfy: É aquele evento que o jogador precisa fazer um para fazer o outro.
+[Vídeo 00:00:33–00:00:37 | Reunião 01:59:33] Alan / qmxhy2tczwfy: Atualmente no servidor existem só três.
+[Vídeo 00:00:40–00:00:48 | Reunião 01:59:39] Alan / qmxhy2tczwfy: Não, desculpa. Só existe uma linha de raciocínio. Era para existir duas, mas eu não terminei e ficou incompleta.
+[Vídeo 00:00:49–00:00:56 | Reunião 01:59:49] Alan / qmxhy2tczwfy: Então hoje existe o quartel general, que ele já começa nível 2.
+[Vídeo 00:00:58–00:01:00 | Reunião 01:59:57] Alan / qmxhy2tczwfy: E aqui ele consegue achar...
+[Vídeo 00:01:00–00:01:02 | Reunião 02:00:00] Alan / qmxhy2tczwfy: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:01:17–00:01:29 | Reunião 02:00:17] Alan / qmxhy2tczwfy: eu vou mudar um pouquinho a ordem dos eventos e eu vou adicionar mais eventos nesse sentido.
+[Vídeo 00:01:30–00:01:32 | Reunião 02:00:30] Alan / qmxhy2tczwfy: Então...
+[Vídeo 00:01:32–00:01:50 | Reunião 02:00:32] Alan / qmxhy2tczwfy: Basicamente, como funcionam esses eventos. Para o primeiro evento, no caso aqui o nível 2, eu vou tentar fazer um nível 1 para o cara reconhecer uma lógica de fato.
+[Vídeo 00:01:50–00:01:59 | Reunião 02:00:50] Alan / qmxhy2tczwfy: Mas inicialmente o cara precisa de uma chave para abrir uma porta. É um keycard basicamente, não tem muito segredo.
+[Vídeo 00:02:00–00:02:03 | Reunião 02:00:59] Alan / qmxhy2tczwfy: E nessa porta ele consegue a chave para a próxima.
+[Vídeo 00:02:04–00:02:14 | Reunião 02:01:04] Alan / qmxhy2tczwfy: E é basicamente isso o evento. Ele vai vir aqui, vai ter bot, vai ter as defesas, não sei o que. Entrar, pegar o loot, sair e ir para o próximo, certo?
+[Vídeo 00:02:16–00:02:16 | Reunião 02:01:16] Alan / qmxhy2tczwfy: O
+[Vídeo 00:02:19–00:02:23 | Reunião 02:01:18] Alan / qmxhy2tczwfy: quartel-general já é antigo, todo mundo já conhece.
+[Vídeo 00:02:25–00:02:33 | Reunião 02:01:25] Alan / qmxhy2tczwfy: Essa facção antes se chamava saqueadores, eu só troquei o nome, mas já existia.
+[Vídeo 00:02:35–00:02:36 | Reunião 02:01:34] Alan / qmxhy2tczwfy: A petroleira...
+[Vídeo 00:02:37–00:02:45 | Reunião 02:01:37] Alan / qmxhy2tczwfy: Ou petrolífera, eu não sei. Depois eu vou pesquisar. Mas fica no meio do mar. É o último evento dessa cadeia.
+[Vídeo 00:02:46–00:03:00 | Reunião 02:01:45] Alan / qmxhy2tczwfy: Então o cara faz o quartel, faz a facção. Aí nos itens que o cara consegue tem as explicaçõezinhas. Então ele vem no submarino e dá TP pra cá.
+[Vídeo 00:03:01–00:03:07 | Reunião 02:02:01] Alan / qmxhy2tczwfy: Pronto. Fechou a cadeia. Se ele quiser ele faz do zero de novo. Quartel, facção, aqui.
+[Vídeo 00:03:08–00:03:15 | Reunião 02:02:08] Alan / qmxhy2tczwfy: Eu estou adicionando mais algumas cadeias de eventos dinâmicos.
+[Vídeo 00:03:19–00:03:29 | Reunião 02:02:19] Alan / qmxhy2tczwfy: Então vai ter o patrol, o helicóptero de patrulha vai ser, provavelmente vai ser o nível 1 dessas missões. Então o que eu estou pensando em fazer?
+[Vídeo 00:03:29–00:03:33 | Reunião 02:02:29] Alan / qmxhy2tczwfy: O helicóptero de patrulha pode dropar uma chave.
+[Vídeo 00:03:34–00:03:46 | Reunião 02:02:33] Alan / qmxhy2tczwfy: Pra cadeia de eventos do quartel, ou pra cadeia de eventos militares, ou pra cadeia de eventos do bunker. Então, o start eu vou manter em um evento.
+[Vídeo 00:03:47–00:03:51 | Reunião 02:02:46] Alan / qmxhy2tczwfy: E a partir do que o cara conseguir ali, ele vai ser direcionado pra algum lugar. Beleza?
+[Vídeo 00:03:53–00:04:00 | Reunião 02:02:53] Alan / qmxhy2tczwfy: E o patrol é um evento novo. Então, poderia fazer um teaserzinho dele.
+[Vídeo 00:04:03–00:04:04 | Reunião 02:03:03] Alan / qmxhy2tczwfy: É...
+[Vídeo 00:04:05–00:04:06 | Reunião 02:03:05] Alan / qmxhy2tczwfy: Eu tô...
+[Vídeo 00:04:05–00:04:09 | Reunião 02:03:05] blacksvks: Voltei, viada. Nossa, tinha me cagado, velho. Tive que me limpar.
+[Vídeo 00:04:09–00:04:11 | Reunião 02:03:09] Alan / qmxhy2tczwfy: Ô Black, pelo menos você não fez o que eu fiz.
+[Vídeo 00:04:12–00:04:16 | Reunião 02:03:12] Alan / qmxhy2tczwfy: Eu peguei pouco papel, fui limpar a bunda, o papel rasgou e enfiei dentro do meu cu.
+[Vídeo 00:04:16–00:04:21 | Reunião 02:03:16] blacksvks: Nossa senhora. Tive que tomar um banho ali geladão, velho.
+[Vídeo 00:04:24–00:04:25 | Reunião 02:03:24] blacksvks: Ué, cara, tu não caga não, velho.
+[Vídeo 00:04:24–00:04:27 | Reunião 02:03:24] Alan / qmxhy2tczwfy: Ó, ó. Tá até com cheirinho de merda ainda.
+[Vídeo 00:04:28–00:04:29 | Reunião 02:03:28] blacksvks: Nossa senhora, nem fala isso, velho.
+[Vídeo 00:04:32–00:04:45 | Reunião 02:03:31] Alan / qmxhy2tczwfy: Bom, então o patrol vai ser tipo nível 1 e o cartão que ele conseguir, ele vai pros outros. Aí eu vou fazer uma linha militar, que aí eu adicionei um novo keycard aqui, ó, segredos militares.
+[Vídeo 00:04:32–00:04:33 | Reunião 02:03:32] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:04:48–00:04:54 | Reunião 02:03:47] Alan / qmxhy2tczwfy: O laboratório já existia, só que agora eu vou dar uma aprimorada nele, porque ninguém gostava de fazer.
+[Vídeo 00:04:56–00:05:06 | Reunião 02:03:55] Alan / qmxhy2tczwfy: Vai ter, dessa vez realmente vai ter o porta-aviões, que vai ser um dos eventos da cadeia.
+[Vídeo 00:05:07–00:05:19 | Reunião 02:04:07] Alan / qmxhy2tczwfy: Então o porta-aviões vai ser outro. E eu vou adicionar também as duas eras tóxicas, pavilovos e o navio.
+[Vídeo 00:05:20–00:05:26 | Reunião 02:04:20] Alan / qmxhy2tczwfy: Então eu vou colocar esse evento de progressão lá dentro também, que eu não fiz ainda. Então vai ter os marcadores.
+[Vídeo 00:05:27–00:05:38 | Reunião 02:04:27] Alan / qmxhy2tczwfy: O cara vai ter objetivo para fazer aqui também, para seguir para o próximo e ir em paviluvo. Porque aí eu aproveito todas as áreas do mapa.
+[Vídeo 00:05:39–00:05:41 | Reunião 02:04:39] Alan / qmxhy2tczwfy: Todas as áreas do mapa eu consigo aproveitar.
+[Vídeo 00:05:43–00:05:47 | Reunião 02:04:43] Alan / qmxhy2tczwfy: Aqui é o submarino com a cara da TP lá.
+[Vídeo 00:05:52–00:05:57 | Reunião 02:04:52] Alan / qmxhy2tczwfy: Então essas outras aqui, se eu conseguir terminar a tempo, dá para gravar.
+[Vídeo 00:05:57–00:06:13 | Reunião 02:04:57] Alan / qmxhy2tczwfy: Se eu não terminar, há tempo da abertura, tudo bem, mas a gente faz o tutorial de qualquer forma. Eu não tenho a ordem ainda, mas quando eu tiver, vocês vão ter mais informações.
+[Vídeo 00:06:16–00:06:18 | Reunião 02:05:15] Alan / qmxhy2tczwfy: Então, de evento progressivo, é isso.
+[Vídeo 00:06:21–00:06:27 | Reunião 02:05:21] Alan / qmxhy2tczwfy: Em relação a Bunker, hoje a gente tem dois. Nossa, dá uma coisa tão boa quando caga.
+[Vídeo 00:06:29–00:06:30 | Reunião 02:05:29] Alan / qmxhy2tczwfy: Bunker tem dois.
+[Vídeo 00:06:35–00:06:48 | Reunião 02:05:35] Alan / qmxhy2tczwfy: Eu pretendo encaixar eles nessa lógica de evento progressivo, tá? Não só ser um bunker, mas vai encaixar na lógica de evento progressivo.
+[Vídeo 00:06:50–00:07:01 | Reunião 02:05:50] Alan / qmxhy2tczwfy: Mas antigamente o cara tinha que pegar o cartão na zona tóxica, igual Vanilla, pra abrir o bunker.
+[Vídeo 00:07:02–00:07:05 | Reunião 02:06:02] Alan / qmxhy2tczwfy: Agora eu vou fazer diferente. Algum evento...
+[Vídeo 00:07:06–00:07:19 | Reunião 02:06:05] Alan / qmxhy2tczwfy: Dinâmico, de área tóxica, o cara ganha o cartão pra abrir o bunker e seguir a progressão. Então eu vou tentar criar pelo menos uma, duas, três ou quatro linhas de raciocínio aqui, tá?
+[Vídeo 00:07:21–00:07:23 | Reunião 02:06:21] Alan / qmxhy2tczwfy: Que aí o cara vai ter bastante coisa pra fazer.
+[Vídeo 00:07:30–00:07:35 | Reunião 02:06:30] Alan / qmxhy2tczwfy: Em relação a esse tipo de evento, vocês têm alguma dúvida? De boa?
+[Vídeo 00:07:31–00:07:31 | Reunião 02:06:30] anthemya: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:07:39–00:07:44 | Reunião 02:06:39] Alan / qmxhy2tczwfy: Eu até poderia fazer um teaserzinho, sabe?
+[Vídeo 00:07:48–00:07:53 | Reunião 02:06:47] Alan / qmxhy2tczwfy: Mostrando uma progressãozinha de um deles para o cara ver como é que é, seria interessante.
+[Vídeo 00:07:57–00:08:01 | Reunião 02:06:57] Alan / qmxhy2tczwfy: Nem todos são novos, mas vai ter bastante coisinha diferente.
+[Vídeo 00:08:04–00:08:16 | Reunião 02:07:03] Alan / qmxhy2tczwfy: Agora duas coisas restantes. Antigamente, atualmente, existe o Pseudo, que é aquele bichão feio lá que todo mundo sabe qual que é.
+[Vídeo 00:08:18–00:08:21 | Reunião 02:07:18] Alan / qmxhy2tczwfy: Como que funciona? Caiu?
+[Vídeo 00:08:23–00:08:24 | Reunião 02:07:22] .lyingfromyou: terminar 15 minutos.
+[Vídeo 00:08:24–00:08:24 | Reunião 02:07:24] Alan / qmxhy2tczwfy: Ah, tá.
+[Vídeo 00:08:25–00:08:39 | Reunião 02:07:25] Alan / qmxhy2tczwfy: Que hoje o Pseudo funciona da seguinte maneira. O cara tem que vir na zona tóxica, matar mutante e pegar uma chave pra ir no Pseudo.
+[Vídeo 00:08:40–00:08:48 | Reunião 02:07:40] Alan / qmxhy2tczwfy: Eu vou mudar completamente essa lógica. Porque é tosco e... Sei lá, é tosco.
+[Vídeo 00:08:50–00:08:59 | Reunião 02:07:50] Alan / qmxhy2tczwfy: Como é que vai funcionar agora o Pseudo? O Pseudo vai fazer parte de um evento de progressão. Então não vai ter mais uma arena.
+[Vídeo 00:08:59–00:09:02 | Reunião 02:07:59] Alan / qmxhy2tczwfy: O Pseudo vai ficar aqui no laboratório,
+[Vídeo 00:09:04–00:09:11 | Reunião 02:08:03] Alan / qmxhy2tczwfy: certo? Ele não vai ser o inimigo principal, ele vai ser só um inimigo forte, tipo um boss.
+[Vídeo 00:09:13–00:09:19 | Reunião 02:08:13] Alan / qmxhy2tczwfy: E é aqui que ele vai aparecer. Ele não vai ter mais uma arena específica.
+[Vídeo 00:09:20–00:09:27 | Reunião 02:08:20] Alan / qmxhy2tczwfy: Então estou realocando para não remover, porque ele ainda tem uma ideia legal. Ah, e outra coisa, o Andy.
+[Vídeo 00:09:27–00:09:36 | Reunião 02:08:27] Alan / qmxhy2tczwfy: Você lembra que todo mundo reclamava? Ai, o pseudo não sei o que bugou a arma na minha mão e... Isso.
+[Vídeo 00:09:34–00:09:35 | Reunião 02:08:34] .lyingfromyou: Jogou pra cima e burrou.
+[Vídeo 00:09:37–00:09:47 | Reunião 02:08:36] Alan / qmxhy2tczwfy: Eu resolvi, tá? Eu corrigi isso. Só que eu corrigi isso de uma maneira que eu não gostei muito, mas é a maneira que funciona.
+[Vídeo 00:09:47–00:09:51 | Reunião 02:08:47] Alan / qmxhy2tczwfy: Que é o quê? O pseudo agora, ele não joga mais o cara pra cima.
+[Vídeo 00:09:53–00:09:56 | Reunião 02:08:52] Alan / qmxhy2tczwfy: Mas ele desmaia com certeza o cara.
+[Vídeo 00:09:56–00:10:00 | Reunião 02:08:56] inocuo__: Pô, serve pra que essa porra se tem que jogar mais pra cima. Eu quero mais.
+[Vídeo 00:10:00–00:10:15 | Reunião 02:09:00] Alan / qmxhy2tczwfy: Ah, não tem o que fazer, cara. É a única forma de corrigir o The Sync. Porque se eu não fizesse isso, de tirar o bagulho de jogar pra cima, eu ia ter que fazer um monte de script pra verificar pra quando o cara cair, pra não sei o quê.
+[Vídeo 00:10:16–00:10:27 | Reunião 02:09:16] Alan / qmxhy2tczwfy: Ia ficar muito pesado no servidor. Então hoje, se ele identificar um inimigo, ele até vai bater no chão.
+[Vídeo 00:10:30–00:10:41 | Reunião 02:09:29] Alan / qmxhy2tczwfy: Ah, agora ele tá spawnando os mutantes com ele, ó. Então, deu utilidade pros mutantes. Não é mais os bichinhos feios, ó.
+[Vídeo 00:10:42–00:10:48 | Reunião 02:09:41] Alan / qmxhy2tczwfy: E agora, quando ele bate, ele não joga o cara pra cima. Mas ele 100% desmaia o cara.
+[Vídeo 00:10:50–00:10:58 | Reunião 02:09:50] Alan / qmxhy2tczwfy: Antes, o que os cara faziam? Subia em algum lugar mais alto e não desmaiava. Ou ficava bugando o pseudo assim.
+[Vídeo 00:10:58–00:11:00 | Reunião 02:09:58] Alan / qmxhy2tczwfy: Aí agora eu tô forçando.
+[Vídeo 00:11:00–00:11:07 | Reunião 02:10:00] Alan / qmxhy2tczwfy: Então eu resolvi dois problemas. O do descinc, então o cara não vai mais descincar. E o do cara bugar e não desmaiar.
+[Vídeo 00:11:08–00:11:08 | Reunião 02:10:07] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:11:09–00:11:10 | Reunião 02:10:09] Alan / qmxhy2tczwfy: Então é assim que funciona agora.
+[Vídeo 00:11:13–00:11:21 | Reunião 02:10:12] Alan / qmxhy2tczwfy: E o urso, o Black Bear, ele ficava numa arena aqui perto de Beresk. Eu vou remover.
+[Vídeo 00:11:20–00:11:27 | Reunião 02:10:20] inocuo__: Cara, eu tenho uma sugestão de uma nova trader aí, mano. Um novo ponto de encontro por cara, mano.
+[Vídeo 00:11:28–00:11:32 | Reunião 02:10:28] inocuo__: Cabaré da Rose. Bota aí uma nova trader aí.
+[Vídeo 00:11:31–00:11:33 | Reunião 02:10:31] Alan / qmxhy2tczwfy: E o que vai ter lá?
+[Vídeo 00:11:34–00:11:43 | Reunião 02:10:33] inocuo__: Você bota um monte daquelas porra peituda lá. Aí tu junta os coletáveis.
+[Vídeo 00:11:38–00:11:40 | Reunião 02:10:38] anthemya: Dá pra fazer um dinheiro, tá?
+[Vídeo 00:11:43–00:11:48 | Reunião 02:10:43] inocuo__: Tipo, aí tu bota a camisinha de coletável. Tipo, a camisinha. Dá pra fazer as coisas.
+[Vídeo 00:11:46–00:11:46 | Reunião 02:10:46] anthemya: Não.
+[Vídeo 00:11:50–00:11:53 | Reunião 02:10:50] inocuo__: Pô, qual que ela serve? Me fala pra mim. Qual que é o...
+[Vídeo 00:11:53–00:11:57 | Reunião 02:10:53] anthemya: E quem quiser ver mais coisas da personagem tem que pagar.
+[Vídeo 00:11:58–00:12:07 | Reunião 02:10:57] inocuo__: Então, qual que é o demônio do satanás do servidor que vai ter um cabaré da Rose lá, mano? Não tem, viada. É uma ideia válida, viada.
+[Vídeo 00:12:05–00:12:06 | Reunião 02:11:05] Alan / qmxhy2tczwfy: Meu Deus do céu.
+[Vídeo 00:12:07–00:12:11 | Reunião 02:11:07] inocuo__: Não precisa ser da Rose, mas precisa ser um cabaré. Tá ligado?
+[Vídeo 00:12:12–00:12:12 | Reunião 02:11:11] Alan / qmxhy2tczwfy: Vai ficar lindo.
+[Vídeo 00:12:13–00:12:16 | Reunião 02:11:13] inocuo__: Tipo, seu nome não é Alana? Cabaré da Alana. Tá ligado?
+[Vídeo 00:12:17–00:12:19 | Reunião 02:11:17] Alan / qmxhy2tczwfy: Isso. É o contrário. Nala.
+[Vídeo 00:12:18–00:12:21 | Reunião 02:11:18] inocuo__: Porra... Caralho.
+[Vídeo 00:12:22–00:12:24 | Reunião 02:11:22] inocuo__: Mas é por aí.
+[Vídeo 00:12:23–00:12:26 | Reunião 02:11:23] Alan / qmxhy2tczwfy: Então o covil do urso que tinha aqui antes.
+[Vídeo 00:12:27–00:12:40 | Reunião 02:11:26] Alan / qmxhy2tczwfy: Eu removi porque a arena era feia e tal, e o jeito para pegar o cartão, a chave, era tosco também. Você tinha que procurar os ursos coloridos de noite, matar, pegar a chave.
+[Vídeo 00:12:41–00:12:50 | Reunião 02:11:41] Alan / qmxhy2tczwfy: E aí tinha dois problemas. O primeiro era, os pontos que os ursos apareciam, era fixo. Então os caras sabiam toda vez onde ir procurar o urso.
+[Vídeo 00:12:52–00:12:53 | Reunião 02:11:51] Alan / qmxhy2tczwfy: Então eu eliminei isso.
+[Vídeo 00:12:55–00:12:56 | Reunião 02:11:55] Alan / qmxhy2tczwfy: Não é mais fixo.
+[Vídeo 00:12:56–00:13:05 | Reunião 02:11:56] Alan / qmxhy2tczwfy: Agora o urso ele spawna aleatoriamente em qualquer horário do dia igual o urso Vanilla.
+[Vídeo 00:13:07–00:13:17 | Reunião 02:12:07] Alan / qmxhy2tczwfy: Então não tem mais essa de ponto fixo. Ainda tem os ursos coloridos, por mais que eu não goste, mas eu não sei nem se eu vou manter.
+[Vídeo 00:13:18–00:13:22 | Reunião 02:12:17] Alan / qmxhy2tczwfy: Por enquanto no desenvolvimento eles estão spawna igual o urso Vanilla.
+[Vídeo 00:13:24–00:13:38 | Reunião 02:12:24] Alan / qmxhy2tczwfy: Eu pretendo ainda manter o covil do urso porque o Black Bear, querendo ou não, eu vou transformar ele no chefão principal do servidor, que hoje ele é meio fraco.
+[Vídeo 00:13:39–00:13:47 | Reunião 02:12:38] Alan / qmxhy2tczwfy: Então eu vou tentar manter o covil do urso aqui para cima agora, que tem bastante espaço, dá para fazer uma arena bem maior, bem melhor.
+[Vídeo 00:13:50–00:13:51 | Reunião 02:12:50] inocuo__: Caralho.
+[Vídeo 00:13:51–00:13:57 | Reunião 02:12:50] Alan / qmxhy2tczwfy: Tem que construir ainda, mas a ideia por enquanto é essa, então não vou remover ele.
+[Vídeo 00:14:03–00:14:03 | Reunião 02:13:03] Alan / qmxhy2tczwfy: Deixa eu ver.
+[Vídeo 00:14:08–00:14:12 | Reunião 02:13:08] inocuo__: Porra de vídeo é esse, viada, que apareceu aqui pra mim agora, velho.
+[Vídeo 00:14:12–00:14:17 | Reunião 02:13:12] Alan / qmxhy2tczwfy: Essa fábrica de cimento aqui,
+[Vídeo 00:14:19–00:14:25 | Reunião 02:13:18] Alan / qmxhy2tczwfy: eu não sei se eu vou manter ela, mas tá aqui por enquanto. Vou pensar.
+[Vídeo 00:14:31–00:14:34 | Reunião 02:13:31] Alan / qmxhy2tczwfy: Bom, pra quem pegou
+[Vídeo 00:14:36–00:14:43 | Reunião 02:13:36] Alan / qmxhy2tczwfy: tudo do começo aí, ficou alguma coisinha aberta? Ficou alguma dúvida? Porque agora eu vou resumir.
+[Vídeo 00:14:44–00:14:45 | Reunião 02:13:43] inocuo__: Da minha parte tá tranquilo.
+[Vídeo 00:14:46–00:14:47 | Reunião 02:13:46] Alan / qmxhy2tczwfy: Wendy, beleza.
+[Vídeo 00:14:50–00:14:53 | Reunião 02:13:50] Alan / qmxhy2tczwfy: Ah, a prisão ainda existe, tá?
+[Vídeo 00:14:53–00:14:58 | Reunião 02:13:53] Alan / qmxhy2tczwfy: Faltou isso. A prisão ainda é o último evento do servidor.
+[Vídeo 00:15:00–00:15:09 | Reunião 02:13:59] Alan / qmxhy2tczwfy: O mais forte, o mais difícil. É o único lugar que o cara consegue arma 20mm. Não vai conseguir nenhum outro lugar.
+[Vídeo 00:15:11–00:15:18 | Reunião 02:14:11] Alan / qmxhy2tczwfy: Vou mudar algumas coisas aqui em relação ao gameplay, mas a ideia é a mesma.
+[Vídeo 00:15:23–00:15:26 | Reunião 02:14:23] Alan / qmxhy2tczwfy: Se der tempo. Se der tempo.
+[Vídeo 00:15:26–00:15:37 | Reunião 02:14:26] Alan / qmxhy2tczwfy: Vão ter missões, né, quests pelo mapa, de tipo assim, o cara ir no NPC e pegar uma quest igual num jogo mesmo.
+[Vídeo 00:15:39–00:15:47 | Reunião 02:14:38] Alan / qmxhy2tczwfy: Tipo, hoje a gente tem só o básico aqui, que é quest de trade praticamente, quest de missão, missão.
+[Vídeo 00:15:47–00:15:57 | Reunião 02:14:47] Alan / qmxhy2tczwfy: Mas vai ter tipo esse tipo de quest assim, ah, mate tantas coisas, colete não sei o que, vá até tal coisa, faça isso, faça aquilo, pro cara ter o que fazer no mapa, tá ligado?
+[Vídeo 00:16:00–00:16:08 | Reunião 02:15:00] Alan / qmxhy2tczwfy: Então, se der tempo de implementar isso, o LFA está me ajudando, ele está fazendo essas quests. A gente vai implementar.
+[Vídeo 00:16:15–00:16:31 | Reunião 02:15:15] Alan / qmxhy2tczwfy: Agora eu vou resumir o que tem de novo e o que é importante ter teaser. E bom, todo o resto, tudo que eu falei, literalmente tudo que eu falei de local, precisa ter o tutorial.
+[Vídeo 00:16:32–00:16:35 | Reunião 02:15:32] Alan / qmxhy2tczwfy: Porque é o que o cara vê quando ele abre o mapa.
+[Vídeo 00:16:35–00:16:40 | Reunião 02:15:35] Alan / qmxhy2tczwfy: Então o que o cara vê quando ele abre o mapa tem que ter tutorial.
+[Vídeo 00:16:45–00:16:47 | Reunião 02:15:45] Alan / qmxhy2tczwfy: Então resumindo os eventos novos.
+[Vídeo 00:16:49–00:16:53 | Reunião 02:15:49] Alan / qmxhy2tczwfy: O porto precisa fazer um teaser que
+[Vídeo 00:16:55–00:16:58 | Reunião 02:15:54] Alan / qmxhy2tczwfy: o cara pega o cartão no Olga,
+[Vídeo 00:16:59–00:17:00 | Reunião 02:15:59] Alan / qmxhy2tczwfy: interage aqui,
+[Vídeo 00:17:02–00:17:10 | Reunião 02:16:01] Alan / qmxhy2tczwfy: pau no barco e tem que vender em outro porto. Isso precisa de um
+[Vídeo 00:17:12–00:17:13 | Reunião 02:16:11] Alan / qmxhy2tczwfy: teaser para esse evento.
+[Vídeo 00:17:15–00:17:16 | Reunião 02:16:15] Alan / qmxhy2tczwfy: O outro evento,
+[Vídeo 00:17:17–00:17:19 | Reunião 02:16:17] Alan / qmxhy2tczwfy: os galpões.
+[Vídeo 00:17:20–00:17:29 | Reunião 02:16:20] Alan / qmxhy2tczwfy: Que o cara pega o pé de cabra, interage aqui com a área, pega um carro e tem um tempo para vender esse carro.
+[Vídeo 00:17:30–00:17:32 | Reunião 02:16:30] Alan / qmxhy2tczwfy: Precisa de um teaser disso também.
+[Vídeo 00:17:33–00:17:46 | Reunião 02:16:33] Alan / qmxhy2tczwfy: Aí, claro, no teaser vocês podem fazer um combatezinho também no meio. Tipo, ah, o cara chegou lá para vender, apareciam uns botes, ou ele veio roubar, apareciam seguranças, não sei.
+[Vídeo 00:17:47–00:17:59 | Reunião 02:16:47] Alan / qmxhy2tczwfy: Dá pra vocês fazer alguma coisa nesse sentido. Inclusive, eu acho que essa ideia é uma boa ideia. Eu vou colocar um gatilho aqui, que quando o cara chegar aqui, vai aparecer uns bot segurança.
+[Vídeo 00:18:00–00:18:04 | Reunião 02:17:00] Alan / qmxhy2tczwfy: Acho que fica legalzinho. Pô, o cara tá vindo roubar a garagem? Vamos lá proteger.
+[Vídeo 00:18:07–00:18:09 | Reunião 02:17:06] Alan / qmxhy2tczwfy: Então, eu acho que fica legalzinho. Deixa eu até anotar aqui.
+[Vídeo 00:18:21–00:18:27 | Reunião 02:17:21] Alan / qmxhy2tczwfy: Vou deixar aqui que eu vou fazer. Então, esse evento precisa de teaser. Tá? Precisa de teaser.
+[Vídeo 00:18:29–00:18:31 | Reunião 02:17:28] Alan / qmxhy2tczwfy: O da madeireira, precisa de teaser também,
+[Vídeo 00:18:33–00:18:37 | Reunião 02:17:33] Alan / qmxhy2tczwfy: que é o evento de levar o caminhão até uma das duas pedreiras.
+[Vídeo 00:18:42–00:18:51 | Reunião 02:17:41] Alan / qmxhy2tczwfy: Um detalhe, igual eu falei para pegar a chave, aliás, a habilitação. Ah, está aqui, esqueci o servidor local.
+[Vídeo 00:18:52–00:18:57 | Reunião 02:17:52] inocuo__ [REVISAR]: É o
+[Vídeo 00:18:59–00:19:06 | Reunião 02:17:58] Alan / qmxhy2tczwfy: Tem essas duas habilitações. A do caminhão, que o cara acha lá na... Tem a explicação aqui, o cara vai saber o que é.
+[Vídeo 00:19:08–00:19:11 | Reunião 02:18:08] Alan / qmxhy2tczwfy: A habilitaçãozinha, que o Black fez a imagem.
+[Vídeo 00:19:14–00:19:18 | Reunião 02:18:13] Alan / qmxhy2tczwfy: O cara consegue no Olga e a habilitação do barco.
+[Vídeo 00:19:21–00:19:36 | Reunião 02:18:20] Alan / qmxhy2tczwfy: Nos dois lugares, tanto lá na madeireira quanto nos portos, vai ter uma placa, tipo, ah, estamos contratando pessoas habilitadas para não sei o que, tipo uma historinha para o cara saber que ele usa isso aqui lá, tá ligado?
+[Vídeo 00:19:41–00:19:42 | Reunião 02:18:41] Alan / qmxhy2tczwfy: E só
+[Vídeo 00:19:46–00:19:54 | Reunião 02:18:45] Alan / qmxhy2tczwfy: reforçando de novo, o cara acha essas habilitações no porta-mala dos Olgas que estão pelo mapa, que abre com lockpick.
+[Vídeo 00:19:56–00:19:56 | Reunião 02:18:56] inocuo__: quê?
+[Vídeo 00:19:59–00:20:00 | Reunião 02:18:58] anthemya: Perdão. Eu tossi.
+[Vídeo 00:20:00–00:20:02 | Reunião 02:19:00] inocuo__: Escutei murmures ali, mano.
+[Vídeo 00:20:01–00:20:02 | Reunião 02:19:01] blacksvks: Tu morreu, né?
+[Vídeo 00:20:04–00:20:11 | Reunião 02:19:03] Alan / qmxhy2tczwfy: O cara abre aqui, coloca o pique e ele consegue achar... Ah lá, dei sorte, habilitação de caminhão.
+[Vídeo 00:20:14–00:20:17 | Reunião 02:19:14] Alan / qmxhy2tczwfy: Então o cara tem a chance de conseguir habilitação aqui.
+[Vídeo 00:20:21–00:20:29 | Reunião 02:19:21] Alan / qmxhy2tczwfy: Então estes três eventos, essas três missões, Madeireira, Galpão e Porto, tem que ter um teaser.
+[Vídeo 00:20:31–00:20:39 | Reunião 02:19:31] Alan / qmxhy2tczwfy: Teaser curtinho, historinha curtinha, 30 segundos eu acho, um minuto no máximo, não sei. Você pode montar o negócio aí.
+[Vídeo 00:20:41–00:20:48 | Reunião 02:19:41] Alan / qmxhy2tczwfy: Outro evento dinâmico novo que eu mencionei é o airdrop.
+[Vídeo 00:20:57–00:20:59 | Reunião 02:19:57] blacksvks: Essa é a chamada em três minutos no inverno.
+[Vídeo 00:21:00–00:21:01 | Reunião 02:20:00] Alan / qmxhy2tczwfy: Dá tempo.
+[Vídeo 00:21:04–00:21:12 | Reunião 02:20:03] Alan / qmxhy2tczwfy: Estou resumindo aqui. O airdrop. Aqui, ó. O airdrop. Tem os botzinhos. O cara pode matar.
+[Vídeo 00:21:13–00:21:15 | Reunião 02:20:13] Alan / qmxhy2tczwfy: A chave está no zumbi.
+[Vídeo 00:21:17–00:21:21 | Reunião 02:20:17] Alan / qmxhy2tczwfy: Abriu aqui. Pegou o loot. Não tem muito segredo.
+[Vídeo 00:21:22–00:21:31 | Reunião 02:20:22] Alan / qmxhy2tczwfy: Aí o loot é de quem matar o primeiro bot, tá? Tem um sistema de claim automático. Quando o cara mata o primeiro bot, o evento já sabe que o loot é dele.
+[Vídeo 00:21:33–00:21:39 | Reunião 02:20:32] Alan / qmxhy2tczwfy: Então qualquer outra pessoa que pegar a chave e abrir aqui não vai ver o loot. Só o cara que matou o primeiro bot.
+[Vídeo 00:21:41–00:21:45 | Reunião 02:20:41] Alan / qmxhy2tczwfy: Depois eu vou ver se eu consigo integrar isso com o grupo, mas por enquanto é individual.
+[Vídeo 00:21:50–00:22:02 | Reunião 02:20:50] Alan / qmxhy2tczwfy: O evento dos mercenários, que a galera já sabe como é, mas pode ter um teaser também, que vão ser as áreas que os bots vão estar.
+[Vídeo 00:22:04–00:22:09 | Reunião 02:21:04] Alan / qmxhy2tczwfy: Tem que matar todos para pegar o loot. Então pode ter um teaser disso também.
+[Vídeo 00:22:13–00:22:16 | Reunião 02:21:13] Alan / qmxhy2tczwfy: O patrol pode ter um teaser também,
+[Vídeo 00:22:17–00:22:19 | Reunião 02:21:17] Alan / qmxhy2tczwfy: porque é um evento novo.
+[Vídeo 00:22:21–00:22:24 | Reunião 02:21:21] inocuo__: Eu posso tomar um banho ali, mano. É um calor da desgraça aqui, né?
+[Vídeo 00:22:24–00:22:27 | Reunião 02:21:24] Alan / qmxhy2tczwfy: Pode, até me vai anotando o que precisa de teaser ou não.
+[Vídeo 00:22:28–00:22:28 | Reunião 02:21:27] inocuo__: Fechou.
+[Vídeo 00:22:29–00:22:31 | Reunião 02:21:28] Alan / qmxhy2tczwfy: Agora só estou resumindo, você já ouviu tudo.
+[Vídeo 00:22:38–00:22:43 | Reunião 02:21:37] Alan / qmxhy2tczwfy: A pedreira é lugar novo, a agricultura é lugar novo, o lenhador é lugar novo,
+[Vídeo 00:22:44–00:22:46 | Reunião 02:21:44] Alan / qmxhy2tczwfy: o caçador tem mais coisa para o cara vender,
+[Vídeo 00:22:49–00:22:56 | Reunião 02:21:49] Alan / qmxhy2tczwfy: o mercenário virou receptador, então o cara consegue vender arma aqui mais barato.
+[Vídeo 00:22:57–00:22:59 | Reunião 02:21:56] Alan / qmxhy2tczwfy: Do que na Black. Sem perigo.
+[Vídeo 00:23:05–00:23:13 | Reunião 02:22:04] Alan / qmxhy2tczwfy: E, bom, qualquer outro... Vamos supor que fez esses teasers aí que a gente falou. Ah, tem os postos militares aqui, ó. Que é novo também. Pode fazer um teaser.
+[Vídeo 00:23:16–00:23:22 | Reunião 02:22:16] Alan / qmxhy2tczwfy: Eu vou tentar finalizar a tempo o porta-aviões. Ele caiu.
+[Vídeo 00:23:24–00:23:25 | Reunião 02:22:23] Alan / qmxhy2tczwfy: Bem chato esse negócio, hein.
+[Vídeo 00:23:33–00:23:34 | Reunião 02:22:33] Alan / qmxhy2tczwfy: Mandar aqui de novo.
+[Vídeo 00:23:38–00:23:38 | Reunião 02:22:37] Alan / qmxhy2tczwfy: É, acessa aí.
+[Vídeo 00:24:01–00:24:03 | Reunião 02:23:01] Alan / qmxhy2tczwfy: Ué, mas alguém pediu. Não consigo ver.
+[Vídeo 00:24:05–00:24:06 | Reunião 02:23:04] Alan / qmxhy2tczwfy: Ah, tá. Tá o Andy e o Antemag.
+[Vídeo 00:24:09–00:24:10 | Reunião 02:23:09] Alan / qmxhy2tczwfy: É...
+[Vídeo 00:24:18–00:24:27 | Reunião 02:23:18] Alan / qmxhy2tczwfy: Bom, tem muita coisa pra eu colocar no mapa ainda, mas o principal que vocês já podem preparar, que já tá funcional, são esses eventos.
+[Vídeo 00:24:30–00:24:37 | Reunião 02:23:29] Alan / qmxhy2tczwfy: Pode preparar teaser pra isso. Porque aí a gente vai soltando. Tipo assim, pô, essa semana dá pra soltar um.
+[Vídeo 00:24:39–00:24:51 | Reunião 02:23:39] Alan / qmxhy2tczwfy: Final de semana talvez dá pra soltar outro. Semana que vem dá pra soltar outro. Pra gente ir movimentando o pessoal. Porque, por exemplo, eu fiz um anúncio aqui, ó.
+[Vídeo 00:24:56–00:24:58 | Reunião 02:23:55] Alan / qmxhy2tczwfy: Eu fiz um anúncio no dia...
+[Vídeo 00:25:00–00:25:01 | Reunião 02:24:00] Alan / qmxhy2tczwfy: Que dia que foi?
+[Vídeo 00:25:03–00:25:04 | Reunião 02:24:02] Alan / qmxhy2tczwfy: 16 do 9.
+[Vídeo 00:25:05–00:25:15 | Reunião 02:24:05] Alan / qmxhy2tczwfy: 16 do 9 faz mais de 15 dias que eu fiz esse anúncio. Tipo, a galera já nem lembra mais disso daqui. Ah, que vai ter a nova temporada do servidor Elite vai mudar.
+[Vídeo 00:25:16–00:25:28 | Reunião 02:24:15] Alan / qmxhy2tczwfy: Vai ter o servidor Ultimate. O Legacy vai fechar. Tudo isso aqui os caras não lembram. E se eu ficar fazendo anúncio, anúncio, anúncio, texto, texto, texto, fica chato.
+[Vídeo 00:25:29–00:25:31 | Reunião 02:24:29] Alan / qmxhy2tczwfy: Então, a gente precisa mostrar alguma coisa
+[Vídeo 00:25:33–00:25:38 | Reunião 02:24:33] Alan / qmxhy2tczwfy: para... Ah, eu sou idiota, peraí.
+[Vídeo 00:25:34–00:25:35 | Reunião 02:24:34] .lyingfromyou: [INAUDÍVEL — reconhecimento não confiável]
+[Vídeo 00:25:44–00:25:44 | Reunião 02:24:43] Alan / qmxhy2tczwfy: Estão vendo?
+[Vídeo 00:25:47–00:25:58 | Reunião 02:24:46] Alan / qmxhy2tczwfy: Aqui, fiz um anúncio aqui no dia 16, tudo que ia ter, só que já esqueceram. E uma coisa que eu reparei, poucas pessoas reagiram no negócio.
+[Vídeo 00:25:59–00:26:06 | Reunião 02:24:59] Alan / qmxhy2tczwfy: Então, tipo assim, o pessoal já não está acompanhando tanto, então tem que soltar vídeo, tem que ter mídia, tem que ter essas coisas.
+[Vídeo 00:26:10–00:26:18 | Reunião 02:25:09] Alan / qmxhy2tczwfy: Eu estou correndo com configuração aqui. Eu tenho essa lista de coisas aqui para fazer ainda. Cadê?
+[Vídeo 00:26:20–00:26:29 | Reunião 02:25:19] Alan / qmxhy2tczwfy: Tudo isso aqui é coisa que eu tenho para fazer ainda no servidor. É muita coisa. É muita coisa. E tudo o que eu já fiz é isso aqui.
+[Vídeo 00:26:31–00:26:33 | Reunião 02:25:31] Alan / qmxhy2tczwfy: Tudo isso aqui é toda a alteração que eu já fiz.
+[Vídeo 00:26:34–00:26:40 | Reunião 02:25:34] Alan / qmxhy2tczwfy: Que é muita coisa também. Muita coisa. É mais do que eu fiz na última temporada.
+[Vídeo 00:26:42–00:26:44 | Reunião 02:25:41] Alan / qmxhy2tczwfy: Está vendo? É muito mais do que eu fiz na última temporada.
+[Vídeo 00:26:45–00:26:54 | Reunião 02:25:45] Alan / qmxhy2tczwfy: Então, tipo assim, tudo que funcionou nessa temporada e o pessoal sugeriu pra próxima, vai ter.
+[Vídeo 00:26:54–00:27:05 | Reunião 02:25:54] Alan / qmxhy2tczwfy: Eu acho que essa temporada do servidor vai ser a mais cheia de conteúdo e a que eles vão mais gostar.
+[Vídeo 00:27:05–00:27:13 | Reunião 02:26:05] Alan / qmxhy2tczwfy: Eu acho que vai ser uma das mais rentáveis. Então, porra, é um momento de virada pra gente, sabe?
+[Vídeo 00:27:20–00:27:29 | Reunião 02:26:20] Alan / qmxhy2tczwfy: De visibilidade para o servidor. Só que para a gente ter esse impacto inicial, a gente precisa começar a apresentar a coisinha antes.
+[Vídeo 00:27:35–00:27:38 | Reunião 02:26:35] Alan / qmxhy2tczwfy: Em teoria, a gente tem 10 dias, em teoria,
+[Vídeo 00:27:40–00:27:53 | Reunião 02:26:40] Alan / qmxhy2tczwfy: para finalizar. Porque 1.30 vai ser no dia 15. Só que eu acho que como vai quebrar muito mod, o servidor não volta no dia 16, 17, não volta.
+[Vídeo 00:27:55–00:27:58 | Reunião 02:26:54] Alan / qmxhy2tczwfy: Então vamos pensar.
+[Vídeo 00:27:59–00:28:02 | Reunião 02:26:58] Alan / qmxhy2tczwfy: Que a gente tem até
+[Vídeo 00:28:06–00:28:14 | Reunião 02:27:05] Alan / qmxhy2tczwfy: o dia 19 para já ter feito tudo. Não para acabar, para já ter acabado tudo.
+[Vídeo 00:28:14–00:28:24 | Reunião 02:27:14] Alan / qmxhy2tczwfy: Para já ter postado os vídeos, para já ter criado esse hype, para tudo isso. Porque dia 19 vamos considerar que é a abertura.
+[Vídeo 00:28:26–00:28:32 | Reunião 02:27:25] Alan / qmxhy2tczwfy: Depois eu vou avisar todo mundo lá dentro no interno. Mas considerem que dia 19 é a abertura.
+[Vídeo 00:28:37–00:28:40 | Reunião 02:27:36] Alan / qmxhy2tczwfy: Aqui tem mais coisa que eu estou estudando fazer no servidor.
+[Vídeo 00:28:44–00:29:00 | Reunião 02:27:43] Alan / qmxhy2tczwfy: Então, assim, eu estou passando isso tudo para vocês do que já tem pronto, de como vai funcionar, porque eu não vou ter tempo para ficar escrevendo texto, para ficar explicando, para ficar mostrando, porque a partir do momento que a gente parar aqui, agora eu vou voltar a configurar a coisa.
+[Vídeo 00:29:04–00:29:05 | Reunião 02:28:03] inocuo__: Pode criar amor.
+[Vídeo 00:29:08–00:29:11 | Reunião 02:28:08] Alan / qmxhy2tczwfy: O servidor de testes, ele já está...
+[Vídeo 00:29:10–00:29:12 | Reunião 02:28:10] anthemya [REVISAR]: Eu acho que só não é tão abençoe.
+[Vídeo 00:29:12–00:29:13 | Reunião 02:28:12] inocuo__: Já fui, já vou... Veja.
+[Vídeo 00:29:13–00:29:14 | Reunião 02:28:13] Alan / qmxhy2tczwfy: Nossa.
+[Vídeo 00:29:16–00:29:27 | Reunião 02:28:16] Alan / qmxhy2tczwfy: O servidor de testes, se vocês quiserem ligar ele para fazer as coisas, para gravar, etc. Ele já está com essa versão aqui, ele já está lá, bonitinho, é só abrir e funcionar.
+[Vídeo 00:29:28–00:29:31 | Reunião 02:28:28] Alan / qmxhy2tczwfy: A única coisa que não tem nele é o airdrop,
+[Vídeo 00:29:35–00:29:40 | Reunião 02:28:34] Alan / qmxhy2tczwfy: porque eu não subi o mod, então não tem o airdrop.
+[Vídeo 00:29:42–00:29:51 | Reunião 02:28:41] Alan / qmxhy2tczwfy: E pode ser que vocês não vejam as missõezinhas de mercenários pelo mapa. Mas aí vocês têm bastante coisa para gravar ainda. Tipo patró, madeireira e tal.
+[Vídeo 00:29:51–00:29:53 | Reunião 02:28:51] Alan / qmxhy2tczwfy: E dá para vocês irem gravando.
+[Vídeo 00:29:55–00:29:58 | Reunião 02:28:55] inocuo__: Até mesmo. Só pra falar. Terminei.
+[Vídeo 00:29:55–00:30:02 | Reunião 02:28:55] Alan / qmxhy2tczwfy: Tem muito evento dinâmico. Por exemplo, a petroleira.
+[Vídeo 00:29:57–00:29:57 | Reunião 02:28:56] anthemya [REVISAR]: Oi?
+[Vídeo 00:30:05–00:30:10 | Reunião 02:29:04] Alan / qmxhy2tczwfy: Cadê o... Aqui, essa bosta aqui que eu não lembro. O porta-aviões.
+[Vídeo 00:30:11–00:30:21 | Reunião 02:29:11] Alan / qmxhy2tczwfy: Que eu vou... Eu entrasse, né? Que é IA, porque eu não faço nada. Eu fiz um mod que não existe. Ele não existe essa config.
+[Vídeo 00:30:21–00:30:31 | Reunião 02:29:21] Alan / qmxhy2tczwfy: Só a gente tá tendo essa config que é o gatilho do helicóptero. Então quando o cara passa no gatilho vai aparecer um helicóptero.
+[Vídeo 00:30:31–00:30:33 | Reunião 02:29:31] Alan / qmxhy2tczwfy: Ninguém tem isso. Tá? Isso é...
+[Vídeo 00:30:34–00:30:36 | Reunião 02:29:33] inocuo__: Um gatilho de helicóptero, seja mais específico.
+[Vídeo 00:30:37–00:30:42 | Reunião 02:29:37] Alan / qmxhy2tczwfy: Tipo assim, ó. O patrol. O patrol. Você define uma rota pra ele.
+[Vídeo 00:30:39–00:30:41 | Reunião 02:29:39] inocuo__: Tá. Aham.
+[Vídeo 00:30:43–00:30:43 | Reunião 02:29:42] inocuo__: Tá.
+[Vídeo 00:30:43–00:30:54 | Reunião 02:29:43] Alan / qmxhy2tczwfy: E aí quando dá o tempo ele aparece e vai fazer a rota que você determinou no mapa. Mas se eu quiser que, por exemplo, quando eu acessar uma área ele apareça, não existe essa config.
+[Vídeo 00:30:47–00:30:49 | Reunião 02:29:47] inocuo__: Ok. Aham.
+[Vídeo 00:30:55–00:30:56 | Reunião 02:29:55] inocuo__: Ah. Tá. Ok.
+[Vídeo 00:30:56–00:30:59 | Reunião 02:29:56] Alan / qmxhy2tczwfy: Então eu fiz um mod para...
+[Vídeo 00:30:59–00:30:59 | Reunião 02:29:58] inocuo__: Tô zero.
+[Vídeo 00:31:00–00:31:04 | Reunião 02:30:00] Alan / qmxhy2tczwfy: Do zero para criar áreas de gatilho para forçar ele a aparecer.
+[Vídeo 00:31:06–00:31:06 | Reunião 02:30:05] inocuo__ [REVISAR]: Tá,
+[Vídeo 00:31:06–00:31:08 | Reunião 02:30:06] Alan / qmxhy2tczwfy: Independente do que tem no mapa. Entendeu?
+[Vídeo 00:31:09–00:31:11 | Reunião 02:30:09] inocuo__: tá, tá, entendo, entendo.
+[Vídeo 00:31:10–00:31:15 | Reunião 02:30:10] Alan / qmxhy2tczwfy: Então isso é um negócio que só a gente tem. Vai ser uma dificuldade a mais para os eventos.
+[Vídeo 00:31:18–00:31:19 | Reunião 02:30:17] Alan / qmxhy2tczwfy: E muita
+[Vídeo 00:31:21–00:31:25 | Reunião 02:30:21] Alan / qmxhy2tczwfy: coisa do que vai ter nessa temporada é desenvolvimento próprio nosso.
+[Vídeo 00:31:28–00:31:35 | Reunião 02:30:27] Alan / qmxhy2tczwfy: Então a gente tem que aproveitar que a gente tem equipe, que a gente tem ferramenta, recurso para...
+[Vídeo 00:31:36–00:31:44 | Reunião 02:30:36] Alan / qmxhy2tczwfy: Mostrar o que é o servidor para quem não conhece. Porque não tem nada igual por aí. Não tem, cara. Não tem.
+[Vídeo 00:31:48–00:31:49 | Reunião 02:30:48] Alan / qmxhy2tczwfy: Será
+[Vídeo 00:31:52–00:31:52 | Reunião 02:30:52] Alan / qmxhy2tczwfy: que ele vai voltar?
+[Vídeo 00:31:54–00:31:55 | Reunião 02:30:54] Alan / qmxhy2tczwfy: Aí, voltou.
+[Vídeo 00:32:00–00:32:01 | Reunião 02:31:00] Alan / qmxhy2tczwfy: Bom,
+[Vídeo 00:32:02–00:32:07 | Reunião 02:31:02] inocuo__: Antemia, você acha bacana trazer aquele assunto lá que eu comentei com você, a tona agora, ou esperar mais um pouco?
+[Vídeo 00:32:09–00:32:11 | Reunião 02:31:09] anthemya: Meu querido, não me lembro o que era.
+[Vídeo 00:32:11–00:32:12 | Reunião 02:31:11] Alan / qmxhy2tczwfy: do trabalho, não é?
+[Vídeo 00:32:14–00:32:14 | Reunião 02:31:14] anthemya: Ah, sim.
+[Vídeo 00:32:14–00:32:16 | Reunião 02:31:14] inocuo__: Não dá pra... Desgrava, desgrava.
+[Vídeo 00:32:14–00:32:17 | Reunião 02:31:14] Alan / qmxhy2tczwfy: Então, explica aí o que vai acontecer.
+[Vídeo 00:32:17–00:32:25 | Reunião 02:31:17] inocuo__: Ó, eu conversei com a Antemia e... Tipo, eu não tô... Ué, caralho.
+[Vídeo 00:32:22–00:32:23 | Reunião 02:31:21] Alan / qmxhy2tczwfy: Também que está baixo.
+[Vídeo 00:32:24–00:32:25 | Reunião 02:31:24] anthemya: Muito normal.
+[Vídeo 00:32:27–00:32:32 | Reunião 02:31:26] inocuo__: Tá, eu conversei com a Antemia e eu não, tipo, não quero parar de fazer parte da equipe ou coisa assim do tipo.
+[Vídeo 00:32:33–00:32:42 | Reunião 02:31:33] inocuo__: Só que dependendo de como for lá no trabalho, eu vou precisar que alguém assuma a função de gravar os takes e eu fazer a parte apenas de edição.
+[Vídeo 00:32:43–00:32:46 | Reunião 02:31:43] inocuo__: Porque o que demora mais de um vídeo é gravar. Entende?
+[Vídeo 00:32:49–00:32:57 | Reunião 02:31:48] inocuo__: E acaba que tipo, se eu chegar em casa, mesmo que tarde, os vídeos são básicos. Não vou demorar tanto tempo pra editar, entendeu?
+[Vídeo 00:32:58–00:32:58 | Reunião 02:31:58] Alan / qmxhy2tczwfy: Sim.
+[Vídeo 00:32:59–00:33:03 | Reunião 02:31:59] inocuo__: Então se eu chegar em casa e já tiver com os takes já gravados...
+[Vídeo 00:33:03–00:33:10 | Reunião 02:32:03] inocuo__: Como são vídeos simples, também não precisa ter lá aquela noção, eu ajudo o Andy, eu explico pra ele um pouco, no mínimo que tem que ser.
+[Vídeo 00:33:11–00:33:13 | Reunião 02:32:11] Alan / qmxhy2tczwfy: Dá as referências e tal.
+[Vídeo 00:33:13–00:33:27 | Reunião 02:32:13] inocuo__: Sim, sim. Aí eu já consigo chegar e montar. Trabalhos mais complexos, a gente já combina mais certinho e eu já vejo como é que já vai ser feito.
+[Vídeo 00:33:21–00:33:23 | Reunião 02:32:21] Alan / qmxhy2tczwfy: Com antecedência, tá?
+[Vídeo 00:33:27–00:33:31 | Reunião 02:32:27] inocuo__: E aí eu já vou ter que gravar tudo mais, tá ligado? Mas pra não parar tudo...
+[Vídeo 00:33:30–00:33:30 | Reunião 02:32:30] Alan / qmxhy2tczwfy: Sim.
+[Vídeo 00:33:32–00:33:41 | Reunião 02:32:31] inocuo__: E dessa forma dá até pra acrescentar os três vídeos da semana, tá ligado? Mesmo comigo trabalhando porque não vai ter esse atraso da gravação.
+[Vídeo 00:33:41–00:33:41 | Reunião 02:32:41] inocuo__: Entende?
+[Vídeo 00:33:42–00:33:42 | Reunião 02:32:42] Alan / qmxhy2tczwfy: Sim.
+[Vídeo 00:33:43–00:33:45 | Reunião 02:32:43] inocuo__: Então é só isso mesmo que eu tenho pra falar.
+[Vídeo 00:33:51–00:33:52 | Reunião 02:32:50] Alan / qmxhy2tczwfy: Aproveitando que você puxou o assunto,
+[Vídeo 00:33:54–00:34:03 | Reunião 02:32:54] Alan / qmxhy2tczwfy: o que você está fazendo para outro servidor? Ou você não está fazendo nada para outro servidor? Então,
+[Vídeo 00:34:00–00:34:02 | Reunião 02:33:00] inocuo__: Nada. Nada.
+[Vídeo 00:34:05–00:34:09 | Reunião 02:33:05] Alan / qmxhy2tczwfy [REVISAR]: com
+[Vídeo 00:34:12–00:34:15 | Reunião 02:33:12] Alan / qmxhy2tczwfy: certeza a pessoa te pagaria, acredito que ela te pagaria.
+[Vídeo 00:34:18–00:34:21 | Reunião 02:33:17] Alan / qmxhy2tczwfy: Como a gente tinha feito aquele acordo lá e tal,
+[Vídeo 00:34:23–00:34:28 | Reunião 02:33:22] Alan / qmxhy2tczwfy: mantenha o foco por aqui, que logo que...
+[Vídeo 00:34:37–00:34:37 | Reunião 02:33:37] inocuo__: Eu entendi.
+[Vídeo 00:34:39–00:34:39 | Reunião 02:33:39] Alan / qmxhy2tczwfy: [INAUDÍVEL — reconhecimento não confiável]
